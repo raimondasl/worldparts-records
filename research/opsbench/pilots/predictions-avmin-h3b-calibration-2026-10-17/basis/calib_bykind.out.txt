@@ -1,0 +1,4 @@
+category means (the first block of calib_mc.hybrid.out.txt): R2m 3.39, R2b 2.25, R2a or R3 2.09, MARGIN_DEPENDENT 3.43, BAND_DEPENDENT 1.80, R1 0.60
+read outcomes not cleared, K5 as approved (v2): R2m 0.539, R2b 1.513, R2a or R3 0.476, MARGIN_DEPENDENT 0.557, BAND_DEPENDENT 0.638, R1 0.042; in all 3.765
+read outcomes not cleared, hybrid (owner decision 1, as built at 69bab8b): R2m 0.586, R2b 0.919, R2a or R3 0.329, MARGIN_DEPENDENT 1.581, BAND_DEPENDENT 0.506, R1 0.030; in all 3.951
+read outcomes not cleared in that output's own block (simulated, every kind): 3.94

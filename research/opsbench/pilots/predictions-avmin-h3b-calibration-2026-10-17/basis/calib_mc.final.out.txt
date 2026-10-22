@@ -1,0 +1,116 @@
+the final rules (R1-R6 as confirmed and STALL_RULE, owner decisions of 2026-10-18), as built at 46a5e82: the trace probabilities where every diagnostic can finish are v2's: R2m 0.189, R2b 0.119, TIE 0.064, MD 0.297, BD 0.219, R1 0.282, NEWC 0.800, NEW 1.000
+final P_GP_R (the primary-setting graded point: an R2b's or a MARGIN_DEPENDENT's R2): R2m 0.15, R2b 0.65, TIE 0.05, MD 0.50, BD 0.30, R1 0.00; P_GB (the band world graded): R2m 0.25, R2b 0.30, TIE 0.25, MD 0.00, BD 0.50, R1 0.00; F_CR 0.5; U_CR_F 0.25; S_CR 0.2 (not finished 0.05); C_CR_R R2m 0.10, R2b 0.30, TIE 0.10, MD 0.30, BD 0.30
+final P_NF_F (a world no diagnostic can finish as built): R2m 0.01, R2b 0.04, TIE 0.02, MD 0.01, BD 0.04, R1 0.02; OPT_B 0.075
+
+build (a)+(B) at 8359d83, the final rules (R1-R6 as confirmed and STALL_RULE, owner decisions of 2026-10-18), runner at 46a5e82 (revision of 2026-10-18, the final rules), 40000 simulated calibrations
+  n station, every pump on a drive: mean 5.87 [3-8] (holds 85%)
+  n station, mixed: mean 9.80 [7-13] (holds 86%)
+  n station, every pump DOL: mean 4.68 [3-7] (holds 80%)
+  n DOL train, fixed: mean 4.81 [3-7] (holds 85%)
+  n DOL train, valve_flow: mean 4.84 [3-7] (holds 85%)
+  n stations: mean 20.35 [18-22] (holds 89%)
+  slots walked: mean 41.03 [37-44] (holds 81%)
+  k_last - 13500: mean 81.71 [74-87] (holds 81%)
+  category ACC: mean 16.00 [12-21] (holds 80%)
+  P8a category R2m: mean 3.39 [1-5] (holds 84%)
+  P8b category R2b: mean 2.25 [1-4] (holds 81%)
+  P8c category TIE: mean 2.09 [0-3] (holds 84%)
+  category R1: mean 0.60 [0-1] (holds 89%)
+  category MD: mean 3.43 [1-5] (holds 83%)
+  category BD: mean 1.80 [0-3] (holds 89%)
+  category NEW (R0/R4/ERROR/OUT_OF_SCOPE/NO_RECORD) or new-defect cluster: mean 0.45 [0-1] (holds 92%)
+  P1 ACCEPT: mean 16.00 [12-21] (holds 80%)
+  P2 ACCEPT censored: mean 11.72 [8-16] (holds 82%)
+  P4 REJECT (R1, R2m, R2b, R2a/R3, new-defect): mean 8.77 [5-12] (holds 83%)
+  P5 MARGIN_DEPENDENT: mean 3.43 [1-5] (holds 83%)
+  P6 BAND_DEPENDENT: mean 1.80 [0-3] (holds 89%)
+  outcomes read by the precondition (not ACCEPT; = 30 - P1, not scored): mean 14.00 [9-18] (holds 80%)
+  P14 read outcomes that trace: mean 4.05 [1-7] (holds 86%)
+  P18 read outcomes, station, every pump on a drive: mean 2.90 [1-5] (holds 87%)
+  P19 traced, station, every pump on a drive: mean 0.83 [0-2] (holds 94%)
+  P20 read outcomes, station, mixed: mean 4.60 [2-7] (holds 85%)
+  P21 traced, station, mixed: mean 1.33 [0-2] (holds 84%)
+  P22 read outcomes, station, every pump DOL: mean 2.26 [1-4] (holds 82%)
+  P23 traced, station, every pump DOL: mean 0.65 [0-1] (holds 85%)
+  P24 read outcomes, DOL train, fixed: mean 2.71 [1-4] (holds 82%)
+  P25 traced, DOL train, fixed: mean 0.75 [0-1] (holds 82%)
+  P26 read outcomes, DOL train, valve_flow: mean 1.53 [0-2] (holds 80%)
+  P27 traced, DOL train, valve_flow: mean 0.49 [0-1] (holds 91%)
+  P7a ACCEPT, stations: mean 10.60 [7-14] (holds 81%)
+  P7b ACCEPT, DOL trains: mean 5.40 [3-8] (holds 88%)
+  P3 censored share of ACCEPTs: mean 0.73, median 0.74, 10-90 % [0.58, 0.88]
+  P9 largest finite chi2_nu of the counted draws: mean 5.731, median 1.198, 10-90 % [1.109, 18.844]
+  R1 on at most 1 counted draw (reported): 0.894
+  P10 no counted draw R0/R4/ERROR/OUT_OF_SCOPE/NO_RECORD: 0.740
+  P11 T_fit = 1.25: 0.831
+  T_fit = 1.5: 0.015
+  T_fit = 2.0: 0.020
+  T_fit = 3.0: 0.027
+  cap binds (T_fit 3 by the cap): 0.106
+  P12 CPU-h (decides, walk, render): mean 7.33, median 7.22, 10-90 % [5.67, 9.12]
+  CPU-h P(> 8 h) 0.288
+  CPU-h P(> 9 h) 0.114
+  read outcomes resting on an unconverged graded profile point (certified_reference's, R1): mean 6.40 [3-9] (holds 82%)
+  of them, on the band world graded at the second-answer band (R1): mean 2.94 [1-5] (holds 86%)
+  graded points in all: mean 7.26 [3-10] (holds 81%)
+  graded points whose reference fit ends less than CONV_DCHI2 below its start (unmoved: finished, R2): mean 1.81 [0-3] (holds 88%)
+  graded points whose reference fit fell and then stalled or stuck (stalled: finished, STALL_RULE): mean 1.45 [0-2] (holds 82%)
+  read outcomes on which certified_reference did not finish a graded point (its rerun included): mean 0.36 [0-1] (holds 95%)
+  read outcomes resting on a world no diagnostic can finish as built at 46a5e82 (P_NF_F): mean 0.29 [0-1] (holds 96%)
+  read outcomes not cleared: mean 1.02 [0-2] (holds 91%)
+  paired with the reading as built at fb814f2 (the reading's reads, the reading run's draw for draw), on the same simulated calibrations: types excluded there 3.39, under the final rules 3.02; the final rules exclude fewer types in 0.444 of them, as many in 0.331, more in 0.225
+  paired with the hybrid as built at 69bab8b (the hybrid's reads, the hybrid run's draw for draw), on the same simulated calibrations: types excluded there 3.60, under the final rules 3.02; the final rules exclude fewer types in 0.516 of them, as many in 0.317, more in 0.167
+  paired with v2 (K5 as approved; v2's reads), on the same simulated calibrations: types excluded there 3.54, under the final rules 3.02; the final rules exclude fewer types in 0.493 of them, as many in 0.322, more in 0.185
+  verdict station, every pump on a drive: FAIL: 0.544
+  verdict station, every pump on a drive: NOT CLEARED: 0.088
+  verdict station, every pump on a drive: PASS: 0.366
+  verdict station, every pump on a drive: NOT TESTED: 0.001
+  verdict station, mixed: FAIL: 0.702
+  verdict station, mixed: NOT CLEARED: 0.086
+  verdict station, mixed: PASS: 0.212
+  verdict station, mixed: NOT TESTED: 0.000
+  verdict station, every pump DOL: FAIL: 0.465
+  verdict station, every pump DOL: NOT CLEARED: 0.080
+  verdict station, every pump DOL: PASS: 0.449
+  verdict station, every pump DOL: NOT TESTED: 0.006
+  verdict DOL train, fixed: FAIL: 0.515
+  verdict DOL train, fixed: NOT CLEARED: 0.095
+  verdict DOL train, fixed: PASS: 0.388
+  verdict DOL train, fixed: NOT TESTED: 0.003
+  verdict DOL train, valve_flow: FAIL: 0.380
+  verdict DOL train, valve_flow: NOT CLEARED: 0.068
+  verdict DOL train, valve_flow: PASS: 0.551
+  verdict DOL train, valve_flow: NOT TESTED: 0.002
+  P(excluded) per type, in TYPES order: 0.63, 0.79, 0.55, 0.61, 0.45
+  expected Brier of the five verdicts under the model: 0.227 (a forecast of 0.5 everywhere scores 0.250)
+  every station type excluded (FAIL or NOT CLEARED): 0.289
+  P16 no station type excluded: 0.044
+  P17 some DOL-train type excluded: 0.780
+  both DOL-train types excluded: 0.277
+  P15 types excluded (FAIL or NOT CLEARED): mean 3.02 [2-4] (holds 81%)
+  expected misses under the model: 4.7 of 29 scored items (25 intervals, 4 events)
+
+sensitivity of the final rules (R1-R6 as confirmed and STALL_RULE, owner decisions of 2026-10-18, runner at 46a5e82): 40000 simulated calibrations each, seed 20261019
+  as stated (the final rules): ACCEPT 16.00; traced 4.05; types excluded 3.02; no station type excluded 0.044; every station type excluded 0.289; some DOL-train type excluded 0.780; both 0.277; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.02; P(excluded) by type 0.63/0.79/0.55/0.61/0.45; Brier 0.227; outcomes on graded points 6.40 (7.26 points, 1.81 unmoved, 1.45 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  S_CR 0.10 (half the stalled share; 0.15 capped or failed): ACCEPT 16.00; traced 3.82; types excluded 3.17; no station type excluded 0.032; every station type excluded 0.325; some DOL-train type excluded 0.807; both 0.305; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.63; P(excluded) by type 0.66/0.82/0.58/0.64/0.47; Brier 0.219; outcomes on graded points 6.40 (7.26 points, 1.81 unmoved, 0.73 stalled), certified_reference not finished 1.07; no diagnostic can finish 0.29
+  S_CR 0.25 (every reference fit from a graded point finishes: converged 0.5, unmoved 0.25, stalled 0.25): ACCEPT 16.00; traced 4.17; types excluded 2.95; no station type excluded 0.049; every station type excluded 0.270; some DOL-train type excluded 0.766; both 0.263; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.71; P(excluded) by type 0.61/0.78/0.53/0.59/0.44; Brier 0.229; outcomes on graded points 6.40 (7.27 points, 1.82 unmoved, 1.82 stalled), certified_reference not finished 0.00; no diagnostic can finish 0.28
+  U_CR_F 0.20, S_CR 0.25 (the reading's unmoved share; the rest of the fits that do not converge stall): ACCEPT 16.00; traced 4.10; types excluded 3.04; no station type excluded 0.041; every station type excluded 0.293; some DOL-train type excluded 0.783; both 0.284; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.01; P(excluded) by type 0.63/0.79/0.55/0.61/0.45; Brier 0.226; outcomes on graded points 6.41 (7.27 points, 1.45 unmoved, 1.82 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  U_CR_F 0.35, S_CR 0.10 (most fits that do not converge end within CONV_DCHI2 of their start): ACCEPT 16.00; traced 3.94; types excluded 2.99; no station type excluded 0.046; every station type excluded 0.280; some DOL-train type excluded 0.772; both 0.265; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.02; P(excluded) by type 0.62/0.79/0.54/0.60/0.44; Brier 0.228; outcomes on graded points 6.41 (7.27 points, 2.56 unmoved, 0.73 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  a stalled reference changes nothing (as an unmoved fit): ACCEPT 16.00; traced 3.80; types excluded 2.95; no station type excluded 0.049; every station type excluded 0.271; some DOL-train type excluded 0.764; both 0.260; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.04; P(excluded) by type 0.62/0.78/0.53/0.59/0.43; Brier 0.229; outcomes on graded points 6.40 (7.26 points, 1.81 unmoved, 1.46 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.28
+  F_CR 0.25 (a reference fit from a graded point converges less often; 0.30 does not finish): ACCEPT 16.00; traced 3.51; types excluded 3.37; no station type excluded 0.020; every station type excluded 0.377; some DOL-train type excluded 0.845; both 0.349; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 2.54; P(excluded) by type 0.70/0.85/0.61/0.69/0.51; Brier 0.207; outcomes on graded points 6.40 (7.27 points, 1.80 unmoved, 1.45 stalled), certified_reference not finished 2.12; no diagnostic can finish 0.28
+  P_GB halved (the band world graded a target half as often): ACCEPT 16.00; traced 3.92; types excluded 2.97; no station type excluded 0.048; every station type excluded 0.270; some DOL-train type excluded 0.771; both 0.269; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.98; P(excluded) by type 0.62/0.78/0.53/0.60/0.44; Brier 0.229; outcomes on graded points 5.37 (5.80 points, 1.45 unmoved, 1.16 stalled), certified_reference not finished 0.29; no diagnostic can finish 0.28
+  P_GB 0 (the band world graded never a target): ACCEPT 16.00; traced 3.80; types excluded 2.90; no station type excluded 0.052; every station type excluded 0.254; some DOL-train type excluded 0.760; both 0.254; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.92; P(excluded) by type 0.60/0.77/0.52/0.59/0.43; Brier 0.231; outcomes on graded points 4.32 (4.32 points, 1.08 unmoved, 0.86 stalled), certified_reference not finished 0.21; no diagnostic can finish 0.29
+  P_GP_R MD 0.25 (a MARGIN_DEPENDENT's R2 graded at an unconverged point half as often): ACCEPT 16.00; traced 3.93; types excluded 2.97; no station type excluded 0.048; every station type excluded 0.275; some DOL-train type excluded 0.767; both 0.264; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.99; P(excluded) by type 0.62/0.78/0.53/0.59/0.44; Brier 0.229; outcomes on graded points 5.55 (6.41 points, 1.61 unmoved, 1.28 stalled), certified_reference not finished 0.32; no diagnostic can finish 0.28
+  C_CR_R halved (a certified or stalled reference changes the decision half as often): ACCEPT 16.00; traced 3.63; types excluded 2.88; no station type excluded 0.053; every station type excluded 0.255; some DOL-train type excluded 0.748; both 0.246; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.05; P(excluded) by type 0.60/0.77/0.51/0.57/0.42; Brier 0.231; outcomes on graded points 6.41 (7.28 points, 1.83 unmoved, 1.45 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.28
+  C_CR_R R2b, MD and BD 0.5: ACCEPT 16.00; traced 4.54; types excluded 3.18; no station type excluded 0.033; every station type excluded 0.327; some DOL-train type excluded 0.811; both 0.315; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.98; P(excluded) by type 0.66/0.82/0.57/0.64/0.48; Brier 0.219; outcomes on graded points 6.41 (7.26 points, 1.81 unmoved, 1.46 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  P_NF_F doubled: ACCEPT 16.00; traced 4.02; types excluded 3.09; no station type excluded 0.039; every station type excluded 0.305; some DOL-train type excluded 0.794; both 0.292; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.23; P(excluded) by type 0.65/0.80/0.56/0.62/0.46; Brier 0.223; outcomes on graded points 6.40 (7.26 points, 1.81 unmoved, 1.45 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.57
+  P_NF_F 0 (every world the outcome rests on can finish): ACCEPT 16.00; traced 4.08; types excluded 2.96; no station type excluded 0.048; every station type excluded 0.276; some DOL-train type excluded 0.764; both 0.263; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.81; P(excluded) by type 0.62/0.78/0.53/0.59/0.44; Brier 0.229; outcomes on graded points 6.40 (7.26 points, 1.82 unmoved, 1.45 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.00
+  Q_STUCK 0.25: ACCEPT 16.01; traced 4.44; types excluded 3.15; no station type excluded 0.034; every station type excluded 0.320; some DOL-train type excluded 0.803; both 0.304; T_fit 1.25 0.832; cap binds 0.106; CPU-h 8.52; not cleared 1.00; P(excluded) by type 0.66/0.81/0.57/0.63/0.47; Brier 0.221; outcomes on graded points 6.41 (7.27 points, 1.83 unmoved, 1.45 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  half the final rules' diagnostic rates (trace and C_CR_R; NEWC and NEW kept; OTHER kept where no diagnostic finishes, as in the v2 run): ACCEPT 16.04; traced 2.40; types excluded 2.41; no station type excluded 0.107; every station type excluded 0.151; some DOL-train type excluded 0.654; both 0.166; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.11; P(excluded) by type 0.50/0.67/0.42/0.48/0.34; Brier 0.238; outcomes on graded points 6.39 (7.24 points, 1.81 unmoved, 1.46 stalled), certified_reference not finished 0.35; no diagnostic can finish 0.29
+  shared trace sd 1.0: ACCEPT 16.00; traced 4.26; types excluded 3.01; no station type excluded 0.055; every station type excluded 0.303; some DOL-train type excluded 0.768; both 0.287; T_fit 1.25 0.833; cap binds 0.105; CPU-h 7.33; not cleared 1.00; P(excluded) by type 0.63/0.78/0.54/0.61/0.45; Brier 0.228; outcomes on graded points 6.40 (7.27 points, 1.83 unmoved, 1.46 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.28
+  the band world graded's own reference fit unmoved 0.40, stalled 0.05 (a stalled reference fit's next call most likely falls a little: under STALL_RULE, unmoved): ACCEPT 16.00; traced 3.99; types excluded 3.01; no station type excluded 0.045; every station type excluded 0.287; some DOL-train type excluded 0.775; both 0.274; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.02; P(excluded) by type 0.63/0.79/0.54/0.60/0.45; Brier 0.227; outcomes on graded points 6.39 (7.24 points, 2.26 unmoved, 1.01 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.28
+  an R2m target on half the R2m outcomes (A6: 2 of 4), its reference fit from the profile's lowest point finishing as a graded point's (F_CR + U_CR_F + S_CR): ACCEPT 16.00; traced 4.04; types excluded 3.04; no station type excluded 0.041; every station type excluded 0.296; some DOL-train type excluded 0.781; both 0.278; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.08; P(excluded) by type 0.64/0.80/0.55/0.61/0.45; Brier 0.225; outcomes on graded points 6.41 (7.26 points, 1.82 unmoved, 1.46 stalled), certified_reference not finished 0.39; no diagnostic can finish 0.28
+  an outcome whose certified_reference did not finish traces at v2's rate, not OTHER's (continued_fit and pairs_all can still change it; an upper bound): ACCEPT 16.00; traced 4.09; types excluded 3.02; no station type excluded 0.044; every station type excluded 0.289; some DOL-train type excluded 0.780; both 0.277; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 0.98; P(excluded) by type 0.63/0.79/0.55/0.61/0.45; Brier 0.227; outcomes on graded points 6.40 (7.26 points, 1.81 unmoved, 1.45 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  afea064's re-decided ACCEPT: of continued_fit's changes, the share A_ACC ends in an ACCEPT at a new unconverged point, and 0.26 of that share is lost (the decide's draws the default's): ACCEPT 16.00; traced 3.98; types excluded 3.00; no station type excluded 0.045; every station type excluded 0.283; some DOL-train type excluded 0.778; both 0.270; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 1.02; P(excluded) by type 0.63/0.79/0.54/0.60/0.45; Brier 0.227; outcomes on graded points 6.41 (7.27 points, 1.82 unmoved, 1.46 stalled), certified_reference not finished 0.36; no diagnostic can finish 0.29
+  the reading's inputs (U_CR 0.20, S_CR 0, P_NF_R): the reading as stated, draw for draw: ACCEPT 16.00; traced 3.56; types excluded 3.39; no station type excluded 0.019; every station type excluded 0.386; some DOL-train type excluded 0.849; both 0.352; T_fit 1.25 0.831; cap binds 0.106; CPU-h 7.33; not cleared 2.57; P(excluded) by type 0.71/0.86/0.62/0.69/0.51; Brier 0.206; outcomes on graded points 6.43 (7.29 points, 1.47 unmoved, 0.00 stalled), certified_reference not finished 2.10; no diagnostic can finish 0.36
+

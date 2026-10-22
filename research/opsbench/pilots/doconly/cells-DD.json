@@ -1,0 +1,217 @@
+{
+ "schema": "doconly-cells/1",
+ "stage": "DD",
+ "note": "Stage DD cells of LABELLER-DOCONLY-PREDICTIONS-2026-10-15.md (frozen c9cb216; addenda 1-7 change no cell), transcribed for score_doconly_dd.py before any stage-DD output existed. PD-11 and PD-12 are not blind (section 5): the predictions' writer had seen the 2026-10-14 smoke runs of D3 and D3-H1; the scorer is still written before DD output exists. Scoring rule: the predictions file's section 2, items 2, 3 (PD-11 is an interior label cell; item 3's departure: a class that is not NI gives no label and is a miss, not a void), 5 (a label `undecided` whose reason is `budget` voids the cell that reads it; a class cell reads no label), 6 (PD-12 is a class cell: a hit when the run gives that class; it is one cell over three margins, section 9), 9 (voids with their reason), 10 (construction checks CC-7 and CC-10, pass or fail, never hits) and 11 (hits per confidence band, Brier, per stage and in total, each also without PD-11 and PD-12). Two runs, each its own record folder (section 1, rows DD; design section 4.4). PD-13 is void, not in the run set; section 8 counts it apart ('PD-13: 1, void'); it is kept in the whole-study total. Record paths are lists of keys into one line of the run's records.jsonl; '{m}' stands for each margin of margin_order.",
+ "frozen_file": "opsbench/pilots/LABELLER-DOCONLY-PREDICTIONS-2026-10-15.md",
+ "frozen_commit": "c9cb216",
+ "design_file": "opsbench/pilots/DOCONLY-DESIGN-2026-10-15.md",
+ "margin_order": ["power_0.10", "ln3", "ln10"],
+ "margin_thresholds": {"power_0.10": 0.0659942, "ln3": 1.0986123, "ln10": 2.3025851},
+ "margin_thresholds_source": "labeller_families.json margins.thresholds in the frozen package e42b29f80a85 (Setting.margins); used only to recompute leak_classes from the record's own class_V_int and V_full survivors as a checklist fact (item 6, run order), never to decide a cell",
+ "confidence_bands": ["<=0.6", "0.65-0.75", ">=0.8"],
+ "setting": "documented",
+ "design_4_4": {
+  "frozen_text": "no second answer found at the grid-code band (bounded by the search)",
+  "source": "design section 4.4, D3, 'How a negative is reported (check minor 3). If this run finds no interior second answer, that is neither a second answer nor an absence finding.'",
+  "applies_to_run": "d3",
+  "reads_cell": "PD-11"
+ },
+ "runs": {
+  "d3": {
+   "frozen_text": "| DD | D3, budget 30. It imports those of its 10-08 certificates that are members at the run's overrides | `dol_band=0.05 slip=print` |",
+   "draw": "D3",
+   "draw_id": "0bc65c2/dev/ops-f3-002/a003",
+   "draw_path": "D:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a003",
+   "task_sha256": "ea79412d274cb3175209e4a3d859dc49bbfbbf4d570d452c26d462db5a40eb53",
+   "task_sha256_source": "the 10-08 record (dev-20261008-review, line of 0bc65c2/dev/ops-f3-002/a003) and sha256 of <draw_path>/task.pkl on 2026-10-16, equal",
+   "slot": null,
+   "open_rows": "A(a)",
+   "overrides": {"dol_band": 0.05, "slip": "print"},
+   "record_open_rows": "A(a)",
+   "band_role": "second answers",
+   "budget_min": 30,
+   "stage1_also": null,
+   "bands": [],
+   "source_version": "0bc65c2",
+   "package_sha12": "e42b29f80a85",
+   "label_must_contain": "c9cb216",
+   "may_be_cut": false,
+   "bundle_sha256_10_08": {
+    "data/historian.csv": "8a337164bf6d6001405abd06181cfca3bfd1ab1afaa8843750eed0d3ca62a053",
+    "events.csv": "c34d50cee79f9c051f2ad97a758853c0110d38572a4f377479551d4bdbaf3abd",
+    "plant.inp": "827031b8e0d5b8a0b09eaace82ed86b6402e55ab4c79ca8b2a3b3388cd5f937a",
+    "plant.md": "c8fa07e242c4c034b6194dcf45fef76c051cc99f948c15f019c937102cc2ea2a",
+    "tables/filters.csv": "e78a406d0cc7312c08322ae6ca3928d68bf42df5ebea0ff0795cf4fcddcb8f5a",
+    "tables/instruments.csv": "5be0372176ee2792eb89fe2c5a0e90cdfa0247e7e71f45a39b5222ae127e85a9",
+    "tables/pipes.csv": "5b35603a8b8afa8f514c714c26623a5a160ff9032dce4fc84f39091c00905fb4",
+    "tables/pump_curve_TP1.csv": "70ca4aac0a223b6da89c61a365d29611f130ec47a04a3dea025d63751ce1fa42",
+    "tables/pump_sets.csv": "6f280aae7204f47b344c02e3c2d3d4b6599e9b5885f84c7f862e15d37d6dda61",
+    "tables/uv_reactor.csv": "cc567c154708f895c7382894ef5983cb92774ac6bd4e6c3d2f9694e9b6c8b54c",
+    "tables/valve_kv.csv": "582345e606b045449571dd1ed0ce7067fea695683be26f7739712de73512bf78",
+    "task.json": "8c26af4ae5150c89681d06ee4a2d23eb7ad0930cedff5a3ec2f7453cef5b0410",
+    "task.md": "f9f9557aeed4ba4c6e48a5214d1cb4a0d987c8058d57466bb53dbd3cb788db86"
+   },
+   "imports": {
+    "rule": "its own 10-08 certificates that are members at the run's overrides (Default 13; the labeller refuses non-members). The run's overrides (0.05 Hz, slip at print, k_s = 1) are exactly step 0's reading at 0.05 Hz, so an import is expected exactly when step 0 found it a member at 0.05 Hz. No band-refit, trade or smoke-run certificate (section 1, addendum 7)",
+    "source_folders": ["dev-20261008-review"],
+    "step0_band": "0.05",
+    "refusal_expected": "not a member",
+    "expected": [
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-h17-s1.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-tol-dependent-h06-s0.json"
+    ],
+    "expected_source": "stage DA's step-0 recheck.jsonl (doconly-20261015-DA-step0-0bc): D3's certificates in dev-20261008-review that are members at 0.05 Hz (the two narrow ones, at 50 Hz)",
+    "expected_alternative": {
+     "reading": "every own 10-08 certificate offered to the run, the labeller refusing those that are not members at the run's overrides (as addendum 7 did for D1 in DC): all four D3 certificates of dev-20261008-review, each a member at 0.5 Hz at step 0 (CC-2); the two wide ones, not members at 0.05 Hz, are then refused 'not a member'. Either list given is accepted without a flag",
+     "step0_band": "0.5",
+     "expected": [
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-h17-s1.json",
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-tol-dependent-h06-s0.json",
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-disjoint-h17-s3.json",
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-tol-dependent-h06-s1+proj.json"
+     ]
+    }
+   }
+  },
+  "d3h1": {
+   "frozen_text": "| DD | D3-H1, budget 30. It imports those of its 10-08 certificates that are members at the run's overrides. It has no DOL pump, so the band is moot | `dol_band=0.5 slip=iec` |",
+   "draw": "D3-H1",
+   "draw_id": "0bc65c2/dev/ops-f3-002/a060-h1",
+   "draw_path": "D:/worldparts-data/h1/witness/D3/data/task_a60.pkl",
+   "task_sha256": "fed74f46fcb436b22afeb43ae250b5abfa1f3042d265ad214466edd2ef51bfc5",
+   "task_sha256_source": "the 10-08 record (dev-20261008-review, line of 0bc65c2/dev/ops-f3-002/a060-h1) and sha256 of the pickle on 2026-10-16, equal",
+   "slot": "dev:ops-f3-002",
+   "open_rows": "A(a)",
+   "overrides": {"dol_band": 0.5, "slip": "iec"},
+   "record_open_rows": "A(a)",
+   "band_role": "absence",
+   "budget_min": 30,
+   "stage1_also": null,
+   "bands": [],
+   "source_version": "0bc65c2",
+   "package_sha12": "e42b29f80a85",
+   "label_must_contain": "c9cb216",
+   "may_be_cut": false,
+   "bundle_sha256_10_08": {
+    "data/historian.csv": "1c5b8f3e7045b23b6ce76be5164a5abfc1935cdffc3e47b6048ae12ed9d06479",
+    "events.csv": "3fb271f008c3d0117add058f9bad732090c7f7db88438703043735588f732524",
+    "plant.inp": "64e6775aaf2651c6097f1b7fd0cf5872480fef534edc3fd5e9c3179691469e03",
+    "plant.md": "1ddc949bdb0abf1afe98d5f83c323ecf3d72254865c8477e5f12eea21d20ec62",
+    "tables/filters.csv": "64096660ca867905722604e163c49fcfde9d56840111d678322fa4517f69cffc",
+    "tables/instruments.csv": "f06707777f7462177b2c46a26336992ee4665685a1f01ef89697b0f91999857a",
+    "tables/pipes.csv": "4697fc9b520f1c949289f7f8e26707a2a97849d4c3c22499c790d4596ba275b3",
+    "tables/pump_curve_TP1.csv": "2e48f214913432646e927c6df2e551727dac80978f20a6d4bd03c7acd8d15fd8",
+    "tables/pump_sets.csv": "a3a51f8556708dc2496042aea0811d0c5ebacbf1cfbb005e8a846eb52e466bc3",
+    "tables/uv_reactor.csv": "afa697f3290cfc1990af213401920d66ea2b47646147d9ab925e3087bdac4853",
+    "tables/valve_kv.csv": "01730dab9bb8e4f18d7b2c8725440de0dec77bc0f434731be078bc796e8403b4",
+    "task.json": "76d3527de02fd150e310864e6edd0682be7895ed6bd06021ac14b5901a7253b7",
+    "task.md": "f917c09983f4c2df3bbc13e509a10914d3fc0264960e209082c4c956a3069a27"
+   },
+   "imports": {
+    "rule": "its own 10-08 certificates that are members at the run's overrides (Default 13; the labeller refuses non-members). Step 0 found all six members at 0.5 Hz with k_s = 1, and IEC slip only adds worlds (k_s = 1 lies in the IEC box; D3-H1 has no DOL pump, so the band is moot), so every one is expected to import and any refusal is flagged. No band-refit, trade or smoke-run certificate (section 1, addendum 7)",
+    "source_folders": ["dev-20261008-review"],
+    "step0_band": "0.5",
+    "refusal_expected": null,
+    "expected": [
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-disjoint-h02-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-tol-dependent-h04-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-w-hat-h05-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-disjoint-h02-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-tol-dependent-h04-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-w-hat-h05-s0.json"
+    ],
+    "expected_source": "stage DA's step-0 recheck.jsonl (doconly-20261015-DA-step0-0bc): D3-H1's six certificates in dev-20261008-review, each a member at 0.5 Hz (and at 0.05 Hz)"
+   }
+  }
+ },
+ "cells": [
+  {
+   "id": "PD-11", "row": "PD-11", "stage": "DD", "run": "d3", "conf": 0.1, "kind": "label",
+   "predicted": "interior", "reading": "primary", "bracket": "hi", "margins": ["power_0.10"], "not_blind": true,
+   "frozen_text": "| PD-11 | DD, D3, grid-code band, print | `primary` at hi interior at power 0.10 (not blind, §5) | 0.1 |",
+   "record": {
+    "label_key": "primary/{m}:hi",
+    "gate_class": ["settings", "documented", "readings", "primary", "cls", "{m}"],
+    "value": ["settings", "documented", "labels", "primary/{m}:hi"],
+    "value_alt": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "label"],
+    "reason": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "reason"],
+    "dependence": ["settings", "documented", "documented", "label_dependence", "primary/{m}:hi"]
+   }
+  },
+  {
+   "id": "PD-12", "row": "PD-12", "stage": "DD", "run": "d3h1", "conf": 0.75, "kind": "final_class_margins",
+   "predicted": "rescued_by_leak", "reading": "main", "margins": ["power_0.10", "ln3", "ln10"], "not_blind": true,
+   "frozen_text": "| PD-12 | DD, D3-H1, IEC slip | main's final class (the record's `class`) is `rescued_by_leak` at power 0.10, ln 3 and ln 10 (one cell; not blind, §5) | 0.75 |",
+   "record": {
+    "final_class": ["settings", "documented", "class", "{m}"],
+    "class_V_int": ["settings", "documented", "class_V_int", "{m}"],
+    "main_cls": ["settings", "documented", "readings", "main", "cls", "{m}"],
+    "class_leak_within_1e9": ["settings", "documented", "class_leak_within_1e9", "{m}"],
+    "class_unverified": ["settings", "documented", "class_unverified", "{m}"],
+    "leak": ["settings", "documented", "leak"],
+    "reason": ["settings", "documented", "reason"],
+    "void_reason": ["settings", "documented", "void_reason"]
+   }
+  },
+  {
+   "id": "PD-13", "row": "PD-13", "stage": null, "run": null, "conf": 0.8, "kind": "not_in_run_set",
+   "stage_note": "section 8 counts PD-13 apart from the stages ('PD-13: 1, void'); its section 7 row is 'slip refits'. It is reported on its own line, outside the DD tally, and kept among the whole-study total's voids. It is read from this file, not from the DC score file, so it is counted once",
+   "predicted": null,
+   "frozen_text": "| PD-13 | slip refits | no refitted hypothesis on k12000, k12006, k13016, k13024 or k13064 comes within its label's margin. **Void: not in the run set** | 0.8 |",
+   "record": null
+  }
+ ],
+ "construction_checks": {
+  "CC-7": {
+   "frozen_text": "| CC-7 | DD (D3, grid-code band): main class NI at all three margins (its 50 Hz narrow 10-08 witness is imported) |",
+   "run": "d3",
+   "scope_dol_band": 0.05,
+   "record": {
+    "class": ["settings", "documented", "readings", "main", "cls"],
+    "final_class": ["settings", "documented", "class"],
+    "class_V_int": ["settings", "documented", "class_V_int"],
+    "void_reason": ["settings", "documented", "void_reason"],
+    "imports": ["settings", "documented", "documented", "imports"]
+   },
+   "witness": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-h17-s1.json",
+   "witness_note": "D3's 10-08 narrow best-disjoint certificate (roles best-disjoint, w-hat; f_dol 50.0 Hz; pipe_scaling 28.9 and a TP1 trim of 4.07 %; backs power_0.10, ln3, ln10), design section 4.4's '28.9 + 4.07 % narrow'. The parenthesis names the expected cause, as CC-5's does (DB judgment 9): its import status is printed beside the check and flagged when not imported, never failing it"
+  },
+  "CC-10": {
+   "frozen_text": "| CC-10 | Every certificate written passes `--verify` in a separate process |",
+   "runs": ["d3", "d3h1"],
+   "record": {
+    "certificates": ["settings", "documented", "certificates"],
+    "in_process_verify": ["verify"],
+    "in_process_void": ["settings", "documented", "void"]
+   }
+  }
+ },
+ "da_cells": [
+  {"id": "PD-1.1", "conf": 0.8},
+  {"id": "PD-1.2", "conf": 0.6},
+  {"id": "PD-5.print.0.2", "conf": 0.6},
+  {"id": "PD-5.print.0.1", "conf": 0.4},
+  {"id": "PD-5.print.0.05", "conf": 0.3},
+  {"id": "PD-5.print.0", "conf": 0.25},
+  {"id": "PD-5.iec.0.1", "conf": 0.5},
+  {"id": "PD-5.iec.0.05", "conf": 0.35},
+  {"id": "PD-7", "conf": 0.95}
+ ],
+ "db_cells": [
+  {"id": "PD-2.power_0.10", "conf": 0.3},
+  {"id": "PD-2.ln3", "conf": 0.45},
+  {"id": "PD-2.ln10", "conf": 0.5},
+  {"id": "PD-3", "conf": 0.4},
+  {"id": "PD-4.1", "conf": 0.45},
+  {"id": "PD-4.2", "conf": 0.6}
+ ],
+ "dc_cells": [
+  {"id": "PD-8.1", "conf": 0.7},
+  {"id": "PD-8.2", "conf": 0.6},
+  {"id": "PD-9", "conf": 0.55},
+  {"id": "PD-10.1", "conf": 0.5},
+  {"id": "PD-10.2", "conf": 0.25}
+ ],
+ "dc_apart": ["PD-13"],
+ "not_blind_rows": ["PD-11", "PD-12"]
+}

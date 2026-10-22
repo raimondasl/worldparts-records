@@ -1,0 +1,263 @@
+{
+ "schema": "doconly-cells/1",
+ "stage": "DC",
+ "note": "Stage DC cells of LABELLER-DOCONLY-PREDICTIONS-2026-10-15.md (frozen c9cb216; addenda 1-6 change no cell), transcribed for score_doconly_dc.py before any stage-DC output existed. Scoring rule: the predictions file's section 2, items 3-6, 9-11 for these cells (item 3's departures: a class that is not NI is a miss for an interior label cell; item 4: a 'not interior' cell is a hit when no named label is interior, including no label; item 5, verbatim: 'A cell over several margins (PD-8 first cell, PD-9) is a miss if any margin is interior. It is void only if no margin is interior and at least one is `undecided` for the budget.'; item 9 lists the other voids such a cell takes when no margin is interior: a quantity not computed (a margin's class or label missing, an `undecided` with no recorded reason) and a defect (a `void` class or label); item 6: a class cell is a hit when the run gives that class); construction checks CC-9, CC-10 and CC-13 (section 6). Three runs, each its own record folder (section 1, rows DC; design section 4.3). PD-13 is void: not in the run set; section 8 counts it apart from DC's 5 cells ('PD-13: 1, void'), so it has no stage here and is tallied apart from DC (and inside the combined total). Record paths are lists of keys into one line of the run's records.jsonl; '{m}' stands for each margin of margin_order.",
+ "frozen_file": "opsbench/pilots/LABELLER-DOCONLY-PREDICTIONS-2026-10-15.md",
+ "frozen_commit": "c9cb216",
+ "margin_order": ["power_0.10", "ln3", "ln10"],
+ "confidence_bands": ["<=0.6", "0.65-0.75", ">=0.8"],
+ "setting": "documented",
+ "runs": {
+  "k10022": {
+   "frozen_text": "| DC | k10022 clean, budget 15, `--stage1-also pipe_scaling`. k13064, budget 15. Both import those of their own 10-08 and stage B/C certificates that are members under the run's overrides (Default 13) | `open_rows=widest dol_band=0.5 slip=iec` |",
+   "draw": "k10022 clean",
+   "draw_id": "head/pilot/k10022/clean",
+   "draw_path": "D:/worldparts-data/mutation/pilot-m1m1b-20261007/draws/k10022/clean.pkl",
+   "open_rows": "A(c)",
+   "overrides": {"dol_band": 0.5, "open_rows": "widest", "slip": "iec"},
+   "record_open_rows": "widest",
+   "band_role": "absence",
+   "budget_min": 15,
+   "stage1_also": "pipe_scaling",
+   "bands": [],
+   "source_version": "d877b26",
+   "package_sha12": "e42b29f80a85",
+   "label_must_contain": "c9cb216",
+   "may_be_cut": false,
+   "imports": {
+    "rule": "its own 10-08 and stage-B/C certificates that are members under the run's overrides (Default 13); the labeller refuses non-members. No band-refit, trade or smoke-run certificate (section 1). Under A(c) every world that step 0 found a member at 0.5 Hz with k_s = 1 under A(a) is a member (A(c) and IEC slip only add worlds), so a refusal is flagged",
+    "source_folders": ["dev-20261008-review", "dev-20261008-review-b", "submin-20261014-b", "submin-20261014-c"],
+    "step0_band": "0.5",
+    "refusal_expected": null,
+    "expected": [
+     "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/narrow-best-disjoint-s042-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/narrow-w-hat-h01-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/wide-best-disjoint-s042-s0.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/wide-w-hat-h01-s0.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/narrow-best-disjoint-s042-s0.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/narrow-w-hat-h01-s0.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-best-disjoint-h09t-s4+t.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-threshold-twin-h09t--s4+t-twin.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-w-hat-h01-s0.json"
+    ],
+    "expected_source": "stage DA's step-0 recheck.jsonl (doconly-20261015-DA-step0-head): every certificate of this draw in the source folders, each a member at 0.5 Hz"
+   }
+  },
+  "k13064": {
+   "frozen_text": "| DC | k10022 clean, budget 15, `--stage1-also pipe_scaling`. k13064, budget 15. Both import those of their own 10-08 and stage B/C certificates that are members under the run's overrides (Default 13) | `open_rows=widest dol_band=0.5 slip=iec` |",
+   "draw": "k13064",
+   "draw_id": "head/avmin-calib/k13064",
+   "draw_path": "D:/worldparts-data/avmin/calib/draws/k13064.pkl",
+   "open_rows": "A(c)",
+   "overrides": {"dol_band": 0.5, "open_rows": "widest", "slip": "iec"},
+   "record_open_rows": "widest",
+   "band_role": "absence",
+   "budget_min": 15,
+   "stage1_also": null,
+   "bands": [],
+   "source_version": "d877b26",
+   "package_sha12": "e42b29f80a85",
+   "label_must_contain": "c9cb216",
+   "may_be_cut": false,
+   "imports": {
+    "rule": "its own 10-08 and stage-B/C certificates that are members under the run's overrides (Default 13); the labeller refuses non-members. No band-refit, trade or smoke-run certificate (section 1). Under A(c) every world that step 0 found a member at 0.5 Hz with k_s = 1 under A(a) is a member, so a refusal is flagged",
+    "source_folders": ["dev-20261008-review", "dev-20261008-review-b", "submin-20261014-b", "submin-20261014-c"],
+    "step0_band": "0.5",
+    "refusal_expected": null,
+    "expected": [
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-best-disjoint-b01t-s1+t.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-best-tol-dependent-h04-s0.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-lo-b01buflo-s1+buflo.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-twin-world-b01buflot-s1+buflo+t.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-w-hat-wx-w_star.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-twin-b01buflot--s1+buflo+t-twin.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-threshold-twin-b01t--s1+t-twin.json"
+    ],
+    "expected_source": "stage DA's step-0 recheck.jsonl (doconly-20261015-DA-step0-head): every certificate of this draw in the source folders, each a member at 0.5 Hz"
+   }
+  },
+  "d1": {
+   "frozen_text": "| DC | D1 with design values exact, budget 30, the DB bands, imports as in DB but at the run's overrides. It runs last and is cut first. The exact boxes are checked first on the smoke draw (Default 26) | `open_rows=exact dol_band=0.5 slip=print` |",
+   "draw": "D1",
+   "draw_id": "0bc65c2/dev/ops-f3-002/a000",
+   "draw_path": "D:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000",
+   "open_rows": "A(b)",
+   "overrides": {"dol_band": 0.5, "open_rows": "exact", "slip": "print"},
+   "record_open_rows": "exact",
+   "band_role": "comparison",
+   "budget_min": 30,
+   "stage1_also": null,
+   "bands": ["documented:wrong_impeller_or_trim:0:9:0.25", "documented:air_entrainment:0:6:0.25"],
+   "source_version": "0bc65c2",
+   "package_sha12": "e42b29f80a85",
+   "label_must_contain": "c9cb216",
+   "may_be_cut": true,
+   "imports": {
+    "rule": "as in DB (the 10 D1 certificates from 10-08 and stage A that step 0 found members at 0.05 Hz with k_s = 1), at the run's overrides: the labeller refuses those that are not members with the exact boxes (design section 2.4: w* and the carried-over worlds lie outside A(b)), so a refusal 'not a member' is a fact and any other reason is flagged",
+    "source_folders": ["dev-20261008-review", "submin-20261014-a"],
+    "step0_band": "0.05",
+    "refusal_expected": "not a member",
+    "expected": [
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-h16-s1.json",
+     "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-h04-s0.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-h16-s1.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-h04-s0.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-lo-b14f-band5-s1+f-+band4+band4.25+band4.5+band4.75+band5.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-h16bufhit--s1+bufhi+proj+t-twin.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-world-h16bufhit-s1+bufhi+proj+t.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-twin-h16t--s1+t-twin.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-world-h16t-s1+t.json",
+     "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-w-hat-b14f--s1+f-.json"
+    ],
+    "expected_source": "the stage-DB record's documented.import_certs (addendum 6), equal to stage DA's step-0 members at 0.05 Hz of D1 in the two source folders",
+    "expected_alternative": {
+     "reading": "'imports as in DB but at the run's overrides' read as DB's selection rule applied at the DC run's band: the D1 certificates from 10-08 and stage A that step 0 found members at 0.5 Hz with k_s = 1 (A(a), the nearest step-0 band to the run's; step 0 has no A(b) membership). That is all 18. The labeller still refuses those that are not members with the exact boxes. Either list given to the run is accepted without a flag; a list equal to neither is flagged against both",
+     "step0_band": "0.5",
+     "expected": [
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-h16-s1.json",
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-h04-s0.json",
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-h19-s5.json",
+      "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-h04-s0.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-h16-s1.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-h04-s0.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-lo-b14f-band5-s1+f-+band4+band4.25+band4.5+band4.75+band5.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-h16bufhit--s1+bufhi+proj+t-twin.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-world-h16bufhit-s1+bufhi+proj+t.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-twin-h16t--s1+t-twin.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-world-h16t-s1+t.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-w-hat-b14f--s1+f-.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-h16t-s1+t.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-h04-s0.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-hi-b14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-lo-b14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-reading-best-disjoint-h16-s1.json",
+      "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-w-hat-b14-s1.json"
+     ],
+     "expected_source": "stage DA's step-0 recheck.jsonl (doconly-20261015-DA-step0-0bc): every D1 certificate in the two source folders, each a member at 0.5 Hz (all 18; the 8 wide ones are not members at 0.05 Hz)"
+    }
+   }
+  }
+ },
+ "cells": [
+  {
+   "id": "PD-8.1", "row": "PD-8", "stage": "DC", "run": "k10022", "conf": 0.7, "kind": "not_interior_margins",
+   "predicted": "not_interior", "reading": "primary", "bracket": "hi", "margins": ["power_0.10", "ln3", "ln10"],
+   "frozen_text": "| PD-8 | DC, k10022 clean, A(c) | (1) no `primary` label at hi is interior, at any margin. (2) Main class at power 0.10 is Ab | 0.7; 0.6 |",
+   "record": {
+    "label_key": "primary/{m}:hi",
+    "gate_class": ["settings", "documented", "readings", "primary", "cls", "{m}"],
+    "value": ["settings", "documented", "labels", "primary/{m}:hi"],
+    "value_alt": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "label"],
+    "reason": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "reason"]
+   }
+  },
+  {
+   "id": "PD-8.2", "row": "PD-8", "stage": "DC", "run": "k10022", "conf": 0.6, "kind": "class",
+   "predicted": "absorbed", "predicted_abbrev": "Ab", "reading": "main", "margin": "power_0.10",
+   "frozen_text": "| PD-8 | DC, k10022 clean, A(c) | (1) no `primary` label at hi is interior, at any margin. (2) Main class at power 0.10 is Ab | 0.7; 0.6 |",
+   "record": {
+    "class": ["settings", "documented", "readings", "main", "cls", "power_0.10"],
+    "final_class": ["settings", "documented", "class", "power_0.10"]
+   }
+  },
+  {
+   "id": "PD-9", "row": "PD-9", "stage": "DC", "run": "k13064", "conf": 0.55, "kind": "not_interior_margins",
+   "predicted": "not_interior", "reading": "primary", "bracket": "hi", "margins": ["power_0.10", "ln3", "ln10"],
+   "frozen_text": "| PD-9 | DC, k13064, A(c) | no `primary` label at hi is interior, at any margin | 0.55 |",
+   "record": {
+    "label_key": "primary/{m}:hi",
+    "gate_class": ["settings", "documented", "readings", "primary", "cls", "{m}"],
+    "value": ["settings", "documented", "labels", "primary/{m}:hi"],
+    "value_alt": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "label"],
+    "reason": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "reason"]
+   }
+  },
+  {
+   "id": "PD-10.1", "row": "PD-10", "stage": "DC", "run": "d1", "conf": 0.5, "kind": "class",
+   "predicted": "non_identifiable", "predicted_abbrev": "NI", "reading": "main", "margin": "ln10",
+   "frozen_text": "| PD-10 | DC, D1, A(b), EN 50160 band, print | (1) main class NI at ln 10. (2) `primary` at hi interior at power 0.10 | 0.5; 0.25 |",
+   "record": {
+    "class": ["settings", "documented", "readings", "main", "cls", "ln10"],
+    "final_class": ["settings", "documented", "class", "ln10"]
+   }
+  },
+  {
+   "id": "PD-10.2", "row": "PD-10", "stage": "DC", "run": "d1", "conf": 0.25, "kind": "label",
+   "predicted": "interior", "reading": "primary", "bracket": "hi", "margins": ["power_0.10"],
+   "frozen_text": "| PD-10 | DC, D1, A(b), EN 50160 band, print | (1) main class NI at ln 10. (2) `primary` at hi interior at power 0.10 | 0.5; 0.25 |",
+   "record": {
+    "label_key": "primary/{m}:hi",
+    "gate_class": ["settings", "documented", "readings", "primary", "cls", "{m}"],
+    "value": ["settings", "documented", "labels", "primary/{m}:hi"],
+    "value_alt": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "label"],
+    "reason": ["settings", "documented", "threshold", "readings", "primary", "labels", "{m}:hi", "reason"],
+    "dependence": ["settings", "documented", "documented", "label_dependence", "primary/{m}:hi"]
+   }
+  },
+  {
+   "id": "PD-13", "row": "PD-13", "stage": null, "run": null, "conf": 0.8, "kind": "not_in_run_set",
+   "stage_note": "section 8 counts PD-13 apart from the stages ('PD-13: 1, void'; DC: 5) and its section 7 row is 'slip refits', so it is reported on its own line, outside the DC tally, and kept in the combined total's void list",
+   "predicted": null,
+   "frozen_text": "| PD-13 | slip refits | no refitted hypothesis on k12000, k12006, k13016, k13024 or k13064 comes within its label's margin. **Void: not in the run set** | 0.8 |",
+   "record": null
+  }
+ ],
+ "construction_checks": {
+  "CC-9": {
+   "frozen_text": "| CC-9 | D1 under A(b): `w_star_outside` lists the band, the hidden leaves and the shape terms |",
+   "run": "d1",
+   "record": {"w_star_outside": ["settings", "documented", "documented", "w_star_outside"]},
+   "band_check": "f_dol_in_band",
+   "leaves_check": "hidden_in_box",
+   "shape_check_suffix": ".in_box",
+   "shape_terms": {"s_h": [0.0, 1e-09], "s_l": [0.0, 1e-09]},
+   "box_tolerance": 1e-12,
+   "box_source": "labeller_documented.json open_rows.exact.asbuilt.box in pkg e42b29f80a85 (design section 2.4 column (b) row 3: s_h = s_l = 0; f_l limited only by 2B, its box 0.70-1.60 as under widest); asbuilt_member's in_box test uses the tolerance 1e-12",
+   "known_w_star_supply_hz": 48.0
+  },
+  "CC-10": {
+   "frozen_text": "| CC-10 | Every certificate written passes `--verify` in a separate process |",
+   "runs": ["k10022", "k13064", "d1"],
+   "record": {
+    "certificates": ["settings", "documented", "certificates"],
+    "in_process_verify": ["verify"],
+    "in_process_void": ["settings", "documented", "void"]
+   }
+  },
+  "CC-13": {
+   "frozen_text": "| CC-13 | No certificate world written or imported by a DC run under `open_rows=widest` has a main-pipe roughness ratio of 8 or more |",
+   "runs": ["k10022", "k13064"],
+   "line": 8.0,
+   "main_pipe_leaf_regex": "^(pipe[1-4]|main[12])\\.r$",
+   "definition": "labeller.py (pkg e42b29f80a85): a hidden leaf (<pipe>, 'r') is the realised over the stated roughness (leaf_value: roughness / roughness_stated); the main pipes are MAIN_PIPES = pipe1-pipe4 (train) and main1, main2 (station), the scaled pipes of SCALED_PIPES; under open_rows=widest leaf_box gives them roughness_ratio_main [0.1, 7.999999992]. A certificate records the leaf as world_delta.leaves['pipe1.r'] etc.; a record row as theta.leaves. A pipe_scaling fault of magnitude m sets the roughness to max(realised, m x stated) (opsim hydraulics roughness_at), so its effective ratio max(leaf, m) is reported beside the leaf and never fails the check",
+   "record": {
+    "certificates": ["settings", "documented", "certificates"],
+    "imports": ["settings", "documented", "documented", "imports"],
+    "hypotheses": ["settings", "documented", "hypotheses"],
+    "cert_leaves": ["world_delta", "leaves"],
+    "cert_faults": ["world_delta", "faults"],
+    "row_leaves": ["theta", "leaves"]
+   }
+  }
+ },
+ "da_cells": [
+  {"id": "PD-1.1", "conf": 0.8},
+  {"id": "PD-1.2", "conf": 0.6},
+  {"id": "PD-5.print.0.2", "conf": 0.6},
+  {"id": "PD-5.print.0.1", "conf": 0.4},
+  {"id": "PD-5.print.0.05", "conf": 0.3},
+  {"id": "PD-5.print.0", "conf": 0.25},
+  {"id": "PD-5.iec.0.1", "conf": 0.5},
+  {"id": "PD-5.iec.0.05", "conf": 0.35},
+  {"id": "PD-7", "conf": 0.95}
+ ],
+ "db_cells": [
+  {"id": "PD-2.power_0.10", "conf": 0.3},
+  {"id": "PD-2.ln3", "conf": 0.45},
+  {"id": "PD-2.ln10", "conf": 0.5},
+  {"id": "PD-3", "conf": 0.4},
+  {"id": "PD-4.1", "conf": 0.45},
+  {"id": "PD-4.2", "conf": 0.6}
+ ],
+ "not_blind_rows": ["PD-11", "PD-12"]
+}

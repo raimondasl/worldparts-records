@@ -1,0 +1,19 @@
+{
+ "note": "Stage DA cells of LABELLER-DOCONLY-PREDICTIONS-2026-10-15.md (frozen c9cb216), transcribed for score_doconly.py before any stage-DA output exists. Scoring rule: the predictions file's section 2.",
+ "margins": {"power_0.10": 0.0659942, "ln3": 1.0986123, "ln10": 2.3025851},
+ "claim_certificate": "D:/worldparts-data/labeller/runs/submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+ "expected_certificates": 141,
+ "d1_draw_id_contains": "ops-f3-002/a000",
+ "k10022_clean_contains": "head_pilot_k10022_clean",
+ "cells": [
+  {"id": "PD-1.1", "stage": "DA", "conf": 0.8, "kind": "claim_both_bars", "unit": "TP1"},
+  {"id": "PD-1.2", "stage": "DA", "conf": 0.6, "kind": "deciding_both_bars", "expected_deciding": 82},
+  {"id": "PD-5.print.0.2", "stage": "DA", "conf": 0.6, "kind": "band_refit", "dol_band": 0.2, "slip": "print"},
+  {"id": "PD-5.print.0.1", "stage": "DA", "conf": 0.4, "kind": "band_refit", "dol_band": 0.1, "slip": "print"},
+  {"id": "PD-5.print.0.05", "stage": "DA", "conf": 0.3, "kind": "band_refit", "dol_band": 0.05, "slip": "print"},
+  {"id": "PD-5.print.0", "stage": "DA", "conf": 0.25, "kind": "band_refit", "dol_band": 0.0, "slip": "print"},
+  {"id": "PD-5.iec.0.1", "stage": "DA", "conf": 0.5, "kind": "band_refit", "dol_band": 0.1, "slip": "iec"},
+  {"id": "PD-5.iec.0.05", "stage": "DA", "conf": 0.35, "kind": "band_refit", "dol_band": 0.05, "slip": "iec"},
+  {"id": "PD-7", "stage": "DA", "conf": 0.95, "kind": "beta_none_within", "kl": 2.3025851}
+ ]
+}

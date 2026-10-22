@@ -1,0 +1,6 @@
+category means (the first block of calib_mc.final.out.txt): R2m 3.39, R2b 2.25, R2a or R3 2.09, MARGIN_DEPENDENT 3.43, BAND_DEPENDENT 1.80, R1 0.60
+read outcomes not cleared, K5 as approved (v2): R2m 0.539, R2b 1.513, R2a or R3 0.476, MARGIN_DEPENDENT 0.557, BAND_DEPENDENT 0.638, R1 0.042; in all 3.765
+read outcomes not cleared, hybrid (owner decision 1, as built at 69bab8b): R2m 0.586, R2b 0.919, R2a or R3 0.329, MARGIN_DEPENDENT 1.581, BAND_DEPENDENT 0.506, R1 0.030; in all 3.951
+read outcomes not cleared, the owner's session's reading of decision 1 (R1-R2, as built at fb814f2): R2m 0.470, R2b 0.690, R2a or R3 0.298, MARGIN_DEPENDENT 0.594, BAND_DEPENDENT 0.486, R1 0.030; in all 2.566
+read outcomes not cleared, the final rules (R1-R6 as confirmed and STALL_RULE, as built at 46a5e82): R2m 0.210, R2b 0.239, R2a or R3 0.160, MARGIN_DEPENDENT 0.205, BAND_DEPENDENT 0.177, R1 0.030; in all 1.020
+read outcomes not cleared in that output's own block (simulated, every kind): 1.02

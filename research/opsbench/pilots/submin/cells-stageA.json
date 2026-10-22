@@ -1,0 +1,3569 @@
+{
+ "schema": "submin-cells/1",
+ "built_by": "build_cells_stageA.py",
+ "frozen_file": "opsbench/pilots/LABELLER-SUBMIN-PREDICTIONS-2026-10-13.md",
+ "frozen_commit": "e1c1ff22c0e40c6fdbca22805709dfa85e7a3887",
+ "frozen_blob": "503392800c010d7fda5cf8565d76a15b1d58a182",
+ "frozen_sha256": "d8bc91e57bbd26143291e0782b5606e145d2adb3002244075a389a3efdbd789a",
+ "freeze_record": {
+  "speedups_in_force": [
+   "S1",
+   "S4",
+   "S8"
+  ],
+  "frozen_text": "speed-ups in force (design §9): **S1, S4 and S8**, the design's recommendation, which the owner took on 2026-10-13. So:"
+ },
+ "speedup_voids": {
+  "S1": {
+   "frozen_text": "S1 voids the narrow M1 cells (PB-1, PB-3, PB-5, PB-7, PB-9, PB-11), and the default cells on those six settings.",
+   "stage_A_cells": []
+  },
+  "S5": {
+   "frozen_text": "S5 voids PA-20.",
+   "cells": [
+    "PA-20.1",
+    "PA-20.2"
+   ]
+  },
+  "S6": {
+   "frozen_text": "S6 voids PA-15 when the air family is interior at hi.",
+   "cells": [
+    "PA-15"
+   ],
+   "condition": "the air_entrainment family's label of reading main is interior at hi at some margin"
+  },
+  "S4_S8": {
+   "frozen_text": "S4 and S8 void no cell; the confidences below were set knowing they may be taken."
+  }
+ },
+ "margins": {
+  "keys": [
+   "power_0.10",
+   "ln3",
+   "ln10"
+  ],
+  "kl": {
+   "power_0.10": 0.066,
+   "ln3": 1.0986,
+   "ln10": 2.3026
+  },
+  "labeller_thresholds": {
+   "power_0.10": 0.0659942,
+   "ln3": 1.0986123,
+   "ln10": 2.3025851
+  },
+  "labeller_thresholds_source": "research/labeller_families.json margins.thresholds (the values the record's classes use)",
+  "frozen_text": "**Margins:** power 0.10 (KL 0.0660), ln 3 (1.0986), ln 10 (2.3026)."
+ },
+ "abbreviations": {
+  "classes": {
+   "NI": "non_identifiable",
+   "NIt": "non_identifiable(tol_dependent)",
+   "Ab": "absorbed",
+   "MC": "misfit_answer_changing",
+   "MP": "misfit_answer_preserving",
+   "PCb": "parsimony_conflict (boundary)"
+  },
+  "labels": {
+   "I": "interior",
+   "T": "threshold_tie",
+   "N": "near_threshold",
+   "G": "gold_near_threshold",
+   "U": "undecided"
+  },
+  "frozen_classes": "**Classes:** NI non_identifiable; NIt non_identifiable(tol_dependent); Ab absorbed; MC misfit_answer_changing; MP misfit_answer_preserving; PCb parsimony_conflict (boundary).",
+  "frozen_labels": "**Labels:** I interior; T threshold tie; N near-threshold; G gold near threshold; U undecided; \"–\" no label, because the class is not NI (not a cell, §2 item 1)."
+ },
+ "confidence_bands": [
+  {
+   "name": "<= 0.6",
+   "lo": null,
+   "hi": 0.6
+  },
+  {
+   "name": "0.65-0.75",
+   "lo": 0.65,
+   "hi": 0.75
+  },
+  {
+   "name": ">= 0.8",
+   "lo": 0.8,
+   "hi": null
+  }
+ ],
+ "draws": {
+  "D1": {
+   "stage": "A",
+   "draw_id": "0bc65c2/dev/ops-f3-002/a000",
+   "path": "D:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000",
+   "w_star_documented": false,
+   "sentence": false,
+   "forced": false,
+   "ten_oh_eight": {
+    "main_narrow": "NI ×3",
+    "main_wide": "NI ×3",
+    "gp_narrow": "MP ×3",
+    "gp_wide": "MP ×3",
+    "frozen_text": "| D1 | NI ×3 | NI ×3 | MP ×3 | MP ×3 |"
+   },
+   "frozen_text": "Gold {throttled_valve 37.1}; w* not documented; no parsimony sentence; nothing forced. Bands: narrow trim 0–8, wide trim 0–9, wide air 0–6, step 0.25."
+  }
+ },
+ "record_choices": {
+  "main_class": "settings.<setting>.readings.main.cls: the class after the threshold step, its extra pass and the band (design 5.5 step 10; predictions 2 item 2). settings.<setting>.class is the class after the leak step (V_full, step 11) and is printed as a fact, not scored. A failing certificate voids readings.<r>.cls (labeller void_record).",
+  "labels": "settings.<setting>.labels['<reading>/<margin>:<bracket>'] (the flat map, voided by a failing certificate), with the reason from threshold.readings.<reading>.labels['<margin>:<bracket>']",
+  "undecided_budget": "a label 'undecided' with reason 'budget' is void (predictions 2 item 5: the budget ran out); any other 'undecided' is scored",
+  "void_in_record": "a class or label 'void' in the record (failed certificate) is void",
+  "kl_inf": "KL_o 'inf' (no overlapping row in the reading) is taken as computed and compared; flagged",
+  "intervals": "'x ± d' is the closed interval [x - d, x + d] (comparison tolerance 1e-9); the grid points fall on the ends",
+  "gt_230": "'> 2.30' is the literal bound 2.30 (strict), not ln 10 = 2.3026",
+  "edge_none": "a band edge of None (the start point fails at ln 3) is void (not computed); flagged",
+  "family_keys": "'trim' and 'air' are the labeller's family strings wrong_impeller_or_trim and air_entrainment (family_of: the names in which the row's answer and the gold's differ); every family's label is printed",
+  "pa15_twin": "PA-15 'KL of the air family's twin (air moved to 3 % - eps)': S6 is not in force, so when the air family's main label at hi is interior at some margin the cell scores interior_twin.K_int (S_int exactly {air_entrainment}); otherwise the threshold twin's K_twin (hi, else lo; S exactly {air_entrainment}); void only when the chosen quantity was not computed",
+  "defects": "predictions 2 item 7: a defect found voids the cells it affects; score_submin.py --defects FILE (cell id, checklist item, note) voids each listed cell as 'defect found (item n)', lists it apart and recomputes the counts and the Brier score"
+ },
+ "tau_table": {
+  "source": "design 5.2 (LABELLER-SUBMIN-DESIGN-2026-10-13.md), tau = tol_bracket at m_min",
+  "design_rows": [
+   "| worn_pump | 0–30 | 5 | [0, 5) | 0 | 1 | 5.25 (cap 5) |",
+   "| pump_running_slow (drives only) | 0–15 | 3 | [0, 3) | 0 | 1 | 2.625 |",
+   "| wrong_impeller_or_trim | 0–15 | 4 | [0, 4) | 0 | 1 | 2.625 |",
+   "| blocked_suction_strainer | 0–3 | 0.3 | [0, 0.3) | 0 | 0.1 | 0.525 (cap 0.3) |",
+   "| low_suction_level | 0–3 | 0.5 | [0, 0.5) | 0, which is the mean level at the minimum operating level, not \"absent\" | 0.1 | 0.525 (cap 0.5) |",
+   "| air_entrainment | 0–6 | 3 | [0, 3) | 0 | 0.5 | 1.05 |",
+   "| throttled_valve | 0–80 | 20 | [0, 20) | 0 | 5 | 14 |",
+   "| check_valve_passing (stations) | 0–20 | 3 | (0, 3) | values ≤ 10⁻⁶ dropped (the calibration fails at 0) | 0.6 | 3.5 (cap 3) |",
+   "| clogged_filter (trains) | 1–3 | 1.3 | [1, 1.3) | r0, the world's record-end ratio (the builder catches the calibration's ValueError below it) | max(0.039, 0.01 bar / rated drop) | 0.35 (cap 1.3 − r0) |",
+   "| pipe_scaling | 1–50 | 8 | [1, 8) | the world's realised roughness ratio (max rule) | 1.6 | 8.575 (cap 8 − L_eff) |",
+   "| leak | 0–20 | 2 | (0, 2) | values ≤ 10⁻⁶ dropped | 0.4 | 3.5 (cap 2) |",
+   "| uv_lamp_degraded (trains) | 0–60 | 20 | [a0, 20) | a0, the documented ageing deficit at the record's end | 3 | 10.5 (cap 20 − a0) |",
+   "| pressure_sensor_fault | ±6 × acc (`task.md`) | 2 × acc | twins only | 0 | 0.5 × acc | 2.1 × acc (cap 2 × acc) |",
+   "| flow_sensor_fault | ±3 % | 1 % | twins only | 0 | 0.25 % | 1.05 % (cap 1 %) |",
+   "| reverse_rotation | – | – | not applicable | – | – | – |"
+  ],
+  "numbers": {
+   "worn_pump": {
+    "L": 0,
+    "U": 30,
+    "m_min": 5,
+    "tau_lo": 1,
+    "tau_hi": 5.25,
+    "sub_cap": 5,
+    "eps": 2.9999999999999997e-05
+   },
+   "pump_running_slow": {
+    "L": 0,
+    "U": 15,
+    "m_min": 3,
+    "tau_lo": 1,
+    "tau_hi": 2.625,
+    "sub_cap": null,
+    "eps": 1.4999999999999999e-05
+   },
+   "wrong_impeller_or_trim": {
+    "L": 0,
+    "U": 15,
+    "m_min": 4,
+    "tau_lo": 1,
+    "tau_hi": 2.625,
+    "sub_cap": null,
+    "eps": 1.4999999999999999e-05
+   },
+   "blocked_suction_strainer": {
+    "L": 0,
+    "U": 3,
+    "m_min": 0.3,
+    "tau_lo": 0.1,
+    "tau_hi": 0.525,
+    "sub_cap": 0.3,
+    "eps": 3e-06
+   },
+   "low_suction_level": {
+    "L": 0,
+    "U": 3,
+    "m_min": 0.5,
+    "tau_lo": 0.1,
+    "tau_hi": 0.525,
+    "sub_cap": 0.5,
+    "eps": 3e-06
+   },
+   "air_entrainment": {
+    "L": 0,
+    "U": 6,
+    "m_min": 3,
+    "tau_lo": 0.5,
+    "tau_hi": 1.05,
+    "sub_cap": null,
+    "eps": 6e-06
+   },
+   "throttled_valve": {
+    "L": 0,
+    "U": 80,
+    "m_min": 20,
+    "tau_lo": 5,
+    "tau_hi": 14,
+    "sub_cap": null,
+    "eps": 7.999999999999999e-05
+   },
+   "check_valve_passing": {
+    "L": 0,
+    "U": 20,
+    "m_min": 3,
+    "tau_lo": 0.6,
+    "tau_hi": 3.5,
+    "sub_cap": 3,
+    "eps": 1.9999999999999998e-05
+   },
+   "clogged_filter": {
+    "L": 1,
+    "U": 3,
+    "m_min": 1.3,
+    "tau_lo": "max(0.039, 0.01 bar / rated drop)",
+    "tau_hi": 0.35,
+    "sub_cap": "1.3 - r0",
+    "eps": 2e-06
+   },
+   "pipe_scaling": {
+    "L": 1,
+    "U": 50,
+    "m_min": 8,
+    "tau_lo": 1.6,
+    "tau_hi": 8.575,
+    "sub_cap": "8 - L_eff",
+    "eps": 4.9e-05
+   },
+   "leak": {
+    "L": 0,
+    "U": 20,
+    "m_min": 2,
+    "tau_lo": 0.4,
+    "tau_hi": 3.5,
+    "sub_cap": 2,
+    "eps": 1.9999999999999998e-05
+   },
+   "uv_lamp_degraded": {
+    "L": 0,
+    "U": 60,
+    "m_min": 20,
+    "tau_lo": 3,
+    "tau_hi": 10.5,
+    "sub_cap": "20 - a0",
+    "eps": 5.9999999999999995e-05
+   },
+   "pressure_sensor_fault": {
+    "L": "-6 acc",
+    "U": "6 acc",
+    "m_min": "2 acc",
+    "tau_lo": "0.5 acc",
+    "tau_hi": "2.1 acc",
+    "sub_cap": "2 acc"
+   },
+   "flow_sensor_fault": {
+    "L": -3,
+    "U": 3,
+    "m_min": 1,
+    "tau_lo": 0.25,
+    "tau_hi": 1.05,
+    "sub_cap": 1,
+    "eps": 6e-06
+   }
+  }
+ },
+ "cells": [
+  {
+   "id": "PA-1.power_0.10",
+   "kind": "class",
+   "quantity": "main class",
+   "reading": "main",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-1",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.95,
+   "frozen_text": "| PA-1 | narrow | main class | NI ×3 | 0.95 |",
+   "frozen_item": "main class",
+   "frozen_prediction": "NI ×3",
+   "frozen_confidence": "0.95",
+   "frozen_entry_item": "main class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.95",
+   "order": 1
+  },
+  {
+   "id": "PA-1.ln3",
+   "kind": "class",
+   "quantity": "main class",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-1",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.95,
+   "frozen_text": "| PA-1 | narrow | main class | NI ×3 | 0.95 |",
+   "frozen_item": "main class",
+   "frozen_prediction": "NI ×3",
+   "frozen_confidence": "0.95",
+   "frozen_entry_item": "main class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.95",
+   "order": 2
+  },
+  {
+   "id": "PA-1.ln10",
+   "kind": "class",
+   "quantity": "main class",
+   "reading": "main",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-1",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.95,
+   "frozen_text": "| PA-1 | narrow | main class | NI ×3 | 0.95 |",
+   "frozen_item": "main class",
+   "frozen_prediction": "NI ×3",
+   "frozen_confidence": "0.95",
+   "frozen_entry_item": "main class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.95",
+   "order": 3
+  },
+  {
+   "id": "PA-2",
+   "kind": "number",
+   "quantity": "KL_o of main (the best overlapping row's KL; w* not documented)",
+   "reading": "main",
+   "margin": null,
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "le",
+    "value": 1e-05
+   },
+   "predicted_text": "≤ 1·10⁻⁵",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "kl_overlapping"
+    ],
+    "facts": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "best_overlapping"
+    ]
+   },
+   "row": "PA-2",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.85,
+   "frozen_text": "| PA-2 | narrow | KL_o (the gold class: throttle + a trim below 4 %) | ≤ 1·10⁻⁵ | 0.85 |",
+   "frozen_item": "KL_o (the gold class: throttle + a trim below 4 %)",
+   "frozen_prediction": "≤ 1·10⁻⁵",
+   "frozen_confidence": "0.85",
+   "frozen_entry_item": "KL_o (the gold class: throttle + a trim below 4 %)",
+   "frozen_entry_prediction": "≤ 1·10⁻⁵",
+   "frozen_entry_confidence": "0.85",
+   "order": 4
+  },
+  {
+   "id": "PA-3.power_0.10",
+   "kind": "label",
+   "quantity": "main label at hi",
+   "reading": "main",
+   "margin": "power_0.10",
+   "bracket": "hi",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "threshold_tie"
+   },
+   "predicted_text": "T",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "labels",
+     "main/power_0.10:hi"
+    ],
+    "reason": [
+     "settings",
+     "narrow",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "power_0.10:hi",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "power_0.10"
+    ],
+    "gate_rule": "class is non_identifiable"
+   },
+   "row": "PA-3",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-3 | narrow | main labels at hi | T ×3 | 0.8 |",
+   "frozen_item": "main labels at hi",
+   "frozen_prediction": "T ×3",
+   "frozen_confidence": "0.8",
+   "frozen_entry_item": "main labels at hi",
+   "frozen_entry_prediction": "T ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 5
+  },
+  {
+   "id": "PA-3.ln3",
+   "kind": "label",
+   "quantity": "main label at hi",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "hi",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "threshold_tie"
+   },
+   "predicted_text": "T",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "labels",
+     "main/ln3:hi"
+    ],
+    "reason": [
+     "settings",
+     "narrow",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable"
+   },
+   "row": "PA-3",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-3 | narrow | main labels at hi | T ×3 | 0.8 |",
+   "frozen_item": "main labels at hi",
+   "frozen_prediction": "T ×3",
+   "frozen_confidence": "0.8",
+   "frozen_entry_item": "main labels at hi",
+   "frozen_entry_prediction": "T ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 6
+  },
+  {
+   "id": "PA-3.ln10",
+   "kind": "label",
+   "quantity": "main label at hi",
+   "reading": "main",
+   "margin": "ln10",
+   "bracket": "hi",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "threshold_tie"
+   },
+   "predicted_text": "T",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "labels",
+     "main/ln10:hi"
+    ],
+    "reason": [
+     "settings",
+     "narrow",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln10:hi",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "ln10"
+    ],
+    "gate_rule": "class is non_identifiable"
+   },
+   "row": "PA-3",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-3 | narrow | main labels at hi | T ×3 | 0.8 |",
+   "frozen_item": "main labels at hi",
+   "frozen_prediction": "T ×3",
+   "frozen_confidence": "0.8",
+   "frozen_entry_item": "main labels at hi",
+   "frozen_entry_prediction": "T ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 7
+  },
+  {
+   "id": "PA-4.power_0.10",
+   "kind": "label",
+   "quantity": "main label at lo",
+   "reading": "main",
+   "margin": "power_0.10",
+   "bracket": "lo",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "labels",
+     "main/power_0.10:lo"
+    ],
+    "reason": [
+     "settings",
+     "narrow",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "power_0.10:lo",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "power_0.10"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent)"
+   },
+   "row": "PA-4",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-4 | narrow | main labels at lo | I ×3 | 0.9 |",
+   "frozen_item": "main labels at lo",
+   "frozen_prediction": "I ×3",
+   "frozen_confidence": "0.9",
+   "frozen_entry_item": "main labels at lo",
+   "frozen_entry_prediction": "I ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 8
+  },
+  {
+   "id": "PA-4.ln3",
+   "kind": "label",
+   "quantity": "main label at lo",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "lo",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "labels",
+     "main/ln3:lo"
+    ],
+    "reason": [
+     "settings",
+     "narrow",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent)"
+   },
+   "row": "PA-4",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-4 | narrow | main labels at lo | I ×3 | 0.9 |",
+   "frozen_item": "main labels at lo",
+   "frozen_prediction": "I ×3",
+   "frozen_confidence": "0.9",
+   "frozen_entry_item": "main labels at lo",
+   "frozen_entry_prediction": "I ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 9
+  },
+  {
+   "id": "PA-4.ln10",
+   "kind": "label",
+   "quantity": "main label at lo",
+   "reading": "main",
+   "margin": "ln10",
+   "bracket": "lo",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "labels",
+     "main/ln10:lo"
+    ],
+    "reason": [
+     "settings",
+     "narrow",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln10:lo",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "narrow",
+     "readings",
+     "main",
+     "cls",
+     "ln10"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent)"
+   },
+   "row": "PA-4",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-4 | narrow | main labels at lo | I ×3 | 0.9 |",
+   "frozen_item": "main labels at lo",
+   "frozen_prediction": "I ×3",
+   "frozen_confidence": "0.9",
+   "frozen_entry_item": "main labels at lo",
+   "frozen_entry_prediction": "I ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 10
+  },
+  {
+   "id": "PA-5.1.power_0.10",
+   "kind": "class",
+   "quantity": "classic class",
+   "reading": "classic",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "classic",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-5",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-5 | narrow | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.9 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.9",
+   "frozen_entry_item": "`classic` class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 11
+  },
+  {
+   "id": "PA-5.1.ln3",
+   "kind": "class",
+   "quantity": "classic class",
+   "reading": "classic",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "classic",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-5",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-5 | narrow | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.9 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.9",
+   "frozen_entry_item": "`classic` class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 12
+  },
+  {
+   "id": "PA-5.1.ln10",
+   "kind": "class",
+   "quantity": "classic class",
+   "reading": "classic",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "classic",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-5",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-5 | narrow | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.9 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.9",
+   "frozen_entry_item": "`classic` class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 13
+  },
+  {
+   "id": "PA-5.2",
+   "kind": "number",
+   "quantity": "classic KL_o",
+   "reading": "classic",
+   "margin": null,
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "gt",
+    "value": 2.3
+   },
+   "predicted_text": "> 2.30",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "classic",
+     "kl_overlapping"
+    ],
+    "facts": [
+     "settings",
+     "narrow",
+     "readings",
+     "classic",
+     "best_overlapping"
+    ]
+   },
+   "row": "PA-5",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.9,
+   "frozen_text": "| PA-5 | narrow | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.9 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.9",
+   "frozen_entry_item": "`classic` KL_o",
+   "frozen_entry_prediction": "> 2.30",
+   "frozen_entry_confidence": "0.9",
+   "order": 14
+  },
+  {
+   "id": "PA-6.1.power_0.10",
+   "kind": "class",
+   "quantity": "mag_margin class",
+   "reading": "mag_margin",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "mag_margin",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-6",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "mm",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 15
+  },
+  {
+   "id": "PA-6.1.ln3",
+   "kind": "class",
+   "quantity": "mag_margin class",
+   "reading": "mag_margin",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "mag_margin",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-6",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "mm",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 16
+  },
+  {
+   "id": "PA-6.1.ln10",
+   "kind": "class",
+   "quantity": "mag_margin class",
+   "reading": "mag_margin",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "mag_margin",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-6",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "mm",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 17
+  },
+  {
+   "id": "PA-6.2.power_0.10",
+   "kind": "class",
+   "quantity": "generator_policy class",
+   "reading": "generator_policy",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "misfit_answer_preserving"
+   },
+   "predicted_text": "MP",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "generator_policy",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-6",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.85,
+   "frozen_text": "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "gp",
+   "frozen_entry_prediction": "MP ×3",
+   "frozen_entry_confidence": "0.85",
+   "order": 18
+  },
+  {
+   "id": "PA-6.2.ln3",
+   "kind": "class",
+   "quantity": "generator_policy class",
+   "reading": "generator_policy",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "misfit_answer_preserving"
+   },
+   "predicted_text": "MP",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "generator_policy",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-6",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.85,
+   "frozen_text": "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "gp",
+   "frozen_entry_prediction": "MP ×3",
+   "frozen_entry_confidence": "0.85",
+   "order": 19
+  },
+  {
+   "id": "PA-6.2.ln10",
+   "kind": "class",
+   "quantity": "generator_policy class",
+   "reading": "generator_policy",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "misfit_answer_preserving"
+   },
+   "predicted_text": "MP",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "generator_policy",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-6",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.85,
+   "frozen_text": "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "gp",
+   "frozen_entry_prediction": "MP ×3",
+   "frozen_entry_confidence": "0.85",
+   "order": 20
+  },
+  {
+   "id": "PA-7.1.power_0.10",
+   "kind": "class",
+   "quantity": "cf counted outcome",
+   "reading": "parsimony_counterfactual.counted",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "absorbed"
+   },
+   "predicted_text": "Ab",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "parsimony_counterfactual",
+     "counted",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-7",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-7 | narrow | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.75 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.75",
+   "frozen_entry_item": "cf counted",
+   "frozen_entry_prediction": "Ab ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 21
+  },
+  {
+   "id": "PA-7.1.ln3",
+   "kind": "class",
+   "quantity": "cf counted outcome",
+   "reading": "parsimony_counterfactual.counted",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "absorbed"
+   },
+   "predicted_text": "Ab",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "parsimony_counterfactual",
+     "counted",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-7",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-7 | narrow | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.75 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.75",
+   "frozen_entry_item": "cf counted",
+   "frozen_entry_prediction": "Ab ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 22
+  },
+  {
+   "id": "PA-7.1.ln10",
+   "kind": "class",
+   "quantity": "cf counted outcome",
+   "reading": "parsimony_counterfactual.counted",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "absorbed"
+   },
+   "predicted_text": "Ab",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "parsimony_counterfactual",
+     "counted",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-7",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-7 | narrow | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.75 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.75",
+   "frozen_entry_item": "cf counted",
+   "frozen_entry_prediction": "Ab ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 23
+  },
+  {
+   "id": "PA-7.2.power_0.10",
+   "kind": "class",
+   "quantity": "cf fitted outcome",
+   "reading": "parsimony_counterfactual.fitted",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "parsimony_counterfactual",
+     "fitted",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-7",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.75,
+   "frozen_text": "| PA-7 | narrow | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.75 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.75",
+   "frozen_entry_item": "cf fitted",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.75",
+   "order": 24
+  },
+  {
+   "id": "PA-7.2.ln3",
+   "kind": "class",
+   "quantity": "cf fitted outcome",
+   "reading": "parsimony_counterfactual.fitted",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "parsimony_counterfactual",
+     "fitted",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-7",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.75,
+   "frozen_text": "| PA-7 | narrow | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.75 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.75",
+   "frozen_entry_item": "cf fitted",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.75",
+   "order": 25
+  },
+  {
+   "id": "PA-7.2.ln10",
+   "kind": "class",
+   "quantity": "cf fitted outcome",
+   "reading": "parsimony_counterfactual.fitted",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "narrow",
+     "readings",
+     "parsimony_counterfactual",
+     "fitted",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-7",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.75,
+   "frozen_text": "| PA-7 | narrow | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.75 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.75",
+   "frozen_entry_item": "cf fitted",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.75",
+   "order": 26
+  },
+  {
+   "id": "PA-8.1",
+   "kind": "band_edge",
+   "quantity": "wrong_impeller_or_trim band edge at ln 3, going up",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "in",
+    "lo": 5.5,
+    "hi": 6.0,
+    "closed": true
+   },
+   "predicted_text": "5.75 ± 0.25",
+   "tolerance": "± 0.25",
+   "record": {
+    "band": [
+     "settings",
+     "narrow",
+     "band"
+    ],
+    "band_fault": "wrong_impeller_or_trim",
+    "value": [
+     "edges",
+     "ln3",
+     "edge_up"
+    ],
+    "rule": "predictions 2 item 3 'A band edge': the last grid point before the first point that is not a member or has KL > ln 3, walking outward from the profiled world's magnitude; the grid end when no point fails (labeller band_edges)"
+   },
+   "row": "PA-8",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 1,
+   "confidence": 0.75,
+   "frozen_text": "| PA-8 | narrow | trim band edge at ln 3, going up; going down | 5.75 ± 0.25; 2.5 ± 1.0 | 0.75; 0.5 |",
+   "frozen_item": "trim band edge at ln 3, going up; going down",
+   "frozen_prediction": "5.75 ± 0.25; 2.5 ± 1.0",
+   "frozen_confidence": "0.75; 0.5",
+   "frozen_entry_item": "trim band edge at ln 3, going up",
+   "frozen_entry_prediction": "5.75 ± 0.25",
+   "frozen_entry_confidence": "0.75",
+   "order": 27
+  },
+  {
+   "id": "PA-8.2",
+   "kind": "band_edge",
+   "quantity": "wrong_impeller_or_trim band edge at ln 3, going down",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "in",
+    "lo": 1.5,
+    "hi": 3.5,
+    "closed": true
+   },
+   "predicted_text": "2.5 ± 1.0",
+   "tolerance": "± 1.0",
+   "record": {
+    "band": [
+     "settings",
+     "narrow",
+     "band"
+    ],
+    "band_fault": "wrong_impeller_or_trim",
+    "value": [
+     "edges",
+     "ln3",
+     "edge_down"
+    ],
+    "rule": "predictions 2 item 3 'A band edge': the last grid point before the first point that is not a member or has KL > ln 3, walking outward from the profiled world's magnitude; the grid end when no point fails (labeller band_edges)"
+   },
+   "row": "PA-8",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "narrow",
+   "entry": 2,
+   "confidence": 0.5,
+   "frozen_text": "| PA-8 | narrow | trim band edge at ln 3, going up; going down | 5.75 ± 0.25; 2.5 ± 1.0 | 0.75; 0.5 |",
+   "frozen_item": "trim band edge at ln 3, going up; going down",
+   "frozen_prediction": "5.75 ± 0.25; 2.5 ± 1.0",
+   "frozen_confidence": "0.75; 0.5",
+   "frozen_entry_item": "going down",
+   "frozen_entry_prediction": "2.5 ± 1.0",
+   "frozen_entry_confidence": "0.5",
+   "order": 28
+  },
+  {
+   "id": "PA-9.power_0.10",
+   "kind": "class",
+   "quantity": "main class",
+   "reading": "main",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-9",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.95,
+   "frozen_text": "| PA-9 | wide | main class | NI ×3 | 0.95 |",
+   "frozen_item": "main class",
+   "frozen_prediction": "NI ×3",
+   "frozen_confidence": "0.95",
+   "frozen_entry_item": "main class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.95",
+   "order": 29
+  },
+  {
+   "id": "PA-9.ln3",
+   "kind": "class",
+   "quantity": "main class",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-9",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.95,
+   "frozen_text": "| PA-9 | wide | main class | NI ×3 | 0.95 |",
+   "frozen_item": "main class",
+   "frozen_prediction": "NI ×3",
+   "frozen_confidence": "0.95",
+   "frozen_entry_item": "main class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.95",
+   "order": 30
+  },
+  {
+   "id": "PA-9.ln10",
+   "kind": "class",
+   "quantity": "main class",
+   "reading": "main",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-9",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.95,
+   "frozen_text": "| PA-9 | wide | main class | NI ×3 | 0.95 |",
+   "frozen_item": "main class",
+   "frozen_prediction": "NI ×3",
+   "frozen_confidence": "0.95",
+   "frozen_entry_item": "main class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.95",
+   "order": 31
+  },
+  {
+   "id": "PA-10",
+   "kind": "number",
+   "quantity": "KL_o of main (the best overlapping row's KL; w* not documented)",
+   "reading": "main",
+   "margin": null,
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "le",
+    "value": 1e-05
+   },
+   "predicted_text": "≤ 1·10⁻⁵",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "kl_overlapping"
+    ],
+    "facts": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "best_overlapping"
+    ]
+   },
+   "row": "PA-10",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-10 | wide | KL_o | ≤ 1·10⁻⁵ | 0.8 |",
+   "frozen_item": "KL_o",
+   "frozen_prediction": "≤ 1·10⁻⁵",
+   "frozen_confidence": "0.8",
+   "frozen_entry_item": "KL_o",
+   "frozen_entry_prediction": "≤ 1·10⁻⁵",
+   "frozen_entry_confidence": "0.8",
+   "order": 32
+  },
+  {
+   "id": "PA-11.power_0.10",
+   "kind": "label",
+   "quantity": "main label at hi",
+   "reading": "main",
+   "margin": "power_0.10",
+   "bracket": "hi",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "labels",
+     "main/power_0.10:hi"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "power_0.10:hi",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "power_0.10"
+    ],
+    "gate_rule": "class is non_identifiable"
+   },
+   "claim_rule_cell": true,
+   "note": "the claim-rule cell (predictions 6, 'PA-11 and the claim rule'): primary = main on D1 by construction, so main's label is scored and primary's is printed beside it",
+   "row": "PA-11",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.5,
+   "frozen_text": "| PA-11 | wide | main labels at hi (the claim-rule cell is power 0.10; note below) | I / I / I | 0.5 / 0.65 / 0.7 |",
+   "frozen_item": "main labels at hi (the claim-rule cell is power 0.10; note below)",
+   "frozen_prediction": "I / I / I",
+   "frozen_confidence": "0.5 / 0.65 / 0.7",
+   "frozen_entry_item": "main labels at hi (the claim-rule cell is power 0.10; note below)",
+   "frozen_entry_prediction": "I / I / I",
+   "frozen_entry_confidence": "0.5 / 0.65 / 0.7",
+   "order": 33
+  },
+  {
+   "id": "PA-11.ln3",
+   "kind": "label",
+   "quantity": "main label at hi",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "hi",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "labels",
+     "main/ln3:hi"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable"
+   },
+   "row": "PA-11",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.65,
+   "frozen_text": "| PA-11 | wide | main labels at hi (the claim-rule cell is power 0.10; note below) | I / I / I | 0.5 / 0.65 / 0.7 |",
+   "frozen_item": "main labels at hi (the claim-rule cell is power 0.10; note below)",
+   "frozen_prediction": "I / I / I",
+   "frozen_confidence": "0.5 / 0.65 / 0.7",
+   "frozen_entry_item": "main labels at hi (the claim-rule cell is power 0.10; note below)",
+   "frozen_entry_prediction": "I / I / I",
+   "frozen_entry_confidence": "0.5 / 0.65 / 0.7",
+   "order": 34
+  },
+  {
+   "id": "PA-11.ln10",
+   "kind": "label",
+   "quantity": "main label at hi",
+   "reading": "main",
+   "margin": "ln10",
+   "bracket": "hi",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "labels",
+     "main/ln10:hi"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln10:hi",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln10"
+    ],
+    "gate_rule": "class is non_identifiable"
+   },
+   "row": "PA-11",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.7,
+   "frozen_text": "| PA-11 | wide | main labels at hi (the claim-rule cell is power 0.10; note below) | I / I / I | 0.5 / 0.65 / 0.7 |",
+   "frozen_item": "main labels at hi (the claim-rule cell is power 0.10; note below)",
+   "frozen_prediction": "I / I / I",
+   "frozen_confidence": "0.5 / 0.65 / 0.7",
+   "frozen_entry_item": "main labels at hi (the claim-rule cell is power 0.10; note below)",
+   "frozen_entry_prediction": "I / I / I",
+   "frozen_entry_confidence": "0.5 / 0.65 / 0.7",
+   "order": 35
+  },
+  {
+   "id": "PA-12.power_0.10",
+   "kind": "label",
+   "quantity": "main label at lo",
+   "reading": "main",
+   "margin": "power_0.10",
+   "bracket": "lo",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "labels",
+     "main/power_0.10:lo"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "power_0.10:lo",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "power_0.10"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent)"
+   },
+   "row": "PA-12",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-12 | wide | main labels at lo | I ×3 | 0.9 |",
+   "frozen_item": "main labels at lo",
+   "frozen_prediction": "I ×3",
+   "frozen_confidence": "0.9",
+   "frozen_entry_item": "main labels at lo",
+   "frozen_entry_prediction": "I ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 36
+  },
+  {
+   "id": "PA-12.ln3",
+   "kind": "label",
+   "quantity": "main label at lo",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "lo",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "labels",
+     "main/ln3:lo"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent)"
+   },
+   "row": "PA-12",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-12 | wide | main labels at lo | I ×3 | 0.9 |",
+   "frozen_item": "main labels at lo",
+   "frozen_prediction": "I ×3",
+   "frozen_confidence": "0.9",
+   "frozen_entry_item": "main labels at lo",
+   "frozen_entry_prediction": "I ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 37
+  },
+  {
+   "id": "PA-12.ln10",
+   "kind": "label",
+   "quantity": "main label at lo",
+   "reading": "main",
+   "margin": "ln10",
+   "bracket": "lo",
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "labels",
+     "main/ln10:lo"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln10:lo",
+     "reason"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln10"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent)"
+   },
+   "row": "PA-12",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-12 | wide | main labels at lo | I ×3 | 0.9 |",
+   "frozen_item": "main labels at lo",
+   "frozen_prediction": "I ×3",
+   "frozen_confidence": "0.9",
+   "frozen_entry_item": "main labels at lo",
+   "frozen_entry_prediction": "I ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 38
+  },
+  {
+   "id": "PA-13.1",
+   "kind": "family_label",
+   "quantity": "family label (trim family) of reading main",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "hi",
+   "family": "wrong_impeller_or_trim",
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "families",
+     "wrong_impeller_or_trim",
+     0
+    ],
+    "value_alt": [
+     "settings",
+     "wide",
+     "families",
+     "wrong_impeller_or_trim",
+     "labels",
+     "main/ln3:hi"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "families",
+     "wrong_impeller_or_trim",
+     1
+    ],
+    "within": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "within"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable; and the family is in the cell's 'within' list (a row of the family disjoint from the gold at this bracket with KL within the margin, predictions 2 item 3)"
+   },
+   "row": "PA-13",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.5,
+   "frozen_text": "| PA-13 | wide | family labels at hi, ln 3: trim; air | I; I | 0.5; 0.55 |",
+   "frozen_item": "family labels at hi, ln 3: trim; air",
+   "frozen_prediction": "I; I",
+   "frozen_confidence": "0.5; 0.55",
+   "frozen_entry_item": "family labels at hi, ln 3: trim",
+   "frozen_entry_prediction": "I",
+   "frozen_entry_confidence": "0.5",
+   "order": 39
+  },
+  {
+   "id": "PA-13.2",
+   "kind": "family_label",
+   "quantity": "family label (air family) of reading main",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "hi",
+   "family": "air_entrainment",
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "families",
+     "air_entrainment",
+     0
+    ],
+    "value_alt": [
+     "settings",
+     "wide",
+     "families",
+     "air_entrainment",
+     "labels",
+     "main/ln3:hi"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "families",
+     "air_entrainment",
+     1
+    ],
+    "within": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:hi",
+     "within"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable; and the family is in the cell's 'within' list (a row of the family disjoint from the gold at this bracket with KL within the margin, predictions 2 item 3)"
+   },
+   "row": "PA-13",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.55,
+   "frozen_text": "| PA-13 | wide | family labels at hi, ln 3: trim; air | I; I | 0.5; 0.55 |",
+   "frozen_item": "family labels at hi, ln 3: trim; air",
+   "frozen_prediction": "I; I",
+   "frozen_confidence": "0.5; 0.55",
+   "frozen_entry_item": "air",
+   "frozen_entry_prediction": "I",
+   "frozen_entry_confidence": "0.55",
+   "order": 40
+  },
+  {
+   "id": "PA-14.1",
+   "kind": "family_label",
+   "quantity": "family label (trim family) of reading main",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "lo",
+   "family": "wrong_impeller_or_trim",
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "families",
+     "wrong_impeller_or_trim",
+     0
+    ],
+    "value_alt": [
+     "settings",
+     "wide",
+     "families",
+     "wrong_impeller_or_trim",
+     "labels",
+     "main/ln3:lo"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "families",
+     "wrong_impeller_or_trim",
+     1
+    ],
+    "within": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "within"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent); and the family is in the cell's 'within' list (a row of the family disjoint from the gold at this bracket with KL within the margin, predictions 2 item 3)"
+   },
+   "row": "PA-14",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-14 | wide | family labels at lo, ln 3: trim; air | I; I | 0.9; 0.9 |",
+   "frozen_item": "family labels at lo, ln 3: trim; air",
+   "frozen_prediction": "I; I",
+   "frozen_confidence": "0.9; 0.9",
+   "frozen_entry_item": "family labels at lo, ln 3: trim",
+   "frozen_entry_prediction": "I",
+   "frozen_entry_confidence": "0.9",
+   "order": 41
+  },
+  {
+   "id": "PA-14.2",
+   "kind": "family_label",
+   "quantity": "family label (air family) of reading main",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": "lo",
+   "family": "air_entrainment",
+   "predicted": {
+    "op": "eq",
+    "value": "interior"
+   },
+   "predicted_text": "I",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "families",
+     "air_entrainment",
+     0
+    ],
+    "value_alt": [
+     "settings",
+     "wide",
+     "families",
+     "air_entrainment",
+     "labels",
+     "main/ln3:lo"
+    ],
+    "reason": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "families",
+     "air_entrainment",
+     1
+    ],
+    "within": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "labels",
+     "ln3:lo",
+     "within"
+    ],
+    "gate_class": [
+     "settings",
+     "wide",
+     "readings",
+     "main",
+     "cls",
+     "ln3"
+    ],
+    "gate_rule": "class is non_identifiable or non_identifiable(tol_dependent); and the family is in the cell's 'within' list (a row of the family disjoint from the gold at this bracket with KL within the margin, predictions 2 item 3)"
+   },
+   "row": "PA-14",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.9,
+   "frozen_text": "| PA-14 | wide | family labels at lo, ln 3: trim; air | I; I | 0.9; 0.9 |",
+   "frozen_item": "family labels at lo, ln 3: trim; air",
+   "frozen_prediction": "I; I",
+   "frozen_confidence": "0.9; 0.9",
+   "frozen_entry_item": "air",
+   "frozen_entry_prediction": "I",
+   "frozen_entry_confidence": "0.9",
+   "order": 42
+  },
+  {
+   "id": "PA-15",
+   "kind": "twin_kl",
+   "quantity": "KL of the air family's twin T- (air moved to 3 % - eps) in reading main: interior_twin.K_int when the air family is interior at hi, else the threshold twin's K_twin",
+   "reading": "main",
+   "margin": null,
+   "bracket": null,
+   "family": "air_entrainment",
+   "predicted": {
+    "op": "gt",
+    "value": 2.3
+   },
+   "predicted_text": "> 2.30",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "families",
+     "air_entrainment",
+     "twin"
+    ],
+    "field": "K_twin",
+    "bracket_order": [
+     "hi",
+     "lo"
+    ],
+    "require_S": [
+     "air_entrainment"
+    ],
+    "interior_twin": [
+     "settings",
+     "wide",
+     "threshold",
+     "readings",
+     "main",
+     "families",
+     "air_entrainment",
+     "interior_twin"
+    ],
+    "interior_field": "K_int",
+    "interior_condition": "the air_entrainment family's label of reading main is interior at hi at some margin (S6's condition; S6 is not in force)",
+    "rule": "when the air family's main label at hi is interior at some margin: interior_twin.K_int (KL of T_int-), S_int required to be exactly {air_entrainment} (interior_twin.S indexes interior_twin.world.sides; the interior-twin certificate names them too); otherwise the threshold twin's K_twin, the hi twin, else the lo twin (one pair serves both brackets when S is the same), S required to be exactly {air_entrainment}. Void only when the chosen quantity was not computed (no such twin, its S other than {air_entrainment}, or its KL missing). Both values are printed, with certified, twin_member and twin_overlaps"
+   },
+   "row": "PA-15",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.75,
+   "frozen_text": "| PA-15 | wide | KL of the air family's twin (air moved to 3 % − ε) | > 2.30 | 0.75 |",
+   "frozen_item": "KL of the air family's twin (air moved to 3 % − ε)",
+   "frozen_prediction": "> 2.30",
+   "frozen_confidence": "0.75",
+   "frozen_entry_item": "KL of the air family's twin (air moved to 3 % − ε)",
+   "frozen_entry_prediction": "> 2.30",
+   "frozen_entry_confidence": "0.75",
+   "order": 43
+  },
+  {
+   "id": "PA-16.1.power_0.10",
+   "kind": "class",
+   "quantity": "classic class",
+   "reading": "classic",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "classic",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-16",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-16 | wide | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.75 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.75",
+   "frozen_entry_item": "`classic` class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 44
+  },
+  {
+   "id": "PA-16.1.ln3",
+   "kind": "class",
+   "quantity": "classic class",
+   "reading": "classic",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "classic",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-16",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-16 | wide | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.75 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.75",
+   "frozen_entry_item": "`classic` class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 45
+  },
+  {
+   "id": "PA-16.1.ln10",
+   "kind": "class",
+   "quantity": "classic class",
+   "reading": "classic",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "classic",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-16",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-16 | wide | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.75 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.75",
+   "frozen_entry_item": "`classic` class",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 46
+  },
+  {
+   "id": "PA-16.2",
+   "kind": "number",
+   "quantity": "classic KL_o",
+   "reading": "classic",
+   "margin": null,
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "gt",
+    "value": 2.3
+   },
+   "predicted_text": "> 2.30",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "classic",
+     "kl_overlapping"
+    ],
+    "facts": [
+     "settings",
+     "wide",
+     "readings",
+     "classic",
+     "best_overlapping"
+    ]
+   },
+   "row": "PA-16",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.75,
+   "frozen_text": "| PA-16 | wide | `classic` class; `classic` KL_o | NI ×3; > 2.30 | 0.9; 0.75 |",
+   "frozen_item": "`classic` class; `classic` KL_o",
+   "frozen_prediction": "NI ×3; > 2.30",
+   "frozen_confidence": "0.9; 0.75",
+   "frozen_entry_item": "`classic` KL_o",
+   "frozen_entry_prediction": "> 2.30",
+   "frozen_entry_confidence": "0.75",
+   "order": 47
+  },
+  {
+   "id": "PA-17.1.power_0.10",
+   "kind": "class",
+   "quantity": "mag_margin class",
+   "reading": "mag_margin",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "mag_margin",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-17",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "mm",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 48
+  },
+  {
+   "id": "PA-17.1.ln3",
+   "kind": "class",
+   "quantity": "mag_margin class",
+   "reading": "mag_margin",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "mag_margin",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-17",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "mm",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 49
+  },
+  {
+   "id": "PA-17.1.ln10",
+   "kind": "class",
+   "quantity": "mag_margin class",
+   "reading": "mag_margin",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "mag_margin",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-17",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.9,
+   "frozen_text": "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "mm",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.9",
+   "order": 50
+  },
+  {
+   "id": "PA-17.2.power_0.10",
+   "kind": "class",
+   "quantity": "generator_policy class",
+   "reading": "generator_policy",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "misfit_answer_preserving"
+   },
+   "predicted_text": "MP",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "generator_policy",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-17",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.85,
+   "frozen_text": "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "gp",
+   "frozen_entry_prediction": "MP ×3",
+   "frozen_entry_confidence": "0.85",
+   "order": 51
+  },
+  {
+   "id": "PA-17.2.ln3",
+   "kind": "class",
+   "quantity": "generator_policy class",
+   "reading": "generator_policy",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "misfit_answer_preserving"
+   },
+   "predicted_text": "MP",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "generator_policy",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-17",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.85,
+   "frozen_text": "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "gp",
+   "frozen_entry_prediction": "MP ×3",
+   "frozen_entry_confidence": "0.85",
+   "order": 52
+  },
+  {
+   "id": "PA-17.2.ln10",
+   "kind": "class",
+   "quantity": "generator_policy class",
+   "reading": "generator_policy",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "misfit_answer_preserving"
+   },
+   "predicted_text": "MP",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "generator_policy",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-17",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.85,
+   "frozen_text": "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+   "frozen_item": "mm; gp",
+   "frozen_prediction": "NI ×3; MP ×3",
+   "frozen_confidence": "0.9; 0.85",
+   "frozen_entry_item": "gp",
+   "frozen_entry_prediction": "MP ×3",
+   "frozen_entry_confidence": "0.85",
+   "order": 53
+  },
+  {
+   "id": "PA-18.1.power_0.10",
+   "kind": "class",
+   "quantity": "cf counted outcome",
+   "reading": "parsimony_counterfactual.counted",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "absorbed"
+   },
+   "predicted_text": "Ab",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "parsimony_counterfactual",
+     "counted",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-18",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-18 | wide | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.7 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.7",
+   "frozen_entry_item": "cf counted",
+   "frozen_entry_prediction": "Ab ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 54
+  },
+  {
+   "id": "PA-18.1.ln3",
+   "kind": "class",
+   "quantity": "cf counted outcome",
+   "reading": "parsimony_counterfactual.counted",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "absorbed"
+   },
+   "predicted_text": "Ab",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "parsimony_counterfactual",
+     "counted",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-18",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-18 | wide | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.7 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.7",
+   "frozen_entry_item": "cf counted",
+   "frozen_entry_prediction": "Ab ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 55
+  },
+  {
+   "id": "PA-18.1.ln10",
+   "kind": "class",
+   "quantity": "cf counted outcome",
+   "reading": "parsimony_counterfactual.counted",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "absorbed"
+   },
+   "predicted_text": "Ab",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "parsimony_counterfactual",
+     "counted",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-18",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.8,
+   "frozen_text": "| PA-18 | wide | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.7 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.7",
+   "frozen_entry_item": "cf counted",
+   "frozen_entry_prediction": "Ab ×3",
+   "frozen_entry_confidence": "0.8",
+   "order": 56
+  },
+  {
+   "id": "PA-18.2.power_0.10",
+   "kind": "class",
+   "quantity": "cf fitted outcome",
+   "reading": "parsimony_counterfactual.fitted",
+   "margin": "power_0.10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "parsimony_counterfactual",
+     "fitted",
+     "cls",
+     "power_0.10"
+    ]
+   },
+   "row": "PA-18",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.7,
+   "frozen_text": "| PA-18 | wide | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.7 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.7",
+   "frozen_entry_item": "cf fitted",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.7",
+   "order": 57
+  },
+  {
+   "id": "PA-18.2.ln3",
+   "kind": "class",
+   "quantity": "cf fitted outcome",
+   "reading": "parsimony_counterfactual.fitted",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "parsimony_counterfactual",
+     "fitted",
+     "cls",
+     "ln3"
+    ]
+   },
+   "row": "PA-18",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.7,
+   "frozen_text": "| PA-18 | wide | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.7 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.7",
+   "frozen_entry_item": "cf fitted",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.7",
+   "order": 58
+  },
+  {
+   "id": "PA-18.2.ln10",
+   "kind": "class",
+   "quantity": "cf fitted outcome",
+   "reading": "parsimony_counterfactual.fitted",
+   "margin": "ln10",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "eq",
+    "value": "non_identifiable"
+   },
+   "predicted_text": "NI",
+   "tolerance": null,
+   "record": {
+    "value": [
+     "settings",
+     "wide",
+     "readings",
+     "parsimony_counterfactual",
+     "fitted",
+     "cls",
+     "ln10"
+    ]
+   },
+   "row": "PA-18",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.7,
+   "frozen_text": "| PA-18 | wide | cf counted; cf fitted | Ab ×3; NI ×3 | 0.8; 0.7 |",
+   "frozen_item": "cf counted; cf fitted",
+   "frozen_prediction": "Ab ×3; NI ×3",
+   "frozen_confidence": "0.8; 0.7",
+   "frozen_entry_item": "cf fitted",
+   "frozen_entry_prediction": "NI ×3",
+   "frozen_entry_confidence": "0.7",
+   "order": 59
+  },
+  {
+   "id": "PA-19.1",
+   "kind": "band_edge",
+   "quantity": "wrong_impeller_or_trim band edge at ln 3, going up",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "in",
+    "lo": 6.25,
+    "hi": 7.25,
+    "closed": true
+   },
+   "predicted_text": "6.75 ± 0.5",
+   "tolerance": "± 0.5",
+   "record": {
+    "band": [
+     "settings",
+     "wide",
+     "band"
+    ],
+    "band_fault": "wrong_impeller_or_trim",
+    "value": [
+     "edges",
+     "ln3",
+     "edge_up"
+    ],
+    "rule": "predictions 2 item 3 'A band edge': the last grid point before the first point that is not a member or has KL > ln 3, walking outward from the profiled world's magnitude; the grid end when no point fails (labeller band_edges)"
+   },
+   "row": "PA-19",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.55,
+   "frozen_text": "| PA-19 | wide | trim band edge at ln 3, going up; going down | 6.75 ± 0.5; 1.5 ± 1.0 | 0.55; 0.45 |",
+   "frozen_item": "trim band edge at ln 3, going up; going down",
+   "frozen_prediction": "6.75 ± 0.5; 1.5 ± 1.0",
+   "frozen_confidence": "0.55; 0.45",
+   "frozen_entry_item": "trim band edge at ln 3, going up",
+   "frozen_entry_prediction": "6.75 ± 0.5",
+   "frozen_entry_confidence": "0.55",
+   "order": 60
+  },
+  {
+   "id": "PA-19.2",
+   "kind": "band_edge",
+   "quantity": "wrong_impeller_or_trim band edge at ln 3, going down",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "in",
+    "lo": 0.5,
+    "hi": 2.5,
+    "closed": true
+   },
+   "predicted_text": "1.5 ± 1.0",
+   "tolerance": "± 1.0",
+   "record": {
+    "band": [
+     "settings",
+     "wide",
+     "band"
+    ],
+    "band_fault": "wrong_impeller_or_trim",
+    "value": [
+     "edges",
+     "ln3",
+     "edge_down"
+    ],
+    "rule": "predictions 2 item 3 'A band edge': the last grid point before the first point that is not a member or has KL > ln 3, walking outward from the profiled world's magnitude; the grid end when no point fails (labeller band_edges)"
+   },
+   "row": "PA-19",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.45,
+   "frozen_text": "| PA-19 | wide | trim band edge at ln 3, going up; going down | 6.75 ± 0.5; 1.5 ± 1.0 | 0.55; 0.45 |",
+   "frozen_item": "trim band edge at ln 3, going up; going down",
+   "frozen_prediction": "6.75 ± 0.5; 1.5 ± 1.0",
+   "frozen_confidence": "0.55; 0.45",
+   "frozen_entry_item": "going down",
+   "frozen_entry_prediction": "1.5 ± 1.0",
+   "frozen_entry_confidence": "0.45",
+   "order": 61
+  },
+  {
+   "id": "PA-20.1",
+   "kind": "band_edge",
+   "quantity": "air_entrainment band edge at ln 3, going down",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "ge",
+    "value": 3.25
+   },
+   "predicted_text": "≥ 3.25",
+   "tolerance": null,
+   "record": {
+    "band": [
+     "settings",
+     "wide",
+     "band"
+    ],
+    "band_fault": "air_entrainment",
+    "value": [
+     "edges",
+     "ln3",
+     "edge_down"
+    ],
+    "rule": "predictions 2 item 3 'A band edge': the last grid point before the first point that is not a member or has KL > ln 3, walking outward from the profiled world's magnitude; the grid end when no point fails (labeller band_edges)"
+   },
+   "row": "PA-20",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 1,
+   "confidence": 0.65,
+   "frozen_text": "| PA-20 | wide | air band edge at ln 3, going down; going up | ≥ 3.25; ≥ 4.25 | 0.65; 0.55 |",
+   "frozen_item": "air band edge at ln 3, going down; going up",
+   "frozen_prediction": "≥ 3.25; ≥ 4.25",
+   "frozen_confidence": "0.65; 0.55",
+   "frozen_entry_item": "air band edge at ln 3, going down",
+   "frozen_entry_prediction": "≥ 3.25",
+   "frozen_entry_confidence": "0.65",
+   "order": 62
+  },
+  {
+   "id": "PA-20.2",
+   "kind": "band_edge",
+   "quantity": "air_entrainment band edge at ln 3, going up",
+   "reading": "main",
+   "margin": "ln3",
+   "bracket": null,
+   "family": null,
+   "predicted": {
+    "op": "ge",
+    "value": 4.25
+   },
+   "predicted_text": "≥ 4.25",
+   "tolerance": null,
+   "record": {
+    "band": [
+     "settings",
+     "wide",
+     "band"
+    ],
+    "band_fault": "air_entrainment",
+    "value": [
+     "edges",
+     "ln3",
+     "edge_up"
+    ],
+    "rule": "predictions 2 item 3 'A band edge': the last grid point before the first point that is not a member or has KL > ln 3, walking outward from the profiled world's magnitude; the grid end when no point fails (labeller band_edges)"
+   },
+   "row": "PA-20",
+   "stage": "A",
+   "draw": "D1",
+   "setting": "wide",
+   "entry": 2,
+   "confidence": 0.55,
+   "frozen_text": "| PA-20 | wide | air band edge at ln 3, going down; going up | ≥ 3.25; ≥ 4.25 | 0.65; 0.55 |",
+   "frozen_item": "air band edge at ln 3, going down; going up",
+   "frozen_prediction": "≥ 3.25; ≥ 4.25",
+   "frozen_confidence": "0.65; 0.55",
+   "frozen_entry_item": "going up",
+   "frozen_entry_prediction": "≥ 4.25",
+   "frozen_entry_confidence": "0.55",
+   "order": 63
+  }
+ ],
+ "cell_count": {
+  "total": 63,
+  "narrow": 28,
+  "wide": 35,
+  "frozen_text": "PA-1 to PA-20 hold 63 cells (28 narrow, 35 wide; each \"×3\" and \"/\" entry counts three). Label cells are void where the class is not NI."
+ },
+ "defaults": [
+  {
+   "id": "P0-1",
+   "frozen_text": "| P0-1 | `classic` class = the 10-08 main class at every margin, stages A and B (k10002 is given row by row). The 10-08 classes are listed below | 0.8 |",
+   "frozen_expansion_row": "| P0-1 | k10022 M1@2, k10022 M1@3, k10042 M1@2, k10042 M1@3, both settings (NI ×3); k10022 clean narrow and k12006 both settings (Ab ×3). D1, k10022 clean wide and k12000 have row cells (PA-5, PA-16, PB-14, PB-16, PB-17). k10002 has row cells where its row gives one (PB-9 to PB-11) and no cell on M1@3 wide | 11; 33 | 4; 12 |",
+   "stage_A_cells": 0,
+   "why_none_on_D1": [
+    "D1, k10022 clean wide and k12000 have row cells (PA-5, PA-16, PB-14, PB-16, PB-17)"
+   ]
+  },
+  {
+   "id": "P0-2",
+   "frozen_text": "| P0-2 | gp class = the 10-08 gp class, stages A and B; Ab ×3 on stage C. The 10-08 classes are listed below | 0.85; 0.8 |",
+   "frozen_expansion_row": "| P0-2 | every stage-B draw, both settings, at its 10-08 gp class above (0.85); the six stage-C draws, wide, Ab ×3 (0.8). D1 has row cells (PA-6, PA-17) | 18 + 6; 54 + 18 | 6; 18 |",
+   "stage_A_cells": 0,
+   "why_none_on_D1": [
+    "D1 has row cells (PA-6, PA-17)"
+   ]
+  },
+  {
+   "id": "P0-3",
+   "frozen_text": "| P0-3 | mm class = main class, stages A and B (stage C, k10022 clean and k10002 M1@2 wide are given row by row) | 0.8 |",
+   "frozen_expansion_row": "| P0-3 | k10022 M1@2 and M1@3, k10042 M1@2 and M1@3, both settings; k10002 M1@3, wide; k12006 and k12000, both settings. k10002 M1@2 wide has a row cell (PB-10) | 13; 39 | 4; 12 |",
+   "stage_A_cells": 0,
+   "why_none_on_D1": [
+    "k10022 M1@2 and M1@3, k10042 M1@2 and M1@3, both settings; k10002 M1@3, wide; k12006 and k12000, both settings. k10002 M1@2 wide has a row cell (PB-10)",
+    "| PA-6 | narrow | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |",
+    "| PA-17 | wide | mm; gp | NI ×3; MP ×3 | 0.9; 0.85 |"
+   ]
+  },
+  {
+   "id": "P0-4",
+   "frozen_text": "| P0-4 | pp-f = pp-c on HEAD tickets | 0.75 |",
+   "frozen_expansion_row": "| P0-4 | k10022 M1@2 and M1@3, both settings; k10002 M1@2 and M1@3, narrow; k10022 clean, k12006 and k12000, both settings; stage C: k10046, k13006, k13014, k13024, k13064 | 17; 51 | 4; 12 |",
+   "stage_A_cells": 0,
+   "why_none_on_D1": [
+    "pp-f = pp-c on HEAD tickets",
+    "on D1: `primary` = `unforced` = main; no pp or po class"
+   ]
+  },
+  {
+   "id": "P0-5",
+   "frozen_text": "| P0-5 | po = pp-c on HEAD tickets (k10022 clean wide, k12000 narrow and stage C are given row by row) | 0.75 |",
+   "frozen_expansion_row": "| P0-5 | k10042 M1@2 and M1@3, k10002 M1@2 and M1@3, both settings; k10022 clean narrow; k12006, both settings. k12000 narrow has a row cell (PB-17). k10022 clean wide, k10046, k13006 and k13014 need no po cell: po is Ab there by construction (below), and their pp-c cell is in the row (PB-14, PC-1 to PC-3) | 11; 33 | 4; 12 |",
+   "stage_A_cells": 0,
+   "why_none_on_D1": [
+    "po = pp-c on HEAD tickets",
+    "on D1: `primary` = `unforced` = main; no pp or po class"
+   ]
+  },
+  {
+   "id": "P0-6",
+   "frozen_text": "| P0-6 | the labels of `primary`, `unforced` and pp-c = main's labels, at every margin where that reading's class and main's class are both NI | 0.85 |",
+   "frozen_expansion_row": "| P0-6 | set by the run: one cell per reading (`primary`, `unforced`, pp-c), draw, setting, margin and bracket where that reading's class and main's are both NI (NI or NI(tol) for a lo label). Where nothing was forced, `unforced` = main and `primary` = pp-c by construction, so only the pp-c cell counts there; on D1 no cell counts. The results file lists the cells | – | – |",
+   "stage_A_cells": 0,
+   "why_none_on_D1": [
+    "on D1 no cell counts"
+   ]
+  }
+ ],
+ "aggregates": [
+  {
+   "id": "PG-1",
+   "frozen_text": "| PG-1 | all 49 old certificates pass re-verification with the `--verify-root` fix | 0.95 |",
+   "confidence": 0.95,
+   "stage": "A",
+   "scope_stages": [
+    "A"
+   ],
+   "scored_with": "A",
+   "quantity": "the 49 old certificates (design Appendix B) re-verified, the 34 of d877b26 with --verify-root",
+   "predicted": {
+    "op": "all_pass",
+    "n": 49
+   },
+   "record": {
+    "source": "the stdout of the two --verify processes of stage A step 2 (design 8.1), given to the scorer with --pg1; each result object has 'cert' and 'ok'",
+    "expected_certificates": [
+     "0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-H16-s1.json",
+     "0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-H04-s0.json",
+     "0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-H19-s5.json",
+     "0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-H04-s0.json",
+     "0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-H17-s1.json",
+     "0bc65c2_dev_ops-f3-002_a003/narrow-best-tol-dependent-H06-s0.json",
+     "0bc65c2_dev_ops-f3-002_a003/wide-best-disjoint-H17-s3.json",
+     "0bc65c2_dev_ops-f3-002_a003/wide-best-tol-dependent-H06-s1+proj.json",
+     "0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-disjoint-H02-s0.json",
+     "0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-tol-dependent-H04-s0.json",
+     "0bc65c2_dev_ops-f3-002_a060-h1/narrow-w-hat-H05-s0.json",
+     "0bc65c2_dev_ops-f3-002_a060-h1/wide-best-disjoint-H02-s0.json",
+     "0bc65c2_dev_ops-f3-002_a060-h1/wide-best-tol-dependent-H04-s0.json",
+     "0bc65c2_dev_ops-f3-002_a060-h1/wide-w-hat-H05-s0.json",
+     "0bc65c2_dev_ops-f4-001_a001/narrow-f4-witness.json",
+     "head_census_F3-G-ind_k12000/narrow-best-disjoint-S289-s0.json",
+     "head_census_F3-G-ind_k12000/narrow-best-tol-dependent-H04-s0.json",
+     "head_census_F3-G-ind_k12000/narrow-w-hat-H05-s0.json",
+     "head_census_F3-G-ind_k12000/wide-best-disjoint-S322-s0.json",
+     "head_census_F3-G-ind_k12000/wide-best-tol-dependent-H04-s0.json",
+     "head_census_F3-G-ind_k12000/wide-w-hat-H05-s0.json",
+     "head_census_F3-G-ind_k12006/narrow-best-disjoint-H05-s3.json",
+     "head_census_F3-G-ind_k12006/narrow-w-hat-H01-s0.json",
+     "head_census_F3-G-ind_k12006/wide-best-disjoint-S139-s0.json",
+     "head_census_F3-G-ind_k12006/wide-w-hat-H01-s0.json",
+     "head_pilot_k10002_M1_2/narrow-best-disjoint-H15-s3.json",
+     "head_pilot_k10002_M1_2/narrow-best-tol-dependent-H05-s0.json",
+     "head_pilot_k10002_M1_2/wide-best-disjoint-H18-s1.json",
+     "head_pilot_k10002_M1_2/wide-best-tol-dependent-H05-s0.json",
+     "head_pilot_k10002_M1_3/narrow-best-disjoint-H15-s3.json",
+     "head_pilot_k10002_M1_3/narrow-best-tol-dependent-H02-s1.json",
+     "head_pilot_k10002_M1_3/wide-best-disjoint-H15-s1.json",
+     "head_pilot_k10002_M1_3/wide-best-tol-dependent-H04-s0.json",
+     "head_pilot_k10022_M1_2/narrow-best-disjoint-H03-s1.json",
+     "head_pilot_k10022_M1_2/wide-best-disjoint-H03-s1.json",
+     "head_pilot_k10022_M1_3/narrow-best-disjoint-H03-s1.json",
+     "head_pilot_k10022_M1_3/wide-best-disjoint-H03-s1.json",
+     "head_pilot_k10022_clean/narrow-best-disjoint-S042-s0.json",
+     "head_pilot_k10022_clean/narrow-w-hat-H01-s0.json",
+     "head_pilot_k10022_clean/wide-best-disjoint-S042-s0.json",
+     "head_pilot_k10022_clean/wide-w-hat-H01-s0.json",
+     "head_pilot_k10042_M1_2/narrow-best-disjoint-H16-s1.json",
+     "head_pilot_k10042_M1_2/narrow-best-tol-dependent-H03-s0.json",
+     "head_pilot_k10042_M1_2/wide-best-disjoint-H16-s1.json",
+     "head_pilot_k10042_M1_2/wide-best-tol-dependent-H03-s0.json",
+     "head_pilot_k10042_M1_3/narrow-best-disjoint-H16-s1.json",
+     "head_pilot_k10042_M1_3/narrow-best-tol-dependent-H03-s0.json",
+     "head_pilot_k10042_M1_3/wide-best-disjoint-H16-s1.json",
+     "head_pilot_k10042_M1_3/wide-best-tol-dependent-H03-s0.json"
+    ]
+   },
+   "void_rules": [
+    "no --pg1 output supplied: pending (not scored)",
+    "fewer than the 49 listed certificates found and none failed: void (not computed)"
+   ],
+   "frozen_rule": "**Off switch.** The 49 old certificates re-verified (PG-1) before the D1 run."
+  },
+  {
+   "id": "PG-2",
+   "frozen_text": "| PG-2 | every new certificate passes `--verify` at the end of its run | 0.95 |",
+   "confidence": 0.95,
+   "scope_stages": [
+    "A",
+    "B",
+    "C"
+   ],
+   "scored_with": "C",
+   "quantity": "every new certificate passes --verify at the end of its run",
+   "record": {
+    "value": [
+     "verify"
+    ],
+    "note": "top-level 'verify' list of each run's record: every entry ok"
+   },
+   "void_rules": [
+    "PG-2 when no new certificate was written",
+    "An aggregate is void when a stage in its scope did not run."
+   ]
+  },
+  {
+   "id": "PG-4",
+   "frozen_text": "| PG-4 | at most 3 `undecided` main label cells over stages A–C | 0.65 |",
+   "confidence": 0.65,
+   "scope_stages": [
+    "A",
+    "B",
+    "C"
+   ],
+   "scored_with": "C",
+   "quantity": "number of undecided main label cells over stages A-C",
+   "predicted": {
+    "op": "le",
+    "value": 3
+   },
+   "record": {
+    "value": [
+     "settings",
+     "<setting>",
+     "labels",
+     "main/<margin>:<bracket>"
+    ],
+    "note": "counted over the record's main labels (every margin and bracket with a label); the count over predicted main label cells only is printed beside it"
+   },
+   "void_rules": [
+    "PG-4 and PG-6 when no main label exists in stages A–C",
+    "An aggregate is void when a stage in its scope did not run."
+   ]
+  },
+  {
+   "id": "PG-5",
+   "frozen_text": "| PG-5 | no main label at hi is `near_threshold` in stages A–C | 0.6 |",
+   "confidence": 0.6,
+   "scope_stages": [
+    "A",
+    "B",
+    "C"
+   ],
+   "scored_with": "C",
+   "quantity": "main labels at hi that are near_threshold in stages A-C",
+   "predicted": {
+    "op": "eq",
+    "value": 0
+   },
+   "record": {
+    "value": [
+     "settings",
+     "<setting>",
+     "labels",
+     "main/<margin>:hi"
+    ]
+   },
+   "void_rules": [
+    "PG-3a, PG-3b and PG-5 when no main label at hi exists on the draws or stages they name",
+    "An aggregate is void when a stage in its scope did not run."
+   ]
+  },
+  {
+   "id": "PG-6",
+   "frozen_text": "| PG-6 | no main label is `gold_near_threshold` in stages A–C | 0.75 |",
+   "confidence": 0.75,
+   "scope_stages": [
+    "A",
+    "B",
+    "C"
+   ],
+   "scored_with": "C",
+   "quantity": "main labels that are gold_near_threshold in stages A-C",
+   "predicted": {
+    "op": "eq",
+    "value": 0
+   },
+   "record": {
+    "value": [
+     "settings",
+     "<setting>",
+     "labels",
+     "main/<margin>:<bracket>"
+    ]
+   },
+   "void_rules": [
+    "PG-4 and PG-6 when no main label exists in stages A–C",
+    "An aggregate is void when a stage in its scope did not run."
+   ]
+  },
+  {
+   "id": "PG-7",
+   "frozen_text": "| PG-7 | the fill-twin rows change a main class (against the same rows without them, recomputed from the record) only on k10002 M1@2 wide, at power 0.10 | 0.6 |",
+   "confidence": 0.6,
+   "scope_stages": [
+    "A",
+    "B",
+    "C"
+   ],
+   "scored_with": "C",
+   "quantity": "main classes changed by the fill-twin rows (recomputed from the record without the rows of source fill_twin)",
+   "predicted": {
+    "op": "only",
+    "value": [
+     [
+      "k10002 M1@2",
+      "wide",
+      "power_0.10"
+     ]
+    ]
+   },
+   "record": {
+    "value": [
+     "settings",
+     "<setting>",
+     "hypotheses"
+    ],
+    "note": "classes_of recomputed on the record's hypotheses rows (member, grade-consistent), with and without source == fill_twin; the recomputation with every row must reproduce readings.main.cls, and is exact only when the listed rows reach past ln 10"
+   },
+   "void_rules": [
+    "PG-7 when no fill-twin row was built",
+    "An aggregate is void when a stage in its scope did not run."
+   ]
+  }
+ ],
+ "aggregates_not_in_stage_A": [
+  {
+   "id": "PG-3a",
+   "frozen_text": "| PG-3a | no main label at hi is interior on k10022 clean, k12006, k10046, k13006 or k13014 | 0.85 |",
+   "why": "names k10022 clean, k12006, k10046, k13006 and k13014 only (stages B and C)"
+  },
+  {
+   "id": "PG-3b",
+   "frozen_text": "| PG-3b | on k12000, k13016, k13024 and k13064, no world whose answer names a counted fault is interior at hi. (A world answering \"no fault\" cannot be: by construction, not scored) | 0.85 |",
+   "why": "names k12000, k13016, k13024 and k13064 only (stages B and C)"
+  }
+ ],
+ "by_construction_not_scored": [
+  "| `unforced` = main, and `primary` = pp-c, where nothing was forced | the same rows |",
+  "| on D1: `primary` = `unforced` = main; no pp or po class | no sentence, nothing forced |",
+  "| a reading that only removes rows (`unforced`, `primary`, pp, po) is never NI where main is not | no witness is added |",
+  "| a label interior at hi is interior at lo | design §6.1 (N3) |"
+ ],
+ "scoring_rule_frozen_text": "## 2. Scoring rule (fixed before any run)\n\n1. **Cells.** One prediction per draw, setting, reading, margin and bracket, and per family where a row says so. \"NI ×3 (0.95)\" is three cells at 0.95, one per margin (power 0.10, ln 3, ln 10). \"X / Y / Z\" lists the three margins in that order. A row with one confidence applies it to every cell of the row.\n   - **\"–\" entries are not cells** (for example the first entry of \"– / T / T (0.6)\", or \"–\" in a label column). They are neither hit, miss nor void, and are not counted. A confidence beside them applies to the other entries only.\n   - **Defaults** (§5, P0-*) give one cell per draw, setting and margin in their scope where no row gives that reading's cell. A row cell replaces the default. \"Given row by row\" means the named draws get no default cell: where their row is silent, there is no cell. §5's expansion table lists every default cell, so the count is fixed now, except P0-6, whose cells the run sets by a fixed rule.\n2. **Which result.** The record's final class and labels: after the threshold step, its extra pass, and on D1 the band (design §5.5, step 10). `class_search_only`, `class_before_band` and `labels_before_band` are reported, never scored.\n3. **Hits.**\n   - A class cell is a hit when the run gives that class.\n   - A label cell is scored only when that reading's class at that margin is NI (or NI(tol) for a lo label). Otherwise it is void.\n   - A family label cell is scored only when that family has a candidate within the margin at that bracket: any row of the family disjoint from the gold at that bracket with KL within the margin, step-1 rows included, interior or not (design §6.2). Otherwise it is void.\n   - A number is a hit when it lies inside the stated interval or bound. A number whose quantity was not computed is void.\n   - **A relational cell** (\"X = main\", \"pp-f = pp-c\", \"= main\") is one cell per margin (and bracket, for labels). It is a hit when the run's two values are equal there, whether or not a cell predicting either value hit. It is void when either value is void or was not computed.\n   - **A band edge** at ln 3: walking outward from the profiled world's magnitude, the last grid point before the first point that is not a member or has KL > ln 3. A direction that reaches the grid end without a failure has its edge at the grid end.\n4. **By construction.** The cells in §5's \"By construction\" table are not scored.\n5. **Void cells** are listed with their reason: the class is not NI; the quantity was not computed; the budget ran out; or a speed-up named in the freeze record removed them. A speed-up added after the freeze also voids its cells, which are then listed apart as \"voided after the freeze\".\n   - S1 voids the narrow M1 cells (PB-1, PB-3, PB-5, PB-7, PB-9, PB-11), and the default cells on those six settings.\n   - S5 voids PA-20.\n   - S6 voids PA-15 when the air family is interior at hi.\n   - S4 and S8 void no cell; the confidences below were set knowing they may be taken.\n   - **A stage the owner does not approve** (or stops): its cells are void, listed apart as \"stage not run\".\n6. **Report:**\n   - hits over scored cells, per confidence band (≤ 0.6, 0.65–0.75, ≥ 0.8), per stage and in total;\n   - the Brier score, the mean of (confidence − hit)², over all scored cells and over stage A alone.\n7. **Inspection, both ways (review 2, P4).**\n   - **Stage A:** the defect checklist (§3) is applied to every cell, hits included, before stage A is reported.\n   - **Stages B and C,** each stage apart: it is applied to every miss at confidence ≥ 0.85, and to the same number of hits drawn at random (all of the stage's hits if there are fewer).\n     - **The draw:** Python's `random.Random(s).sample(hits, k)` (the standard library's Mersenne Twister), in the run's interpreter. s = int(the first 8 hex digits of the freeze commit, 16); k is the stage's number of such misses.\n     - **The order of `hits`:** the stage's scored hits in this file's order. First the row cells, by ID (PB-1 to PB-17, PC-1 to PC-6), each row's columns left to right. Then the default cells: P0-1 to P0-5 in §5's expansion order (draws as listed there, narrow before wide), then P0-6 by reading (`primary`, `unforced`, pp-c), draw in §1's run-list order, narrow before wide. Then PG-2 to PG-7, which go with stage C. Within an entry, margins go power 0.10, ln 3, ln 10, and brackets hi before lo.\n   - A defect found voids the cells it affects and is reported. The labeller is fixed and the stage rerun only after an ask. The outcome is reported either way.\n8. **No prediction changes after the freeze.** Any later change is a dated addendum below the cells (§12), never an edit of a cell, and the original is still scored.\n9. **Aggregates (PG-*)** are one cell each.\n   - An aggregate is void when its scope holds nothing to check: PG-2 when no new certificate was written; PG-3a, PG-3b and PG-5 when no main label at hi exists on the draws or stages they name; PG-4 and PG-6 when no main label exists in stages A–C; PG-7 when no fill-twin row was built. A vacuous truth is not a hit.\n   - An aggregate is void when a stage in its scope did not run.\n\n---",
+ "checklist": [
+  {
+   "item": 1,
+   "frozen_text": "1. **Certificates.** Every certificate behind the cell passes `--verify`, rerun in a separate process."
+  },
+  {
+   "item": 2,
+   "frozen_text": "2. **Membership.** The deciding worlds are members of W_D⁺ and of the reading, recomputed from the certificate, not read from the record."
+  },
+  {
+   "item": 3,
+   "frozen_text": "3. **Twin positions.** T sits at c⁺ or c⁻ on its own side; T⁻ is T moved by exactly 2ε; c⁺ counts and c⁻ does not, under `counted`."
+  },
+  {
+   "item": 4,
+   "frozen_text": "4. **Flip closure by hand.** The deciding world's and w*'s near faults at each bracket, from design §5.2's τ table, and every flip combination, recomputed by a short script on the record's numbers, outside the labeller."
+  },
+  {
+   "item": 5,
+   "frozen_text": "5. **Reach from bounds.** Where a buffered refit decided interior, its bounds exclude the open band, or the 10⁻⁹ relative rule applied (design §6.1)."
+  },
+  {
+   "item": 6,
+   "frozen_text": "6. **Run order.** The class scored is the final class. Step rows entered main, `unforced` and `primary`, not `classic`. Band rows entered through the flip test only. The extra pass ran if, and only if, a class changed after the step."
+  },
+  {
+   "item": 7,
+   "frozen_text": "7. **Early stop.** `stopped` is not an early stop, or the stopping world is interior at hi."
+  },
+  {
+   "item": 8,
+   "frozen_text": "8. **Gold class.** When w* is not documented, KL_o's hypothesis has a stage-1 or later fit (stage 1, fill, fill twin, step or band). KL_o may still equal a stage-0 value, when that fit did not improve on its stage-0 start."
+  },
+  {
+   "item": 9,
+   "frozen_text": "9. **Budgets.** Step CPU is within 600 s plus one refit; reading refits within 600 s plus one refit. Every `undecided (budget)` is named."
+  },
+  {
+   "item": 10,
+   "frozen_text": "10. **Families.** Each family's label is recorded, and the reading's label follows the fixed order (interior, threshold tie, near-threshold, gold near threshold, undecided)."
+  },
+  {
+   "item": 11,
+   "frozen_text": "11. **Hidden information.** Main and `primary` use no MAG_PRIOR, generator policy or narrow rows. Every τ equals `tol_bracket` at m_min, with the sub-side cap."
+  },
+  {
+   "item": 12,
+   "frozen_text": "12. **Readings.** The parsimony sentence is detected exactly where the ticket has it (absent on D1). `classic` excludes sub-minimum, forced, fill-twin and step rows."
+  },
+  {
+   "item": 13,
+   "frozen_text": "13. **Bands.** The walk starts at the profiled world's magnitude, goes both ways, stops after two points above 23.03 or at the grid end, and the edge follows §2 item 3."
+  },
+  {
+   "item": 14,
+   "frozen_text": "14. **Against 10-08.** Where `classic` differs from the 10-08 class, the search difference that explains it (budget, stage-1 order, early stop) is named before any sub-minimum effect is claimed."
+  },
+  {
+   "item": 15,
+   "frozen_text": "15. **Off switch.** The 49 old certificates re-verified (PG-1) before the D1 run."
+  }
+ ],
+ "inspection_draw": {
+  "frozen_text": "**The draw:** Python's `random.Random(s).sample(hits, k)` (the standard library's Mersenne Twister), in the run's interpreter. s = int(the first 8 hex digits of the freeze commit, 16); k is the stage's number of such misses.",
+  "seed": 3787587362,
+  "seed_hex": "e1c1ff22"
+ }
+}
