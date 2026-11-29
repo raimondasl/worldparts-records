@@ -1,0 +1,37 @@
+{
+ "group": "E0567",
+ "started": "2026-10-09T19:44:41+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2407.01725",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2407.01725",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0567\\paper-2407.01725.html"
+ },
+ "arxiv_all": [
+  "2407.01725"
+ ],
+ "repo_candidates": [
+  "allenai/discoverybench",
+  "tatsu-lab/alpaca_eval"
+ ],
+ "repos": [
+  {
+   "repo": "allenai/discoverybench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0567\\repo-allenai__discoverybench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0567\\repo-allenai__discoverybench-page.html",
+   "page_final_url": "https://github.com/allenai/discoverybench"
+  },
+  {
+   "repo": "tatsu-lab/alpaca_eval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\tatsu-lab__alpaca_eval.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0567\\repo-tatsu-lab__alpaca_eval-page.html",
+   "page_final_url": "https://github.com/tatsu-lab/alpaca_eval"
+  }
+ ],
+ "finished": "2026-10-09T19:44:47+00:00"
+}

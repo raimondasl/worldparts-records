@@ -1,0 +1,37 @@
+{
+ "group": "E2243",
+ "started": "2026-10-09T19:55:52+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2601.16964",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2601.16964",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2243\\paper-2601.16964.html"
+ },
+ "arxiv_all": [
+  "2601.16964"
+ ],
+ "repo_candidates": [
+  "maferrag/AgentDrive",
+  "eleurent/highway-env"
+ ],
+ "repos": [
+  {
+   "repo": "maferrag/AgentDrive",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2243\\repo-maferrag__AgentDrive-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2243\\repo-maferrag__AgentDrive-page.html",
+   "page_final_url": "https://github.com/maferrag/AgentDrive"
+  },
+  {
+   "repo": "eleurent/highway-env",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2243\\repo-eleurent__highway-env-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2243\\repo-eleurent__highway-env-page.html",
+   "page_final_url": "https://github.com/Farama-Foundation/HighwayEnv"
+  }
+ ],
+ "finished": "2026-10-09T19:55:59+00:00"
+}

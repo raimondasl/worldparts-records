@@ -1,0 +1,16 @@
+# SHA-256 of the archived tool-call transcripts (PROTOCOL.md section 10, 'Log audit').
+# Files are in D:/worldparts-data/survey-e5a/logs/ (not in the repository). Copied 2026-10-09 from the
+# workflow run folders wf_539a2e98-f20 (first run) and wf_d385cdab-aa9 (this run); roles from each journal's labels.
+# The run-2 journal is a snapshot taken while the log audit was running.
+d15896cb875337fe77ae4010e4f67a56dd765ff34b223f6c3a43d0d0d35c396e  run1-J-survey_adjudicator-a72aad7af06ff7f71.jsonl
+5c74b5ad7677d4c2156c1ef8f3e8eb75888c56475bd137f06242f6f1387d6685  run1-S1-survey_search-aeb8a7e1fc3fe534b.jsonl
+a112676decc647a512028191dc051d709e7560ac35bde3abdb6c91df1d76ab31  run1-coderA-survey_coder-A-ae63fc196fe8debd6.jsonl
+a0d760fe6adb9b5ce94263c61e7b81011bdfd2a6cdd28a80fb6c1689fdfbb35c  run1-coderB-survey_coder-B-a7f6abbc6c321dfcb.jsonl
+7c4a4db3389e850503ca4559c25ca3c7ec0897b55a48e8020e34884df369f57d  run1-journal-wf_539a2e98-f20.jsonl
+1d988b3ee938161c495cb146f8bf042b3caa8fae73f87ad458ef85692a39f35f  run2-J-e5a_J-final-a616a26aed6105c8b.jsonl
+300d70680ceba28b0029c9a79654b8d8bbe67b080232a101da36e41b3d0dc252  run2-J-e5a_J-screening-ae6f4dfe7d1e49eb5.jsonl
+cba724639ad273710da7ef20b4c2e05a6cf81ab6461cfd770ab77478644a377b  run2-S2-e5a_S2-aa4ccf35cacde39ec.jsonl
+26deb735e4243f13f6d73a89f55e0a572fc978120e8381afb7decf1c0f17f9c7  run2-coderA-e5a_coder-A-afbc75154ead2c4e1.jsonl
+90284d54fc63a2509a8a7f2c1b2306d13060532d6e1be299e54f1c5ac09e513e  run2-coderB-e5a_coder-B-a071c35736bbc3907.jsonl
+4146b31f29bb69cab42509d980c9c452aa959b85430a382ad1874185b9ac8fac  run2-journal-wf_d385cdab-aa9-snapshot.jsonl
+63cf7358435280b15a53aca2c262d6a935374f75ef5fa9e3d31972591856d907  run2-sampler-e5a_sampler-a175ba286a3fbf92e.jsonl

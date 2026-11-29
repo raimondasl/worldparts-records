@@ -1,0 +1,28 @@
+{
+ "group": "E3195",
+ "started": "2026-10-09T20:03:14+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.27517",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.27517",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3195\\paper-2609.27517.html"
+ },
+ "arxiv_all": [
+  "2609.27517"
+ ],
+ "repo_candidates": [
+  "14H034160212/NAFBench"
+ ],
+ "repos": [
+  {
+   "repo": "14H034160212/NAFBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3195\\repo-14H034160212__NAFBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3195\\repo-14H034160212__NAFBench-page.html",
+   "page_final_url": "https://github.com/14H034160212/NAFBench"
+  }
+ ],
+ "finished": "2026-10-09T20:03:18+00:00"
+}

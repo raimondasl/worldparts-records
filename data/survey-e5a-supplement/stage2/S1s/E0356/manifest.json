@@ -1,0 +1,28 @@
+{
+ "group": "E0356",
+ "started": "2026-10-09T19:43:17+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2403.11116",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2403.11116",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0356\\paper-2403.11116.html"
+ },
+ "arxiv_all": [
+  "2403.11116"
+ ],
+ "repo_candidates": [
+  "jiazhen-code/PhD"
+ ],
+ "repos": [
+  {
+   "repo": "jiazhen-code/PhD",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0356\\repo-jiazhen-code__PhD-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0356\\repo-jiazhen-code__PhD-page.html",
+   "page_final_url": "https://github.com/jiazhen-code/PhD"
+  }
+ ],
+ "finished": "2026-10-09T19:43:20+00:00"
+}

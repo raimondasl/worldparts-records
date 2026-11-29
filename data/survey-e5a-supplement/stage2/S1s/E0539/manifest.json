@@ -1,0 +1,46 @@
+{
+ "group": "E0539",
+ "started": "2026-10-09T19:44:13+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2406.13945",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2406.13945",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\paper-2406.13945.html"
+ },
+ "arxiv_all": [
+  "2406.13945"
+ ],
+ "repo_candidates": [
+  "tsinghua-fib-lab/CityBench",
+  "tsinghua-fib-lab/pycitydata",
+  "tsinghua-fib-lab/mosstool"
+ ],
+ "repos": [
+  {
+   "repo": "tsinghua-fib-lab/CityBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\repo-tsinghua-fib-lab__CityBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\repo-tsinghua-fib-lab__CityBench-page.html",
+   "page_final_url": "https://github.com/tsinghua-fib-lab/CityBench"
+  },
+  {
+   "repo": "tsinghua-fib-lab/pycitydata",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\repo-tsinghua-fib-lab__pycitydata-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\repo-tsinghua-fib-lab__pycitydata-page.html",
+   "page_final_url": "https://github.com/tsinghua-fib-lab/pycitydata"
+  },
+  {
+   "repo": "tsinghua-fib-lab/mosstool",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\repo-tsinghua-fib-lab__mosstool-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0539\\repo-tsinghua-fib-lab__mosstool-page.html",
+   "page_final_url": "https://github.com/tsinghua-fib-lab/mosstool"
+  }
+ ],
+ "finished": "2026-10-09T19:44:23+00:00"
+}

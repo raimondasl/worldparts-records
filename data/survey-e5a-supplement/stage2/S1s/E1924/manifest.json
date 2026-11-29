@@ -1,0 +1,37 @@
+{
+ "group": "E1924",
+ "started": "2026-10-09T19:54:03+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2510.13914",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2510.13914",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1924\\paper-2510.13914.html"
+ },
+ "arxiv_all": [
+  "2510.13914"
+ ],
+ "repo_candidates": [
+  "jeffrobot/A11yn",
+  "dequelabs/axe-core"
+ ],
+ "repos": [
+  {
+   "repo": "jeffrobot/A11yn",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1924\\repo-jeffrobot__A11yn-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1924\\repo-jeffrobot__A11yn-page.html",
+   "page_final_url": "https://github.com/jeffrobot/A11yn"
+  },
+  {
+   "repo": "dequelabs/axe-core",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1924\\repo-dequelabs__axe-core-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1924\\repo-dequelabs__axe-core-page.html",
+   "page_final_url": "https://github.com/dequelabs/axe-core"
+  }
+ ],
+ "finished": "2026-10-09T19:54:09+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E2499",
+ "started": "2026-10-09T19:57:25+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2604.01455",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2604.01455",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2499\\paper-2604.01455.html"
+ },
+ "arxiv_all": [
+  "2604.01455"
+ ],
+ "repo_candidates": [
+  "dwavesystems/dwave-networkx"
+ ],
+ "repos": [
+  {
+   "repo": "dwavesystems/dwave-networkx",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2499\\repo-dwavesystems__dwave-networkx-README.rst",
+   "readme_source": "raw HEAD README.rst",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2499\\repo-dwavesystems__dwave-networkx-page.html",
+   "page_final_url": "https://github.com/dwavesystems/dwave-graphs"
+  }
+ ],
+ "finished": "2026-10-09T19:57:38+00:00"
+}

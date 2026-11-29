@@ -1,0 +1,28 @@
+{
+ "group": "E2418",
+ "started": "2026-10-09T19:57:06+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2603.11226",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2603.11226",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2418\\paper-2603.11226.html"
+ },
+ "arxiv_all": [
+  "2603.11226"
+ ],
+ "repo_candidates": [
+  "tlx000000001/ExecVerify"
+ ],
+ "repos": [
+  {
+   "repo": "tlx000000001/ExecVerify",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2418\\repo-tlx000000001__ExecVerify-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2418\\repo-tlx000000001__ExecVerify-page.html",
+   "page_final_url": "https://github.com/tlx000000001/ExecVerify"
+  }
+ ],
+ "finished": "2026-10-09T19:57:09+00:00"
+}

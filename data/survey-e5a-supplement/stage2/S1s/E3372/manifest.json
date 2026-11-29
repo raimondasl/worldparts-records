@@ -1,0 +1,26 @@
+{
+ "group": "E3372",
+ "started": "2026-10-09T20:04:38+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "BytedTsinghua-SIA/Enigmata"
+ ],
+ "repos": [
+  {
+   "repo": "BytedTsinghua-SIA/Enigmata",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\bytedtsinghua-sia__enigmata.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3372\\repo-BytedTsinghua-SIA__Enigmata-page.html",
+   "page_final_url": "https://github.com/BytedTsinghua-SIA/Enigmata"
+  }
+ ],
+ "readme_arxiv": "2505.19914",
+ "paper": {
+  "arxiv": "2505.19914",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.19914",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3372\\paper-2505.19914.html"
+ },
+ "finished": "2026-10-09T20:04:41+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "group": "E3122",
+ "started": "2026-10-09T20:02:35+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2608.30980",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2608.30980",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3122\\paper-2608.30980.html"
+ },
+ "arxiv_all": [
+  "2608.30980"
+ ],
+ "repo_candidates": [
+  "tatsu-lab/alpaca_eval",
+  "thinking-machines-lab/tinker-cookbook"
+ ],
+ "repos": [
+  {
+   "repo": "tatsu-lab/alpaca_eval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\tatsu-lab__alpaca_eval.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3122\\repo-tatsu-lab__alpaca_eval-page.html",
+   "page_final_url": "https://github.com/tatsu-lab/alpaca_eval"
+  },
+  {
+   "repo": "thinking-machines-lab/tinker-cookbook",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3122\\repo-thinking-machines-lab__tinker-cookbook-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3122\\repo-thinking-machines-lab__tinker-cookbook-page.html",
+   "page_final_url": "https://github.com/thinking-machines-lab/tinker-cookbook"
+  }
+ ],
+ "finished": "2026-10-09T20:02:43+00:00"
+}

@@ -1,0 +1,43 @@
+H3a run operator: fourth check of H3a amendment 2 (diff only), research branch claude/h3a-amend2, commit 7d7fddb, opsbench/paper/AMENDMENTS-H3A.md (SHA-256 8959c87b8538be95e05a0500f0790117e324242fbe1cb890aba9598011c73fbc, 68,605 bytes). Diff checked: git -C C:/Users/raimo/world-model/_work/h3a-run diff bd8f586 7d7fddb -- opsbench/paper/AMENDMENTS-H3A.md (36 lines added, 29 removed). Written 2026-10-23T04:06:12Z.
+
+Checked against the third check (OPERATOR-CHECK3-AMEND2-20261023.txt), the H3a record, the brief, the H3a scripts and list files, seal.py and the writer at opsbench 1bb1760. Two independent read-only agents of the operator's session did the same, and the operator tested the commands concerned. The H3b references were not read (brief rule 4). This file names no closed folder, no H3a job name and no census k.
+
+VERDICT: CLEAN
+- No blocker and no point to fix before the merge.
+- D1, D2 and e1-e15 of the third check are all fixed.
+- seal.py scan --mode embargo on 7d7fddb: 0 hits. No fragment of the freeze manifest's lines is left.
+- This is the check that the "[Fri Oct 23.]" paragraph records. <checked> for the merge check is 7d7fddb.
+
+VERIFIED
+- The file's SHA-256 and size are as given. Since bd8f586 only AMENDMENTS-H3A.md has changed. Amendment 1's text, the record, the brief and the three H3a scripts are unchanged.
+- D1's lines work as written, run from $H, where the per-call line leaves the shell. With 7d7fddb standing in for <merge>, "git -C ... show <merge>:... | sha256sum" gives 8959c87b..., and the diff from bd8f586 has 186 lines, not 0.
+- The CPU figures in 2.8 are the cost model's own: build_jobs.py's SCREEN_S holds the double-fault station screen as [4237, 4613], HEAD and 0bc65c2.
+- The heading's UTC dates match the run log. The third check's SHA-256 is cited correctly.
+- e10's second grep line was tested on scratch scope files built with klists.py, including with a -b file standing in for b<II-1>: b02 keeps b01's lines, and b03 keeps b02's.
+
+FOR THE MERGE (please note)
+1. Record the result in the "[Fri Oct 23.]" paragraph in the commit that is merged: on the branch before the merge, or in the squash. Do not record it in a later commit on main. The merge check now treats an empty diff as a stop, so a result recorded after the merge makes the operator stop and ask.
+2. Any edit other than that paragraph changes the text after this check. The merge check would then show other differences and stop. So if any of the minor points below is applied before the merge, please send the new commit for one more diff check; <checked> then becomes that commit.
+3. The heading takes UTC as its time base (H3a 2.1). A merge after 20:00 on the owner's Friday (UTC-4) falls on Sat 2026-10-24 UTC. The merge commit gives the exact time, and the operator logs it.
+
+MINOR (none needed for the merge; each can go into the Oct 24 addendum or a later dated amendment)
+
+How the operator will read the points that touch its own steps, unless the owner says otherwise:
+- f1. 2.8, the first bullet of "Stops, restarts and retries": its parenthesis names only brief step 16.2. The operator also follows brief step 16.1 there, as 2.8 "When" and brief step 20 require.
+- f2. 2.7 and 1.7, a failed check before a commit: the files the script wrote into $H (the jobs file, its copy, the command file) are moved out of $H into scratch and logged, so nothing uncommitted stays in $H (2.8).
+- f3. 1.7, the command-file check. The command file holds 1.3's block as printed: from "cd $H", with $RPY and $E3M not expanded, and with its line breaks. It changes only as 1.7 lists. The check is a diff of 1.3's block, taken from the merged file, against the command file, made after build_repl.py has run.
+- f4. "The merge": if "git show <merge>:... | sha256sum" prints e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855, the SHA-256 of empty input, then <merge> was not found. The operator stops.
+- f5. 1.7, "exactly the four changes above": the operator reads this as "the changes above that apply, and no other". There may be no census X job, and the latest scope file may still be SCOPE-H3A.jsonl.
+
+Wording points for the owner:
+- f6. Item 4: "This covers E3M-RUN2-H3A.txt, build_repl.py, each SCOPE-H3A-REPL-b<II>.jsonl and every -b file" is a leftover sentence. It now reads like a list of files the pattern does not skip, and an incomplete one. Delete it, or write "This covers every file named here, whether or not the pattern skips it."
+- f7. 2.8, -b rule, "What comes with it": SUBSAMPLE-EXT.json's bytes hold REPLACEMENTS-E3.json's SHA-256 and its "replaces" map (ext_bytes). So a -b REPLACEMENTS-E3.json also needs a -b SUBSAMPLE-EXT.json, and that brings a -b jobs file and a -b copy. Write "names or fixes by its SHA-256 as an input".
+- f8. 2.8, "A -b scope jobs file": if the faulty file ran, its pairing file exists, and a job with the same output name would resume into it. So the addendum that admits a -b scope jobs file gives it a new runner folder and a new output path, and 2.5's scope-extract line then names that output.
+- f9. Item 3 and 2.8: when a full gate that was stopped for the replacement runner starts again is not stated. A clash ends only in PoolBusy (exit 3) and a stop-and-ask, so it does no harm.
+- f10. 2.5: "No batch is scoped after the walk has taken n k" is written as a fact the operator cannot check. Write it as a rule: "Batches 1 and 2 are scoped before the walk (Sat Oct 24). After that, any batch is scoped only on the owner's word, when the walk needs it."
+- f11. Item 4, earlier reads: interim scans are examined before the final scan, and an interim scan made before the merge could show hits from reads of the drafts and the companion file. Write: "Hits from those reads, in any scan, interim or final, are examined under this rule."
+- f12. "What it changes", the SUBSAMPLE-H3A.json copy. The copy was made at 2026-10-23T00:24:03Z, the time the operator's command printed just before it. The run log's entry for it is timed 00:24:10Z, and the third check wrongly cited 00:24:03Z as the run log's. Write "at 2026-10-23T00:24:03Z (run-log entry of 00:24:10Z)". The basis (record 7.3.2 and the owner's OK) is as the run log records it.
+
+AFTER THE MERGE
+- First, the merge check of "The merge", with <checked> = 7d7fddb. It is logged.
+- Then, on the owner's word, scope batches 1 and 2 as 2.5 says: build, check the SHA-256, commit and push, then brief step 16.1 and the checks of 16.2, then the start, then extract and check. Each step is logged.

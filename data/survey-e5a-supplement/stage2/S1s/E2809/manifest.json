@@ -1,0 +1,28 @@
+{
+ "group": "E2809",
+ "started": "2026-10-09T19:59:31+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2606.03788",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.03788",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2809\\paper-2606.03788.html"
+ },
+ "arxiv_all": [
+  "2606.03788"
+ ],
+ "repo_candidates": [
+  "ZenoTsT/SLU-2K"
+ ],
+ "repos": [
+  {
+   "repo": "ZenoTsT/SLU-2K",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2809\\repo-ZenoTsT__SLU-2K-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2809\\repo-ZenoTsT__SLU-2K-page.html",
+   "page_final_url": "https://github.com/ZenoTsT/SLU-2K"
+  }
+ ],
+ "finished": "2026-10-09T19:59:33+00:00"
+}

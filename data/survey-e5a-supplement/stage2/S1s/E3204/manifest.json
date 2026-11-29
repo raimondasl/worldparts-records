@@ -1,0 +1,28 @@
+{
+ "group": "E3204",
+ "started": "2026-10-09T20:03:26+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.30054",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.30054",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3204\\paper-2609.30054.html"
+ },
+ "arxiv_all": [
+  "2609.30054"
+ ],
+ "repo_candidates": [
+  "lichenx1/SciWalker"
+ ],
+ "repos": [
+  {
+   "repo": "lichenx1/SciWalker",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3204\\repo-lichenx1__SciWalker-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3204\\repo-lichenx1__SciWalker-page.html",
+   "page_final_url": "https://github.com/lichenx1/SciWalker"
+  }
+ ],
+ "finished": "2026-10-09T20:03:29+00:00"
+}

@@ -1,0 +1,14 @@
+https://api.github.com/repos/consequentai/fneval/releases	gh-releases-fneval.json
+https://api.github.com/repos/tsinghua-fib-lab/CityBench/releases	gh-releases-CityBench.json
+https://api.github.com/repos/consequentai/fneval/compare/7159686f87d836ba18b76eb33badbafa7c5b6153...a89e561466dac1d0a376aaad9d84fa366a9f8e93	gh-compare-fneval-tag-head.json
+https://api.github.com/repos/tsinghua-fib-lab/CityBench/compare/7039b8c1157f4b75b56ef5136458181352467cd2...37f3b0bc63fcfb259ee366cb43f098f3da5f6ad1	gh-compare-CityBench-tag-head.json
+https://api.github.com/repos/Zayne-Sprague/MuSR/git/trees/b1f4d4168a9cfc6760e8b74d728e4516023dfaa5?recursive=1	gh-tree-MuSR-b1f4d41.json
+https://api.github.com/repos/consequentai/fneval/git/trees/a89e561466dac1d0a376aaad9d84fa366a9f8e93?recursive=1	gh-tree-fneval-a89e561.json
+https://api.github.com/repos/tsinghua-fib-lab/CityBench/git/trees/37f3b0bc63fcfb259ee366cb43f098f3da5f6ad1?recursive=1	gh-tree-CityBench-37f3b0b.json
+https://api.github.com/repos/CrossVideoReasoning/SYNCR/git/trees/b055fcd90b5eddc2bb68d63e11a938aa11a28816?recursive=1	gh-tree-SYNCR-b055fcd.json
+https://api.github.com/repos/nuster1128/MemSim/git/trees/db9d5d552d6cb1d859f692eb7e6c0fd6d61d3815?recursive=1	gh-tree-MemSim-db9d5d5.json
+https://api.github.com/repos/ant-research/FinMathBench/git/trees/66b7ee3452363293297f0e06522f88dcac90c0e7?recursive=1	gh-tree-FinMathBench-66b7ee3.json
+https://api.github.com/repos/RUCAIBox/POPE/git/trees/08d957b917e5a378a2f99d35b6293c536a66298b?recursive=1	gh-tree-POPE-08d957b.json
+https://api.github.com/repos/DegenAI-Labs/HalluWorld/git/trees/97067122c82f135b6f7526729a849c5ca031e2da?recursive=1	gh-tree-HalluWorld-9706712.json
+https://api.github.com/repos/meetraval19/synthetic-conversation-data-generation-for-ABSA/git/trees/945d6549e0b5956d448ad1077d67c9447a31bfd8?recursive=1	gh-tree-ABSA-945d654.json
+https://api.github.com/repos/CoRAL-ASU/TEMPTABQA-C/git/trees/4e9ced976b289622a5f88f093529983b475ab8b4?recursive=1	gh-tree-TEMPTABQA-C-4e9ced9.json

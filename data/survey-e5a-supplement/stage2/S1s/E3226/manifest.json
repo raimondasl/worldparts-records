@@ -1,0 +1,28 @@
+{
+ "group": "E3226",
+ "started": "2026-10-09T20:03:46+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.35032",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.35032",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3226\\paper-2609.35032.html"
+ },
+ "arxiv_all": [
+  "2609.35032"
+ ],
+ "repo_candidates": [
+  "ControlNet/JRDB-AVR"
+ ],
+ "repos": [
+  {
+   "repo": "ControlNet/JRDB-AVR",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3226\\repo-ControlNet__JRDB-AVR-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3226\\repo-ControlNet__JRDB-AVR-page.html",
+   "page_final_url": "https://github.com/ControlNet/JRDB-AVR"
+  }
+ ],
+ "finished": "2026-10-09T20:03:49+00:00"
+}

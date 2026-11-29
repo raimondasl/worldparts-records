@@ -1,0 +1,46 @@
+{
+ "group": "E2907",
+ "started": "2026-10-09T20:00:17+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2606.27959",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.27959",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\paper-2606.27959.html"
+ },
+ "arxiv_all": [
+  "2606.27959"
+ ],
+ "repo_candidates": [
+  "Nikkei/fed4human",
+  "nlp-waseda/JTruthfulQA",
+  "megagonlabs/ginza"
+ ],
+ "repos": [
+  {
+   "repo": "Nikkei/fed4human",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\repo-Nikkei__fed4human-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\repo-Nikkei__fed4human-page.html",
+   "page_final_url": "https://github.com/Nikkei/fed4human"
+  },
+  {
+   "repo": "nlp-waseda/JTruthfulQA",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\repo-nlp-waseda__JTruthfulQA-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\repo-nlp-waseda__JTruthfulQA-page.html",
+   "page_final_url": "https://github.com/nlp-waseda/JTruthfulQA"
+  },
+  {
+   "repo": "megagonlabs/ginza",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\repo-megagonlabs__ginza-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2907\\repo-megagonlabs__ginza-page.html",
+   "page_final_url": "https://github.com/megagonlabs/ginza"
+  }
+ ],
+ "finished": "2026-10-09T20:00:26+00:00"
+}

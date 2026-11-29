@@ -1,0 +1,28 @@
+{
+ "group": "E1101",
+ "started": "2026-10-09T19:47:54+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2503.00845",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2503.00845",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1101\\paper-2503.00845.html"
+ },
+ "arxiv_all": [
+  "2503.00845"
+ ],
+ "repo_candidates": [
+  "GKNL/GraphPRM"
+ ],
+ "repos": [
+  {
+   "repo": "GKNL/GraphPRM",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1101\\repo-GKNL__GraphPRM-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1101\\repo-GKNL__GraphPRM-page.html",
+   "page_final_url": "https://github.com/Graph-Reasoner/GraphPRM"
+  }
+ ],
+ "finished": "2026-10-09T19:47:57+00:00"
+}

@@ -1,0 +1,132 @@
+{
+ "records_per_source": {
+  "arxiv": 3247,
+  "semanticscholar": 1631,
+  "github": 766,
+  "web": 38,
+  "list": 1553
+ },
+ "records_per_query": {
+  "QA1": 119,
+  "QA4": 1973,
+  "QA7": 371,
+  "QA6": 142,
+  "QA5": 312,
+  "QA8": 106,
+  "QA2": 210,
+  "QA3": 202,
+  "QS1": 150,
+  "QS8": 128,
+  "QS7": 85,
+  "QS4": 171,
+  "QS5": 400,
+  "QS6": 165,
+  "QS3": 249,
+  "QS2": 349,
+  "QG1": 100,
+  "QG5": 100,
+  "QG2": 100,
+  "QG8": 100,
+  "QG3": 100,
+  "QG7": 100,
+  "QG4": 100,
+  "QG6": 100,
+  "QW1": 10,
+  "QW2": 9,
+  "QW3": 10,
+  "QW4": 9
+ },
+ "records_per_list": {
+  "L1": 234,
+  "L2": 531,
+  "L3": 85,
+  "L4": 567,
+  "L5": 136
+ },
+ "records_total": 7235,
+ "dedup_groups": 5999,
+ "arxiv_out_of_window_dropped": [],
+ "joins_per_key": {
+  "arxiv_id": 1161,
+  "doi": 0,
+  "title": 20,
+  "repo": 55
+ },
+ "arxiv_ids_looked_up": 956,
+ "arxiv_ids_found": 955,
+ "list_parse": {
+  "L1": {
+   "items": 195,
+   "table_rows": 51,
+   "skipped_meta": 9,
+   "no_link": 3,
+   "fenced_lines": 10,
+   "status": "ok",
+   "repository": "MLGroupJLU/LLM-eval-survey",
+   "named": "MLGroupJLU/LLM-eval-survey",
+   "commit": "b6cb329d08e3e91fb7f6d62b13a38a60c7a35844",
+   "taken": 234,
+   "file": "list-L1-2026-10-09.md"
+  },
+  "L2": {
+   "items": 160,
+   "table_rows": 462,
+   "skipped_meta": 28,
+   "no_link": 63,
+   "fenced_lines": 18,
+   "status": "ok",
+   "repository": "onejune2018/Awesome-LLM-Eval",
+   "named": "onejune2018/Awesome-LLM-Eval",
+   "commit": "5b43a7e884e29339c9182d842a3dccb954a1f053",
+   "taken": 531,
+   "file": "list-L2-2026-10-09.md"
+  },
+  "L3": {
+   "items": 85,
+   "table_rows": 0,
+   "skipped_meta": 0,
+   "no_link": 0,
+   "fenced_lines": 0,
+   "status": "ok",
+   "repository": "zhangxjohn/LLM-Agent-Benchmark-List",
+   "named": "zhangxjohn/LLM-Agent-Benchmark-List",
+   "commit": "66b7dde6c5fa956ddc5c08ef6279a428e164b096",
+   "taken": 85,
+   "file": "list-L3-2026-10-09.md"
+  },
+  "L4": {
+   "items": 68,
+   "table_rows": 558,
+   "skipped_meta": 52,
+   "no_link": 7,
+   "fenced_lines": 6,
+   "status": "ok",
+   "repository": "TsinghuaC3I/Awesome-RL-for-LRMs",
+   "named": "TsinghuaC3I/Awesome-RL-for-LRMs",
+   "commit": "3c4bb699e286ea3f6a39d14c59367c1ee2b89c40",
+   "taken": 567,
+   "file": "list-L4-2026-10-09.md"
+  },
+  "L5": {
+   "items": 149,
+   "table_rows": 7,
+   "skipped_meta": 10,
+   "no_link": 10,
+   "fenced_lines": 37,
+   "status": "ok",
+   "repository": "lyy1994/awesome-data-contamination",
+   "named": "lyy1994/awesome-data-contamination",
+   "commit": "57a4a705de74a74350639431a26a1846f8b5689f",
+   "taken": 136,
+   "file": "list-L5-2026-10-09.md"
+  }
+ },
+ "groups_by_arm_combination": {
+  "query": 4627,
+  "list+query": 39,
+  "query+web": 6,
+  "web": 25,
+  "list+web": 2,
+  "list": 1300
+ }
+}

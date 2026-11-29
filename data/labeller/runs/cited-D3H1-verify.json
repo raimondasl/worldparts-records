@@ -1,0 +1,87 @@
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-disjoint-h02-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 5.739543115944086e-23,
+ "flip": {
+  "hi": {
+   "interior": true,
+   "N": [],
+   "N_star": [
+    {
+     "name": "throttled_valve",
+     "target": null,
+     "side": "counted",
+     "dist": 11.008,
+     "dist_tau": 0.7862857142857143,
+     "tau": 14.0
+    }
+   ]
+  },
+  "lo": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-tol-dependent-h04-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 6.60157342251934e-23
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-b01-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 6.975543672963977e-23
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-h01-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 8.782727466376271e-23
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-icef96a2cwx-impcef96a2c8487.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.0
+}
+{"verified": 5, "failed": 0}

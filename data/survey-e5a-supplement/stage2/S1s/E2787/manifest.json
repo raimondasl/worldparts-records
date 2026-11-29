@@ -1,0 +1,28 @@
+{
+ "group": "E2787",
+ "started": "2026-10-09T19:59:21+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.30087",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.30087",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2787\\paper-2605.30087.html"
+ },
+ "arxiv_all": [
+  "2605.30087"
+ ],
+ "repo_candidates": [
+  "TianchengY/multisource-membench"
+ ],
+ "repos": [
+  {
+   "repo": "TianchengY/multisource-membench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2787\\repo-TianchengY__multisource-membench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2787\\repo-TianchengY__multisource-membench-page.html",
+   "page_final_url": "https://github.com/TianchengY/multisource-membench"
+  }
+ ],
+ "finished": "2026-10-09T19:59:25+00:00"
+}

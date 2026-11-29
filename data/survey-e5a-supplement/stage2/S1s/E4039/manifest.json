@@ -1,0 +1,28 @@
+{
+ "group": "E4039",
+ "started": "2026-10-09T20:06:15+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2305.03353",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2305.03353",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4039\\paper-2305.03353.html"
+ },
+ "arxiv_all": [
+  "2305.03353"
+ ],
+ "repo_candidates": [
+  "sileod/llm-theory-of-mind"
+ ],
+ "repos": [
+  {
+   "repo": "sileod/llm-theory-of-mind",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4039\\repo-sileod__llm-theory-of-mind-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4039\\repo-sileod__llm-theory-of-mind-page.html",
+   "page_final_url": "https://github.com/sileod/llm-theory-of-mind"
+  }
+ ],
+ "finished": "2026-10-09T20:06:18+00:00"
+}

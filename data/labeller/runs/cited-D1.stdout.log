@@ -1,0 +1,155 @@
+2026-11-10 09:30:29 draw 0bc65c2/dev/ops-f3-002/a000: F3/G-ind train stratum single; faults [('throttled_valve', None, 37.116)]
+2026-11-10 09:30:29 == setting documented (budget 30.0 CPU-min; sub-minimum on)
+2026-11-10 09:30:35   s0 H02 throttled_valve                                    [robust] KL_fit 4.724e+07 (26 ev, 4.7 s)
+2026-11-10 09:30:41   s0 H03 throttled_valve                                    [tol_dependent] KL_fit 7.626e+06 (26 ev, 5.8 s)
+2026-11-10 09:30:47   s0 H04 throttled_valve                                    [tol_dependent] KL_fit 6.223e+06 (26 ev, 6.4 s)
+2026-11-10 09:30:50   s0 H05 throttled_valve                                    [no] KL_fit 2.774e+06 (10 ev, 2.4 s)
+2026-11-10 09:31:28   s0 H15 throttled_valve+worn_pump@TP1                      [robust] KL_fit 6.439e+05 (28 ev, 37.3 s)
+2026-11-10 09:31:31   s0 H16 throttled_valve+wrong_impeller_or_trim@TP1         [robust] KL_fit 0.9358 (12 ev, 3.2 s)
+2026-11-10 09:31:40   s0 H16 pilot-convention trim fit: m 4.0663, kl_pilot 0.09784, KL 0.09687 (8 ev)
+2026-11-10 09:31:46   s0 H17 throttled_valve+blocked_suction_strainer@TP1       [robust] KL_fit 1.253e+06 (23 ev, 5.5 s)
+2026-11-10 09:31:52   s0 H18 throttled_valve+low_suction_level                  [robust] KL_fit 3.912e+07 (24 ev, 5.8 s)
+2026-11-10 09:31:58   s0 H19 throttled_valve+air_entrainment@TP1                [robust] KL_fit 4.977e+04 (24 ev, 6.1 s)
+2026-11-10 09:32:20   s0 H20 throttled_valve+clogged_filter@F1                  [robust] KL_fit 9.266e+06 (30 ev, 21.4 s)
+2026-11-10 09:32:34   s0 H21 throttled_valve+pipe_scaling                       [robust] KL_fit 2.774e+06 (52 ev, 13.3 s)
+2026-11-10 09:32:57   s0 H22 throttled_valve+leak                               [robust] KL_fit 2.608e+06 (42 ev, 22.5 s)
+2026-11-10 09:33:03   s0 H23 throttled_valve+uv_lamp_degraded                   [robust] KL_fit 2.939e+06 (24 ev, 6.3 s)
+2026-11-10 09:33:03   s0 H01 none                                               [robust] KL_fit 4.064e+07 (1 ev, 0.2 s)
+2026-11-10 09:33:14   s0 H06 worn_pump@TP1                                      [robust] KL_fit 2.754e+07 (8 ev, 11.1 s)
+2026-11-10 09:33:20   s0 H07 wrong_impeller_or_trim@TP1                         [robust] KL_fit 2.753e+07 (21 ev, 5.8 s)
+2026-11-10 09:33:27   s0 H08 blocked_suction_strainer@TP1                       [robust] KL_fit 3.256e+07 (23 ev, 6.2 s)
+2026-11-10 09:33:33   s0 H09 low_suction_level                                  [robust] KL_fit 7.463e+07 (22 ev, 6.0 s)
+2026-11-10 09:33:39   s0 H10 air_entrainment@TP1                                [robust] KL_fit 2.702e+07 (23 ev, 6.3 s)
+2026-11-10 09:33:58   s0 H11 clogged_filter@F1                                  [robust] KL_fit 8.205e+07 (22 ev, 18.2 s)
+2026-11-10 09:34:05   s0 H12 pipe_scaling                                       [robust] KL_fit 2.316e+07 (28 ev, 7.6 s)
+2026-11-10 09:34:18   s0 H13 leak                                               [robust] KL_fit 4.203e+07 (26 ev, 12.2 s)
+2026-11-10 09:34:26   s0 H14 uv_lamp_degraded                                   [robust] KL_fit 4.08e+07 (28 ev, 7.9 s)
+2026-11-10 09:34:59   s0 B12 throttled_valve+worn_pump@TP1:sub                  [no] KL_fit 1.042e+06 (21 ev, 29.8 s)
+2026-11-10 09:35:06   s0 B14 throttled_valve+wrong_impeller_or_trim@TP1:sub     [no] KL_fit 0.01496 (26 ev, 7.0 s)
+2026-11-10 09:35:12   s0 B16 throttled_valve+blocked_suction_strainer@TP1:sub   [no] KL_fit 2.383e+06 (18 ev, 5.4 s)
+2026-11-10 09:35:17   s0 B18 throttled_valve+low_suction_level:sub              [no] KL_fit 7.36e+06 (21 ev, 5.0 s)
+2026-11-10 09:35:25   s0 B20 throttled_valve+air_entrainment@TP1:sub            [no] KL_fit 1.072e+05 (27 ev, 7.9 s)
+2026-11-10 09:35:41   s0 B22 throttled_valve+clogged_filter@F1:sub              [no] KL_fit 2.774e+06 (27 ev, 16.1 s)
+2026-11-10 09:35:56   s0 B24 throttled_valve+pipe_scaling:sub                   [no] KL_fit 2.774e+06 (50 ev, 14.0 s)
+2026-11-10 09:36:05   s0 B26 throttled_valve+leak:sub                           [no] KL_fit 2.659e+06 (21 ev, 9.3 s)
+2026-11-10 09:36:20   s0 B28 throttled_valve+uv_lamp_degraded:sub               [no] KL_fit 2.774e+06 (51 ev, 14.9 s)
+2026-11-10 09:36:28   s0 B01 throttled_valve:sub                                [robust] KL_fit 1.443e+07 (27 ev, 7.7 s)
+2026-11-10 09:37:04   s0 B02 worn_pump@TP1:sub                                  [robust] KL_fit 3.515e+07 (24 ev, 35.8 s)
+2026-11-10 09:37:10   s0 B03 wrong_impeller_or_trim@TP1:sub                     [robust] KL_fit 2.965e+07 (21 ev, 5.9 s)
+2026-11-10 09:37:15   s0 B04 blocked_suction_strainer@TP1:sub                   [robust] KL_fit 3.91e+07 (18 ev, 5.1 s)
+2026-11-10 09:37:21   s0 B05 low_suction_level:sub                              [robust] KL_fit 4.435e+07 (19 ev, 5.9 s)
+2026-11-10 09:37:28   s0 B06 air_entrainment@TP1:sub                            [robust] KL_fit 3.218e+07 (23 ev, 6.4 s)
+2026-11-10 09:37:41   s0 B07 clogged_filter@F1:sub                              [robust] KL_fit 4.064e+07 (19 ev, 12.8 s)
+2026-11-10 09:37:48   s0 B08 pipe_scaling:sub                                   [robust] KL_fit 3.466e+07 (25 ev, 7.4 s)
+2026-11-10 09:37:57   s0 B09 leak:sub                                           [robust] KL_fit 4.064e+07 (22 ev, 8.9 s)
+2026-11-10 09:38:05   s0 B10 uv_lamp_degraded:sub                               [robust] KL_fit 4.064e+07 (27 ev, 7.6 s)
+2026-11-10 09:38:42   s0 B11 throttled_valve:sub+worn_pump@TP1                  [robust] KL_fit 8.897e+06 (24 ev, 35.8 s)
+2026-11-10 09:38:49   s0 B13 throttled_valve:sub+wrong_impeller_or_trim@TP1     [robust] KL_fit 7.527e+06 (24 ev, 7.3 s)
+2026-11-10 09:38:58   s0 B15 throttled_valve:sub+blocked_suction_strainer@TP1   [robust] KL_fit 1.078e+07 (31 ev, 9.0 s)
+2026-11-10 09:39:05   s0 B17 throttled_valve:sub+low_suction_level              [robust] KL_fit 4.982e+07 (24 ev, 6.8 s)
+2026-11-10 09:39:05   stage 1 order: ['H16:throttled_valve+wrong_impeller_or_trim@TP1', 'H19:throttled_valve+air_entrainment@TP1', 'H05:throttled_valve', 'B14:throttled_valve+wrong_impeller_or_trim@TP1:sub', 'H15:throttled_valve+worn_pump@TP1', 'H17:throttled_valve+blocked_suction_strainer@TP1', 'H22:throttled_valve+leak', 'H21:throttled_valve+pipe_scaling', 'B20:throttled_valve+air_entrainment@TP1:sub', 'B12:throttled_valve+worn_pump@TP1:sub', 'B16:throttled_valve+blocked_suction_strainer@TP1:sub', 'B26:throttled_valve+leak:sub']
+2026-11-10 09:40:09   s1 H16 throttled_valve+wrong_impeller_or_trim@TP1 [robust] s1: KL 4.459e-07 (fit 7.393e-08; 212 ev, 63 s)
+2026-11-10 09:41:04   s1 H19 throttled_valve+air_entrainment@TP1      [robust] s1: KL 41.3 (fit 6.889; 188 ev, 54 s)
+2026-11-10 09:41:59   s1 H19 throttled_valve+air_entrainment@TP1      [robust] s3: KL 15.22 (fit 2.532; 188 ev, 54 s)
+2026-11-10 09:43:00   s1 H19 throttled_valve+air_entrainment@TP1      [robust] s4: KL 0.08392 (fit 0.01403; 212 ev, 61 s)
+2026-11-10 09:43:51   s1 H19 throttled_valve+air_entrainment@TP1      [robust] s5: KL 0.287 (fit 0.0479; 176 ev, 50 s)
+2026-11-10 09:44:46   s1 H05 throttled_valve                          [no] s1: KL 2.063e+05 (fit 1.118e+05; 185 ev, 54 s) NOT A MEMBER ['TP1.iso9906_2B', 'TP1.monotone']
+2026-11-10 09:44:47   H05 s1+proj (projected onto W_D): KL 5.006e+06
+2026-11-10 09:45:39   s1 H05 throttled_valve                          [no] s3: KL 2.135e+05 (fit 1.177e+05; 174 ev, 51 s) NOT A MEMBER ['TP1.iso9906_2B', 'TP1.monotone']
+2026-11-10 09:45:40   H05 s3+proj (projected onto W_D): KL 5.145e+06
+2026-11-10 09:46:50   s1 B14 throttled_valve+wrong_impeller_or_trim@TP1:sub [no] s1: KL 4.468e-07 (fit 7.407e-08; 236 ev, 69 s)
+2026-11-10 09:52:21   s1 H15 throttled_valve+worn_pump@TP1            [robust] s1: KL 2353 (fit 655.5; 224 ev, 296 s) NOT A MEMBER ['TP1.iso9906_2B', 'TP1.monotone']
+2026-11-10 09:52:23   H15 s1+proj (projected onto W_D): KL 2.071e+04
+2026-11-10 09:57:01   s1 H15 throttled_valve+worn_pump@TP1            [robust] s3: KL 1171 (fit 227.7; 212 ev, 269 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 09:57:03   H15 s3+proj (projected onto W_D): KL 2607
+2026-11-10 09:57:41   s1 H17 throttled_valve+blocked_suction_strainer@TP1 [robust] s1: KL 3.303e+05 (fit 1.001e+05; 152 ev, 37 s) NOT A MEMBER ['TP1.iso9906_2B', 'TP1.monotone']
+2026-11-10 09:57:42   H17 s1+proj (projected onto W_D): KL 2.955e+06
+2026-11-10 09:58:33   s1 H17 throttled_valve+blocked_suction_strainer@TP1 [robust] s3: KL 2.371e+05 (fit 7.824e+04; 212 ev, 50 s) NOT A MEMBER ['TP1.iso9906_2B', 'TP1.monotone']
+2026-11-10 09:58:33   H17 s3+proj (projected onto W_D): KL 2.817e+06
+2026-11-10 10:00:00   s1 H22 throttled_valve+leak                     [robust] s1: KL 2.624e+05 (fit 1.246e+05; 202 ev, 86 s) NOT A MEMBER ['TP1.iso9906_2B', 'TP1.monotone']
+2026-11-10 10:00:01   H22 s1+proj (projected onto W_D): KL 4.843e+06
+2026-11-10 10:00:01   budget reached in stage 1
+2026-11-10 10:00:02   import narrow-best-disjoint-H16-s1.json (b4cd00ef639f): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.672e-07
+2026-11-10 10:00:02   import narrow-best-tol-dependent-H04-s0.json (728e09736b46): throttled_valve KL 3.818e+07
+2026-11-10 10:00:02   import narrow-best-disjoint-H16-s1.json (6fbb120dd11e): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.672e-07
+2026-11-10 10:00:02   import narrow-best-tol-dependent-H04-s0.json (ccebb492d5d8): throttled_valve KL 3.818e+07
+2026-11-10 10:00:02   import narrow-interior-lo-B14F-band5-s1+F-+band4+band4.25+band4.5+band4.75+band5.json (860cd0fc64bd): throttled_valve+wrong_impeller_or_trim@TP1 KL 0.0001114
+2026-11-10 10:00:03   import narrow-interior-twin-H16bufhiT--s1+bufhi+proj+T-twin.json (4461942feab4): throttled_valve+wrong_impeller_or_trim@TP1 KL 0.01476
+2026-11-10 10:00:03   import narrow-interior-twin-world-H16bufhiT-s1+bufhi+proj+T.json (873e6b9b3220): throttled_valve+wrong_impeller_or_trim@TP1 KL 0.01473
+2026-11-10 10:00:03   import narrow-threshold-twin-H16T--s1+T-twin.json (8c9b38b79969): throttled_valve+wrong_impeller_or_trim@TP1 KL 5.929e-06
+2026-11-10 10:00:04   import narrow-threshold-world-H16T-s1+T.json (b7a82c23ed53): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.676e-07
+2026-11-10 10:00:04   import narrow-w-hat-B14F--s1+F-.json (2fbdcfcb32d3): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.672e-07
+2026-11-10 10:00:05   import documented-best-disjoint-H16Tband4-s1+T+band4.json (ae9e80c28457): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.455e-07
+2026-11-10 10:00:05   import documented-best-overlapping-B14-s1.json (273d62519891): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.468e-07
+2026-11-10 10:00:05   import documented-best-tol-dependent-H04-s0.json (959ff9ba8d0d): throttled_valve KL 3.726e+07
+2026-11-10 10:00:06   import documented-interior-hi-H19bufhi-s4+bufhi.json (febd7815702c): throttled_valve+air_entrainment@TP1 KL 0.004118
+2026-11-10 10:00:06   import documented-interior-lo-H16Tband5-s1+T+band4+band4.25+band4.5+band4.75+band5.json (a5c2f29ddf26): throttled_valve+wrong_impeller_or_trim@TP1 KL 4.709e-05
+2026-11-10 10:00:06   import documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json (f303c0c86b24): throttled_valve+wrong_impeller_or_trim@TP1 KL 0.0001116
+2026-11-10 10:00:06   import documented-interior-twin-H19bufhiT--s4+bufhi+T-twin.json (894739b8556a): throttled_valve+air_entrainment@TP1 KL 0.001593
+2026-11-10 10:00:07   import documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json (510826d6b874): throttled_valve+wrong_impeller_or_trim@TP1 KL 0.0001063
+2026-11-10 10:00:07   import documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json (ea2ae8b86b10): throttled_valve+air_entrainment@TP1 KL 0.001592
+2026-11-10 10:00:31   fill twin of throttled_valve+wrong_impeller_or_trim@TP1:sub on wrong_impeller_or_trim: KL c+ 1.386, c- 1.38, c+ member True
+2026-11-10 10:01:14   refit generator_policy pipe_scaling bounds [(10.0, 40.0)]: KL 8.526e+07 (185 ev, 43 s)
+2026-11-10 10:01:15   H12ge s0+generator_policy+proj (projected onto W_D): KL 1.054e+08
+2026-11-10 10:04:25   refit generator_policy worn_pump@TP1 bounds [(6.0, 18.0)]: KL 1.195e+08 (156 ev, 188 s)
+2026-11-10 10:04:27   H06ge s0+generator_policy+proj (projected onto W_D): KL 1.24e+08
+2026-11-10 10:04:45   step T throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4/impae9e80c28457: KL 4.455e-07 (83 ev, 18 s)
+2026-11-10 10:04:45   twin of throttled_valve+wrong_impeller_or_trim@TP1 (impae9e80c28457+T): K_T 4.455e-07, K_twin 5.906e-06
+2026-11-10 10:05:38   step bufhi throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4/impae9e80c28457: KL 5.064 (224 ev, 52 s)
+2026-11-10 10:06:31   step bufhi* throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4/impae9e80c28457: KL 0.7676 (224 ev, 52 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:06:31   Iae9e80c2H16Tband4bufhi* impae9e80c28457+bufhi*+proj (projected onto W_D): KL 0.7684
+2026-11-10 10:07:22   step bufhi throttled_valve+wrong_impeller_or_trim@TP1 from H16/s1: KL 0.006424 (212 ev, 50 s)
+2026-11-10 10:08:21   step T throttled_valve+wrong_impeller_or_trim@TP1 from H16bufhi/s1+bufhi: KL 0.0001063 (248 ev, 58 s)
+2026-11-10 10:08:21   twin of throttled_valve+wrong_impeller_or_trim@TP1 (s1+bufhi+T): K_T 0.0001063, K_twin 0.0001116
+2026-11-10 10:09:03   step T throttled_valve+air_entrainment@TP1 from Ifebd7815H19bufhi/impfebd7815702c: KL 0.001592 (176 ev, 41 s)
+2026-11-10 10:09:03   twin of throttled_valve+air_entrainment@TP1 (impfebd7815702c+T): K_T 0.001592, K_twin 0.001593
+2026-11-10 10:09:42   step T throttled_valve+air_entrainment@TP1 from H19/s4: KL 0.001917 (164 ev, 38 s)
+2026-11-10 10:09:42   twin of throttled_valve+air_entrainment@TP1 (s4+T): K_T 0.001917, K_twin 0.001918
+2026-11-10 10:10:29   step bufhi throttled_valve+air_entrainment@TP1 from H19/s4: KL 0.004118 (200 ev, 46 s)
+2026-11-10 10:11:09   step T throttled_valve+air_entrainment@TP1 from H19bufhi/s4+bufhi: KL 0.001592 (176 ev, 40 s)
+2026-11-10 10:11:10   twin of throttled_valve+air_entrainment@TP1 (s4+bufhi+T): K_T 0.001592, K_twin 0.001593
+2026-11-10 10:11:10   band ('documented', 'wrong_impeller_or_trim', 0.0, 9.0, 0.25)
+2026-11-10 10:11:24   band band4 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4/impae9e80c28457: KL 4.455e-07 (60 ev, 14 s)
+2026-11-10 10:11:58   band band4.25 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4/impae9e80c28457+band4: KL 4.901e-06 (144 ev, 34 s)
+2026-11-10 10:12:32   band band4.5 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band4.25/impae9e80c28457+band4+band4.25: KL 1.497e-05 (144 ev, 34 s)
+2026-11-10 10:13:05   band band4.75 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band4.5/impae9e80c28457+band4+band4.25+band4.5: KL 2.428e-05 (144 ev, 33 s)
+2026-11-10 10:13:39   band band5 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band4.75/impae9e80c28457+band4+band4.25+band4.5+band4.75: KL 3.71e-05 (144 ev, 34 s)
+2026-11-10 10:14:13   band band5.25 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band5/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5: KL 8.064e-05 (144 ev, 34 s)
+2026-11-10 10:14:48   band band5.5 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band5.25/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25: KL 0.0001503 (144 ev, 34 s)
+2026-11-10 10:15:22   band band5.75 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band5.5/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5: KL 0.0002697 (144 ev, 34 s)
+2026-11-10 10:15:53   band band6 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band5.75/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75: KL 0.0002999 (132 ev, 31 s)
+2026-11-10 10:16:25   band band6.25 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band6/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6: KL 0.0004655 (132 ev, 31 s)
+2026-11-10 10:16:56   band band6.5 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band6.25/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25: KL 0.0007564 (132 ev, 31 s)
+2026-11-10 10:17:22   band band6.75 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band6.5/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5: KL 9.869 (108 ev, 25 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:17:22   Iae9e80c2H16Tband4band6.75 impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75+proj (projected onto W_D): KL 11.28
+2026-11-10 10:17:51   band band7 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band6.75/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75+proj: KL 29.18 (120 ev, 28 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:17:52   Iae9e80c2H16Tband4band7 impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75+proj+band7+proj (projected onto W_D): KL 29.63
+2026-11-10 10:18:26   band band7.25 throttled_valve+wrong_impeller_or_trim@TP1 from Iae9e80c2H16Tband4band7/impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75+proj+band7+proj: KL 720 (144 ev, 34 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:18:27   Iae9e80c2H16Tband4band7.25 impae9e80c28457+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75+proj+band7+proj+band7.25+proj (projected onto W_D): KL 9283
+2026-11-10 10:19:02   band band3.75 throttled_valve+wrong_impeller_or_trim@TP1:sub from Iae9e80c2H16Tband4/impae9e80c28457+band4: KL 1.361e-06 (144 ev, 35 s)
+2026-11-10 10:19:41   band band3.5 throttled_valve+wrong_impeller_or_trim@TP1:sub from Iae9e80c2H16Tband4band3.75/impae9e80c28457+band4+band3.75: KL 9.745e-07 (156 ev, 38 s)
+2026-11-10 10:20:19   band band3.25 throttled_valve+wrong_impeller_or_trim@TP1:sub from Iae9e80c2H16Tband4band3.5/impae9e80c28457+band4+band3.75+band3.5: KL 1.58e-06 (144 ev, 38 s)
+2026-11-10 10:20:56   band band3 throttled_valve+wrong_impeller_or_trim@TP1:sub from Iae9e80c2H16Tband4band3.25/impae9e80c28457+band4+band3.75+band3.5+band3.25: KL 1.597e-06 (144 ev, 37 s)
+2026-11-10 10:21:25   band band2.75 throttled_valve+wrong_impeller_or_trim@TP1:sub from Iae9e80c2H16Tband4band3/impae9e80c28457+band4+band3.75+band3.5+band3.25+band3: KL 50.33 (120 ev, 28 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:21:25   Iae9e80c2H16Tband4band2.75 impae9e80c28457+band4+band3.75+band3.5+band3.25+band3+band2.75+proj (projected onto W_D): KL 52
+2026-11-10 10:21:50   band band2.5 throttled_valve+wrong_impeller_or_trim@TP1:sub from Iae9e80c2H16Tband4band2.75/impae9e80c28457+band4+band3.75+band3.5+band3.25+band3+band2.75+proj: KL 170.4 (108 ev, 25 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:21:51   Iae9e80c2H16Tband4band2.5 impae9e80c28457+band4+band3.75+band3.5+band3.25+band3+band2.75+proj+band2.5+proj (projected onto W_D): KL 183.4
+2026-11-10 10:21:51   band ('documented', 'air_entrainment', 0.0, 6.0, 0.25)
+2026-11-10 10:22:02   band band3 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiT/impea2ae8b86b10: KL 0.001591 (48 ev, 11 s)
+2026-11-10 10:22:31   band band3.25 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband3/impea2ae8b86b10+band3: KL 16.22 (120 ev, 28 s)
+2026-11-10 10:22:54   band band3.5 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband3.25/impea2ae8b86b10+band3+band3.25: KL 0.1736 (96 ev, 23 s)
+2026-11-10 10:23:20   band band3.75 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband3.5/impea2ae8b86b10+band3+band3.25+band3.5: KL 0.4216 (108 ev, 25 s)
+2026-11-10 10:23:50   band band4 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband3.75/impea2ae8b86b10+band3+band3.25+band3.5+band3.75: KL 0.6138 (132 ev, 31 s)
+2026-11-10 10:24:22   band band4.25 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband4/impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4: KL 1.242 (132 ev, 31 s)
+2026-11-10 10:24:44   band band4.5 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband4.25/impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4+band4.25: KL 1.1 (96 ev, 22 s)
+2026-11-10 10:25:13   band band4.75 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband4.5/impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5: KL 3.79 (120 ev, 28 s)
+2026-11-10 10:25:48   band band5 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband4.75/impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75: KL 25.3 (144 ev, 34 s)
+2026-11-10 10:26:16   band band5.25 throttled_valve+air_entrainment@TP1 from Iea2ae8b8H19bufhiTband5/impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5: KL 262 (120 ev, 28 s)
+2026-11-10 10:26:42   band band2.75 throttled_valve+air_entrainment@TP1:sub from Iea2ae8b8H19bufhiTband3/impea2ae8b86b10+band3: KL 21.74 (108 ev, 25 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:26:43   Iea2ae8b8H19bufhiTband2.75 impea2ae8b86b10+band3+band2.75+proj (projected onto W_D): KL 21.9
+2026-11-10 10:27:08   band band2.5 throttled_valve+air_entrainment@TP1:sub from Iea2ae8b8H19bufhiTband2.75/impea2ae8b86b10+band3+band2.75+proj: KL 115.4 (108 ev, 26 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:27:09   Iea2ae8b8H19bufhiTband2.5 impea2ae8b86b10+band3+band2.75+proj+band2.5+proj (projected onto W_D): KL 116
+2026-11-10 10:27:33   band band2.25 throttled_valve+air_entrainment@TP1:sub from Iea2ae8b8H19bufhiTband2.5/impea2ae8b86b10+band3+band2.75+proj+band2.5+proj: KL 254.2 (96 ev, 23 s) NOT A MEMBER ['TP1.iso9906_2B']
+2026-11-10 10:27:34   Iea2ae8b8H19bufhiTband2.25 impea2ae8b86b10+band3+band2.75+proj+band2.5+proj+band2.25+proj (projected onto W_D): KL 256.6
+2026-11-10 10:27:45 == documented: class {'power_0.10': 'non_identifiable', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'} (V_int {'power_0.10': 'non_identifiable', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'}); 3350.8 CPU-s
+2026-11-10 10:27:52 record written: D:/worldparts-data/labeller/runs/cited-D1\records.jsonl ({'cpu_s': 3357.8, 'wall_s': 3443.5})

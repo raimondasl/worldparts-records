@@ -1,0 +1,37 @@
+{
+ "group": "E4109",
+ "started": "2026-10-09T20:06:51+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2304.02015",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2304.02015",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4109\\paper-2304.02015.html"
+ },
+ "arxiv_all": [
+  "2304.02015"
+ ],
+ "repo_candidates": [
+  "GanjinZero/math401-llm",
+  "kingoflolz/mesh-transformer-jax"
+ ],
+ "repos": [
+  {
+   "repo": "GanjinZero/math401-llm",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4109\\repo-GanjinZero__math401-llm-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4109\\repo-GanjinZero__math401-llm-page.html",
+   "page_final_url": "https://github.com/GanjinZero/math401-llm"
+  },
+  {
+   "repo": "kingoflolz/mesh-transformer-jax",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\kingoflolz__mesh-transformer-jax.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4109\\repo-kingoflolz__mesh-transformer-jax-page.html",
+   "page_final_url": "https://github.com/kingoflolz/mesh-transformer-jax"
+  }
+ ],
+ "finished": "2026-10-09T20:06:59+00:00"
+}

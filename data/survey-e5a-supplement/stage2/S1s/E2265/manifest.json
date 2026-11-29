@@ -1,0 +1,46 @@
+{
+ "group": "E2265",
+ "started": "2026-10-09T19:56:05+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2601.21558",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2601.21558",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\paper-2601.21558.html"
+ },
+ "arxiv_all": [
+  "2601.21558"
+ ],
+ "repo_candidates": [
+  "LianjiaTech/astra",
+  "huggingface/transformers",
+  "volcengine/verl"
+ ],
+ "repos": [
+  {
+   "repo": "LianjiaTech/astra",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\repo-LianjiaTech__astra-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\repo-LianjiaTech__astra-page.html",
+   "page_final_url": "https://github.com/LianjiaTech/astra"
+  },
+  {
+   "repo": "huggingface/transformers",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\repo-huggingface__transformers-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\repo-huggingface__transformers-page.html",
+   "page_final_url": "https://github.com/huggingface/transformers"
+  },
+  {
+   "repo": "volcengine/verl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\repo-volcengine__verl-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2265\\repo-volcengine__verl-page.html",
+   "page_final_url": "https://github.com/verl-project/verl"
+  }
+ ],
+ "finished": "2026-10-09T19:56:15+00:00"
+}

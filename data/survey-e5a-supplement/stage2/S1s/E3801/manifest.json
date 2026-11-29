@@ -1,0 +1,26 @@
+{
+ "group": "E3801",
+ "started": "2026-10-09T20:05:41+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "RUC-NLPIR/EnvScaler"
+ ],
+ "repos": [
+  {
+   "repo": "RUC-NLPIR/EnvScaler",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\ruc-nlpir__envscaler.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3801\\repo-RUC-NLPIR__EnvScaler-page.html",
+   "page_final_url": "https://github.com/RUC-NLPIR/EnvScaler"
+  }
+ ],
+ "readme_arxiv": "2601.05808",
+ "paper": {
+  "arxiv": "2601.05808",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2601.05808",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3801\\paper-2601.05808.html"
+ },
+ "finished": "2026-10-09T20:05:44+00:00"
+}

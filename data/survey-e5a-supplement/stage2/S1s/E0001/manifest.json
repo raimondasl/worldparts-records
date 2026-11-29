@@ -1,0 +1,37 @@
+{
+ "group": "E0001",
+ "started": "2026-10-09T19:39:55+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2301.03238",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2301.03238",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0001\\paper-2301.03238.html"
+ },
+ "arxiv_all": [
+  "2301.03238"
+ ],
+ "repo_candidates": [
+  "tensorflow/models",
+  "google/flaxformer"
+ ],
+ "repos": [
+  {
+   "repo": "tensorflow/models",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0001\\repo-tensorflow__models-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0001\\repo-tensorflow__models-page.html",
+   "page_final_url": "https://github.com/tensorflow/models"
+  },
+  {
+   "repo": "google/flaxformer",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0001\\repo-google__flaxformer-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0001\\repo-google__flaxformer-page.html",
+   "page_final_url": "https://github.com/google/flaxformer"
+  }
+ ],
+ "finished": "2026-10-09T19:39:59+00:00"
+}

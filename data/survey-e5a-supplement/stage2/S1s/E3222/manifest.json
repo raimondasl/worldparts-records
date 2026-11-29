@@ -1,0 +1,28 @@
+{
+ "group": "E3222",
+ "started": "2026-10-09T20:03:43+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.34661",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.34661",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3222\\paper-2609.34661.html"
+ },
+ "arxiv_all": [
+  "2609.34661"
+ ],
+ "repo_candidates": [
+  "connglli/Codoku"
+ ],
+ "repos": [
+  {
+   "repo": "connglli/Codoku",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3222\\repo-connglli__Codoku-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3222\\repo-connglli__Codoku-page.html",
+   "page_final_url": "https://github.com/connglli/Codoku"
+  }
+ ],
+ "finished": "2026-10-09T20:03:46+00:00"
+}

@@ -1,0 +1,46 @@
+{
+ "group": "E2367",
+ "started": "2026-10-09T19:56:45+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2602.21193",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2602.21193",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2367\\paper-2602.21193.html"
+ },
+ "arxiv_all": [
+  "2602.21193"
+ ],
+ "repo_candidates": [
+  "Danau5tin/tbench-agentic-data-pipeline",
+  "laude-institute/harbor",
+  "laude-institute/terminal-bench"
+ ],
+ "repos": [
+  {
+   "repo": "Danau5tin/tbench-agentic-data-pipeline",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2367\\repo-Danau5tin__tbench-agentic-data-pipeline-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2367\\repo-Danau5tin__tbench-agentic-data-pipeline-page.html",
+   "page_final_url": "https://github.com/Danau5tin/tbench-agentic-data-pipeline"
+  },
+  {
+   "repo": "laude-institute/harbor",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2367\\repo-laude-institute__harbor-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2367\\repo-laude-institute__harbor-page.html",
+   "page_final_url": "https://github.com/harbor-framework/harbor"
+  },
+  {
+   "repo": "laude-institute/terminal-bench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\laude-institute__terminal-bench.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2367\\repo-laude-institute__terminal-bench-page.html",
+   "page_final_url": "https://github.com/harbor-framework/terminal-bench-1"
+  }
+ ],
+ "finished": "2026-10-09T19:56:54+00:00"
+}

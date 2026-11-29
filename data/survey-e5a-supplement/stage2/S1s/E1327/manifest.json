@@ -1,0 +1,46 @@
+{
+ "group": "E1327",
+ "started": "2026-10-09T19:49:25+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.08492",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.08492",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\paper-2505.08492.html"
+ },
+ "arxiv_all": [
+  "2505.08492"
+ ],
+ "repo_candidates": [
+  "oobabooga/text-generation-webui",
+  "AI-Planning/pddl-generators",
+  "NichAttGH/Gideon"
+ ],
+ "repos": [
+  {
+   "repo": "oobabooga/text-generation-webui",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\repo-oobabooga__text-generation-webui-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\repo-oobabooga__text-generation-webui-page.html",
+   "page_final_url": "https://github.com/oobabooga/textgen"
+  },
+  {
+   "repo": "AI-Planning/pddl-generators",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\repo-AI-Planning__pddl-generators-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\repo-AI-Planning__pddl-generators-page.html",
+   "page_final_url": "https://github.com/AI-Planning/pddl-generators"
+  },
+  {
+   "repo": "NichAttGH/Gideon",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\repo-NichAttGH__Gideon-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1327\\repo-NichAttGH__Gideon-page.html",
+   "page_final_url": "https://github.com/NichAttGH/Gideon"
+  }
+ ],
+ "finished": "2026-10-09T19:49:34+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E4945",
+ "started": "2026-10-09T20:08:37+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.12717",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.12717",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4945\\paper-2505.12717.html"
+ },
+ "arxiv_all": [
+  "2505.12717"
+ ],
+ "repo_candidates": [
+  "QwenLM/Qwen3"
+ ],
+ "repos": [
+  {
+   "repo": "QwenLM/Qwen3",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4945\\repo-QwenLM__Qwen3-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4945\\repo-QwenLM__Qwen3-page.html",
+   "page_final_url": "https://github.com/QwenLM/Qwen3"
+  }
+ ],
+ "finished": "2026-10-09T20:08:40+00:00"
+}

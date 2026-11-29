@@ -1,0 +1,28 @@
+{
+ "group": "E2104",
+ "started": "2026-10-09T19:55:03+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2512.07186",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2512.07186",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2104\\paper-2512.07186.html"
+ },
+ "arxiv_all": [
+  "2512.07186"
+ ],
+ "repo_candidates": [
+  "hiyouga/MathRuler"
+ ],
+ "repos": [
+  {
+   "repo": "hiyouga/MathRuler",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2104\\repo-hiyouga__MathRuler-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2104\\repo-hiyouga__MathRuler-page.html",
+   "page_final_url": "https://github.com/hiyouga/MathRuler"
+  }
+ ],
+ "finished": "2026-10-09T19:55:06+00:00"
+}

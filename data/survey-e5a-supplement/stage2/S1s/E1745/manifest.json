@@ -1,0 +1,37 @@
+{
+ "group": "E1745",
+ "started": "2026-10-09T19:52:20+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2508.21675",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2508.21675",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1745\\paper-2508.21675.html"
+ },
+ "arxiv_all": [
+  "2508.21675"
+ ],
+ "repo_candidates": [
+  "UKPLab/acl2026-misviz",
+  "JaidedAI/EasyOCR"
+ ],
+ "repos": [
+  {
+   "repo": "UKPLab/acl2026-misviz",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1745\\repo-UKPLab__acl2026-misviz-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1745\\repo-UKPLab__acl2026-misviz-page.html",
+   "page_final_url": "https://github.com/UKPLab/acl2026-misviz"
+  },
+  {
+   "repo": "JaidedAI/EasyOCR",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1745\\repo-JaidedAI__EasyOCR-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1745\\repo-JaidedAI__EasyOCR-page.html",
+   "page_final_url": "https://github.com/JaidedAI/EasyOCR"
+  }
+ ],
+ "finished": "2026-10-09T19:52:26+00:00"
+}

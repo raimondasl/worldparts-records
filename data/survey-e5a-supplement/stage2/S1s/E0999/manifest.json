@@ -1,0 +1,28 @@
+{
+ "group": "E0999",
+ "started": "2026-10-09T19:46:54+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2502.02573",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2502.02573",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0999\\paper-2502.02573.html"
+ },
+ "arxiv_all": [
+  "2502.02573"
+ ],
+ "repo_candidates": [
+  "giachat/State-of-GPT-2023"
+ ],
+ "repos": [
+  {
+   "repo": "giachat/State-of-GPT-2023",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0999\\repo-giachat__State-of-GPT-2023-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0999\\repo-giachat__State-of-GPT-2023-page.html",
+   "page_final_url": "https://github.com/giachat/State-of-GPT-2023"
+  }
+ ],
+ "finished": "2026-10-09T19:46:58+00:00"
+}

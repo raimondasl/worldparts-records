@@ -1,0 +1,28 @@
+{
+ "group": "E5780",
+ "started": "2026-10-09T20:23:54+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.20876",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.20876",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5780\\paper-2605.20876.html"
+ },
+ "arxiv_all": [
+  "2605.20876"
+ ],
+ "repo_candidates": [
+  "openJiuwen-ai/jiuwenclaw"
+ ],
+ "repos": [
+  {
+   "repo": "openJiuwen-ai/jiuwenclaw",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5780\\repo-openJiuwen-ai__jiuwenclaw-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5780\\repo-openJiuwen-ai__jiuwenclaw-page.html",
+   "page_final_url": "https://github.com/openJiuwen-ai/jiuwenswarm"
+  }
+ ],
+ "finished": "2026-10-09T20:23:58+00:00"
+}

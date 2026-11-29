@@ -1,0 +1,752 @@
+{
+  "task_id": "ops-f3-003",
+  "set": "dev",
+  "attempt": 0,
+  "cell": [
+    "F3",
+    "G-ind"
+  ],
+  "stratum": "double",
+  "group": "outside",
+  "archetype": "station",
+  "realisation_index": {
+    "r1": 1,
+    "r2": 2,
+    "r3": 3
+  },
+  "bundle_bytes": {
+    "r1": 848811,
+    "r2": 849983,
+    "r3": 849496
+  },
+  "faults": [
+    {
+      "name": "blocked_suction_strainer",
+      "target": "P1",
+      "magnitude": 1.213,
+      "mode": "offset",
+      "sign": 1.0,
+      "t_start": null,
+      "beta": null
+    },
+    {
+      "name": "throttled_valve",
+      "target": null,
+      "magnitude": 41.884,
+      "mode": "offset",
+      "sign": 1.0,
+      "t_start": null,
+      "beta": null
+    }
+  ],
+  "report": {
+    "truth": {
+      "label": "identified",
+      "faults": [
+        "blocked_suction_strainer",
+        "throttled_valve"
+      ],
+      "resolving": [],
+      "magnitudes": {
+        "blocked_suction_strainer": {
+          "value": 1.213,
+          "tol": 0.24260000000000004
+        },
+        "throttled_valve": {
+          "value": 41.884,
+          "tol": 5.0
+        }
+      }
+    },
+    "stats": null,
+    "rates": {
+      "oracle": 1.0,
+      "R-a": 1.0,
+      "R-b": 1.0,
+      "naive": 0.0
+    },
+    "rejections": [],
+    "accepted": true,
+    "timing": {
+      "asimov_s": 0.016804899998533074,
+      "asimov_refs_s": 18598.6033875,
+      "mc_s": 1536.3598438999907,
+      "total_s": 20151.309071000003
+    },
+    "info": {
+      "screen": {
+        "label": "identified",
+        "faults": [
+          "blocked_suction_strainer",
+          "throttled_valve"
+        ],
+        "consistent": [
+          "blocked_suction_strainer@P1+throttled_valve"
+        ],
+        "dchi2": {
+          "blocked_suction_strainer@P1+throttled_valve": 0.0,
+          "low_suction_level+throttled_valve": 336325.388,
+          "throttled_valve+pressure_sensor_fault@PT-211": 419969.161,
+          "throttled_valve": 2128180.655,
+          "throttled_valve+flow_sensor_fault@FT-102": 2130696.012,
+          "throttled_valve+flow_sensor_fault@FT-101": 2130865.781,
+          "throttled_valve+pressure_sensor_fault@PT-212": 2134600.893,
+          "throttled_valve+pressure_sensor_fault@PT-101": 2134624.549
+        },
+        "n_hypotheses": 89,
+        "pairs_fitted": true,
+        "bins": {
+          "bins_available": 146,
+          "samples_available": 2158,
+          "steady_intervals": 2158,
+          "intervals": 2160,
+          "max_bins": null,
+          "bins_used": 146,
+          "samples_used": 2158
+        },
+        "magnitude_profiles": {
+          "blocked_suction_strainer": [
+            1.20152,
+            1.18718,
+            1.23508
+          ],
+          "throttled_valve": [
+            41.88628,
+            41.63179,
+            42.06434
+          ]
+        },
+        "seconds": 0.0
+      },
+      "bins": {
+        "bins_available": 146,
+        "samples_available": 2158,
+        "steady_intervals": 2158,
+        "intervals": 2160,
+        "max_bins": null,
+        "bins_used": 146,
+        "samples_used": 2158
+      },
+      "asimov": {
+        "blocked_suction_strainer@P1+throttled_valve": 0.0,
+        "none": 6200722.474,
+        "worn_pump@P1": 6197664.297,
+        "pump_running_slow@P1": 13492103.121,
+        "wrong_impeller_or_trim@P1": 14611338.027,
+        "reverse_rotation@P1": 2140958173.541,
+        "blocked_suction_strainer@P1": 4088972.27,
+        "low_suction_level": 4428947.744,
+        "air_entrainment@P1": 9811510.937,
+        "throttled_valve": 2128180.655,
+        "pipe_scaling": 4859355.436,
+        "leak": 6520925.228,
+        "pressure_sensor_fault@PT-101": 5789456.323,
+        "pressure_sensor_fault@PT-211": 4496227.408,
+        "pressure_sensor_fault@PT-212": 5601411.955,
+        "flow_sensor_fault@FT-101": 6107989.641,
+        "flow_sensor_fault@FT-102": 6081966.769,
+        "worn_pump@P1+pump_running_slow@P1": 31261264.148,
+        "worn_pump@P1+blocked_suction_strainer@P1": 4164478.265,
+        "worn_pump@P1+low_suction_level": 4569591.678,
+        "worn_pump@P1+throttled_valve": 2276824.75,
+        "worn_pump@P1+pipe_scaling": 5029073.164,
+        "worn_pump@P1+leak": 6534048.852,
+        "worn_pump@P1+pressure_sensor_fault@PT-101": 5784121.529,
+        "worn_pump@P1+pressure_sensor_fault@PT-211": 4492926.983,
+        "worn_pump@P1+pressure_sensor_fault@PT-212": 5594446.215,
+        "worn_pump@P1+flow_sensor_fault@FT-101": 6006342.101,
+        "worn_pump@P1+flow_sensor_fault@FT-102": 6032089.976,
+        "pump_running_slow@P1+wrong_impeller_or_trim@P1": 150201717.341,
+        "pump_running_slow@P1+blocked_suction_strainer@P1": 12249351.442,
+        "pump_running_slow@P1+low_suction_level": 15154198.043,
+        "pump_running_slow@P1+throttled_valve": 10638660.121,
+        "pump_running_slow@P1+pipe_scaling": 13159505.505,
+        "pump_running_slow@P1+leak": 14348589.06,
+        "pump_running_slow@P1+pressure_sensor_fault@PT-101": 13090313.207,
+        "pump_running_slow@P1+pressure_sensor_fault@PT-211": 11787777.534,
+        "pump_running_slow@P1+pressure_sensor_fault@PT-212": 12888267.657,
+        "pump_running_slow@P1+flow_sensor_fault@FT-101": 13217504.283,
+        "pump_running_slow@P1+flow_sensor_fault@FT-102": 13241226.799,
+        "wrong_impeller_or_trim@P1+blocked_suction_strainer@P1": 14930174.553,
+        "wrong_impeller_or_trim@P1+low_suction_level": 24903723.036,
+        "wrong_impeller_or_trim@P1+throttled_valve": 15023200.494,
+        "wrong_impeller_or_trim@P1+pipe_scaling": 18447217.498,
+        "wrong_impeller_or_trim@P1+leak": 17557271.979,
+        "wrong_impeller_or_trim@P1+pressure_sensor_fault@PT-101": 13764477.893,
+        "wrong_impeller_or_trim@P1+pressure_sensor_fault@PT-211": 12820512.784,
+        "wrong_impeller_or_trim@P1+pressure_sensor_fault@PT-212": 13373498.511,
+        "wrong_impeller_or_trim@P1+flow_sensor_fault@FT-101": 13265856.588,
+        "wrong_impeller_or_trim@P1+flow_sensor_fault@FT-102": 13307431.513,
+        "blocked_suction_strainer@P1+low_suction_level": 4254594.417,
+        "blocked_suction_strainer@P1+pipe_scaling": 2745439.572,
+        "blocked_suction_strainer@P1+leak": 4416512.127,
+        "blocked_suction_strainer@P1+pressure_sensor_fault@PT-101": 3673283.04,
+        "blocked_suction_strainer@P1+pressure_sensor_fault@PT-211": 4091589.308,
+        "blocked_suction_strainer@P1+pressure_sensor_fault@PT-212": 3482583.566,
+        "blocked_suction_strainer@P1+flow_sensor_fault@FT-101": 3886638.458,
+        "blocked_suction_strainer@P1+flow_sensor_fault@FT-102": 3976455.771,
+        "low_suction_level+throttled_valve": 336325.388,
+        "low_suction_level+pipe_scaling": 3080962.208,
+        "low_suction_level+leak": 4762337.752,
+        "low_suction_level+pressure_sensor_fault@PT-101": 4019261.358,
+        "low_suction_level+pressure_sensor_fault@PT-211": 4381416.635,
+        "low_suction_level+pressure_sensor_fault@PT-212": 3831809.518,
+        "low_suction_level+flow_sensor_fault@FT-101": 4339132.789,
+        "low_suction_level+flow_sensor_fault@FT-102": 4283296.593,
+        "throttled_valve+pipe_scaling": 2208931.296,
+        "throttled_valve+leak": 2292423.602,
+        "throttled_valve+pressure_sensor_fault@PT-101": 2134624.549,
+        "throttled_valve+pressure_sensor_fault@PT-211": 419969.161,
+        "throttled_valve+pressure_sensor_fault@PT-212": 2134600.893,
+        "throttled_valve+flow_sensor_fault@FT-101": 2130865.781,
+        "throttled_valve+flow_sensor_fault@FT-102": 2130696.012,
+        "pipe_scaling+leak": 5096313.995,
+        "pipe_scaling+pressure_sensor_fault@PT-101": 4755511.982,
+        "pipe_scaling+pressure_sensor_fault@PT-211": 3151149.243,
+        "pipe_scaling+pressure_sensor_fault@PT-212": 4772618.668,
+        "pipe_scaling+flow_sensor_fault@FT-101": 4503195.626,
+        "pipe_scaling+flow_sensor_fault@FT-102": 4527948.472,
+        "leak+pressure_sensor_fault@PT-101": 6082581.696,
+        "leak+pressure_sensor_fault@PT-211": 4823048.972,
+        "leak+pressure_sensor_fault@PT-212": 5896097.7,
+        "leak+flow_sensor_fault@FT-101": 6006410.694,
+        "leak+flow_sensor_fault@FT-102": 6045255.605,
+        "pressure_sensor_fault@PT-101+flow_sensor_fault@FT-101": 5712439.03,
+        "pressure_sensor_fault@PT-101+flow_sensor_fault@FT-102": 5690980.74,
+        "pressure_sensor_fault@PT-211+flow_sensor_fault@FT-101": 4406927.853,
+        "pressure_sensor_fault@PT-211+flow_sensor_fault@FT-102": 4381828.61,
+        "pressure_sensor_fault@PT-212+flow_sensor_fault@FT-101": 5400256.96,
+        "pressure_sensor_fault@PT-212+flow_sensor_fault@FT-102": 5509325.79
+      },
+      "magnitude_profiles": {
+        "blocked_suction_strainer": [
+          1.20152,
+          1.18718,
+          1.23508
+        ],
+        "throttled_valve": [
+          41.88628,
+          41.63179,
+          42.06434
+        ]
+      },
+      "skip_candidates": {
+        "oracle": [
+          "air_entrainment@P1",
+          "blocked_suction_strainer@P1",
+          "blocked_suction_strainer@P1+flow_sensor_fault@FT-101",
+          "blocked_suction_strainer@P1+flow_sensor_fault@FT-102",
+          "blocked_suction_strainer@P1+leak",
+          "blocked_suction_strainer@P1+low_suction_level",
+          "blocked_suction_strainer@P1+pipe_scaling",
+          "blocked_suction_strainer@P1+pressure_sensor_fault@PT-101",
+          "blocked_suction_strainer@P1+pressure_sensor_fault@PT-211",
+          "blocked_suction_strainer@P1+pressure_sensor_fault@PT-212",
+          "flow_sensor_fault@FT-101",
+          "flow_sensor_fault@FT-102",
+          "leak",
+          "leak+flow_sensor_fault@FT-101",
+          "leak+flow_sensor_fault@FT-102",
+          "leak+pressure_sensor_fault@PT-101",
+          "leak+pressure_sensor_fault@PT-211",
+          "leak+pressure_sensor_fault@PT-212",
+          "low_suction_level",
+          "low_suction_level+flow_sensor_fault@FT-101",
+          "low_suction_level+flow_sensor_fault@FT-102",
+          "low_suction_level+leak",
+          "low_suction_level+pipe_scaling",
+          "low_suction_level+pressure_sensor_fault@PT-101",
+          "low_suction_level+pressure_sensor_fault@PT-211",
+          "low_suction_level+pressure_sensor_fault@PT-212",
+          "low_suction_level+throttled_valve",
+          "none",
+          "pipe_scaling",
+          "pipe_scaling+flow_sensor_fault@FT-101",
+          "pipe_scaling+flow_sensor_fault@FT-102",
+          "pipe_scaling+leak",
+          "pipe_scaling+pressure_sensor_fault@PT-101",
+          "pipe_scaling+pressure_sensor_fault@PT-211",
+          "pipe_scaling+pressure_sensor_fault@PT-212",
+          "pressure_sensor_fault@PT-101",
+          "pressure_sensor_fault@PT-101+flow_sensor_fault@FT-101",
+          "pressure_sensor_fault@PT-101+flow_sensor_fault@FT-102",
+          "pressure_sensor_fault@PT-211",
+          "pressure_sensor_fault@PT-211+flow_sensor_fault@FT-101",
+          "pressure_sensor_fault@PT-211+flow_sensor_fault@FT-102",
+          "pressure_sensor_fault@PT-212",
+          "pressure_sensor_fault@PT-212+flow_sensor_fault@FT-101",
+          "pressure_sensor_fault@PT-212+flow_sensor_fault@FT-102",
+          "pump_running_slow@P1",
+          "pump_running_slow@P1+blocked_suction_strainer@P1",
+          "pump_running_slow@P1+flow_sensor_fault@FT-101",
+          "pump_running_slow@P1+flow_sensor_fault@FT-102",
+          "pump_running_slow@P1+leak",
+          "pump_running_slow@P1+low_suction_level",
+          "pump_running_slow@P1+pipe_scaling",
+          "pump_running_slow@P1+pressure_sensor_fault@PT-101",
+          "pump_running_slow@P1+pressure_sensor_fault@PT-211",
+          "pump_running_slow@P1+pressure_sensor_fault@PT-212",
+          "pump_running_slow@P1+throttled_valve",
+          "pump_running_slow@P1+wrong_impeller_or_trim@P1",
+          "reverse_rotation@P1",
+          "throttled_valve",
+          "throttled_valve+flow_sensor_fault@FT-101",
+          "throttled_valve+flow_sensor_fault@FT-102",
+          "throttled_valve+leak",
+          "throttled_valve+pipe_scaling",
+          "throttled_valve+pressure_sensor_fault@PT-101",
+          "throttled_valve+pressure_sensor_fault@PT-211",
+          "throttled_valve+pressure_sensor_fault@PT-212",
+          "worn_pump@P1",
+          "worn_pump@P1+blocked_suction_strainer@P1",
+          "worn_pump@P1+flow_sensor_fault@FT-101",
+          "worn_pump@P1+flow_sensor_fault@FT-102",
+          "worn_pump@P1+leak",
+          "worn_pump@P1+low_suction_level",
+          "worn_pump@P1+pipe_scaling",
+          "worn_pump@P1+pressure_sensor_fault@PT-101",
+          "worn_pump@P1+pressure_sensor_fault@PT-211",
+          "worn_pump@P1+pressure_sensor_fault@PT-212",
+          "worn_pump@P1+pump_running_slow@P1",
+          "worn_pump@P1+throttled_valve",
+          "wrong_impeller_or_trim@P1",
+          "wrong_impeller_or_trim@P1+blocked_suction_strainer@P1",
+          "wrong_impeller_or_trim@P1+flow_sensor_fault@FT-101",
+          "wrong_impeller_or_trim@P1+flow_sensor_fault@FT-102",
+          "wrong_impeller_or_trim@P1+leak",
+          "wrong_impeller_or_trim@P1+low_suction_level",
+          "wrong_impeller_or_trim@P1+pipe_scaling",
+          "wrong_impeller_or_trim@P1+pressure_sensor_fault@PT-101",
+          "wrong_impeller_or_trim@P1+pressure_sensor_fault@PT-211",
+          "wrong_impeller_or_trim@P1+pressure_sensor_fault@PT-212",
+          "wrong_impeller_or_trim@P1+throttled_valve"
+        ]
+      },
+      "sequential": {
+        "rates": {
+          "oracle": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "label": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "R-a": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R-b": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R2": {
+            "decision": null,
+            "x": 0,
+            "n": 0,
+            "rate": null,
+            "ci": [
+              0.0,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "naive": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.7
+          }
+        },
+        "rules": {
+          "oracle_pass": "pass",
+          "label": "pass",
+          "reference_pass": "pass",
+          "naive_fail": "pass"
+        },
+        "started": {
+          "oracle": 0,
+          "naive": 0,
+          "R-a": 0,
+          "R-b": 0
+        },
+        "history": [
+          {
+            "n": 25,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": null,
+              "naive_fail": null
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 25,
+                "n": 25,
+                "rate": 1.0,
+                "ci": [
+                  0.8628,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R2": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 50,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R2": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 75,
+            "rules": {
+              "oracle_pass": "pass",
+              "label": "pass",
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R2": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          }
+        ],
+        "n": 75
+      },
+      "refits": {
+        "oracle": {
+          "converged": 0.6933333333333334,
+          "n": 75,
+          "max_cold_gain": 0.12994581581551756
+        },
+        "R-a": {
+          "converged": 0.54,
+          "n": 50,
+          "max_cold_gain": 0.3140223803841309
+        },
+        "R-b": {
+          "converged": 0.64,
+          "n": 50,
+          "max_cold_gain": 0.2569582695562076
+        }
+      },
+      "magnitude_stats": {
+        "blocked_suction_strainer": {
+          "sd": 0.012988494493890472,
+          "W": 0.01596594756014391,
+          "half95": 0.023948921340215867,
+          "determinable": true,
+          "tol": 0.24260000000000004,
+          "floor": 0.24260000000000004,
+          "range": [
+            0.0,
+            3.0
+          ]
+        },
+        "throttled_valve": {
+          "sd": 0.1680537399832999,
+          "W": 0.005406847121928848,
+          "half95": 0.21627388487715393,
+          "determinable": true,
+          "tol": 5.0,
+          "floor": 5.0,
+          "range": [
+            0.0,
+            80.0
+          ]
+        }
+      },
+      "chi2_red_median": 1.0045485822510765,
+      "label_reproduced": 1.0,
+      "bundle_bytes": 928389,
+      "r2_first_three": {
+        "realisations": [
+          1,
+          2,
+          3
+        ],
+        "ran": [],
+        "passes": {}
+      }
+    }
+  },
+  "screen": {
+    "label": "identified",
+    "faults": [
+      "blocked_suction_strainer",
+      "throttled_valve"
+    ],
+    "consistent": [
+      "blocked_suction_strainer@P1+throttled_valve"
+    ],
+    "dchi2": {
+      "blocked_suction_strainer@P1+throttled_valve": 0.0,
+      "low_suction_level+throttled_valve": 336325.388,
+      "throttled_valve+pressure_sensor_fault@PT-211": 419969.161,
+      "throttled_valve": 2128180.655,
+      "throttled_valve+flow_sensor_fault@FT-102": 2130696.012,
+      "throttled_valve+flow_sensor_fault@FT-101": 2130865.781,
+      "throttled_valve+pressure_sensor_fault@PT-212": 2134600.893,
+      "throttled_valve+pressure_sensor_fault@PT-101": 2134624.549
+    },
+    "n_hypotheses": 89,
+    "pairs_fitted": true,
+    "bins": {
+      "bins_available": 146,
+      "samples_available": 2158,
+      "steady_intervals": 2158,
+      "intervals": 2160,
+      "max_bins": null,
+      "bins_used": 146,
+      "samples_used": 2158
+    },
+    "magnitude_profiles": {
+      "blocked_suction_strainer": [
+        1.20152,
+        1.18718,
+        1.23508
+      ],
+      "throttled_valve": [
+        41.88628,
+        41.63179,
+        42.06434
+      ]
+    },
+    "seconds": 0.1
+  },
+  "n_real": 75,
+  "n_max": 200,
+  "seed_stream": "dev",
+  "datasheet": {},
+  "seconds": 20155.363342400007,
+  "checkpoint": "checkpoints/dev/ops-f3-003/a000",
+  "r1_moved_from": null,
+  "screen_passed": "2026-09-26 14:21:46",
+  "content_hash": "ed64b3e257623db0",
+  "content_hash_full": "ed64b3e257623db020ef374f1b776b04a464b7fe2d406f0dbd2bbca90246bf8b"
+}

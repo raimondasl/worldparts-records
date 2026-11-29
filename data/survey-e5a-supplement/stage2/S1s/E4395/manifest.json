@@ -1,0 +1,26 @@
+{
+ "group": "E4395",
+ "started": "2026-10-09T20:07:38+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "unimodal4reasoning/chartvlm"
+ ],
+ "repos": [
+  {
+   "repo": "unimodal4reasoning/chartvlm",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\unimodal4reasoning__chartvlm.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4395\\repo-unimodal4reasoning__chartvlm-page.html",
+   "page_final_url": "https://github.com/InternScience/ChartVLM"
+  }
+ ],
+ "readme_arxiv": "2402.12185",
+ "paper": {
+  "arxiv": "2402.12185",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2402.12185",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4395\\paper-2402.12185.html"
+ },
+ "finished": "2026-10-09T20:07:42+00:00"
+}

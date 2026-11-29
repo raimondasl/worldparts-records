@@ -1,0 +1,548 @@
+H3b after the cut-off: the plan of after_cutoff.py run (AMENDMENTS-H3B.md, amendment 2, item 4).
+Every step runs as one process, without a shell, with stdin the null device, from the working folder below.
+PY = D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+Working folder: C:/Users/raimo/world-model/reports/opsbench/paper/h3b
+The self-tests' folder {S} = D:/worldparts-data/h3b-stage1/analysis-selftests/<the run's start, UTC, as YYYYMMDDTHHMMSSZ>
+Placeholders: [for each tag T ...] stands for the tokens once for each of m1-2hz, m1b-2hz, m1-1hz, m1b-1hz, in that order, whose run D:/worldparts-data/mutation/reported/e2-screen-T-s1 exists (amendment 2, check 5: each tag's four runs exist together or not at all); [each file ...] stands for the flag and the file once for each job folder named k and five digits, in name order; [if ...] stands for the tokens when the condition holds.
+
+step selftest-score (self-tests)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    score_h3b.py
+    selftest
+    --tmp
+    {S}/score
+  stdout: {S}/selftest-score.out
+  stderr: {S}/selftest-score.err
+
+step selftest-full-verdicts (self-tests)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    full_verdicts.py
+    selftest
+    --tmp
+    {S}/fv
+  stdout: {S}/selftest-full-verdicts.out
+  stderr: {S}/selftest-full-verdicts.err
+
+step selftest-analysis-inputs (self-tests)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    analysis_inputs.py
+    selftest
+    --tmp
+    {S}/ai
+  stdout: {S}/selftest-analysis-inputs.out
+  stderr: {S}/selftest-analysis-inputs.err
+
+step count (the counter)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH=C:/Users/raimo/world-model/_work/opsbench-h3b; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    C:/Users/raimo/world-model/_work/opsbench-h3b/research/h3b_stage1.py
+    count
+    --config
+    D:/worldparts-data/h3b-stage1/STAGE1-s1.json
+    --runner-out
+    D:/worldparts-data/h3b-stage1/s1/runner
+    --at
+    2026-10-29T12:00:00Z
+    --json
+    D:/worldparts-data/h3b-stage1/analysis/CPU.json
+  stdout: D:/worldparts-data/h3b-stage1/analysis/count.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/count.err
+
+step e2-screens (E2)
+  runs: once for T = clean, then once for each tag T of m1-2hz, m1b-2hz, m1-1hz, m1b-1hz whose run D:/worldparts-data/mutation/reported/e2-screen-T-s1 exists, in that order; the step stops at the first run that exits nonzero
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    C:/Users/raimo/world-model/_work/opsbench-h3b/research/e2_screen.py
+    collect
+    --run
+    e2-screen-{T}-s1
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e2-screens-{T}.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e2-screens-{T}.err
+
+step e2-collect (E2)
+  needs: e2-screens (exited 0, with its success line if it prints one)
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    e2_analysis.py
+    collect
+    --e2-run
+    D:/worldparts-data/mutation/reported/e2-m1-2hz-s1
+    --e2-run
+    D:/worldparts-data/mutation/reported/e2-m1b-2hz-s1
+    --e2-run
+    D:/worldparts-data/mutation/reported/e2-m1-1hz-s1
+    --e2-run
+    D:/worldparts-data/mutation/reported/e2-m1b-1hz-s1
+    --screen-run
+    D:/worldparts-data/mutation/reported/e2-screen-clean-s1
+    [for each tag T ...: --screen-run D:/worldparts-data/mutation/reported/e2-screen-T-s1]
+    --scope-run
+    D:/worldparts-data/mutation/reported/e2-scope-s1
+    --avmin-run
+    D:/worldparts-data/avmin/reported/e2-avmin-clean-s1
+    [for each tag T ...: --avmin-run D:/worldparts-data/avmin/reported/e2-avmin-T-s1]
+    --avmin-regrade
+    D:/worldparts-data/avmin/regrade/e2-avmin-s1-tfit/regrade.jsonl
+    --labeller-run
+    D:/worldparts-data/labeller/reported/e2-lab-clean-s1
+    [for each tag T ...: --labeller-run D:/worldparts-data/labeller/reported/e2-lab-T-s1]
+    --census-run
+    D:/worldparts-data/mutation/reported/e2-diff-clean-s1
+    [for each tag T ...: --census-run D:/worldparts-data/mutation/reported/e2-diff-T-s1]
+    --out
+    D:/worldparts-data/h3b-stage1/analysis/e2-collect
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e2-collect.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e2-collect.err
+
+step e2 (E2)
+  needs: e2-collect (exited 0, with its success line if it prints one)
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    e2_analysis.py
+    analyse
+    --run
+    D:/worldparts-data/h3b-stage1/analysis/e2-collect
+    --scope
+    D:/worldparts-data/h3b-stage1/analysis/e2-collect/scope.jsonl
+    --avmin
+    D:/worldparts-data/h3b-stage1/analysis/e2-collect/avmin.jsonl
+    --labeller
+    D:/worldparts-data/h3b-stage1/analysis/e2-collect/labeller.jsonl
+    --census
+    D:/worldparts-data/h3b-stage1/analysis/e2-collect/census.jsonl
+    --doses
+    1,2
+    --klists
+    C:/Users/raimo/world-model/reports/opsbench/paper/h3b/KLISTS-H3B.json
+    --klists-sha256
+    a19a8e57852f2f7695e444e8ab436393ea08841341bb15e42d72b6adbbbb4e6b
+    --out
+    D:/worldparts-data/h3b-stage1/analysis/E2.json
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e2.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e2.err
+
+step full-verdicts (E3)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    full_verdicts.py
+    write
+    --jobs
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/JOBS-H3A-FULL.json
+    --jobs-sha256
+    f650d4bc520fde500c29b054d121c3dcfb793624f80339ac1b95f0e9d69b6ed7
+    --subsample
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SUBSAMPLE-H3A.json
+    --subsample-sha256
+    ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549
+    --runner-out
+    D:/worldparts-data/census/h3a-full/runner
+    --out-dir
+    D:/worldparts-data/h3b-stage1/analysis
+  stdout: D:/worldparts-data/h3b-stage1/analysis/full_verdicts.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/full_verdicts.err
+
+step e3-screens (E3)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    analysis_inputs.py
+    e3-screens
+    --jobs
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/JOBS-H3A.json
+    --jobs-sha256
+    8f7181658e030cc01ec520ee88ba7664469b828dfc0009771b73e2904100f2ea
+    --repl-jobs
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/JOBS-H3A-REPL.json
+    --repl-jobs-sha256
+    eea446591139386481f88e038cd23b7c3cd333ddd9db5c444a1b1146ae5288c9
+    --subsample
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SUBSAMPLE-H3A.json
+    --subsample-sha256
+    ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549
+    --subsample-ext
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SUBSAMPLE-EXT.json
+    --subsample-ext-sha256
+    5db18cf2dd9ea561268835c00e347791498902d601ceb75767e20e6222f0e031
+    --replacements
+    C:/Users/raimo/world-model/reports/opsbench/paper/h3b/walk-e3/REPLACEMENTS-E3.json
+    --replacements-sha256
+    320626e6d364fc8207f372395fa16b23432244fcec1b21ab44378196c4bc89a7
+    --runner-out
+    D:/worldparts-data/census/sealed-h3a/runner
+    --repl-runner-out
+    D:/worldparts-data/census/h3a-repl/runner
+    --out-dir
+    D:/worldparts-data/h3b-stage1/analysis
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e3-screens.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e3-screens.err
+
+step e3-census (E3)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    analysis_inputs.py
+    e3-census
+    --jobs
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/JOBS-H3A.json
+    --jobs-sha256
+    8f7181658e030cc01ec520ee88ba7664469b828dfc0009771b73e2904100f2ea
+    --repl-jobs
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/JOBS-H3A-REPL.json
+    --repl-jobs-sha256
+    eea446591139386481f88e038cd23b7c3cd333ddd9db5c444a1b1146ae5288c9
+    --subsample
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SUBSAMPLE-H3A.json
+    --subsample-sha256
+    ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549
+    --subsample-ext
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SUBSAMPLE-EXT.json
+    --subsample-ext-sha256
+    5db18cf2dd9ea561268835c00e347791498902d601ceb75767e20e6222f0e031
+    --replacements
+    C:/Users/raimo/world-model/reports/opsbench/paper/h3b/walk-e3/REPLACEMENTS-E3.json
+    --replacements-sha256
+    320626e6d364fc8207f372395fa16b23432244fcec1b21ab44378196c4bc89a7
+    --runner-out
+    D:/worldparts-data/census/sealed-h3a/runner
+    --repl-runner-out
+    D:/worldparts-data/census/h3a-repl/runner
+    --out-dir
+    D:/worldparts-data/h3b-stage1/analysis
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e3-census.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e3-census.err
+
+step assemble (E3)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    e3_analyses.py
+    assemble
+    --subsample
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SUBSAMPLE-H3A.json
+    --subsample-sha256
+    ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549
+    --scope
+    C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/SCOPE-H3A-REPL-b02.jsonl
+    --replacements
+    C:/Users/raimo/world-model/reports/opsbench/paper/h3b/walk-e3/REPLACEMENTS-E3.json
+    [if analysis_inputs.py e3-census exited 0 with its success line: --pairing 0bc65c2=D:/worldparts-data/h3b-stage1/analysis/PAIRING-0bc65c2.jsonl --pairing 6613304=D:/worldparts-data/h3b-stage1/analysis/PAIRING-6613304.jsonl --census-root D:/worldparts-data/h3b-stage1/analysis/census-view]
+    [if analysis_inputs.py e3-screens exited 0 with its success line: --screens 0bc65c2=D:/worldparts-data/h3b-stage1/analysis/SCREENS-0bc65c2.jsonl --screens 6613304=D:/worldparts-data/h3b-stage1/analysis/SCREENS-6613304.jsonl]
+    [if full_verdicts.py exited 0 with its success line (amendment 1 item 3): --full 0bc65c2=D:/worldparts-data/h3b-stage1/analysis/FULL-0bc65c2.jsonl --full 6613304=D:/worldparts-data/h3b-stage1/analysis/FULL-6613304.jsonl]
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02448/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01126/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01306/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01152/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02163/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02982/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02027/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01854/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01891/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02760/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01054/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01702/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02147/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02824/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02542/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02683/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01072/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02976/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02512/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k01182/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02155/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02896/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-0bc65c2-s1/k02474/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02448/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01126/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01306/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01152/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02163/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02982/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02027/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01854/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01891/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02760/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01054/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01702/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02147/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02824/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02542/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02683/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01072/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02976/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02512/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01182/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02155/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02896/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02474/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01430/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01515/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01587/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02038/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02686/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01784/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02040/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02086/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02118/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02678/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02098/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02456/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k02944/records.jsonl
+    --labeller
+    D:/worldparts-data/labeller/reported/e3y-head-s1/k01424/records.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01306/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02982/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02027/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01854/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01891/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02760/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01054/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01182/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02155/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01430/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01515/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01587/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02038/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02686/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01784/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02040/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02086/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02118/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02678/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02098/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02456/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k02944/results.jsonl
+    --avmin
+    6613304=D:/worldparts-data/avmin/reported/e3w-head-s1/k01424/results.jsonl
+    --avmin-regrade
+    D:/worldparts-data/avmin/regrade/e3w-head-s1-tfit/regrade.jsonl
+    --out
+    D:/worldparts-data/h3b-stage1/analysis/E3-DRAWS.jsonl
+  stdout: D:/worldparts-data/h3b-stage1/analysis/assemble.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/assemble.err
+
+step analyse (E3)
+  needs: assemble (exited 0, with its success line if it prints one)
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    e3_analyses.py
+    analyse
+    --draws
+    D:/worldparts-data/h3b-stage1/analysis/E3-DRAWS.jsonl
+    --out
+    D:/worldparts-data/h3b-stage1/analysis/E3.json
+  stdout: D:/worldparts-data/h3b-stage1/analysis/analyse.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/analyse.err
+
+step e4-walk (E4)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    C:/Users/raimo/world-model/_work/opsbench-h3b/research/e4_scope.py
+    walk
+    --block
+    E4
+    --klists
+    C:/Users/raimo/world-model/reports/opsbench/paper/h3b/KLISTS-H3B.json
+    --klists-sha256
+    a19a8e57852f2f7695e444e8ab436393ea08841341bb15e42d72b6adbbbb4e6b
+    --scope-run
+    e4-scope-s1
+    --json
+    D:/worldparts-data/h3b-stage1/analysis/E4-WALK.json
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e4-walk.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e4-walk.err
+
+step e4-frame (E4)
+  needs: e4-walk (exited 0, with its success line if it prints one)
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    analysis_inputs.py
+    e4-frame
+    --walk
+    D:/worldparts-data/h3b-stage1/analysis/E4-WALK.json
+    --klists-sha256
+    a19a8e57852f2f7695e444e8ab436393ea08841341bb15e42d72b6adbbbb4e6b
+    --out-dir
+    D:/worldparts-data/h3b-stage1/analysis
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e4-frame.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e4-frame.err
+
+step e4 (E4)
+  needs: e4-frame (exited 0, with its success line if it prints one)
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    e4_analysis.py
+    analyse
+    --frame
+    D:/worldparts-data/h3b-stage1/analysis/E4-FRAME.jsonl
+    --klists
+    C:/Users/raimo/world-model/reports/opsbench/paper/h3b/KLISTS-H3B.json
+    --klists-sha256
+    a19a8e57852f2f7695e444e8ab436393ea08841341bb15e42d72b6adbbbb4e6b
+    [each file --avmin D:/worldparts-data/avmin/reported/e4-avmin-s1/k<5 digits>/results.jsonl]
+    --avmin-regrade
+    D:/worldparts-data/avmin/regrade/e4-avmin-s1-tfit/regrade.jsonl
+    [each file --labeller D:/worldparts-data/labeller/reported/e4-lab-s1/k<5 digits>/records.jsonl]
+    --prefix
+    60
+    --out
+    D:/worldparts-data/h3b-stage1/analysis/E4.json
+  stdout: D:/worldparts-data/h3b-stage1/analysis/e4.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/e4.err
+
+step score (the scorer)
+  needs: nothing
+  env: the driver's environment, with PYTHONPATH removed; PYTHONDONTWRITEBYTECODE=1; PYTHONIOENCODING=utf-8
+  argv:
+    D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+    -B
+    -P
+    score_h3b.py
+    score
+    [if e2-screens, e2-collect and e2 each exited 0: --e2 D:/worldparts-data/h3b-stage1/analysis/E2.json]
+    [if assemble and analyse each exited 0 (amendment 1 item 3): --e3-draws D:/worldparts-data/h3b-stage1/analysis/E3-DRAWS.jsonl --e3 D:/worldparts-data/h3b-stage1/analysis/E3.json]
+    [if e4-walk, e4-frame and e4 each exited 0: --e4 D:/worldparts-data/h3b-stage1/analysis/E4.json]
+    [if count exited 0 and the slip rule read CPU.json in the counter's form, with the cut-off kept: --cpu D:/worldparts-data/h3b-stage1/analysis/CPU.json]
+    --klists-sha256
+    a19a8e57852f2f7695e444e8ab436393ea08841341bb15e42d72b6adbbbb4e6b
+    --json-out
+    D:/worldparts-data/h3b-stage1/analysis/SCORE-H3B-STAGE1.json
+  stdout: D:/worldparts-data/h3b-stage1/analysis/score.out
+  stderr: D:/worldparts-data/h3b-stage1/analysis/score.err
+
+step slip (the slip rule, PREREG-H3B 11.2), inside the driver, after step count: it parses CPU.json whole and uses only at, slip.e4_finished, slip.e4_needed, slip.e2_doses_complete, slip.e2_doses_needed and slip.moves; nothing else is printed or logged.

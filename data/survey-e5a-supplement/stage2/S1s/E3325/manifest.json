@@ -1,0 +1,26 @@
+{
+ "group": "E3325",
+ "started": "2026-10-09T20:04:26+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "ArjunNargolwala04/afterquery-rlvr"
+ ],
+ "repos": [
+  {
+   "repo": "ArjunNargolwala04/afterquery-rlvr",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\arjunnargolwala04__afterquery-rlvr.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3325\\repo-ArjunNargolwala04__afterquery-rlvr-page.html",
+   "page_final_url": "https://github.com/ArjunNargolwala04/afterquery-rlvr"
+  }
+ ],
+ "readme_arxiv": "2601.11868",
+ "paper": {
+  "arxiv": "2601.11868",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2601.11868",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3325\\paper-2601.11868.html"
+ },
+ "finished": "2026-10-09T20:04:30+00:00"
+}

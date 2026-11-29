@@ -1,0 +1,28 @@
+{
+ "group": "E0474",
+ "started": "2026-10-09T19:43:49+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2405.17067",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2405.17067",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0474\\paper-2405.17067.html"
+ },
+ "arxiv_all": [
+  "2405.17067"
+ ],
+ "repo_candidates": [
+  "openai/tiktoken"
+ ],
+ "repos": [
+  {
+   "repo": "openai/tiktoken",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0474\\repo-openai__tiktoken-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0474\\repo-openai__tiktoken-page.html",
+   "page_final_url": "https://github.com/openai/tiktoken"
+  }
+ ],
+ "finished": "2026-10-09T19:43:52+00:00"
+}

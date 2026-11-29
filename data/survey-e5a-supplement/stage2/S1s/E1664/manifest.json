@@ -1,0 +1,28 @@
+{
+ "group": "E1664",
+ "started": "2026-10-09T19:51:44+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2508.05468",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2508.05468",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1664\\paper-2508.05468.html"
+ },
+ "arxiv_all": [
+  "2508.05468"
+ ],
+ "repo_candidates": [
+  "cyzcz/Tase"
+ ],
+ "repos": [
+  {
+   "repo": "cyzcz/Tase",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1664\\repo-cyzcz__Tase-Readme.md",
+   "readme_source": "raw HEAD Readme.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1664\\repo-cyzcz__Tase-page.html",
+   "page_final_url": "https://github.com/cyzcz/Tase"
+  }
+ ],
+ "finished": "2026-10-09T19:51:53+00:00"
+}

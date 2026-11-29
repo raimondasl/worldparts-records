@@ -1,0 +1,28 @@
+{
+ "group": "E0565",
+ "started": "2026-10-09T19:44:38+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2407.01080",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2407.01080",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0565\\paper-2407.01080.html"
+ },
+ "arxiv_all": [
+  "2407.01080"
+ ],
+ "repo_candidates": [
+  "amazon-science/RefChecker"
+ ],
+ "repos": [
+  {
+   "repo": "amazon-science/RefChecker",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0565\\repo-amazon-science__RefChecker-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0565\\repo-amazon-science__RefChecker-page.html",
+   "page_final_url": "https://github.com/amazon-science/RefChecker"
+  }
+ ],
+ "finished": "2026-10-09T19:44:41+00:00"
+}

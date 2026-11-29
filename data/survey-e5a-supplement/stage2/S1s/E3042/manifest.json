@@ -1,0 +1,28 @@
+{
+ "group": "E3042",
+ "started": "2026-10-09T20:02:02+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2608.07353",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2608.07353",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3042\\paper-2608.07353.html"
+ },
+ "arxiv_all": [
+  "2608.07353"
+ ],
+ "repo_candidates": [
+  "rd20karim/concept-probing"
+ ],
+ "repos": [
+  {
+   "repo": "rd20karim/concept-probing",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3042\\repo-rd20karim__concept-probing-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3042\\repo-rd20karim__concept-probing-page.html",
+   "page_final_url": "https://github.com/rd20karim/concept-probing"
+  }
+ ],
+ "finished": "2026-10-09T20:02:07+00:00"
+}

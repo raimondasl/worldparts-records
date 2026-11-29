@@ -1,0 +1,26 @@
+{
+ "group": "E4235",
+ "started": "2026-10-09T20:07:30+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "zayne-sprague/musr"
+ ],
+ "repos": [
+  {
+   "repo": "zayne-sprague/musr",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\zayne-sprague__musr.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4235\\repo-zayne-sprague__musr-page.html",
+   "page_final_url": "https://github.com/zayne-sprague/musr"
+  }
+ ],
+ "readme_arxiv": "2310.16049",
+ "paper": {
+  "arxiv": "2310.16049",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2310.16049",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4235\\paper-2310.16049.html"
+ },
+ "finished": "2026-10-09T20:07:33+00:00"
+}

@@ -1,0 +1,59 @@
+{
+ "2306.05836": "Can Large Language Models Infer Causation from Correlation?",
+ "2306.05836#repo": [
+  "corr2cause"
+ ],
+ "2310.16049": "MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning",
+ "2310.16049#repo": [
+  "musr"
+ ],
+ "2312.04350": "CLadder: Assessing Causal Reasoning in Language Models",
+ "2312.04350#repo": [
+  "cladder"
+ ],
+ "2406.07815": "Are Large Language Models Good Statisticians?",
+ "2406.07815#repo": [
+  "statqa"
+ ],
+ "2407.01725": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+ "2407.01725#repo": [
+  "discoverybench"
+ ],
+ "2410.14752": "TimeSeriesExam: A time series understanding exam",
+ "2410.14752#repo": [
+  "timeseriesexam"
+ ],
+ "2502.01100": "ZebraLogic: On the Scaling Limits of LLMs for Logical Reasoning",
+ "2502.01100#repo": [
+  "zebralogic"
+ ],
+ "2504.10415": "LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models",
+ "2504.10415#repo": [
+  "llmsrbench"
+ ],
+ "2504.21798": "SWE-smith: Scaling Data for Software Engineering Agents",
+ "2504.21798#repo": [
+  "swesmith"
+ ],
+ "2505.19641": "SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond",
+ "2505.19641#repo": [
+  "synlogic"
+ ],
+ "2505.19914": "Enigmata: Scaling Logical Reasoning in Large Language Models with Synthetic Verifiable Puzzles",
+ "2505.19914#repo": [
+  "enigmata"
+ ],
+ "2505.24760": "REASONING GYM: Reasoning Environments for Reinforcement Learning with Verifiable Rewards",
+ "2505.24760#repo": [
+  "reasoninggym"
+ ],
+ "2607.08093": "CausalDS: Benchmarking Causal Reasoning in Data-Science Agents",
+ "2607.08093#repo": [
+  "causalds"
+ ],
+ "2608.07899": "TelemetrySuffBench: Is Agent Telemetry Sufficient for Failure-Origin Diagnosis?",
+ "2608.07899#repo": [
+  "telemetrysuffbench"
+ ],
+ "_note": "Titles: arXiv API id_list lookup of the eligible known items, 2026-10-09 (stage2-J3/known-items-arxiv.xml). Repository tokens: the item name with letters and digits only, matched against the last part of a record repository name; they only list candidates for review."
+}

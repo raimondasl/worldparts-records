@@ -1,0 +1,28 @@
+{
+ "group": "E3213",
+ "started": "2026-10-09T20:03:36+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.32835",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.32835",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3213\\paper-2609.32835.html"
+ },
+ "arxiv_all": [
+  "2609.32835"
+ ],
+ "repo_candidates": [
+  "modus-audit/financial-audit-bench"
+ ],
+ "repos": [
+  {
+   "repo": "modus-audit/financial-audit-bench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3213\\repo-modus-audit__financial-audit-bench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3213\\repo-modus-audit__financial-audit-bench-page.html",
+   "page_final_url": "https://github.com/modus-audit/financial-audit-bench"
+  }
+ ],
+ "finished": "2026-10-09T20:03:39+00:00"
+}

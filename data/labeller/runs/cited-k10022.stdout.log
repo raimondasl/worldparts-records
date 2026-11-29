@@ -1,0 +1,66 @@
+2026-11-10 11:35:12 draw head/pilot/k10022/clean: F3/G-ind train stratum no_fault; faults []
+2026-11-10 11:35:12 == setting documented (budget 15.0 CPU-min; sub-minimum on)
+2026-11-10 11:35:13   s0 H01 none                                               [no] KL_fit 0 (1 ev, 0.0 s)
+2026-11-10 11:35:44   s0 H02 worn_pump@TP1                                      [robust] KL_fit 7.949e+05 (27 ev, 31.0 s)
+2026-11-10 11:35:50   s0 H03 wrong_impeller_or_trim@TP1                         [robust] KL_fit 2.882e+06 (25 ev, 5.6 s)
+2026-11-10 11:35:57   s0 H03 pilot-convention trim fit: m 0.0001, kl_pilot 0.004694, KL 3.214e-05 (21 ev)
+2026-11-10 11:36:01   s0 H04 blocked_suction_strainer@TP1                       [robust] KL_fit 2.696e+04 (23 ev, 4.8 s)
+2026-11-10 11:36:06   s0 H05 low_suction_level                                  [robust] KL_fit 3.775e+07 (22 ev, 4.6 s)
+2026-11-10 11:36:11   s0 H06 air_entrainment@TP1                                [robust] KL_fit 1.869e+06 (23 ev, 4.8 s)
+2026-11-10 11:36:17   s0 H07 throttled_valve                                    [robust] KL_fit 5.559e+06 (29 ev, 6.3 s)
+2026-11-10 11:36:31   s0 H08 clogged_filter@F1                                  [robust] KL_fit 5.45e+06 (22 ev, 13.8 s)
+2026-11-10 11:36:37   s0 H09 pipe_scaling                                       [robust] KL_fit 8.323e+04 (28 ev, 5.9 s)
+2026-11-10 11:36:48   s0 H10 leak                                               [robust] KL_fit 1.454e+04 (26 ev, 10.4 s)
+2026-11-10 11:36:54   s0 H11 uv_lamp_degraded                                   [robust] KL_fit 1.697e+04 (28 ev, 6.0 s)
+2026-11-10 11:37:26   s0 B01 worn_pump@TP1:sub                                  [no] KL_fit 7.311e-07 (27 ev, 30.5 s)
+2026-11-10 11:37:31   s0 B02 wrong_impeller_or_trim@TP1:sub                     [no] KL_fit 6.346e-06 (24 ev, 5.1 s)
+2026-11-10 11:37:35   s0 B03 blocked_suction_strainer@TP1:sub                   [no] KL_fit 1.591e-05 (21 ev, 4.6 s)
+2026-11-10 11:37:40   s0 B04 low_suction_level:sub                              [no] KL_fit 5.146e+06 (19 ev, 4.1 s)
+2026-11-10 11:37:45   s0 B05 air_entrainment@TP1:sub                            [no] KL_fit 5.111e-06 (26 ev, 5.5 s)
+2026-11-10 11:37:51   s0 B06 throttled_valve:sub                                [no] KL_fit 2.826e-07 (29 ev, 6.2 s)
+2026-11-10 11:38:00   s0 B07 clogged_filter@F1:sub                              [no] KL_fit 0 (18 ev, 8.2 s)
+2026-11-10 11:38:05   s0 B08 pipe_scaling:sub                                   [no] KL_fit 0.4147 (25 ev, 5.5 s)
+2026-11-10 11:38:13   s0 B09 leak:sub                                           [no] KL_fit 4.057e-07 (24 ev, 7.8 s)
+2026-11-10 11:38:19   s0 B10 uv_lamp_degraded:sub                               [no] KL_fit 1.044e-10 (26 ev, 5.6 s)
+2026-11-10 11:38:19   stage 1 order: ['H10:leak', 'H11:uv_lamp_degraded', 'B07:clogged_filter@F1:sub', 'B10:uv_lamp_degraded:sub', 'B06:throttled_valve:sub', 'B09:leak:sub', 'P1011:leak+uv_lamp_degraded']
+2026-11-10 11:40:08   s1 H10 leak                                     [robust] s1: KL 5.704e+04 (fit 9481; 236 ev, 109 s)
+2026-11-10 11:42:02   s1 H10 leak                                     [robust] s3: KL 5.705e+04 (fit 9483; 236 ev, 113 s)
+2026-11-10 11:42:10   s1 H11 uv_lamp_degraded                         [robust] s1: KL 1.014e+05 (fit 1.697e+04; 37 ev, 8 s)
+2026-11-10 11:42:39   s1 H11 uv_lamp_degraded                         [robust] s3: KL 1.014e+05 (fit 1.697e+04; 132 ev, 28 s)
+2026-11-10 11:42:42   s1 B07 clogged_filter@F1:sub                    [no] s1: KL 0 (fit 0; 12 ev, 3 s)
+2026-11-10 11:43:12   s1 B10 uv_lamp_degraded:sub                     [no] s1: KL 5.232e-13 (fit 8.784e-14; 152 ev, 30 s)
+2026-11-10 11:43:27   s1 B06 throttled_valve:sub                      [no] s1: KL 1.554e-12 (fit 2.603e-13; 72 ev, 15 s)
+2026-11-10 11:44:50   s1 B09 leak:sub                                 [no] s1: KL 7.248e-11 (fit 5.378e-12; 260 ev, 82 s)
+2026-11-10 11:47:29   s1 P1011 leak+uv_lamp_degraded                    [robust] s1: KL 1.584e+05 (fit 2.645e+04; 241 ev, 137 s)
+2026-11-10 11:49:30   s1 P1011 leak+uv_lamp_degraded                    [robust] s3: KL 1.584e+05 (fit 2.645e+04; 241 ev, 118 s)
+2026-11-10 11:49:30   import narrow-best-disjoint-S042-s0.json (4297f42bf199): flow_sensor_fault@FT-001:drift+@120960 KL 4825
+2026-11-10 11:49:30   import narrow-w-hat-H01-s0.json (78d84f6e0f4c): none KL 0
+2026-11-10 11:49:30   import wide-best-disjoint-S042-s0.json (9b6d87f5f433): flow_sensor_fault@FT-001:drift+@171060 KL 184.4
+2026-11-10 11:49:30   import wide-w-hat-H01-s0.json (e5a37c9f9576): none KL 0
+2026-11-10 11:49:30   import narrow-best-disjoint-S042-s0.json (78ba5e57e096): flow_sensor_fault@FT-001:drift+@120960 KL 4825
+2026-11-10 11:49:30   import narrow-w-hat-H01-s0.json (266ea8f607b7): none KL 0
+2026-11-10 11:49:31   import wide-best-disjoint-H09T-s4+T.json (87f32c8c1ed3): pipe_scaling KL 0.08267 (forced)
+2026-11-10 11:49:31   import wide-threshold-twin-H09T--s4+T-twin.json (cc8726ed1a0d): pipe_scaling KL 0.08267 (forced)
+2026-11-10 11:49:31   import wide-w-hat-H01-s0.json (79621262a5a5): none KL 0
+2026-11-10 11:49:31   import documented-w-hat-H01-s0.json (1c391eb88a07): none KL 0
+2026-11-10 11:50:24   s1 H09 pipe_scaling                             [robust] s1: KL 18.96 (fit 3.617; 229 ev, 53 s)
+2026-11-10 11:51:13   s1 H09 pipe_scaling                             [robust] s3: KL 0.0868 (fit 0.01453; 207 ev, 48 s)
+2026-11-10 11:52:06   s1 H09 pipe_scaling                             [robust] s4: KL 48.61 (fit 8.698; 229 ev, 52 s)
+2026-11-10 11:52:58   s1 H09 pipe_scaling                             [robust] s5: KL 0.6649 (fit 0.1274; 229 ev, 52 s)
+2026-11-10 11:52:58   1f pipe_scaling: H09 pipe_scaling KL 0.0867996491935332
+2026-11-10 11:54:04   refit mag_margin pipe_scaling bounds [(10.0, 40.0)]: KL 169.6 (240 ev, 55 s)
+2026-11-10 11:56:13   refit mag_margin leak bounds [(3.0, 12.0)]: KL 1.958e+05 (260 ev, 129 s)
+2026-11-10 11:57:09   refit generator_policy pipe_scaling bounds [(10.0, 40.0)]: KL 169.6 (240 ev, 56 s)
+2026-11-10 11:58:02   refit generator_policy pipe_scaling bounds [(10.0, 40.0)]: KL 169.6 (229 ev, 52 s)
+2026-11-10 11:58:44   step T pipe_scaling from I87f32c8cH09T/imp87f32c8c1ed3: KL 0.08266 (185 ev, 42 s)
+2026-11-10 11:58:44   twin of pipe_scaling (imp87f32c8c1ed3+T): K_T 0.08266, K_twin 0.08266
+2026-11-10 11:59:31   step bufhi pipe_scaling from I87f32c8cH09T/imp87f32c8c1ed3: KL 1.48e+05 (196 ev, 46 s)
+2026-11-10 12:00:27   step bufhi* pipe_scaling from I87f32c8cH09T/imp87f32c8c1ed3: KL 1.48e+05 (240 ev, 56 s)
+2026-11-10 12:01:13   step bufhi pipe_scaling from H09/s3: KL 1.48e+05 (163 ev, 45 s)
+2026-11-10 12:02:16   step bufhi* pipe_scaling from H09/s3: KL 1.48e+05 (240 ev, 60 s)
+2026-11-10 12:02:59   step buflo pipe_scaling from I87f32c8cH09T/imp87f32c8c1ed3: KL 84.19 (174 ev, 43 s)
+2026-11-10 12:03:56   step buflo* pipe_scaling from I87f32c8cH09T/imp87f32c8c1ed3: KL 84.35 (218 ev, 55 s)
+2026-11-10 12:04:44   step buflo pipe_scaling from H09/s3: KL 84.18 (207 ev, 48 s)
+2026-11-10 12:05:35   step buflo* pipe_scaling from H09/s3: KL 84.35 (218 ev, 50 s)
+2026-11-10 12:05:37 == documented: class {'power_0.10': 'absorbed', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'} (V_int {'power_0.10': 'absorbed', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'}); 1784.9 CPU-s
+2026-11-10 12:05:39 record written: D:/worldparts-data/labeller/runs/cited-k10022\records.jsonl ({'cpu_s': 1786.6, 'wall_s': 1826.3})

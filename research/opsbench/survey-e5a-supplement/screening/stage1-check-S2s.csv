@@ -1,0 +1,561 @@
+draw_order,dedup_group,record_ids,sources,decision,exclusion_code,reason,screener
+1,E2005,arxiv:2511.07690,arxiv,exclude,X-type,scenario generation framework,S2s
+2,E1076,arxiv:2502.15857,arxiv,exclude,X-type,compression method,S2s
+3,E2025,arxiv:2511.10627,arxiv,exclude,X-type,scenario query algorithm,S2s
+4,E2100,arxiv:2512.06276,arxiv,unsure,,REC benchmark with an automated referring-expression generation pipeline; IoU grading; check gold source and code,S2s
+5,E5711,s2:9f6f93f7e3c5849cb0a2d55406b65ed703ba76a5,semanticscholar,exclude,X-type,dialogue agent,S2s
+6,E4439,list:L2#0279,list,exclude,X-date,2019 dataset,S2s
+7,E1191,arxiv:2503.21422,arxiv,exclude,X-type,survey,S2s
+8,E0716,arxiv:2410.00231;s2:56988a861f6ce55e5fffc2ed80c6dd4cfd8f88f7,arxiv+semanticscholar,exclude,X-type,robot system,S2s
+9,E0314,arxiv:2402.15238,arxiv,exclude,X-model,functional tests for hate-speech classifiers,S2s
+10,E3490,gh:garylab/makemoneywithai,github,exclude,X-type,curated list,S2s
+11,E3308,gh:anand-joshua-jacob/agi-current-limits,github,exclude,X-type,exploratory experiments repository,S2s
+12,E2689,arxiv:2605.12004,arxiv,exclude,X-type,agentic RL method,S2s
+13,E3169,arxiv:2609.16436,arxiv,exclude,X-type,steering study,S2s
+14,E1832,arxiv:2509.22831,arxiv,exclude,X-type,theory of interpretability,S2s
+15,E1484,arxiv:2506.08429,arxiv,exclude,X-type,data selection method,S2s
+16,E5299,list:L5#0116,list,exclude,X-type,RL contamination detection,S2s
+17,E4435,list:L2#0275,list,exclude,X-type,evaluation platform,S2s
+18,E3597,gh:jovanni9999/llm-agents-papers,github,exclude,X-type,paper list,S2s
+19,E2186,arxiv:2601.05890,arxiv,exclude,X-type,multi-agent framework,S2s
+20,E2997,arxiv:2607.24707;s2:35712819ee58a0bd4a64674b898e1b52318de268,arxiv+semanticscholar,unsure,,ER-diagram benchmark mixing collected and synthetically generated diagrams with machine-readable gold; generation code public; check split,S2s
+21,E4533,list:L2#0395,list,exclude,X-type,model,S2s
+22,E4540,list:L2#0403,list,exclude,X-type,model,S2s
+23,E2816,arxiv:2606.04880,arxiv,exclude,X-type,selection model,S2s
+24,E2345,arxiv:2602.16843,arxiv,exclude,X-type,evaluation metric,S2s
+25,E4017,list:L1#0004;list:L2#0298;list:L2#0299;list:L3#0001,list,exclude,X-type,survey,S2s
+26,E2850,arxiv:2606.14325,arxiv,exclude,X-type,text-to-Cypher training-data method,S2s
+27,E2681,arxiv:2605.10343;s2:f5563d9f5dab576bab168e09bd01195826fb1d76,arxiv+semanticscholar,exclude,X-type,streaming video adaptation,S2s
+28,E4666,list:L3#0004,list,exclude,X-type,prompt optimisation tool,S2s
+29,E4982,list:L4#0300;list:L4#0385,list,exclude,X-type,information-seeking data synthesis for training,S2s
+30,E0238,arxiv:2312.16044,arxiv,exclude,X-type,traffic-control agent method,S2s
+31,E4499,list:L2#0351,list,exclude,X-type,model kit,S2s
+32,E4321,list:L2#0123,list,exclude,X-gold,LLM-written harmful questions judged by a model,S2s
+33,E3592,gh:jim-schwoebel/awesome_ai_agents,github,exclude,X-type,curated list,S2s
+34,E2978,arxiv:2607.19506;s2:54ba727729b8dcbe7d5eae3d24ad822c8c2f21ce,arxiv+semanticscholar,exclude,X-interactive,black-box search with simulator feedback,S2s
+35,E0763,arxiv:2410.10270,arxiv,exclude,X-type,EDA system,S2s
+36,E0394,arxiv:2404.03862,arxiv,exclude,X-type,alignment method,S2s
+37,E2999,arxiv:2607.24799,arxiv,exclude,X-type,RAG system,S2s
+38,E3610,gh:kakraniashashank-blip/msc-invoice-app,github,exclude,X-type,invoicing app,S2s
+39,E0890,arxiv:2412.05896,arxiv,exclude,X-type,KV cache method,S2s
+40,E4675,list:L3#0019,list,exclude,X-model,video generation model evaluation,S2s
+41,E0648,arxiv:2409.00920;s2:0350636522997217df53553ddf3e472338bca97b,arxiv+semanticscholar,exclude,X-type,function-calling SFT data pipeline; dialogs written by models,S2s
+42,E5291,list:L5#0108,list,exclude,X-type,n-gram search engine,S2s
+43,E4199,list:L1#0230,list,exclude,X-gen,human-labelled evaluator benchmark,S2s
+44,E2758,arxiv:2605.24792,arxiv,exclude,X-type,medical VLM method,S2s
+45,E4129,list:L1#0148,list,exclude,X-type,feasibility study,S2s
+46,E4266,list:L2#0066,list,exclude,X-date,2017 dataset,S2s
+47,E3565,gh:interpretingdl/eacl2024_transformer_interpretability_tutorial,github,exclude,X-type,tutorial materials,S2s
+48,E5782,s2:badb94701330a59471c5798a585baecc53730965,semanticscholar,exclude,X-type,robot navigation system,S2s
+49,E2309,arxiv:2602.08592,arxiv,exclude,X-type,link prediction method,S2s
+50,E0790,arxiv:2410.13458,arxiv,exclude,X-gen,meta-dataset of existing biomedical datasets,S2s
+51,E4448,list:L2#0288,list,exclude,X-date,2022 human-annotated dataset,S2s
+52,E5255,list:L5#0067,list,exclude,X-gen,hand-written code problems released to study leakage,S2s
+53,E1382,arxiv:2505.19025;s2:ede59ea38ccf46156ffdfd30bc53e84d1d79a717,arxiv+semanticscholar,exclude,X-type,text-to-database method,S2s
+54,E0765,arxiv:2410.10650,arxiv,exclude,X-type,report,S2s
+55,E4338,list:L2#0142,list,exclude,X-type,leaderboard finder,S2s
+56,E4862,list:L4#0144,list,exclude,X-type,unsupervised RL method,S2s
+57,E5201,list:L5#0005,list,exclude,X-date,2020 paper,S2s
+58,E5733,s2:a7556918f473f3256be77f7d37642804f1bbd3ce,semanticscholar,exclude,X-type,contrastive data generator for sentence embeddings,S2s
+59,E5383,s2:1bdf388cd14f2e3bd51a38dd71733499799505ad,semanticscholar,exclude,X-type,domain modelling LLM,S2s
+60,E5868,s2:d832c647d7b94b1c14cdb6af03c1776ea403bb13,semanticscholar,exclude,X-type,training strategy generation,S2s
+61,E1280,arxiv:2504.19333,arxiv,exclude,X-type,guardrail classifier method,S2s
+62,E3372,gh:bytedtsinghua-sia/enigmata,github,include,,puzzle task suite with per-task generators and rule-based verifiers plus an eval benchmark (Enigmata),S2s
+63,E0427,arxiv:2404.14445,arxiv,exclude,X-type,framework for assessing synthetic data quality,S2s
+64,E3928,gh:utkarshsahu1122/asana-synthetic-data-generator,github,exclude,X-type,"synthetic workspace data for analytics, not LLM tasks",S2s
+65,E3384,gh:chelseazhou1003-rgb/monitoring-test-2,github,exclude,X-type,news monitor,S2s
+66,E5947,s2:f684b86d8124a970517581e92cc366acf0c7cc73,semanticscholar,exclude,X-type,consumer preference framework,S2s
+67,E3051,arxiv:2608.09282;s2:2b6d56d966df6b80545d077d3b5060fe515a129b,arxiv+semanticscholar,unsure,,synthesised shopping tasks over a simulated catalogue; grading mixes deterministic checks and LLM judges (rule d),S2s
+68,E2891,arxiv:2606.21820,arxiv,exclude,X-type,synthetic survey study,S2s
+69,E1127,arxiv:2503.05665,arxiv,exclude,X-type,fairness method,S2s
+70,E0170,arxiv:2310.12945;s2:588930cdd801f335b5e524d13f99aa94136a20a0,arxiv+semanticscholar,exclude,X-type,3D modelling framework,S2s
+71,E4387,list:L2#0224,list,exclude,X-type,RAG evaluation framework,S2s
+72,E0767,arxiv:2410.10864,arxiv,exclude,X-type,calibration method,S2s
+73,E3542,gh:hongbinye/cognitive-mirage-hallucinations-in-llms,github,exclude,X-type,survey repository,S2s
+74,E4007,gh:zhangzhanglaila/offline-short-video-agent,github,exclude,X-type,video agent,S2s
+75,E3389,gh:christio02/nm-ai-status-online,github,exclude,X-type,competition solutions,S2s
+76,E5680,s2:9114bf7d5cdb2f8368bea8555d9d724e3b9e22d1,semanticscholar,exclude,X-type,3D articulation generation,S2s
+77,E4603,list:L2#0469,list,exclude,X-type,framework,S2s
+78,E3340,gh:ayushpalstadia-cloud/openrouter-model-probe,github,exclude,X-type,model availability CLI,S2s
+79,E1873,arxiv:2510.01801,arxiv,exclude,X-type,spam detection method with synthetic review datasets for detectors,S2s
+80,E0462,arxiv:2405.14333;s2:3648515cc35b517cdf60331cc4870e24616f9939,arxiv+semanticscholar,exclude,X-gen,formal statements translated from existing competition problems; training data,S2s
+81,E0728,arxiv:2410.02742;s2:11ff70627b58779220545bf4b15d4b70960839e8,arxiv+semanticscholar,exclude,X-type,training-data method for embodied LLMs,S2s
+82,E5084,list:L4#0432,list,exclude,X-type,driving VLM RL,S2s
+83,E3816,gh:sakanaai/ac-dc,github,exclude,X-type,model-task coevolution method,S2s
+84,E4038,list:L1#0031,list,include,,OOD deductive reasoning tests with programmatically generated proofs (PrOntoQA-OOD),S2s
+85,E1533,arxiv:2506.18088;s2:1002f84d1b487e49d3bc2d353dfb77e1495d3c58,arxiv+semanticscholar,exclude,X-interactive,robot manipulation simulator and data generator,S2s
+86,E1355,arxiv:2505.15298;s2:ee1e6db704778751a22f10741f959039ceecbaf7,arxiv+semanticscholar,exclude,X-type,driving VLM framework,S2s
+87,E0900,arxiv:2412.09605;s2:744ecc70e9e6b31b43f519cf8c3affdcc2cda8ef,arxiv+semanticscholar,exclude,X-type,trajectory synthesis for GUI agent training,S2s
+88,E5771,s2:b568f02b215686418e1c15075edcfb13d73e8747,semanticscholar,exclude,X-type,ontology multi-agent system,S2s
+89,E3707,gh:nicolas99-9/llm-agent-simulation-papers,github,exclude,X-type,paper feed,S2s
+90,E1971,arxiv:2510.26464;s2:fff866bde45a70106216670d2d11dab05ab8e827,arxiv+semanticscholar,exclude,X-type,anomaly detection method,S2s
+91,E5760,s2:b3b99321c1f042ae5a0ee9ef76fa055605d02f30,semanticscholar,exclude,X-type,compound AI system,S2s
+92,E1217,arxiv:2504.04736,arxiv,exclude,X-type,RL method,S2s
+93,E5610,s2:760d9c9a572eeaaa46cc1fe0dcef63ceb85d8185,semanticscholar,exclude,X-type,node classification method,S2s
+94,E3131,arxiv:2609.02292,arxiv,exclude,X-type,model router,S2s
+95,E3202,arxiv:2609.29921,arxiv,exclude,X-type,agent harness,S2s
+96,E2058,arxiv:2511.19304,arxiv,exclude,X-interactive,generated RL environments with transitions and rewards,S2s
+97,E5929,s2:ef1f0abce7c0a5f540b1753efd71e7f4d01acdac,semanticscholar,exclude,X-type,content generation app,S2s
+98,E5978,web:QW1-04,web,exclude,X-type,fork of an evaluation harness,S2s
+99,E3377,gh:candelatesla/aethermart,github,exclude,X-type,e-commerce platform,S2s
+100,E1849,arxiv:2509.24351,arxiv,exclude,X-type,PRM data method,S2s
+101,E4686,list:L3#0034,list,exclude,X-type,agent method,S2s
+102,E1946,arxiv:2510.20310;s2:31f75201d4de637e629305c164d3c5e5eac94341,arxiv+semanticscholar,exclude,X-interactive,embodied QA requiring exploration of 3D scenes,S2s
+103,E2099,arxiv:2512.06228;s2:548bb8f8bb5b7777d51957950f811d6ac48b1b66,arxiv+semanticscholar,exclude,X-type,simplification training method,S2s
+104,E2865,arxiv:2606.17682;s2:1cccb6df2de0dad0419d7e6b9a1673ef84f94219,arxiv+semanticscholar,unsure,,controllable MAPF-FrozenLake generator used as a benchmark; check whether tasks are static and graded by program,S2s
+105,E5994,web:QW4-01,web,exclude,X-type,patent document without a released artefact,S2s
+106,E3253,gh:31zuk1/transparency_sim,github,unsure,,deterministic synthetic corpus generator with ground-truth key and deterministic scoring for LLM observers; companion code; check I1 and I4,S2s
+107,E1122,arxiv:2503.04930,arxiv,exclude,X-type,NER data generation method,S2s
+108,E5676,s2:8e4efd36b0ba888ca16e483e4fd3da140a80ff7d,semanticscholar,exclude,X-type,sentiment analysis method,S2s
+109,E1653,arxiv:2508.02827;s2:01b881d5a3471d4c0270b07c77604b9ebdf5fc95,arxiv+semanticscholar,unsure,,synthesised artefacts of graded quality to benchmark LLM judges; ordering fixed by construction; code may be internal,S2s
+110,E1350,arxiv:2505.13511;s2:c72a46543875f9329e1d2aca5ae2502bc44d9b9e,arxiv+semanticscholar,unsure,,synthetic programming tasks from job postings with input-output tests; check how tasks and tests are made,S2s
+111,E1769,arxiv:2509.05363,arxiv,exclude,X-type,multi-agent analysis system,S2s
+112,E5563,s2:62986b0eb8015577758fe76ce531aa970b0db67d,semanticscholar,exclude,X-type,agentic RAG RL method,S2s
+113,E1223,arxiv:2504.05317,arxiv,exclude,X-type,attribution data synthesis method,S2s
+114,E0687,arxiv:2409.14485;s2:ad6f68db45aaebc0e61b342d03da4c2702ce5697,arxiv+semanticscholar,exclude,X-type,video model,S2s
+115,E1566,arxiv:2507.04976,arxiv,unsure,,answerability dataset pipeline for video LLMs; labels may be fixed by construction; check I1-I3,S2s
+116,E4113,list:L1#0131;list:L3#0022,list,exclude,X-gen,existing curated problems with augmented tests (EvalPlus),S2s
+117,E0111,arxiv:2308.04126,arxiv,exclude,X-type,data fusion method,S2s
+118,E1126,arxiv:2503.05200;s2:3c746c230273e4ccb4b5ad9c38255428413a7eae,arxiv+semanticscholar,unsure,,domain LLMs plus a new codebase benchmark (srsRANBench); how its items and answers are made needs checking,S2s
+119,E0732,arxiv:2410.03061,arxiv,exclude,X-type,distillation method,S2s
+120,E1239,arxiv:2504.10337;s2:b5f6c29c6c9446e69a3f1c7508b2a1a7012b53c1,arxiv+semanticscholar,exclude,X-type,verifier model,S2s
+121,E1609,arxiv:2507.16844,arxiv,exclude,X-type,domain VQA tool with synthetic training data,S2s
+122,E5833,s2:cd5fb714d24087c85e2b854ed29529f7c7f6d555,semanticscholar,exclude,X-type,taxonomy learning,S2s
+123,E2531,arxiv:2604.08423;s2:d5a990effc2006d7cb40686fe72e9627f2f4afdc,arxiv+semanticscholar,exclude,X-type,synthetic data optimisation method,S2s
+124,E1885,arxiv:2510.04002;s2:3698d23522ca0dc6b0a3e2062bc92f131b4937ab,arxiv+semanticscholar,exclude,X-gold,agriculture VLM suite whose benchmark is LLM-judged,S2s
+125,E2697,arxiv:2605.13046,arxiv,exclude,X-type,screening framework,S2s
+126,E5989,web:QW3-01,web,exclude,X-interactive,social tasks in multi-agent sandbox simulation,S2s
+127,E2086,arxiv:2512.02213,arxiv,exclude,X-gold,LLM-written instruction datasets with human validation,S2s
+128,E5826,s2:caa279749a403649219d00a47cc6ba1585cd28a8,semanticscholar,exclude,X-type,drilling monitoring platform,S2s
+129,E3517,gh:hamhunter23/nlpintent_llm_chatbot,github,exclude,X-type,chatbot,S2s
+130,E2200,arxiv:2601.07885,arxiv,unsure,,automatically generated code-oriented test cases for emoticon confusion; check how confusion is graded,S2s
+131,E4687,list:L3#0035,list,exclude,X-type,reflection method,S2s
+132,E0475,arxiv:2405.17258;s2:e20bb8741b6c9ef2119056ea05df389b2d173ab4,arxiv+semanticscholar,exclude,X-type,LoRA transfer method,S2s
+133,E3317,gh:apoorva5ingh/ai-career-engine,github,exclude,X-type,RAG application,S2s
+134,E5245,list:L5#0057,list,exclude,X-type,membership inference method,S2s
+135,E5458,s2:3809198ad9ff47b9dcbd4d5194c3c3d2dbb7a9f4,semanticscholar,exclude,X-type,organisational behaviour essay,S2s
+136,E1908,arxiv:2510.09721,arxiv,exclude,X-type,survey,S2s
+137,E3718,gh:nlpfromscratch/nlp-llms-resources,github,exclude,X-type,resource list,S2s
+138,E2107,arxiv:2512.08185,arxiv,exclude,X-type,framework proposal,S2s
+139,E0218,arxiv:2311.18064,arxiv,exclude,X-type,vision dataset annotation framework,S2s
+140,E2916,arxiv:2606.31270;s2:c11746246059bb75e77d2117160a63f1c2a12656,arxiv+semanticscholar,exclude,X-type,agent self-improvement,S2s
+141,E5089,list:L4#0438,list,exclude,X-type,text-to-SQL RL method,S2s
+142,E1306,arxiv:2505.01616,arxiv,exclude,X-type,GPU cluster simulator,S2s
+143,E4973,list:L4#0287,list,exclude,X-type,training dataset of collected problems,S2s
+144,E1660,arxiv:2508.04043,arxiv,unsure,,visual transformation QA built by a pipeline with model-annotated metadata and templated questions; check gold source,S2s
+145,E0107,arxiv:2307.11319,arxiv,exclude,X-type,robotics method,S2s
+146,E3763,gh:pranaybhaskar9851/apiaitester,github,exclude,X-type,API testing tool,S2s
+147,E0619,arxiv:2408.05542,arxiv,exclude,X-type,code-search augmentation method,S2s
+148,E2986,arxiv:2607.21173,arxiv,exclude,X-type,research-pipeline framework,S2s
+149,E0361,arxiv:2403.12014;s2:6cd1b99ec6d399a682b01e6fe9096e2fcf450862,arxiv+semanticscholar,exclude,X-type,environment-generation method for small RL agents,S2s
+150,E4838,list:L4#0120,list,exclude,X-type,RL theory method,S2s
+151,E4397,list:L2#0236,list,exclude,X-type,evaluation platform,S2s
+152,E4422,list:L2#0262,list,exclude,X-type,leaderboard,S2s
+153,E2161,arxiv:2601.02358;s2:44e491575936fb1209b04143ac60fd34f10d26a6,arxiv+semanticscholar,exclude,X-type,visual generator,S2s
+154,E1167,arxiv:2503.15579,arxiv,exclude,X-type,empirical study of in-context learning,S2s
+155,E4597,list:L2#0462,list,exclude,X-type,training library,S2s
+156,E3038,arxiv:2608.06564,arxiv,exclude,X-type,quantisation study,S2s
+157,E5616,s2:780c69db35b3feaf1fcf4bf83d60ffe9a7cb6eaa,semanticscholar,exclude,X-type,analytics dashboard,S2s
+158,E4559,list:L2#0422,list,exclude,X-type,model,S2s
+159,E1981,arxiv:2511.01043;s2:90a0534b966cdcf4dba66a9070030f7404c11301,arxiv+semanticscholar,exclude,X-type,feedback alignment method,S2s
+160,E5770,s2:b51f3bef6dc38804a37d47da394e89141e6cda8b,semanticscholar,exclude,X-type,3D asset generation framework,S2s
+161,E0163,arxiv:2310.10590,arxiv,exclude,X-type,information extraction method,S2s
+162,E5339,s2:07345aea0c7ebac02cbd3b5532c007d89bdc308b,semanticscholar,exclude,X-type,vulnerability reasoning fine-tuning,S2s
+163,E4233,list:L2#0033,list,exclude,X-gold,LLM-judge evaluation (AlpacaEval),S2s
+164,E1299,arxiv:2505.00127,arxiv,exclude,X-type,empirical study,S2s
+165,E3933,gh:vedant180205/unihack,github,exclude,X-type,hackathon pipeline,S2s
+166,E1851,arxiv:2509.24563,arxiv,include,,video QA pairs generated automatically by montage construction (needle in a montage); answers by construction,S2s
+167,E3960,gh:wqwqazwsxedc/r-gym,github,unsure,,repository reproducing Reasoning Gym procedural generators; looks like a third-party copy; stage 2 to settle type or duplicate,S2s
+168,E1598,arxiv:2507.14298,arxiv,unsure,,chart LVLM with a new benchmark (ChartDQA) from a chart synthesis pipeline; check gold and release,S2s
+169,E5639,s2:802d2551e93ea47b5f7975185fc23c226161e040,semanticscholar,exclude,X-type,synthetic data direction study,S2s
+170,E0431,arxiv:2404.15846,arxiv,exclude,X-type,instruction-following training study,S2s
+171,E0095,arxiv:2306.15895;s2:78c488e2d84bd193a40006b1fceb03e3845b81d4,arxiv+semanticscholar,exclude,X-type,training-data generation study for classifiers,S2s
+172,E4739,list:L4#0011;list:L4#0372,list,exclude,X-type,model,S2s
+173,E1384,arxiv:2505.19514;s2:f970f7f86e95bad3255ab7e1b9719ca2a4cc0aa7,arxiv+semanticscholar,exclude,X-type,prompt optimisation method,S2s
+174,E0057,arxiv:2305.11460,arxiv,exclude,X-type,fine-tuning framework,S2s
+175,E2170,arxiv:2601.03543,arxiv,unsure,,synthesised multi-session dialogues with controllable complexity; grading by sample-specific guidelines needs checking,S2s
+176,E3140,arxiv:2609.06071;s2:f4375f2af87969a407cf0312c6d09497c3227bc8,arxiv+semanticscholar,exclude,X-model,LLM-written PDDL instance generators for classical planning,S2s
+177,E3223,arxiv:2609.34829;s2:c7253619ea073aee9ba5776005e651f06fae4cf4,arxiv+semanticscholar,exclude,X-type,extraction agent method,S2s
+178,E5593,s2:6e3e71f24f52d69da152dc5f92f158687755dc82,semanticscholar,exclude,X-type,dataset verification tool,S2s
+179,E3208,arxiv:2609.30934,arxiv,unsure,,manipulated-video benchmark for MLLMs with labels and masks fixed by generation; check gold and code,S2s
+180,E2359,arxiv:2602.19069;s2:618c8c4c4188153d598c21cd8c6a81e378736fd6,arxiv+semanticscholar,exclude,X-type,reasoning method,S2s
+181,E0422,arxiv:2404.12897,arxiv,exclude,X-type,encoder training method,S2s
+182,E3034,arxiv:2608.05790,arxiv,exclude,X-type,blockchain agent framework,S2s
+183,E0199,arxiv:2311.04205,arxiv,exclude,X-type,prompting method,S2s
+184,E5115,list:L4#0475,list,exclude,X-type,video RFT method,S2s
+185,E2392,arxiv:2603.02909,arxiv,exclude,X-type,event extraction method,S2s
+186,E0011,arxiv:2303.03186,arxiv,exclude,X-type,evaluation study of ChatGPT on existing tasks,S2s
+187,E5011,list:L4#0338,list,exclude,X-model,procedural cooperation environments for RL agents,S2s
+188,E1297,arxiv:2505.00031,arxiv,exclude,X-type,self-training method,S2s
+189,E4421,list:L2#0261,list,exclude,X-type,evaluation framework and leaderboard,S2s
+190,E3496,gh:geralt-targaryen/awesome-education-llm,github,exclude,X-type,curated list,S2s
+191,E5526,s2:56a20d953a1d62131687d138303c631e38680724,semanticscholar,exclude,X-type,knowledge graph construction system,S2s
+192,E0652,arxiv:2409.01893;s2:36dfe38c6638330c88a4ae1d31597964ba64354c,arxiv+semanticscholar,exclude,X-type,long-context instruction data synthesis for SFT,S2s
+193,E1789,arxiv:2509.11078;s2:e8082e365d248f44e68fa16858ddf51953bdd8e4,arxiv+semanticscholar,exclude,X-type,patient simulation framework,S2s
+194,E0368,arxiv:2403.15214,arxiv,exclude,X-type,synthetic-data study for classifiers,S2s
+195,E2536,arxiv:2604.09606,arxiv,exclude,X-gen,stress testing with existing AIR-BENCH prompts,S2s
+196,E0128,arxiv:2309.06809,arxiv,exclude,X-type,VLM training method,S2s
+197,E1094,arxiv:2502.19545,arxiv,exclude,X-type,QA pipeline study,S2s
+198,E3797,gh:robusr/huginn,github,exclude,X-type,data analysis agent,S2s
+199,E3056,arxiv:2608.12253,arxiv,exclude,X-type,multi-agent RL study,S2s
+200,E1516,arxiv:2506.14205;s2:d3944d49c26173e17c7ae05694e15d968f7bde16,arxiv+semanticscholar,unsure,,LLM-synthesised computer-use tasks with difficulty levels; check environment (I4) and grading (I3),S2s
+201,E4151,list:L1#0172,list,exclude,X-type,user study,S2s
+202,E0706,arxiv:2409.18892,arxiv,exclude,X-gold,synthesised open prompts scored without a program gold,S2s
+203,E4913,list:L4#0207,list,exclude,X-type,fine-tuning method,S2s
+204,E1667,arxiv:2508.05728,arxiv,exclude,X-type,coding assistant,S2s
+205,E1700,arxiv:2508.11975,arxiv,exclude,X-type,chart self-improvement method with synthetic training data,S2s
+206,E3381,gh:chaosync-org/awesome-ai-agent-testing,github,exclude,X-type,curated list,S2s
+207,E2529,arxiv:2604.07981;s2:48190a97ab02148c1f2ea302e8c21411247a5d63,arxiv+semanticscholar,unsure,,automatically synthesised atomic-skill datasets used for RL; method paper; check release and gold,S2s
+208,E3220,arxiv:2609.34348,arxiv,exclude,X-type,interpretability method,S2s
+209,E3294,gh:alestolfo/lm-arithmetic,github,exclude,X-type,interpretability code,S2s
+210,E1819,arxiv:2509.19456,arxiv,exclude,X-type,position paper,S2s
+211,E0842,arxiv:2411.07186,arxiv,exclude,X-gen,bioacoustics model; its benchmark is assembled from existing labelled datasets,S2s
+212,E1348,arxiv:2505.13426;list:L4#0335;s2:a742eb7d57e4e4f8457898ac6c15b9177a1e6769,arxiv+list+semanticscholar,exclude,X-interactive,RL environment of visual games,S2s
+213,E1531,arxiv:2506.17847;s2:429bbcdde1b24101b4c9dce0bae5918b2aff1595,arxiv+semanticscholar,exclude,X-type,comparison of tabular data libraries,S2s
+214,E5031,list:L4#0362;list:L4#0490,list,exclude,X-type,VLM RL model,S2s
+215,E4624,list:L2#0490,list,exclude,X-type,LLMOps tool,S2s
+216,E0346,arxiv:2403.06734,arxiv,exclude,X-type,EMS assistant system,S2s
+217,E2367,arxiv:2602.21193,arxiv,unsure,,synthetic terminal-task generation pipeline with an open dataset; check gold and release of generator,S2s
+218,E2455,arxiv:2603.19182;s2:64d0e5b868292ca4095499e4d08e8fc51397cbbc,arxiv+semanticscholar,exclude,X-type,reasoning architecture,S2s
+219,E1293,arxiv:2504.21561;s2:6c3efe0d2d7393a64d2729f7d355de78d9422bee;s2:e6876d73d5aa06e09328d8ddf240c8a800a62667,arxiv+semanticscholar,exclude,X-type,agent training method,S2s
+220,E5495,s2:4a0d26167c8eccfc8c5092634cc3663e2352ed55,semanticscholar,exclude,X-type,program synthesis with proofs,S2s
+221,E3096,arxiv:2608.25460;s2:63a26ae1d0ba96b41fd37ad2d468d82d96f61ad7,arxiv+semanticscholar,exclude,X-type,auditor training,S2s
+222,E4047,list:L1#0040,list,exclude,X-gen,perturbed versions of existing logical reasoning datasets,S2s
+223,E3865,gh:soulfareed/llm-flashcard-generator,github,exclude,X-type,flashcard app,S2s
+224,E2243,arxiv:2601.16964;s2:ced59248a474ab3cf9ea8371c64931e2ae133d7d,arxiv+semanticscholar,include,,LLM-generated driving scenarios with simulation rollouts and rule-based labels; MCQ benchmark; code released,S2s
+225,E5075,list:L4#0421,list,exclude,X-type,GUI agent RL method,S2s
+226,E3874,gh:storytellingengineer/genai-coverletter-assistant,github,exclude,X-type,cover letter app,S2s
+227,E3663,gh:marcelusfernandes/reasoning-environments,github,exclude,X-type,thesis essay,S2s
+228,E0450,arxiv:2405.09335,arxiv,exclude,X-type,QA data-generation method,S2s
+229,E3495,gh:geohang/terraagent,github,exclude,X-type,code-to-app agent,S2s
+230,E0196,arxiv:2311.01689;s2:90a9f862a478476881538c6a75b7b55d8aebe3cd,arxiv+semanticscholar,exclude,X-type,distillation method,S2s
+231,E0071,arxiv:2305.15041,arxiv,exclude,X-type,study of synthetic-data faithfulness for classifiers,S2s
+232,E4606,list:L2#0472,list,exclude,X-type,framework,S2s
+233,E4879,list:L4#0165,list,exclude,X-type,VLM RL method in simulators,S2s
+234,E4209,list:L2#0006,list,exclude,X-type,news line about added tools,S2s
+235,E0305,arxiv:2402.13125;list:L5#0040,arxiv+list,exclude,X-gold,LLM examiner asks questions and judges; no program gold,S2s
+236,E5231,list:L5#0043,list,exclude,X-type,contamination detection method with benchmarks for detectors,S2s
+237,E1727,arxiv:2508.18167,arxiv,exclude,X-type,training-data pipeline for conversational timing,S2s
+238,E1461,arxiv:2506.04723,arxiv,exclude,X-type,RL analysis framework,S2s
+239,E0478,arxiv:2405.18035,arxiv,exclude,X-type,ABSA method,S2s
+240,E4983,list:L4#0301;list:L4#0386,list,exclude,X-type,search RL method,S2s
+241,E3819,gh:sambavjetty/ai-agentic-chatbot,github,exclude,X-type,chatbot,S2s
+242,E1616,arxiv:2507.18305;s2:b08406ed920a6c41dfaaa3575336fd4a49c75351,arxiv+semanticscholar,exclude,X-type,backdoor attack,S2s
+243,E4242,list:L2#0042,list,exclude,X-date,PlanBench first version 2022,S2s
+244,E1826,arxiv:2509.21294,arxiv,exclude,X-type,instruction-tuning dataset,S2s
+245,E1249,arxiv:2504.12553,arxiv,unsure,,Persian alignment benchmark with a synthetically generated split; grading not stated in abstract,S2s
+246,E3172,arxiv:2609.18496,arxiv,exclude,X-type,cybersecurity models,S2s
+247,E4073,list:L1#0084,list,exclude,X-date,2021 survey,S2s
+248,E0397,arxiv:2404.04619;s2:5791def0ca4c1f3728625a0a7eb696cef8e0c684,arxiv+semanticscholar,exclude,X-type,embodied agent distillation method,S2s
+249,E0588,arxiv:2407.09503,arxiv,exclude,X-gold,LLM suggestions rated by human annotators,S2s
+250,E2418,arxiv:2603.11226,arxiv,unsure,,constraint-based program synthesis of execution-reasoning tasks with difficulty levels and verifiable rewards; check release,S2s
+251,E0869,arxiv:2411.19710,arxiv,exclude,X-type,study of RAG dataset generation,S2s
+252,E3986,gh:yczhou001/awesome-medical-llm-agent,github,exclude,X-type,survey list,S2s
+253,E4567,list:L2#0430,list,exclude,X-type,model,S2s
+254,E5224,list:L5#0034,list,exclude,X-type,contamination analysis,S2s
+255,E1887,arxiv:2510.04081,arxiv,exclude,X-type,reasoning-data synthesis for SFT,S2s
+256,E3250,gh:0xa1bed0/mkenv,github,exclude,X-type,sandboxed dev environment tool,S2s
+257,E0752,arxiv:2410.08172,arxiv,exclude,X-type,evaluation framework for generated robot tasks,S2s
+258,E5079,list:L4#0427,list,exclude,X-type,GUI agent model,S2s
+259,E0019,arxiv:2303.16189,arxiv,exclude,X-type,planning method for RL policies,S2s
+260,E1965,arxiv:2510.25384,arxiv,exclude,X-type,therapy conversation corpus,S2s
+261,E0597,arxiv:2407.13690,arxiv,exclude,X-type,training-data synthesis for existing math problems,S2s
+262,E2079,arxiv:2512.00706,arxiv,exclude,X-type,hallucination mitigation method,S2s
+263,E5047,list:L4#0387,list,exclude,X-type,search RL method,S2s
+264,E5348,s2:0ae0d6a0022b1fdd8770d9df407e74d5fe80bd05,semanticscholar,exclude,X-type,SVA data synthesis for training,S2s
+265,E5781,s2:babad52d22107970af963104839cdb5ffa30122e,semanticscholar,exclude,X-type,comparative code-generation study,S2s
+266,E4518,list:L2#0372,list,exclude,X-type,training guide,S2s
+267,E0003,arxiv:2301.08193;s2:336c242e64a056026090e276ba855f83c839164d,arxiv+semanticscholar,exclude,X-model,method for Japanese sentence embeddings; its STS benchmark is for embedding models and human-labelled,S2s
+268,E4690,list:L3#0038,list,exclude,X-type,survey,S2s
+269,E3108,arxiv:2608.27391,arxiv,include,,QA over documents sampled from a synthetic temporal knowledge base of generated firms,S2s
+270,E5673,s2:8cf56e2bc7ca5bf1cd6244390e0e41cbe7f1d14f,semanticscholar,unsure,,generated agentic environments from solved mechanisms with inherited scoring (VHD-Play); stateful tools may fail I4; written-out variant mentioned,S2s
+271,E1301,arxiv:2505.00903,arxiv,exclude,X-type,visualisation tool,S2s
+272,E3529,gh:hazyresearch/aisys-building-blocks,github,exclude,X-type,reading list,S2s
+273,E1111,arxiv:2503.02240;s2:1e7f465f08bbc4b3e8a6b93b03b5c8547a6d333a,arxiv+semanticscholar,unsure,,text-to-SQL synthesis framework over synthetic databases with executable SQL gold; training data; check I1 and gold,S2s
+274,E3660,gh:macrocosm-os/apex,github,exclude,X-type,decentralised compute platform,S2s
+275,E1514,arxiv:2506.13558,arxiv,exclude,X-type,driving scene generation,S2s
+276,E0559,arxiv:2406.19292,arxiv,unsure,,synthetic numerical key-value retrieval tasks used for fine-tuning; generated with gold by construction; check I1,S2s
+277,E5281,list:L5#0097,list,exclude,X-type,contamination measure,S2s
+278,E0283,arxiv:2402.04236,arxiv,exclude,X-type,VLM training method,S2s
+279,E4246,list:L2#0046,list,exclude,X-date,2021 dataset,S2s
+280,E0961,arxiv:2501.09236;s2:6f0e3dea5f1794a3cacf3b9737b175c1faf5f96d;s2:955dda0250fbc644ebfb55c8422de7e51978c92a,arxiv+semanticscholar,unsure,,dataset of bug-injected screenshots of canvas apps for VLM bug detection; labels fixed by injection; check code and I1,S2s
+281,E0453,arxiv:2405.11461,arxiv,exclude,X-type,retrieval system,S2s
+282,E4698,list:L3#0047,list,unsure,,workflow generation benchmark with generated graph workflows and graph-matching evaluation; check gold source,S2s
+283,E3442,gh:elder-plinius/obliteratus,github,exclude,X-type,refusal-removal toolkit,S2s
+284,E0715,arxiv:2410.00182,arxiv,exclude,X-type,evaluation study on existing tweets,S2s
+285,E3810,gh:saagpatel/applykit,github,exclude,X-type,job application tool,S2s
+286,E3219,arxiv:2609.34301,arxiv,exclude,X-type,molecular model,S2s
+287,E1701,arxiv:2508.12685,arxiv,exclude,X-type,agentic dialogue data generation,S2s
+288,E5243,list:L5#0055,list,exclude,X-type,pretraining data detection method,S2s
+289,E1932,arxiv:2510.15502,arxiv,exclude,X-type,RL sampling method,S2s
+290,E4602,list:L2#0468,list,exclude,X-type,library,S2s
+291,E2717,arxiv:2605.17565;s2:f6980e38b18fc459ffa476ab73fc3b470580b618,arxiv+semanticscholar,exclude,X-type,study of chess-trained models,S2s
+292,E1050,arxiv:2502.12150,arxiv,exclude,X-type,study of LLM idiosyncrasies,S2s
+293,E4210,list:L2#0007;list:L2#0151,list,exclude,X-type,evaluation platform,S2s
+294,E5112,list:L4#0470,list,unsure,,spatial referring VLM with a large automatically built QA dataset and a benchmark (RefSpatial-Bench); check generation and gold,S2s
+295,E3759,gh:polan0416/ares,github,exclude,X-type,KGQA method,S2s
+296,E2804,arxiv:2606.02568;s2:fa9590b820b08248a397e408ec9019ad0a0ae647,arxiv+semanticscholar,exclude,X-gen,"cases from real inpatient admissions, queried through counterpart agents",S2s
+297,E5326,s2:0288bb03b4bb6d7e9e8cb0dc2d06c71136ee871e,semanticscholar,exclude,X-type,RTL verification method,S2s
+298,E1231,arxiv:2504.07989,arxiv,exclude,X-type,small language model study,S2s
+299,E0384,arxiv:2404.01019;s2:8719833751cf1bfc779c944fc7954a337b2c0833,arxiv+semanticscholar,exclude,X-type,training method,S2s
+300,E2896,arxiv:2606.24679,arxiv,exclude,X-type,pipeline construction method,S2s
+301,E2331,arxiv:2602.15197,arxiv,exclude,X-interactive,"tool environments needing interaction, including chess play",S2s
+302,E0447,arxiv:2405.07623,arxiv,exclude,X-type,debiasing method,S2s
+303,E1423,arxiv:2506.00411,arxiv,exclude,X-type,robot VLA model and demonstrations,S2s
+304,E3059,arxiv:2608.13069,arxiv,exclude,X-type,fine-tuning study,S2s
+305,E4494,list:L2#0345;list:L2#0346,list,exclude,X-date,2021 model,S2s
+306,E1030,arxiv:2502.08991,arxiv,exclude,X-type,theory of task generalisation,S2s
+307,E1744,arxiv:2508.21565,arxiv,exclude,X-type,comparative VLM study with a fine-tuning dataset,S2s
+308,E4359,list:L2#0185,list,exclude,X-type,evaluation platform,S2s
+309,E4731,list:L4#0002,list,exclude,X-type,survey news,S2s
+310,E5019,list:L4#0349,list,exclude,X-type,RL library,S2s
+311,E2572,arxiv:2604.16472;s2:cd5f6a1bc04978af574137cabfa3a8611b47e44a,arxiv+semanticscholar,exclude,X-interactive,negotiation environment against opponents,S2s
+312,E4383,list:L2#0219,list,exclude,X-date,2020 benchmark of existing datasets,S2s
+313,E4847,list:L4#0129,list,exclude,X-type,test-time RL method,S2s
+314,E0650,arxiv:2409.01369,arxiv,exclude,X-type,training method,S2s
+315,E1614,arxiv:2507.18055,arxiv,exclude,X-type,synthetic review study,S2s
+316,E5211,list:L5#0018,list,exclude,X-type,contamination analysis,S2s
+317,E4703,list:L3#0052,list,exclude,X-type,recommender user simulation framework,S2s
+318,E4741,list:L4#0013,list,exclude,X-type,model,S2s
+319,E0803,arxiv:2410.16811,arxiv,exclude,X-type,clinical data synthesis method,S2s
+320,E4314,list:L2#0116,list,exclude,X-gen,100 written malicious instructions,S2s
+321,E0294,arxiv:2402.09579;s2:aa644efb379a9a652ea15f8623c49c3295600d55,arxiv+semanticscholar,exclude,X-type,case studies of LLMs in energy modelling,S2s
+322,E5645,s2:825dd6f2ac77aeb3c3a43010c4abd04f7913d515,semanticscholar,unsure,,generated functional web environments with verifiable task evaluators for GUI agent training; check I4 and release,S2s
+323,E0603,arxiv:2407.17734,arxiv,exclude,X-type,pathology VLM training method,S2s
+324,E3813,gh:saeedheidary/construction-graph-reasoning,github,exclude,X-type,paper companion for construction monitoring,S2s
+325,E1429,arxiv:2506.00914,arxiv,exclude,X-type,embedding analysis,S2s
+326,E1485,arxiv:2506.08440;list:L4#0514;s2:e5f29e2ea16298699d7f3c1e46cca4df75896b1d,arxiv+list+semanticscholar,exclude,X-type,VLA RL method,S2s
+327,E2300,arxiv:2602.06053,arxiv,exclude,X-type,speech model,S2s
+328,E5169,list:L4#0535,list,exclude,X-type,medical MLLM,S2s
+329,E4126,list:L1#0145,list,exclude,X-gen,curated misinformation benchmark built from knowledge sources with human checks,S2s
+330,E4175,list:L1#0197,list,exclude,X-type,leaderboard,S2s
+331,E2261,arxiv:2601.21083;s2:5e0fae31ed7f63e1b7595e6c2674b945f23130c6,arxiv+semanticscholar,exclude,X-interactive,RL environment for incident-response agents,S2s
+332,E2361,arxiv:2602.19418,arxiv,exclude,X-type,adversarial attack,S2s
+333,E5640,s2:804356bb7e8cc7b8735cb4a3cf37d5a4de315742,semanticscholar,unsure,,automatically generated counterfactual image-caption pairs for testing multimodal models; labels fixed by generation; check I1 and code,S2s
+334,E5184,list:L4#0552,list,exclude,X-type,DRG coding RL on clinical notes,S2s
+335,E1923,arxiv:2510.13835,arxiv,exclude,X-interactive,conversational data analysis with simulated user interaction,S2s
+336,E0492,arxiv:2406.02787,arxiv,include,,instantiated propositional deductive and abductive logic datasets with difficulty levels; code and data released,S2s
+337,E5799,s2:c087b38e1f3a44f0d3c0152f0524fba659c6bc44,semanticscholar,exclude,X-type,power-system agent,S2s
+338,E5960,s2:fa1ff4abd19ec6aaa2815db73396bdafc28efeb6,semanticscholar,exclude,X-type,grid stability ML study,S2s
+339,E5604,s2:72e398a3d8037cd70d7018f1140ee7974a690fe1,semanticscholar,exclude,X-type,framework for synthetic data utility,S2s
+340,E4227,list:L2#0027;list:L2#0182,list,exclude,X-gen,human-labelled evaluator benchmark,S2s
+341,E5722,s2:a246e3e93d40857b2bf2cc0a9c2e5d16e2c448fe,semanticscholar,exclude,X-type,synthetic text framework,S2s
+342,E0982,arxiv:2501.18511,arxiv,exclude,X-type,chat dataset and post-training study,S2s
+343,E1782,arxiv:2509.08940,arxiv,exclude,X-type,method for comparing text-to-image models,S2s
+344,E1009,arxiv:2502.05163;s2:6663c443a6218903d7e364f03ae8a3b1fe127043,arxiv+semanticscholar,exclude,X-type,safety data generation method,S2s
+345,E3849,gh:shreyshringare/hallucinet_round2,github,exclude,X-type,hallucination detection app,S2s
+346,E0872,arxiv:2412.01824,arxiv,exclude,X-type,image generation model,S2s
+347,E1222,arxiv:2504.05180,arxiv,unsure,,LLM-driven generation of RTL and netlist graph data with an evaluation suite; check whether tasks and gold are generated,S2s
+348,E1351,arxiv:2505.13990;s2:a243f0133b03105547c220966629651d59237b96,arxiv+semanticscholar,exclude,X-type,instruction-following SFT data method,S2s
+349,E2026,arxiv:2511.10689;s2:ba21b86ff0ee478387606bd007be1a14ae9ae26a,arxiv+semanticscholar,exclude,X-type,bias study,S2s
+350,E2458,arxiv:2603.20311;s2:c8667de96d2d909b50112818f67249faa15195ff,arxiv+semanticscholar,exclude,X-type,pipeline-generation agent,S2s
+351,E2541,arxiv:2604.10014,arxiv,exclude,X-type,bias evaluation on existing tasks,S2s
+352,E1375,arxiv:2505.17735,arxiv,exclude,X-type,agent safety training-data method,S2s
+353,E3885,gh:tahircarrim/llm-test-framework,github,exclude,X-gold,LLM-synthesised test questions graded by tiered LLM judges,S2s
+354,E2259,arxiv:2601.19924,arxiv,include,,optimisation-modelling benchmark with controllable complexity over canonical problem generators,S2s
+355,E4988,list:L4#0306;list:L4#0392,list,exclude,X-type,retrieval RL method,S2s
+356,E2018,arxiv:2511.09907;s2:f4584d5b2b79508e523324e6af7bf8307a945500,arxiv+semanticscholar,exclude,X-type,problem-generator training method,S2s
+357,E4673,list:L3#0017,list,unsure,,RAG benchmark built by an LLM pipeline from news with noise injection; some splits (negative rejection) have labels fixed by construction; check gold,S2s
+358,E1218,arxiv:2504.04740,arxiv,exclude,X-type,preference-data method,S2s
+359,E2207,arxiv:2601.09953,arxiv,exclude,X-type,difficulty estimation study,S2s
+360,E1304,arxiv:2505.01091,arxiv,exclude,X-type,medical generative model,S2s
+361,E2732,arxiv:2605.20873;s2:83e9766dd1ddcded923d083bbf7c1b612c200d74,arxiv+semanticscholar,unsure,,constraint-driven synthesis of planning problems with difficulty control and verification checklists; check grading,S2s
+362,E4890,list:L4#0180,list,exclude,X-type,RL algorithm,S2s
+363,E1822,arxiv:2509.20414,arxiv,exclude,X-type,3D scene synthesis agent,S2s
+364,E3915,gh:troyscott/dp600-flash,github,exclude,X-type,study app,S2s
+365,E3241,arxiv:2609.38912;s2:bf4232efa292e60d22632dc9db3b8e976497bd11,arxiv+semanticscholar,exclude,X-type,agent harness method,S2s
+366,E1400,arxiv:2505.22308,arxiv,exclude,X-type,pretraining study,S2s
+367,E5601,s2:7035132d122d67323b4c8eb5acd007c69899fa92,semanticscholar,exclude,X-type,review,S2s
+368,E1142,arxiv:2503.09730;s2:043aef64488f36fad56b71fb852c5cb027e87245,arxiv+semanticscholar,exclude,X-type,theorem-proving method,S2s
+369,E3841,gh:shantanurathore/llm-usecases-physician-narrative-generator,github,exclude,X-type,narrative generator demo,S2s
+370,E1021,arxiv:2502.06601,arxiv,exclude,X-type,"amortised inference study, not language models",S2s
+371,E2226,arxiv:2601.13581;s2:8d8a49b4791d316fa7a2b48bef3c52bbf8eb8c89,arxiv+semanticscholar,exclude,X-type,scam detection framework from real cases,S2s
+372,E4011,gh:zhixin612/awesome-papers-lmsys,github,exclude,X-type,paper feed,S2s
+373,E4664,list:L3#0002,list,exclude,X-type,survey,S2s
+374,E1378,arxiv:2505.18383,arxiv,exclude,X-type,language model,S2s
+375,E0102,arxiv:2307.08925,arxiv,exclude,X-type,review,S2s
+376,E1104,arxiv:2503.01493;s2:2ddcbb6189731a8e4e088dff15ae3f333b7752e6,arxiv+semanticscholar,exclude,X-type,language model release,S2s
+377,E2232,arxiv:2601.15120;s2:4cff615f90c2116d4be31a16823cd43b944a6645,arxiv+semanticscholar,exclude,X-type,tool-agent training method,S2s
+378,E0695,arxiv:2409.16416;s2:abdda956e3edfe6290daaf0654a15a2ff814eb3b,arxiv+semanticscholar,exclude,X-type,prompt-technique selection method,S2s
+379,E5720,s2:a1b4fe2760ba941ae0dd7d9f39b4210d22ee6e73,semanticscholar,exclude,X-gen,QA benchmark ported from WebQuestions with SPARQL annotations,S2s
+380,E4300,list:L2#0102,list,exclude,X-date,2021 benchmark,S2s
+381,E2087,arxiv:2512.02230,arxiv,exclude,X-interactive,agent company environment with simulated colleagues,S2s
+382,E4252,list:L2#0052,list,exclude,X-date,2019 benchmark,S2s
+383,E4189,list:L1#0216,list,exclude,X-gen,repurposes existing datasets with simulated language feedback (MINT),S2s
+384,E1393,arxiv:2505.20321;s2:c2fa76251b8fe4ddda6e69728ef1deb2de302917,arxiv+semanticscholar,include,,template-generated question/SQL/answer triples over a fixed biomedical database; execution gold; code public,S2s
+385,E5934,s2:f0c227e1522668e4a1d2c4d7657d1bb1919558a5,semanticscholar,exclude,X-type,fault injection testing,S2s
+386,E5541,s2:5aa1b492c4e9a086a62c67995f6962eb566b2637,semanticscholar,exclude,X-type,interleaved reasoning model and training data,S2s
+387,E4702,list:L3#0051,list,exclude,X-gen,VimGolf challenges collected from the community in a gym,S2s
+388,E5788,s2:bd48466ffbce79f745a2b519e62f4e5ba5fdbd58,semanticscholar,exclude,X-type,review,S2s
+389,E5126,list:L4#0486,list,exclude,X-type,spatial MLLM,S2s
+390,E4937,list:L4#0235;list:L4#0261,list,exclude,X-type,RL training study,S2s
+391,E3411,gh:darkadsterra-cloud/cinegenesis1.0,github,exclude,X-type,filmmaking software,S2s
+392,E4564,list:L2#0427,list,exclude,X-type,model,S2s
+393,E3983,gh:yanliang3612/awesome-generative-ai-for-material-discovery,github,exclude,X-type,curated list,S2s
+394,E0604,arxiv:2407.18940,arxiv,exclude,X-model,retrieval benchmark for retrieval systems; questions expert-examined or edited,S2s
+395,E1246,arxiv:2504.11919,arxiv,exclude,X-type,CoT data generation for SFT,S2s
+396,E3167,arxiv:2609.16069,arxiv,exclude,X-type,tabular diffusion,S2s
+397,E5567,s2:64a95a55f46fa11d4d0c511d88ba980d52eb2d39,semanticscholar,exclude,X-type,dental LLM comparison,S2s
+398,E2890,arxiv:2606.21597;s2:6399f1cb2729d41f707e620ad9dce38f41789cee,arxiv+semanticscholar,exclude,X-type,taxonomy construction,S2s
+399,E1578,arxiv:2507.06484,arxiv,exclude,X-type,3D environment generation for pretraining,S2s
+400,E0432,arxiv:2404.16906,arxiv,exclude,X-type,optimisation method,S2s
+401,E4136,list:L1#0156,list,exclude,X-date,2022 paper,S2s
+402,E2591,arxiv:2604.19048,arxiv,exclude,X-type,PEFT method,S2s
+403,E2693,arxiv:2605.12798,arxiv,exclude,X-type,misalignment study,S2s
+404,E1953,arxiv:2510.22594,arxiv,exclude,X-type,ICL theory,S2s
+405,E0120,arxiv:2308.12033;s2:f53a4f34757d1f237446b4d887d5323f2a17ed02,arxiv+semanticscholar,exclude,X-type,prompting method,S2s
+406,E0155,arxiv:2310.05634,arxiv,unsure,,dataset built by question generation from a knowledge graph with automatic metrics; generation and gold need checking,S2s
+407,E5888,s2:de02ebe789115b7d09ae6660056d7b2226e79203,semanticscholar,exclude,X-type,review,S2s
+408,E2799,arxiv:2606.00320,arxiv,exclude,X-type,risk control method,S2s
+409,E3041,arxiv:2608.06933;s2:4338f36688868e28cee15c74e45b6476fc0087da,arxiv+semanticscholar,exclude,X-gen,environment asking models to write questions; no generated task instances with program gold,S2s
+410,E5830,s2:cbafdab16a90c14bbd15ed67c87928053ba5542f,semanticscholar,exclude,X-type,healthcare simulation study,S2s
+411,E1327,arxiv:2505.08492;s2:9a97b86b09638dbcab45b123c3da609883cd3d06,arxiv+semanticscholar,unsure,,PDDL problem generator producing domain-problem-plan tuples with automatic plan validity; method paper; check release,S2s
+412,E3664,gh:mariamsayedd/worldspin,github,exclude,X-type,learning app,S2s
+413,E2265,arxiv:2601.21558;s2:c41a2e98b2972ecbeea65e221c3dd3d834589579,arxiv+semanticscholar,unsure,,synthesises code-executable rule-verifiable environments for RL from QA traces; released; check I4 and I3,S2s
+414,E3568,gh:jack-sherman01/awesome-learning4safe-contact-rich-tasks,github,exclude,X-type,paper collection,S2s
+415,E1639,arxiv:2508.01008,arxiv,exclude,X-type,text-to-image training dataset,S2s
+416,E0295,arxiv:2402.10176,arxiv,exclude,X-type,instruction-tuning dataset of solutions to existing problems; not an evaluation or RLVR task release,S2s
+417,E5345,s2:098888755235caa9080bf8cc9966427757877480,semanticscholar,exclude,X-type,tool poisoning defence,S2s
+418,E0009,arxiv:2302.08143,arxiv,exclude,X-type,method study of meta prompt tuning,S2s
+419,E0471,arxiv:2405.16533;s2:ca96d3b24761d3d9725a97af147b797834661468,arxiv+semanticscholar,exclude,X-type,tool-use framework,S2s
+420,E0194,arxiv:2311.00998,arxiv,exclude,X-type,NMT benchmarking study on existing data,S2s
+421,E0840,arxiv:2411.06159;s2:466a2e899365813673fa9f917e92b3b0a0b601e6;s2:484e4198925ca8b415facf3bdb9d7735ab633621;s2:f96e38338045a39e4fda0648aa95b68e0dc646c3,arxiv+semanticscholar,exclude,X-type,literature review generation method,S2s
+422,E1376,arxiv:2505.17987;s2:e8d79056f008ba7ae63e29576d39e9f1034ee998,arxiv+semanticscholar,exclude,X-type,sensor sequence synthesis,S2s
+423,E0349,arxiv:2403.07815,arxiv,exclude,X-type,time-series forecasting model,S2s
+424,E2675,arxiv:2605.09855,arxiv,exclude,X-type,federated synthetic tables,S2s
+425,E4045,list:L1#0038,list,exclude,X-type,reasoning framework,S2s
+426,E0376,arxiv:2403.16909,arxiv,exclude,X-type,synthetic-data analysis,S2s
+427,E5357,s2:10ec533e50fe00e0df18b663695609d449b71719,semanticscholar,exclude,X-type,SysML generation pipeline,S2s
+428,E1850,arxiv:2509.24384,arxiv,exclude,X-gen,curated harmful prompts with model outputs for judging metrics,S2s
+429,E1272,arxiv:2504.16414,arxiv,include,,multi-hop questions generated over a literature-derived chemistry knowledge graph; LLM benchmark,S2s
+430,E2859,arxiv:2606.17383,arxiv,exclude,X-type,validation framework,S2s
+431,E5373,s2:176db26d8e4ad5403931b0092795c0c0ffcc486b,semanticscholar,exclude,X-gen,test synthesis for existing competition problems,S2s
+432,E2301,arxiv:2602.06413;s2:694f08822f8e6c0e87dca23474f720209a42c708,arxiv+semanticscholar,exclude,X-type,theory of long-horizon reasoning,S2s
+433,E4327,list:L2#0130;list:L2#0131,list,exclude,X-date,2022 human preference data,S2s
+434,E2600,arxiv:2604.20926,arxiv,exclude,X-type,world-model training data method,S2s
+435,E4049,list:L1#0045;list:L1#0067,list,exclude,X-type,ChatGPT study,S2s
+436,E4554,list:L2#0417,list,exclude,X-type,model,S2s
+437,E0148,arxiv:2310.01119,arxiv,exclude,X-type,synthetic-data fine-tuning study,S2s
+438,E0625,arxiv:2408.08624,arxiv,exclude,X-gen,clinical QA pairs written by humans and an LLM and verified by people,S2s
+439,E4436,list:L2#0276,list,exclude,X-gen,curated olympiad problems (leaderboard link),S2s
+440,E3124,arxiv:2609.00184,arxiv,include,,fictional simulated event worlds for knowledge-insertion evaluation; gold from the simulation,S2s
+441,E3417,gh:davidzuma/chesslm,github,exclude,X-type,chess-playing demo,S2s
+442,E2167,arxiv:2601.03266,arxiv,exclude,X-type,benchmarking study on existing clinical tasks,S2s
+443,E4558,list:L2#0421,list,exclude,X-type,model,S2s
+444,E1032,arxiv:2502.09297,arxiv,exclude,X-type,theory paper,S2s
+445,E0868,arxiv:2411.18807,arxiv,exclude,X-type,3D reconstruction method,S2s
+446,E3408,gh:daniel-furman/polyglot-or-not,github,exclude,X-gen,translated factual associations from existing knowledge bases,S2s
+447,E5271,list:L5#0086,list,exclude,X-type,pretraining data detection,S2s
+448,E0267,arxiv:2401.16553,arxiv,exclude,X-type,instruction selection method,S2s
+449,E1008,arxiv:2502.04774,arxiv,exclude,X-type,instruction generation method,S2s
+450,E2802,arxiv:2606.01279,arxiv,exclude,X-type,data synthesis tool for agents,S2s
+451,E1166,arxiv:2503.15564,arxiv,exclude,X-type,tabular data synthesis,S2s
+452,E4627,list:L2#0493,list,exclude,X-type,LLM framework,S2s
+453,E2158,arxiv:2512.24119,arxiv,include,,geometry benchmark whose tasks are generated and formally verified by a generator (TrustGeoGen),S2s
+454,E3420,gh:dcrithitfireiv/llm-posttrain,github,unsure,,"programmatically generated word problems from template families with a programmatic verifier, used for RL; check generator release",S2s
+455,E5400,s2:204956e349974d4fdaea5f0e4dbc2bba49a8fb46,semanticscholar,exclude,X-type,fake news detection method,S2s
+456,E5584,s2:6a030678d0c522dd0873460f5277d99d05e16d69,semanticscholar,exclude,X-type,smart-home dataset generation for activity prediction models,S2s
+457,E5552,s2:5ec8255d621fe7ae06c4d7de3b5c9f255078e717,semanticscholar,exclude,X-type,RL data augmentation,S2s
+458,E1020,arxiv:2502.06572,arxiv,exclude,X-type,legal data generation and model,S2s
+459,E0947,arxiv:2501.03675,arxiv,exclude,X-gold,benchmark graded by a VLM judge on free-form answers,S2s
+460,E3110,arxiv:2608.27919,arxiv,exclude,X-type,financial QA fine-tuning pipeline,S2s
+461,E2765,arxiv:2605.25902;s2:69b2bc46c6fac06bbc4d0c74f464fe36e5765a2e,arxiv+semanticscholar,exclude,X-type,model diffing method,S2s
+462,E2703,arxiv:2605.13981,arxiv,exclude,X-type,energy accounting,S2s
+463,E5274,list:L5#0089,list,exclude,X-type,membership inference method and benchmark for attacks,S2s
+464,E2346,arxiv:2602.17111;s2:5e2751984ec22257993ee5be3f4326bf73b66e80,arxiv+semanticscholar,exclude,X-type,knowledge graph construction,S2s
+465,E4870,list:L4#0153,list,include,,"releases Logictree, a dynamically constructed deductive reasoning dataset used as benchmark and RL data; code and data public",S2s
+466,E5044,list:L4#0381,list,exclude,X-type,SWE RL method,S2s
+467,E3409,gh:daniel-raad/dronegym,github,exclude,X-interactive,drone navigation simulator,S2s
+468,E3795,gh:rmtew/amiga-reversing,github,exclude,X-type,reversing toolkit,S2s
+469,E4302,list:L2#0104,list,unsure,,bias benchmark suite of 8 datasets; some may be template instantiations with data-derived labels; check I2 and I3,S2s
+470,E0088,arxiv:2306.11444,arxiv,include,,"new task with formally specified generative process for its datasets (BLM); rule-based instances, multiple choice",S2s
+471,E5513,s2:502adb6b939fdbe8ee55d54b30e8f2c02dc7e158,semanticscholar,exclude,X-type,visualisation of SELinux trees,S2s
+472,E4583,list:L2#0447,list,exclude,X-type,model,S2s
+473,E4052,list:L1#0053;list:L1#0151,list,exclude,X-type,ChatGPT study,S2s
+474,E4706,list:L3#0058,list,exclude,X-type,evaluation study on existing datasets,S2s
+475,E0110,arxiv:2308.03883;s2:e3899eaf965565f947f9fef8db696bcda2732ee2,arxiv+semanticscholar,unsure,,benchmark of generated tables with labels fixed by generation spec; target methods include LLM-based ones,S2s
+476,E1562,arxiv:2507.02984;s2:5f19efcbe086b3acc9e5adda8733e448722a8072,arxiv+semanticscholar,exclude,X-type,training method,S2s
+477,E3739,gh:ora-io/awesome-ora,github,exclude,X-type,curated list,S2s
+478,E1509,arxiv:2506.11791;s2:319694295cc5f57d119bbc460ed77d1c35c83680,arxiv+semanticscholar,exclude,X-gen,tasks built from real mined vulnerabilities (rule h),S2s
+479,E2015,arxiv:2511.09586,arxiv,exclude,X-type,survey,S2s
+480,E0428,arxiv:2404.14678;s2:f02de8db178664ff4a636b47798e809d4dec8501,arxiv+semanticscholar,unsure,,3D benchmark for MLLMs with automatically constructed QA pairs; how gold is made needs checking,S2s
+481,E2852,arxiv:2606.15532;s2:fdf5e173a13acead1eab9267998b16d229521dba,arxiv+semanticscholar,exclude,X-interactive,LLM user simulator updates emotional state each turn,S2s
+482,E2625,arxiv:2604.27014,arxiv,exclude,X-type,clinical synthetic text evaluation,S2s
+483,E4331,list:L2#0135,list,exclude,X-date,2020 benchmark,S2s
+484,E3320,gh:arabelatso/skills-4-se,github,exclude,X-type,skills collection,S2s
+485,E3358,gh:billhhh/krpo_llms_rl,github,exclude,X-type,RL method code,S2s
+486,E3848,gh:shrey160/ai_playground,github,exclude,X-type,research pipeline,S2s
+487,E3359,gh:binhpdev/awesome-algorithm-auto-tools,github,exclude,X-type,curated list,S2s
+488,E4992,list:L4#0314,list,exclude,X-type,distilled training dataset,S2s
+489,E5489,s2:477f5e6b5923dd718013be4b39cf64d0da688af2,semanticscholar,exclude,X-type,meta-learning framework,S2s
+490,E5076,list:L4#0422,list,exclude,X-type,GUI grounding RL study,S2s
+491,E1315,arxiv:2505.03501,arxiv,exclude,X-type,backdoor attack,S2s
+492,E2853,arxiv:2606.15753,arxiv,exclude,X-type,embodied reasoning model,S2s
+493,E2356,arxiv:2602.18671,arxiv,exclude,X-type,hallucination detection method,S2s
+494,E1230,arxiv:2504.07421;s2:70886a79f8c61d1a11d5640f812c730197bdf7f0,arxiv+semanticscholar,exclude,X-gold,curated notebooks and LLM-judge evaluation,S2s
+495,E3661,gh:madhavkhera1/rag-crawler,github,exclude,X-type,RAG crawler,S2s
+496,E3607,gh:jzhou316/post-deepseek-r1_llm-rl,github,exclude,X-type,resource list,S2s
+497,E5737,s2:ac113a125824a17a0d1d0ca3a774deec1e2efbc5,semanticscholar,exclude,X-type,healthcare data generation,S2s
+498,E4048,list:L1#0041,list,exclude,X-date,NeSy 2022 paper,S2s
+499,E3017,arxiv:2608.00366;s2:c408fa43ae53ed3187c7a451d65cee7a17e909f6,arxiv+semanticscholar,exclude,X-type,overview report,S2s
+500,E1493,arxiv:2506.09930,arxiv,exclude,X-interactive,simulated robot manipulation suite,S2s
+501,E0498,arxiv:2406.04292,arxiv,exclude,X-type,embedding model,S2s
+502,E3586,gh:jh328-cyber/clinical-trial-reasoning,github,exclude,X-gen,evaluation over real clinical trials,S2s
+503,E3010,arxiv:2607.27964;s2:38efdd7650fc2fbd6ab2059a3c634234bb9cfd44,arxiv+semanticscholar,exclude,X-type,protocol synthesis framework,S2s
+504,E0208,arxiv:2311.08718,arxiv,exclude,X-type,uncertainty method,S2s
+505,E2922,arxiv:2607.01033,arxiv,exclude,X-type,interpretability study,S2s
+506,E5910,s2:e8ca999be9862e4c61de361c5274447c162ed046,semanticscholar,exclude,X-type,accelerator compiler,S2s
+507,E4480,list:L2#0331,list,exclude,X-date,2021 model,S2s
+508,E1797,arxiv:2509.13397,arxiv,exclude,X-type,methodology study,S2s
+509,E0362,arxiv:2403.12145,arxiv,include,,synthetic QA datasets generated from perturbed Wikidata relations; labels by construction,S2s
+510,E2277,arxiv:2601.23224;s2:1a5013c498d407918fc91eb771c952a8c27bd45a,arxiv+semanticscholar,exclude,X-type,video reasoning model,S2s
+511,E0892,arxiv:2412.06136,arxiv,exclude,X-type,data synthesis method for fine-tuning,S2s
+512,E1559,arxiv:2507.02256;s2:8e44a535c4712b3e7a7d857296a8f91997837829,arxiv+semanticscholar,exclude,X-type,reward design method,S2s
+513,E0571,arxiv:2407.03640,arxiv,exclude,X-type,survey,S2s
+514,E1894,arxiv:2510.06411,arxiv,exclude,X-type,question generation study,S2s
+515,E2116,arxiv:2512.10384,arxiv,exclude,X-gold,benchmark evaluated with GPT-4o on generated open-world answers,S2s
+516,E2964,arxiv:2607.14387,arxiv,exclude,X-gen,scenarios collected from regulations,S2s
+517,E2417,arxiv:2603.11076;s2:bb2f0d2c174a6577b3a1ccd179fa2707cff52a4b,arxiv+semanticscholar,unsure,,agentic task synthesis reverse-derived from executed real tools; check whether tools are live (I4) and gold,S2s
+518,E4736,list:L4#0008;list:L4#0367,list,exclude,X-type,RL framework,S2s
+519,E3935,gh:ventr1c/awesome-rl-based-agentic-search-papers,github,exclude,X-type,paper list,S2s
+520,E5522,s2:552dc86afa0ba2f8da0ea3a3935e5b8f882ba8ef,semanticscholar,unsure,,"mental-navigation benchmark from egocentric videos with plans verified in a simulator; check generation, I4 and code",S2s
+521,E5821,s2:c7b1da1e0d8106f4ea5028f4bf4455c85be96feb,semanticscholar,exclude,X-type,privacy text-to-SQL method,S2s
+522,E5772,s2:b5b06de0d545fa5d5dac2e0a7482db22a9e885db,semanticscholar,exclude,X-type,collostruction database,S2s
+523,E2011,arxiv:2511.09044,arxiv,exclude,X-type,review,S2s
+524,E5225,list:L5#0035,list,exclude,X-type,contamination analysis,S2s
+525,E2869,arxiv:2606.18846;s2:cc6cd512b1995bafbd902f4713c28ade35c84d2d,arxiv+semanticscholar,exclude,X-type,annotation tool,S2s
+526,E0040,arxiv:2305.03187,arxiv,exclude,X-type,IMU training-data synthesis method,S2s
+527,E4498,list:L2#0350,list,exclude,X-date,2022 model,S2s
+528,E2920,arxiv:2607.00436,arxiv,unsure,,MCQs derived from validated PHREEQC simulator scenarios; check how items are made and whether running the simulator fails I4,S2s
+529,E2574,arxiv:2604.16817;s2:d258d5250e31f29274f5c1a3e21354c8277d3f13,arxiv+semanticscholar,exclude,X-type,tabular data synthesis,S2s
+530,E0347,arxiv:2403.07076,arxiv,exclude,X-type,robot mapping method,S2s
+531,E4527,list:L2#0389,list,exclude,X-type,model,S2s
+532,E5745,s2:ae1c687063e5c3f9914de5e64e5e8c20fd8024dd,semanticscholar,exclude,X-type,protocol fuzzer,S2s
+533,E4411,list:L2#0250,list,exclude,X-type,leaderboard,S2s
+534,E5251,list:L5#0063,list,exclude,X-type,membership inference method,S2s
+535,E4793,list:L4#0070,list,exclude,X-type,reasoning model,S2s
+536,E3554,gh:iblai/vibe,github,exclude,X-type,app development toolkit,S2s
+537,E4968,list:L4#0282,list,unsure,,chemical reasoning benchmark with modular molecule operations; tasks may be constructed by program with tool-checked gold; check I2-I3,S2s
+538,E0487,arxiv:2406.00069,arxiv,exclude,X-type,decoding method,S2s
+539,E2447,arxiv:2603.17100;s2:dd9e3a524254de0bb87a0d0d0a145c9e3fddb8b1,arxiv+semanticscholar,exclude,X-type,provenance graph framework,S2s
+540,E3651,gh:lucaspecina/synthetic-research-envs,github,unsure,,synthetic research environment generator with SCM ground truth and automatic scoring; check whether agents interact (I4) and release,S2s
+541,E1537,arxiv:2506.19257,arxiv,exclude,X-type,safety training dataset,S2s
+542,E5213,list:L5#0021,list,exclude,X-type,contamination test method,S2s
+543,E1010,arxiv:2502.05165,arxiv,exclude,X-type,image compositing model,S2s
+544,E4403,list:L2#0242,list,exclude,X-type,GPU speed benchmark,S2s
+545,E3898,gh:tennisonliu/llambo,github,exclude,X-type,Bayesian optimisation method,S2s
+546,E1031,arxiv:2502.09042,arxiv,exclude,X-type,reasoning model,S2s
+547,E3158,arxiv:2609.12322,arxiv,exclude,X-type,wearable agent architecture,S2s
+548,E2840,arxiv:2606.11290,arxiv,exclude,X-type,workflow optimisation,S2s
+549,E2424,arxiv:2603.12440,arxiv,exclude,X-type,kernel optimisation framework,S2s
+550,E3011,arxiv:2607.28990;s2:a7f8347ca4e5703331613e7372c92f68cbe07207,arxiv+semanticscholar,unsure,,compiled scientific-discovery environments with hidden evidence graphs and verifiers; check generation (I2) and I4,S2s
+551,E4021,list:L1#0008,list,exclude,X-type,forecasting study,S2s
+552,E4443,list:L2#0283,list,unsure,,SEED-Bench leaderboard link; MCQs made by a model pipeline from image annotations with human checks; check gold source,S2s
+553,E4769,list:L4#0044,list,exclude,X-type,rubric reward method,S2s
+554,E4717,list:L3#0070,list,exclude,X-gold,human evaluation framework,S2s
+555,E4486,list:L2#0337,list,exclude,X-date,2022 model,S2s
+556,E2191,arxiv:2601.06747,arxiv,exclude,X-gold,LM-generated QA from curated documents with human validation,S2s
+557,E2465,arxiv:2603.22290,arxiv,exclude,X-type,embedding adaptation study,S2s
+558,E3383,gh:charlesyang030/collaborative-agents,github,exclude,X-type,tutoring agents with a fine-tuning dialogue dataset,S2s
+559,E0098,arxiv:2307.03762,arxiv,exclude,X-type,perspective paper,S2s
+560,E1016,arxiv:2502.06217;s2:4249144131e296aeb4ba708f13d65c38927c3e12,arxiv+semanticscholar,exclude,X-type,study of false positives on existing benchmarks,S2s

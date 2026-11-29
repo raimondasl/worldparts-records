@@ -1,0 +1,21 @@
+H3a run operator: hand-over for H3a amendment 2, item 2.7 (for the addendum of Sat Oct 24, item 2.9). Written 2026-10-24T17:22:27Z.
+
+Files, as committed and pushed on claude/h3a-run of raimondasl/worldparts-research (each SHA-256 is that of the committed bytes):
+- JOBS-H3A-REPL.json               eea446591139386481f88e038cd23b7c3cd333ddd9db5c444a1b1146ae5288c9  commit e972dac
+- JOBS-H3A-REPL-PLACEHOLDERS.json  fe387920e036ba74748993abe3ca163a3efcc1581f8dda7bd6f73b527fdd82cd  commit e972dac  (copy in this folder)
+- E3M-RUN2-H3A.txt                 27c39afad790a369f21274cacc329b8d5d1a41cfea3f556e3d5cd29e943665a4  commit e972dac  (copy in this folder)
+- build_repl.py                    d9d4780f7501bfda6b9479da24bc4e144d0e1e89149013ccd8b0f22d2dd44ca7  commit d5da2ea
+- inputs, committed in d5da2ea: REPLACEMENTS-E3.json 320626e6d364fc8207f372395fa16b23432244fcec1b21ab44378196c4bc89a7, SUBSAMPLE-EXT.json 5db18cf2dd9ea561268835c00e347791498902d601ceb75767e20e6222f0e031 (both equal to the hand-over); the latest scope file SCOPE-H3A-REPL-b02.jsonl 59c7bea9a583538f0d30b59250c6f77eb049e958d34ef521468c895cc26dc382 (commit cf649a3).
+
+Census X jobs: yes. Of the 14 replacement k, 10 are outside the X sample, so the jobs file has one census X job at each version on those 10 k, and 1.7's command file has the replacements' census X run at HEAD as its one added --census-run. The other 4 replacement k are in the X sample, in F3/G-ind template runs that 1.3 already names.
+The jobs file has 30 jobs: 2 census X and 28 screens (the 14 replacement k at both versions).
+
+Checks: build_repl.py, run from $H as $PY -B build_repl.py --amendment <AMENDMENTS-H3A.md at 2ff4dc1, SHA-256 c3c832d5...> (note for the addendum: the --amendment argument is beyond 2.7's printed line), exit 0. Checks 1-5 of 2.7 all hold; the placeholder copy's checks hold; the command file differs from 1.3's block by exactly the four changes of 1.7 (also by a shell diff). Check 6, the runner's --dry-run with both folders in scratch: exit 0, "30 jobs: 0 done, 0 failed, 30 to run". An independent check by two read-only agents rebuilt all three files byte-identically and found no blocker.
+
+Expected CPU-hours, from build_jobs.py's cost model only (H3a 9.1; screens by screen_cost, two per k; census X at the table's 3.0 s per draw), low / central / high:
+- screens, single-fault stations (5 k, 10 jobs): 0.51 / 0.59 / 1.33
+- screens, double-fault stations (2 k, 4 jobs): 4.71 / 4.92 / 10.25
+- screens, trains (1 k, 2 jobs): 0.18 / 0.22 / 0.55
+- screens, no-fault trains (6 k, 12 jobs): 1.08 / 1.31 / 3.29
+- census X (10 k, 2 jobs): 0.02 / 0.02 / 0.02
+- total: 6.50 / 7.06 / 15.44

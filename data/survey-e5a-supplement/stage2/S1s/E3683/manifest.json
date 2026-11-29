@@ -1,0 +1,26 @@
+{
+ "group": "E3683",
+ "started": "2026-10-09T20:05:23+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "MiniMax-AI/SynLogic"
+ ],
+ "repos": [
+  {
+   "repo": "MiniMax-AI/SynLogic",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\minimax-ai__synlogic.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3683\\repo-MiniMax-AI__SynLogic-page.html",
+   "page_final_url": "https://github.com/MiniMax-AI/SynLogic"
+  }
+ ],
+ "readme_arxiv": "2505.19641",
+ "paper": {
+  "arxiv": "2505.19641",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.19641",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3683\\paper-2505.19641.html"
+ },
+ "finished": "2026-10-09T20:05:26+00:00"
+}

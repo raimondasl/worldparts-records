@@ -1,0 +1,28 @@
+{
+ "group": "E1811",
+ "started": "2026-10-09T19:52:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2509.16543",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2509.16543",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1811\\paper-2509.16543.html"
+ },
+ "arxiv_all": [
+  "2509.16543"
+ ],
+ "repo_candidates": [
+  "HowieHwong/ChemOrch"
+ ],
+ "repos": [
+  {
+   "repo": "HowieHwong/ChemOrch",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1811\\repo-HowieHwong__ChemOrch-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1811\\repo-HowieHwong__ChemOrch-page.html",
+   "page_final_url": "https://github.com/HowieHwong/ChemOrch"
+  }
+ ],
+ "finished": "2026-10-09T19:53:02+00:00"
+}

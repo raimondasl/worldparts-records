@@ -1,0 +1,26 @@
+{
+ "group": "E4186",
+ "started": "2026-10-09T20:07:08+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "sambanova/toolbench"
+ ],
+ "repos": [
+  {
+   "repo": "sambanova/toolbench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\sambanova__toolbench.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4186\\repo-sambanova__toolbench-page.html",
+   "page_final_url": "https://github.com/sambanova/toolbench"
+  }
+ ],
+ "readme_arxiv": "2207.01206",
+ "paper": {
+  "arxiv": "2207.01206",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2207.01206",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4186\\paper-2207.01206.html"
+ },
+ "finished": "2026-10-09T20:07:11+00:00"
+}

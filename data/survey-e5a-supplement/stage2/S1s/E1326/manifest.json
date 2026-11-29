@@ -1,0 +1,37 @@
+{
+ "group": "E1326",
+ "started": "2026-10-09T19:49:19+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.07591",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.07591",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1326\\paper-2505.07591.html"
+ },
+ "arxiv_all": [
+  "2505.07591"
+ ],
+ "repo_candidates": [
+  "Junjie-Ye/MulDimIF",
+  "dair-ai/Prompt-Engineering-Guide"
+ ],
+ "repos": [
+  {
+   "repo": "Junjie-Ye/MulDimIF",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1326\\repo-Junjie-Ye__MulDimIF-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1326\\repo-Junjie-Ye__MulDimIF-page.html",
+   "page_final_url": "https://github.com/Junjie-Ye/MulDimIF"
+  },
+  {
+   "repo": "dair-ai/Prompt-Engineering-Guide",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1326\\repo-dair-ai__Prompt-Engineering-Guide-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1326\\repo-dair-ai__Prompt-Engineering-Guide-page.html",
+   "page_final_url": "https://github.com/dair-ai/Prompt-Engineering-Guide"
+  }
+ ],
+ "finished": "2026-10-09T19:49:25+00:00"
+}

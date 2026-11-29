@@ -1,0 +1,37 @@
+{
+ "group": "E1158",
+ "started": "2026-10-09T19:48:21+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2503.13992",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2503.13992",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1158\\paper-2503.13992.html"
+ },
+ "arxiv_all": [
+  "2503.13992"
+ ],
+ "repo_candidates": [
+  "facebookresearch/kolmogorov",
+  "vllm-project/vllm"
+ ],
+ "repos": [
+  {
+   "repo": "facebookresearch/kolmogorov",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1158\\repo-facebookresearch__kolmogorov-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1158\\repo-facebookresearch__kolmogorov-page.html",
+   "page_final_url": "https://github.com/facebookresearch/kolmogorov"
+  },
+  {
+   "repo": "vllm-project/vllm",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1158\\repo-vllm-project__vllm-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1158\\repo-vllm-project__vllm-page.html",
+   "page_final_url": "https://github.com/vllm-project/vllm"
+  }
+ ],
+ "finished": "2026-10-09T19:48:27+00:00"
+}

@@ -1,0 +1,46 @@
+{
+ "group": "E0110",
+ "started": "2026-10-09T19:41:31+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2308.03883",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2308.03883",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\paper-2308.03883.html"
+ },
+ "arxiv_all": [
+  "2308.03883"
+ ],
+ "repo_candidates": [
+  "northeastern-datalab/alt-gen",
+  "alex-bogatu/d3l",
+  "northeastern-datalab/santos"
+ ],
+ "repos": [
+  {
+   "repo": "northeastern-datalab/alt-gen",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\repo-northeastern-datalab__alt-gen-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\repo-northeastern-datalab__alt-gen-page.html",
+   "page_final_url": "https://github.com/northeastern-datalab/gen"
+  },
+  {
+   "repo": "alex-bogatu/d3l",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\repo-alex-bogatu__d3l-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\repo-alex-bogatu__d3l-page.html",
+   "page_final_url": "https://github.com/alex-bogatu/d3l"
+  },
+  {
+   "repo": "northeastern-datalab/santos",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\repo-northeastern-datalab__santos-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0110\\repo-northeastern-datalab__santos-page.html",
+   "page_final_url": "https://github.com/northeastern-datalab/santos"
+  }
+ ],
+ "finished": "2026-10-09T19:41:40+00:00"
+}

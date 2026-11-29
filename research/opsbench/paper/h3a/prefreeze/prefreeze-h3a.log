@@ -1,0 +1,11 @@
+2026-10-16 21:24:23 START export-check (commit c009b9e0bf5629a77ecde807ad7368d51c0bda7a)
+export 0bc65c2: /d/worldparts-data/census/src-0bc65c2 exists (not rewritten)
+export 0bc65c2: 144 blobs checked, 0 differ
+export 6613304: /d/worldparts-data/census/src-6613304 exists (not rewritten)
+export 6613304: 199 blobs checked, 0 differ
+2026-10-16 21:24:25 END rc=0 export-check
+2026-10-16 21:24:25 START controls 0bc65c2
+2026-10-16 21:31:12 END rc=0 controls 0bc65c2
+2026-10-16 21:31:12 START controls 6613304
+2026-10-16 21:50:04 END rc=0 controls 6613304
+2026-10-16 21:50:04 PREFREEZE DONE

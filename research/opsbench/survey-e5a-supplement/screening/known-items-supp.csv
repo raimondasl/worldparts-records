@@ -1,0 +1,16 @@
+list,item,benchmark_id,main_retrieved,supp_retrieved,supp_groups,supp_records,supp_arms,supp_candidates_rejected,combined_retrieved,this_round_status
+1,CLadder,arxiv:2312.04350,no,no,,,,,no,not retrieved
+1,LLM-SRBench,arxiv:2504.10415,no,no,,,,,no,not retrieved
+1,Reasoning Gym,arxiv:2505.24760,no,yes,E3732;E4995,gh:open-thought/reasoning-gym[query];list:L4#0318[list],list+query,E3454;E3733,yes,"E3732: eligible, benchmark-level overlap; E4995: record-level overlap"
+1,DiscoveryBench (synthetic split),arxiv:2407.01725,no,yes,E0567,arxiv:2407.01725[query];s2:48c83799530dc523ee01e6c1c40ad577d5c10a16[query],query,,yes,"E0567: eligible, new eligible"
+1,SWE-smith,arxiv:2504.21798,no,yes,E1294,arxiv:2504.21798[query];s2:cbdfe7c75676b6ba85f66bdffe162f5991d6f536[query],query,,yes,"E1294: eligible, new eligible"
+1,MuSR,arxiv:2310.16049,no,yes,E4235,list:L2#0035[list],list,,yes,"E4235: eligible, new eligible"
+1,StatQA,arxiv:2406.07815,no,no,,,,,no,not retrieved
+1,TimeSeriesExam,arxiv:2410.14752,no,yes,E0795,arxiv:2410.14752[query];s2:66192bfb0e27ea080cc38d6f779fe4df67168369[query],query,,yes,"E0795: eligible, new eligible"
+1,ZebraLogic,arxiv:2502.01100,no,no,,,,,no,not retrieved
+1,Corr2Cause,arxiv:2306.05836,no,no,,,,,no,not retrieved
+1,SynLogic,arxiv:2505.19641,yes,yes,E1386;E3683,arxiv:2505.19641[query];gh:minimax-ai/synlogic[query];list:L4#0317[list];s2:c4b20ea0556444a870e94ad58076ced9e21d57de[query],list+query,,yes,"E1386: record-level overlap; E3683: eligible, benchmark-level overlap"
+1,Enigmata,arxiv:2505.19914,yes,yes,E3372;E4996,gh:bytedtsinghua-sia/enigmata[query];list:L4#0319[list],list+query,,yes,"E3372: eligible, benchmark-level overlap; E4996: record-level overlap"
+2,TelemetrySuffBench,arxiv:2608.07899,no,no,,,,,no,not retrieved
+2,CausalDS,arxiv:2607.08093,no,yes,E2948,arxiv:2607.08093[query],query,,yes,"E2948: eligible, new eligible"
+2,ZebraLogic,arxiv:2502.01100,no,no,,,,,no,not retrieved

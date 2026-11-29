@@ -1,0 +1,28 @@
+{
+ "group": "E5926",
+ "started": "2026-10-09T20:28:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.16483",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.16483",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5926\\paper-2505.16483.html"
+ },
+ "arxiv_all": [
+  "2505.16483"
+ ],
+ "repo_candidates": [
+  "S1s-Z/CANOE"
+ ],
+ "repos": [
+  {
+   "repo": "S1s-Z/CANOE",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\s1s-z__canoe.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5926\\repo-S1s-Z__CANOE-page.html",
+   "page_final_url": "https://github.com/S1s-Z/CANOE"
+  }
+ ],
+ "finished": "2026-10-09T20:29:03+00:00"
+}

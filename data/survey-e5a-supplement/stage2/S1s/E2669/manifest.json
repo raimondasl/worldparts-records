@@ -1,0 +1,37 @@
+{
+ "group": "E2669",
+ "started": "2026-10-09T19:58:45+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.08766",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.08766",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2669\\paper-2605.08766.html"
+ },
+ "arxiv_all": [
+  "2605.08766"
+ ],
+ "repo_candidates": [
+  "xiaobu-coai/BUSTM",
+  "MoonshotAI/Kimi-K2.5"
+ ],
+ "repos": [
+  {
+   "repo": "xiaobu-coai/BUSTM",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2669\\repo-xiaobu-coai__BUSTM-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2669\\repo-xiaobu-coai__BUSTM-page.html",
+   "page_final_url": "https://github.com/xiaobu-coai/BUSTM"
+  },
+  {
+   "repo": "MoonshotAI/Kimi-K2.5",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2669\\repo-MoonshotAI__Kimi-K2.5-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2669\\repo-MoonshotAI__Kimi-K2.5-page.html",
+   "page_final_url": "https://github.com/MoonshotAI/Kimi-K2.5"
+  }
+ ],
+ "finished": "2026-10-09T19:58:52+00:00"
+}

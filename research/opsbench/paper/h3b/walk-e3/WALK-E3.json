@@ -1,0 +1,1062 @@
+{
+ "schema": "h3b-walk-e3/1",
+ "rule": "H3a amendment 2, items 2.1-2.7 (research main 2ff4dc1); PREREG-H3B 3.7 and 7.5",
+ "inputs": {
+  "order": {
+   "name": "E3-SUB-ORDER-H3A.json",
+   "sha256": "55b0ef08798cf11cc141487e8c0cef28649e10d3b4ba6bfff3cbaed2aeff3378"
+  },
+  "scope0": {
+   "name": "SCOPE-H3A.jsonl",
+   "sha256": "8a0daa75b06114ac0b92361312239112c64ffcdaf92144703856ddbb47e2e826"
+  },
+  "subsample": {
+   "name": "SUBSAMPLE-H3A.json",
+   "sha256": "ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549"
+  },
+  "scope_latest": {
+   "name": "SCOPE-H3A-REPL-b02.jsonl",
+   "sha256": "59c7bea9a583538f0d30b59250c6f77eb049e958d34ef521468c895cc26dc382"
+  }
+ },
+ "klists_h3a": {
+  "sha256": "d1c1215e49e7ad98a9706fd51e2d342b539d67699413c981a71faa17da7bb4e9",
+  "digest": "83adf7f2ac0e3b16bb11f81906bb6ed553343ec427e62f70a67d8d71d1eee702",
+  "round": 33231412,
+  "note": "not available to H3b; as handed over (PREREG-H3B 3.1)"
+ },
+ "h3a_klists_py_sha256": "7ca044a68494c11eb1ea990a75eac2900fccaf0cb723067e242d699198cdc7fc",
+ "writer": {
+  "identity": "the six files at the SHA-256 pinned for opsbench 1bb1760 (amendment 2, 1.1); the checkout's HEAD and clean status are checked outside this script",
+  "commit_pinned": "1bb176001bf9e60e5f2db71d75df3e01bd68b77b",
+  "files": {
+   "research/e3_manifest.py": "73623c048b5dc4523b94a468d64ffb053da9119dd80df4a6650562bf2b5bd85f",
+   "research/h3b_stage1.py": "a3c10f22a3161d9e97b8318437ec1ea9aa066e9a302d6edb395ce88eb8a0771f",
+   "research/e4_scope.py": "ce67a5d5cf7209b58691492e0e95eecebb3a597fbe33351a51fd5e2ab4d2160c",
+   "research/reported_k.py": "5cce062b3368f482ee2078be82312054b744e054544bc2fb6d8b557526bd0ba2",
+   "research/e2_census.py": "ed00c8283c2416006b63bddb5a1d483ed09f220256dba9e7021e791b16376b75",
+   "research/e2_reported.py": "47fce11451995ba424b6a677ab825debb77bbf4e6eb25be443221b188d82c8de"
+  }
+ },
+ "kept_types": [
+  "station, every pump on a drive",
+  "DOL train, valve_flow"
+ ],
+ "kept_equal_KEPT_of_e4_scope_at_1bb1760": true,
+ "subsample": {
+  "n": 23,
+  "last_position": 25,
+  "rows": [
+   {
+    "i": 1,
+    "position": 0,
+    "k": 2448,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 1
+   },
+   {
+    "i": 2,
+    "position": 1,
+    "k": 1126,
+    "type": "DOL train, fixed",
+    "kept": false,
+    "drop": 2
+   },
+   {
+    "i": 3,
+    "position": 2,
+    "k": 1306,
+    "type": "DOL train, valve_flow",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 4,
+    "position": 3,
+    "k": 1152,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 3
+   },
+   {
+    "i": 5,
+    "position": 4,
+    "k": 2163,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 4
+   },
+   {
+    "i": 6,
+    "position": 5,
+    "k": 2982,
+    "type": "DOL train, valve_flow",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 7,
+    "position": 6,
+    "k": 2027,
+    "type": "station, every pump on a drive",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 8,
+    "position": 7,
+    "k": 1854,
+    "type": "DOL train, valve_flow",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 9,
+    "position": 8,
+    "k": 1891,
+    "type": "station, every pump on a drive",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 10,
+    "position": 9,
+    "k": 2760,
+    "type": "station, every pump on a drive",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 11,
+    "position": 10,
+    "k": 1054,
+    "type": "DOL train, valve_flow",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 12,
+    "position": 11,
+    "k": 1702,
+    "type": "DOL train, fixed",
+    "kept": false,
+    "drop": 5
+   },
+   {
+    "i": 13,
+    "position": 13,
+    "k": 2147,
+    "type": "station, every pump DOL",
+    "kept": false,
+    "drop": 6
+   },
+   {
+    "i": 14,
+    "position": 14,
+    "k": 2824,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 7
+   },
+   {
+    "i": 15,
+    "position": 15,
+    "k": 2542,
+    "type": "DOL train, fixed",
+    "kept": false,
+    "drop": 8
+   },
+   {
+    "i": 16,
+    "position": 16,
+    "k": 2683,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 9
+   },
+   {
+    "i": 17,
+    "position": 17,
+    "k": 1072,
+    "type": "station, every pump DOL",
+    "kept": false,
+    "drop": 10
+   },
+   {
+    "i": 18,
+    "position": 18,
+    "k": 2976,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 11
+   },
+   {
+    "i": 19,
+    "position": 19,
+    "k": 2512,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 12
+   },
+   {
+    "i": 20,
+    "position": 20,
+    "k": 1182,
+    "type": "DOL train, valve_flow",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 21,
+    "position": 21,
+    "k": 2155,
+    "type": "station, every pump on a drive",
+    "kept": true,
+    "drop": null
+   },
+   {
+    "i": 22,
+    "position": 24,
+    "k": 2896,
+    "type": "station, mixed",
+    "kept": false,
+    "drop": 13
+   },
+   {
+    "i": 23,
+    "position": 25,
+    "k": 2474,
+    "type": "DOL train, fixed",
+    "kept": false,
+    "drop": 14
+   }
+  ]
+ },
+ "drops_by_type": {
+  "station, mixed": 8,
+  "station, every pump DOL": 2,
+  "DOL train, fixed": 4
+ },
+ "n": 14,
+ "latest_scope": {
+  "name": "SCOPE-H3A-REPL-b02.jsonl",
+  "batches": 3,
+  "positions": [
+   0,
+   179
+  ],
+  "note": "the latest scope file is the one the walk read; the SHA-256 of the earlier SCOPE-H3A-REPL-b<II>.jsonl (2.9) come from the hand-over; the default SHA-256 of SCOPE-H3A-REPL-b02.jsonl is the hand-over's value, fixed by the addendum"
+ },
+ "walk": {
+  "start_position": 26,
+  "last_position": 90,
+  "walked": 65,
+  "taken": 14,
+  "skipped": {
+   "no clean draw": 0,
+   "unsupported": 21,
+   "type not kept": 30
+  },
+  "rows": [
+   {
+    "position": 26,
+    "k": 1728,
+    "status": "ok",
+    "type": "station, every pump DOL",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 27,
+    "k": 2664,
+    "status": "ok",
+    "type": "station, every pump DOL",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 28,
+    "k": 2718,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control fixed, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 29,
+    "k": 2427,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 30,
+    "k": 1874,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control valve_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 31,
+    "k": 2328,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 32,
+    "k": 1598,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control valve_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 33,
+    "k": 1446,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 34,
+    "k": 2296,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 35,
+    "k": 1688,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 36,
+    "k": 2667,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 37,
+    "k": 2886,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 38,
+    "k": 1312,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 39,
+    "k": 1050,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 40,
+    "k": 1064,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 41,
+    "k": 1802,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 42,
+    "k": 2904,
+    "status": "ok",
+    "type": "station, every pump DOL",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 43,
+    "k": 2035,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 44,
+    "k": 1430,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2448,
+    "drop": 1
+   },
+   {
+    "position": 45,
+    "k": 1491,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 46,
+    "k": 2314,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 47,
+    "k": 1515,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 1126,
+    "drop": 2
+   },
+   {
+    "position": 48,
+    "k": 1176,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 49,
+    "k": 1354,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 50,
+    "k": 2838,
+    "status": "ok",
+    "type": "DOL train, fixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 51,
+    "k": 1864,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 52,
+    "k": 2650,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 53,
+    "k": 2170,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 54,
+    "k": 1846,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 55,
+    "k": 1843,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 56,
+    "k": 1038,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control valve_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 57,
+    "k": 1587,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 1152,
+    "drop": 3
+   },
+   {
+    "position": 58,
+    "k": 2038,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2163,
+    "drop": 4
+   },
+   {
+    "position": 59,
+    "k": 1662,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control fixed, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 60,
+    "k": 2563,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 61,
+    "k": 2534,
+    "status": "ok",
+    "type": "DOL train, fixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 62,
+    "k": 1918,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control fixed, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 63,
+    "k": 1443,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 64,
+    "k": 2686,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 1702,
+    "drop": 5
+   },
+   {
+    "position": 65,
+    "k": 2426,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 66,
+    "k": 1784,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2147,
+    "drop": 6
+   },
+   {
+    "position": 67,
+    "k": 1872,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 68,
+    "k": 2040,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2824,
+    "drop": 7
+   },
+   {
+    "position": 69,
+    "k": 2738,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control fixed, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 70,
+    "k": 1418,
+    "status": "ok",
+    "type": "DOL train, fixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 71,
+    "k": 1288,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 72,
+    "k": 1382,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 73,
+    "k": 2726,
+    "status": "ok",
+    "type": "DOL train, fixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 74,
+    "k": 2086,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2542,
+    "drop": 8
+   },
+   {
+    "position": 75,
+    "k": 2118,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2683,
+    "drop": 9
+   },
+   {
+    "position": 76,
+    "k": 2370,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control fixed, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 77,
+    "k": 2651,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 78,
+    "k": 1248,
+    "status": "ok",
+    "type": "station, every pump DOL",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 79,
+    "k": 2678,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 1072,
+    "drop": 10
+   },
+   {
+    "position": 80,
+    "k": 2098,
+    "status": "ok",
+    "type": "DOL train, valve_flow",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2976,
+    "drop": 11
+   },
+   {
+    "position": 81,
+    "k": 1386,
+    "status": "ok",
+    "type": "DOL train, fixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 82,
+    "k": 1627,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 83,
+    "k": 1984,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 84,
+    "k": 2456,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2512,
+    "drop": 12
+   },
+   {
+    "position": 85,
+    "k": 2394,
+    "status": "ok",
+    "type": "DOL train, fixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 86,
+    "k": 2944,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2896,
+    "drop": 13
+   },
+   {
+    "position": 87,
+    "k": 1224,
+    "status": "ok",
+    "type": "station, mixed",
+    "outcome": "skipped",
+    "reason": "type not kept",
+    "detail": null,
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 88,
+    "k": 2138,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 89,
+    "k": 2490,
+    "status": "ok",
+    "type": null,
+    "outcome": "skipped",
+    "reason": "unsupported",
+    "detail": "train, control vfd_flow, drive [True] (klists.supported false)",
+    "replaces": null,
+    "drop": null
+   },
+   {
+    "position": 90,
+    "k": 1424,
+    "status": "ok",
+    "type": "station, every pump on a drive",
+    "outcome": "taken",
+    "reason": null,
+    "detail": null,
+    "replaces": 2474,
+    "drop": 14
+   }
+  ]
+ },
+ "replacements": [
+  {
+   "k": 1430,
+   "replaces": 2448
+  },
+  {
+   "k": 1515,
+   "replaces": 1126
+  },
+  {
+   "k": 1587,
+   "replaces": 1152
+  },
+  {
+   "k": 2038,
+   "replaces": 2163
+  },
+  {
+   "k": 2686,
+   "replaces": 1702
+  },
+  {
+   "k": 1784,
+   "replaces": 2147
+  },
+  {
+   "k": 2040,
+   "replaces": 2824
+  },
+  {
+   "k": 2086,
+   "replaces": 2542
+  },
+  {
+   "k": 2118,
+   "replaces": 2683
+  },
+  {
+   "k": 2678,
+   "replaces": 1072
+  },
+  {
+   "k": 2098,
+   "replaces": 2976
+  },
+  {
+   "k": 2456,
+   "replaces": 2512
+  },
+  {
+   "k": 2944,
+   "replaces": 2896
+  },
+  {
+   "k": 1424,
+   "replaces": 2474
+  }
+ ],
+ "prechecks_2_7": {
+  "in_order_after_last_subsample_k": true,
+  "not_in_subsample": true,
+  "k_mod_8_in_0_2_3_6": true,
+  "replaces_distinct": true,
+  "replaces_in_subsample": true,
+  "replaces_in_subsample_order": true,
+  "status_ok_in_latest_scope": true,
+  "supported": true,
+  "ext_sub_is_replacements_in_order": true
+ },
+ "x_sample": "not computed: which replacement k are outside H3a's X sample needs the e3_x lists of KLISTS-H3A.json, which H3b does not have (the run operator's check 5 of amendment 2, 2.7)",
+ "writer_checks": [
+  "load_klist(SUBSAMPLE-H3A.json, E3-sub, its SHA-256)",
+  "read_digest and load_scope(the latest scope file)",
+  "scope_type for the 23 subsample k",
+  "load_replacements(REPLACEMENTS-E3.json, on the latest scope file)",
+  "load_klist(SUBSAMPLE-EXT.json, E3-sub, its own SHA-256)",
+  "check_k for the 14 replacement k"
+ ],
+ "outputs": {
+  "REPLACEMENTS-E3.json": "320626e6d364fc8207f372395fa16b23432244fcec1b21ab44378196c4bc89a7",
+  "SUBSAMPLE-EXT.json": "5db18cf2dd9ea561268835c00e347791498902d601ceb75767e20e6222f0e031",
+  "WALK-E3.md": "260e75c754c747c007928d6f02a975551597af6d1d7b113efe82f42c58e62dd0"
+ }
+}

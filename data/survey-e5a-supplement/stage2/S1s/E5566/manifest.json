@@ -1,0 +1,28 @@
+{
+ "group": "E5566",
+ "started": "2026-10-09T20:17:34+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2602.07083",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2602.07083",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5566\\paper-2602.07083.html"
+ },
+ "arxiv_all": [
+  "2602.07083"
+ ],
+ "repo_candidates": [
+  "Jovanqing/AutoBM"
+ ],
+ "repos": [
+  {
+   "repo": "Jovanqing/AutoBM",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5566\\repo-Jovanqing__AutoBM-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5566\\repo-Jovanqing__AutoBM-page.html",
+   "page_final_url": "https://github.com/Jovanqing/AutoBM"
+  }
+ ],
+ "finished": "2026-10-09T20:17:35+00:00"
+}

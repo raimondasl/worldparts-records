@@ -1,0 +1,37 @@
+{
+ "group": "E0513",
+ "started": "2026-10-09T19:43:58+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2406.08164",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2406.08164",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0513\\paper-2406.08164.html"
+ },
+ "arxiv_all": [
+  "2406.08164"
+ ],
+ "repo_candidates": [
+  "jmiemirza/ConMe",
+  "meta-llama/llama3"
+ ],
+ "repos": [
+  {
+   "repo": "jmiemirza/ConMe",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0513\\repo-jmiemirza__ConMe-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0513\\repo-jmiemirza__ConMe-page.html",
+   "page_final_url": "https://github.com/jmiemirza/ConMe"
+  },
+  {
+   "repo": "meta-llama/llama3",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0513\\repo-meta-llama__llama3-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0513\\repo-meta-llama__llama3-page.html",
+   "page_final_url": "https://github.com/meta-llama/llama3"
+  }
+ ],
+ "finished": "2026-10-09T19:44:04+00:00"
+}

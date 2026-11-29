@@ -1,0 +1,14 @@
+item,dedup_group,J_verdict,J_reason
+Reasoning Gym,E3454,rejected,"EnvCommons/Nemotron-RL-ReasoningGym-v1 is a third-party environment wrapper, not the introducing paper or the main repository (section 7; main Reasoning Gym ruling)."
+Reasoning Gym,E3732,confirmed,"open-thought/reasoning-gym is Reasoning Gym's main repository; its README links arXiv 2505.24760 (both screeners, rule k)."
+Reasoning Gym,E3733,rejected,open-thought/reasoning-gym-eval holds evaluation results; it is not the main repository (S1s stage 1: X-dup of E3732).
+Reasoning Gym,E4995,confirmed,"List entry L4#0318 for the introducing paper, arXiv 2505.24760, with the main repository link."
+DiscoveryBench (synthetic split),E0567,confirmed,"The introducing paper, arXiv 2407.01725 (arXiv and Semantic Scholar records)."
+SWE-smith,E1294,confirmed,"The introducing paper, arXiv 2504.21798."
+MuSR,E4235,confirmed,"List entry L2#0035 links github.com/Zayne-sprague/MuSR, MuSR's main repository (first author's repository)."
+TimeSeriesExam,E0795,confirmed,"The introducing paper, arXiv 2410.14752."
+SynLogic,E1386,confirmed,"The introducing paper, arXiv 2505.19641 (arXiv, Semantic Scholar and list records)."
+SynLogic,E3683,confirmed,"MiniMax-AI/SynLogic, the main repository; README links arXiv 2505.19641."
+Enigmata,E3372,confirmed,"BytedTsinghua-SIA/Enigmata, the main repository; README links arXiv 2505.19914."
+Enigmata,E4996,confirmed,"List entry L4#0319 for the introducing paper, arXiv 2505.19914."
+CausalDS,E2948,confirmed,"The introducing paper, arXiv 2607.08093."

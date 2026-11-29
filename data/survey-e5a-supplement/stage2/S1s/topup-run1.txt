@@ -1,0 +1,84 @@
+E0185 wondergo2017/LLM4DyG: tree 200, 41 paths
+  README readme.md: 7765 bytes
+E0446 danesherbs/articulate-rules: tree 200, 12 paths
+  README README.md: 2284 bytes
+E0524 sileod/unigram: tree 200, 51 paths
+  README README.md: 3875 bytes
+E0539 tsinghua-fib-lab/CityBench: tree 200, 86 paths
+  README README.md: 12360 bytes
+E0616 page https://sg-3d.github.io/: 200, 22646 bytes; github links: ['nerfies/nerfies.github.io', 'palm-e/palm-e.github.io', 'sg-3d/sg3d']
+E0927 probe2/multi-hop: tree 200, 3 paths
+  README README.md: 2883 bytes
+E1058 page https://mover-dsl.github.io/: 200, 43613 bytes; github links: ['jama1017/MoVer']
+E1116 page https://kodcode-ai.github.io/: 200, 17385 bytes; github links: ['KodCode-AI/kodcode', 'eliahuhorwitz/Academic-project-page-template']
+E1198 page https://logosroboticsgroup.github.io/SPAR/: 200, 53125 bytes; github links: ['fudan-zvg/spar.git']
+E1211 page https://transienttables.github.io/: 200, 15307 bytes; github links: ['google/nerfies', 'harsh1399/TransientTables', 'nerfies/nerfies.github.io']
+E1244 page https://chicagohai.github.io/HypoBench/: 200, 6771 bytes; github links: []
+E1294 page https://swesmith.com/: 200, 6713 bytes; github links: ['SWE-bench/SWE-smith', 'swe-bench/swe-smith']
+E1347 szx-0633/AutoGEEval: tree 200, 12 paths
+  README readme.md: 2952 bytes
+E1417 meetraval19/synthetic-conversation-data-generation-for-ABSA: tree 200, 28705 paths
+  README README.md: 483 bytes
+E1368 LAMDA-NeSy/NeSyGeo: tree 200, 2 paths
+  README README.md: 132 bytes
+E1466 CoRAL-ASU/TEMPTABQA-C: tree 200, 36 paths
+  README README.md: 14614 bytes
+E1466 AtharvKulkarni22/TEMPTABQA-C: tree 200, 36 paths
+  README README.md: 14324 bytes
+E1487 antgroup/OmniBench: tree 200, 28 paths
+  README README.md: 7342 bytes
+E1561 yale-nlp/LimitGen: tree 200, 282 paths
+  README README.md: 4883 bytes
+E1684 page https://autocodebench.github.io/: 200, 21185 bytes; github links: ['LiveCodeBench/livecodebench.github.io', 'Tencent-Hunyuan/AutoCodeBenchmark', 'Tencent-Hunyuan/DRIVE-RLVR']
+E1739 rethinking-graph-language-evals/CLEGR: tree 200, 155 paths
+  README README.md: 4191 bytes
+E1829 Hejun0915/UrbanFeel: tree 200, 42 paths
+  README README.md: 2547 bytes
+E1834 page https://dafnycomp.github.io/: 200, 35175 bytes; github links: ['Veri-Code/ReForm']
+E1834 DafnyComp/DafnyComp.github.io: tree 200, 9 paths
+E1823 LuckerZOfficiaL/CaTS-Bench: tree 200, 65 paths
+  README README.md: 7730 bytes
+E1800 kfq20/AEGIS: tree 200, 1106 paths
+  README README.md: 8636 bytes
+E1851 page https://lavi-lab.github.io/NeMoBench: 200, 788 bytes; github links: []
+E1902 PhoenixZ810/MM-HELIX: tree 200, 68 paths
+  README README.md: 22445 bytes
+E1977 nik-hz/tempobench: tree 200, 25 paths
+  README README.md: 3325 bytes
+E2006 mireklzicar/cellarc: tree 200, 77 paths
+  README README.md: 9784 bytes
+E2045 page https://bop-ask.github.io/: 200, 21812 bytes; github links: ['eliahuhorwitz/Academic-project-page-template', 'vineet2104/bopask']
+E2065 page https://microsoft.github.io/appselectbench/: 200, 14106 bytes; github links: ['eliahuhorwitz/Academic-project-page-template', 'microsoft/appselectbench']
+E2104 dragonlzm/START: tree 200, 237 paths
+  README README.md: 11114 bytes
+E2153 Kanghee-Lee/SpatialMosaic-project: tree 200, 451 paths
+  README README.md: 9701 bytes
+E2249 page https://entworld.github.io/: 200, 4757 bytes; github links: []
+E2249 entworld/entworld.github.io: tree 200, 5 paths
+E2131 redwoodresearch/basharena_public: tree 200, 5830 paths
+  README README.md: 4958 bytes
+E2443 MingYang1010/NeSy-Route: tree 200, 27 paths
+  README README.md: 5851 bytes
+E2435 er-ads/ProblemGenerationAgent: tree 200, 80 paths
+  README README.md: 7255 bytes
+E2453 Fransou/MolRGen: tree 200, 346 paths
+  README Readme.md: 2655 bytes
+E2553 mims-harvard/rel-reasoning: tree 200, 103 paths
+  README README.md: 2950 bytes
+E2596 xcooool/vis_arithmetic: tree 200, 39 paths
+  README README.md: 2452 bytes
+E2661 page https://billyzhang24kobe.github.io/mist-smarthome/: 200, 24110 bytes; github links: []
+E2823 page https://stream3d-vlm.github.io/: 200, 62412 bytes; github links: ['hanxunyu/Stream3D-VLM']
+E2881 shangarjjankole/qmfol: tree 200, 500 paths
+E2908 HuShijing123/ToolPrivacyBench: tree 200, 1 paths
+  README README.md: 479 bytes
+E2906 Mrakas/video-mme-logical: tree 200, 208 paths
+  README README.md: 5992 bytes
+E3043 jmu27/FisherR1: tree 200, 21 paths
+  README README.md: 1703 bytes
+E3145 Tencent-Hunyuan/evolve-scaler: tree 200, 14 paths
+  README README.md: 157 bytes
+E3234 CrossVideoReasoning/SYNCR: tree 200, 18 paths
+  README README.md: 5336 bytes
+E4101 JohnNay/llm-tax-attorney: tree 200, 14 paths
+  README README.md: 18 bytes

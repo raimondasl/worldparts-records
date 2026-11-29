@@ -1,0 +1,28 @@
+{
+ "group": "E0020",
+ "started": "2026-10-09T19:41:10+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2303.16445",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2303.16445",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0020\\paper-2303.16445.html"
+ },
+ "arxiv_all": [
+  "2303.16445"
+ ],
+ "repo_candidates": [
+  "text-machine-lab/extending_psycholinguistic_dataset"
+ ],
+ "repos": [
+  {
+   "repo": "text-machine-lab/extending_psycholinguistic_dataset",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0020\\repo-text-machine-lab__extending_psycholinguistic_dataset-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0020\\repo-text-machine-lab__extending_psycholinguistic_dataset-page.html",
+   "page_final_url": "https://github.com/text-machine-lab/extending_psycholinguistic_dataset"
+  }
+ ],
+ "finished": "2026-10-09T19:41:12+00:00"
+}

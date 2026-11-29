@@ -1,0 +1,171 @@
+{
+  "what": "E5(a) supplement, step 5: task-family lists for the 10 sampled benchmarks, fixed before the family draw (ADDENDUM.md section 9; main PROTOCOL.md section 8).",
+  "written_by": "sampling step (a separate Claude session, model claude-opus-5-5), 2026-10-09",
+  "rules_applied": [
+    "Family = the tasks that share one generator and one gold-and-validation rule; variants that differ only in parameters or difficulty are one family (main PROTOCOL.md section 3).",
+    "The list comes from the paper's task table first, then from the repository's registry at the pinned commit (owner default O2). Each list names its source.",
+    "Families that fail I2-I4 are removed before the draw, each with cited evidence (ADDENDUM.md section 5, sampling readings). Removal needs clear evidence; a family is kept when the evidence does not show a failure.",
+    "One synthesis pipeline that makes many environments under one grading and validation rule is one family.",
+    "Draw (only when two or more families remain): random.Random(f\"{sha}:{benchmark_id}\").choice(sorted(kept)), applied by sample/draw_families.py."
+  ],
+  "evidence_files": "Raw pages are in D:/worldparts-data/survey-e5a-supplement/sampling/raw/; every fetch is logged with UTC time, status and SHA-256 in D:/worldparts-data/survey-e5a-supplement/sampling/LOG.md.",
+  "benchmarks": {
+    "arxiv:2505.24701": {
+      "name": "Multi-Domain ABSA Conversation Dataset (TechConV, HealthConV, FinConV, LegalConV)",
+      "list_source": "paper: arXiv 2505.24701v1 (PDF; no HTML version), section 3.1 and Table 1 (statistics per domain)",
+      "registry_check": "repo meetraval19/synthetic-conversation-data-generation-for-ABSA @ 945d654: one generator notebook (absa_data_generation.ipynb) and one folder per domain (TechConv, HealthcareConv, FinConv, LegalConv)",
+      "listed": [
+        {"family": "Synthetic multi-domain ABSA conversations (topic and sentiment labels)", "evidence": "arXiv 2505.24701v1 section 3.1: one pipeline (scenario, topic selection, conversation generation); the domain is an input to the same composite prompt; Table 1 gives per-domain counts only"}
+      ],
+      "removed": [],
+      "kept": ["Synthetic multi-domain ABSA conversations (topic and sentiment labels)"],
+      "notes": "The four domains are parameters of one generator with one labelling rule (labels are the topic-sentiment pairs drawn by the topic selection algorithm, section 3.1.3), so they are one family."
+    },
+    "arxiv:2310.16049": {
+      "name": "MuSR",
+      "list_source": "paper: arXiv 2310.16049v2, Table 2 (dataset statistics per domain) and section 4 (MuSR Domains)",
+      "registry_check": "repo Zayne-Sprague/MuSR @ b1f4d41: musr_dataset_scripts/create_murder_mysteries.py, create_object_placements.py, create_team_allocation.py; datasets/murder_mystery.json, object_placements.json, team_allocation.json",
+      "listed": [
+        {"family": "Murder Mystery", "evidence": "arXiv 2310.16049v2 section 4.1; Table 2 row 'Murder Mystery'"},
+        {"family": "Object Placements", "evidence": "arXiv 2310.16049v2 section 4.2; Table 2 row 'Object Placements'"},
+        {"family": "Team Allocations", "evidence": "arXiv 2310.16049v2 section 4.3; Table 2 row 'Team Allocations'"}
+      ],
+      "removed": [],
+      "kept": ["Murder Mystery", "Object Placements", "Team Allocations"],
+      "notes": "Each domain has its own creation script and its own answer rule (section 4), so each is a family. None shows an I2-I4 failure."
+    },
+    "arxiv:2402.19450": {
+      "name": "Functional MATH() (fneval)",
+      "list_source": "paper: arXiv 2402.19450v1, sections 4 (Approach) and 5.1 (Functionalizing MATH to MATH()); the paper has no task table, and MATH() is the only functional benchmark released",
+      "registry_check": "repo consequentai/fneval @ tag Mar-01-2024 (7159686): snapshot archives Oct-2023, Nov-2023, Dec-2023 of the same functional MATH() set",
+      "listed": [
+        {"family": "MATH() functional snapshots", "evidence": "arXiv 2402.19450v1 section 5.1; repository snapshot archives Oct-2023.tar.gz, Nov-2023.tar.gz, Dec-2023.tar.gz"}
+      ],
+      "removed": [],
+      "kept": ["MATH() functional snapshots"],
+      "notes": "Snapshots are instantiations of the same problem/solution/inputs functions with different seeds; MATH subjects and levels are parameters. One family."
+    },
+    "arxiv:2406.13945": {
+      "name": "CityBench",
+      "list_source": "paper: arXiv 2406.13945v3, Table 6 (Appendix A: 'Detailed information of 8 evaluation tasks in CityBench')",
+      "registry_check": "repo tsinghua-fib-lab/CityBench @ 37f3b0b: citybench/{street_view, remote_sensing, geoqa, mobility_prediction, urban_exploration, outdoor_navigation, traffic_signal}; remote_sensing serves both satellite tasks",
+      "listed": [
+        {"family": "Image Geolocalization", "evidence": "arXiv 2406.13945v3 section 2.3.2; Table 6"},
+        {"family": "Geospatial Prediction", "evidence": "arXiv 2406.13945v3 section 2.3.2; Table 6"},
+        {"family": "Infrastructure Inference", "evidence": "arXiv 2406.13945v3 section 2.3.2; Table 6"},
+        {"family": "GeoQA for City Elements", "evidence": "arXiv 2406.13945v3 section 2.3.2; Table 6"},
+        {"family": "Mobility Prediction", "evidence": "arXiv 2406.13945v3 section 2.3.3; Table 6"},
+        {"family": "Urban Exploration", "evidence": "arXiv 2406.13945v3 section 2.3.3; Table 6"},
+        {"family": "Outdoor Navigation", "evidence": "arXiv 2406.13945v3 section 2.3.3; Table 6"},
+        {"family": "Traffic Signal Control", "evidence": "arXiv 2406.13945v3 section 2.3.3; Table 6"}
+      ],
+      "removed": [
+        {"family": "Mobility Prediction", "criterion": "I2", "code": "X-gen", "evidence": "arXiv 2406.13945v3 section 2.3.3 (Mobility Prediction) and section 2.1 (Human Activities Data): the task predicts a user's next location from real Foursquare check-in trajectories, so instances and gold are mined records, not generated (reading (h); the gold is also a carried-over dataset label, reading (g))"},
+        {"family": "Urban Exploration", "criterion": "I4", "code": "X-interactive", "evidence": "arXiv 2406.13945v3 section 2.3.3 (Urban Exploration): the model explores using local information the simulator provides during action (reading (b): content revealed step by step)"},
+        {"family": "Outdoor Navigation", "criterion": "I4", "code": "X-interactive", "evidence": "arXiv 2406.13945v3 section 2.2 (Urban Visual Environment Simulation) and 2.3.3: the agent observes panoramas at its current location and moves; new views follow its actions"},
+        {"family": "Traffic Signal Control", "criterion": "I4", "code": "X-interactive", "evidence": "arXiv 2406.13945v3 section 2.2 (Traffic Simulation) and 2.3.3: the model sets signals in a running traffic simulator through control APIs"}
+      ],
+      "kept": ["GeoQA for City Elements", "Geospatial Prediction", "Image Geolocalization", "Infrastructure Inference"],
+      "notes": [
+        "The paper calls all four decision-making tasks interactive (section 2.3.3); three are removed under I4. Mobility Prediction is removed under I2, the first failing criterion in main section 5 order.",
+        "Image Geolocalization kept: the program draws random points in the city box (citybench/street_view/Randompoints_Gen.py, 'random generate 10000 points in the box' block) and the question is template-based (section 2.3.1), so the gold is the generator's drawn location.",
+        "Geospatial Prediction kept: the gold is computed by summing the WorldPop raster over the image tile (citybench/remote_sensing/prepare_image_and_pop.py, download_pop, lines 60-70). The sampler did not find clear evidence that this fails I3 under reading (g); a coder who reads it as a carried-over dataset label should say so in the notes.",
+        "Infrastructure Inference kept: gold extracted from OSM by keyword matching within a fixed range (section 2.3.2), a program computation from annotated structure (reading (g)).",
+        "Screening found the benchmark eligible with GeoQA as its unit; the draw is over all kept families, as section 9 of ADDENDUM.md says."
+      ]
+    },
+    "arxiv:2609.37918": {
+      "name": "SYNCR",
+      "list_source": "paper: arXiv 2609.37918v1, Table 4 (dataset statistics: Category, Task, Simulation Engine) and section 2.1",
+      "registry_check": "repo CrossVideoReasoning/SYNCR @ b055fcd: README 'Available Datasets (8 Total Tasks)'; generate_data.py with clevrer/, kubric/, habitat/ task modules (clvr_comparative_reasoning.py and habitat_holistic_aggregation.py each hold two tasks)",
+      "listed": [
+        {"family": "Sequential Ordering", "evidence": "arXiv 2609.37918v1 Table 4 (CLEVRER); section 2.1 Temporal Alignment"},
+        {"family": "Multi-Angle Synchronization", "evidence": "arXiv 2609.37918v1 Table 4 (Kubric); section 2.1 Temporal Alignment"},
+        {"family": "Object Re-identification", "evidence": "arXiv 2609.37918v1 Table 4 (Habitat); section 2.1 Spatial Tracking"},
+        {"family": "Spatial Measurement", "evidence": "arXiv 2609.37918v1 Table 4 (Kubric); section 2.1 Spatial Tracking"},
+        {"family": "Numerical Comparison", "evidence": "arXiv 2609.37918v1 Table 4 (CLEVRER); section 2.1 Comparative Reasoning"},
+        {"family": "Kinematic Comparison", "evidence": "arXiv 2609.37918v1 Table 4 (CLEVRER); section 2.1 Comparative Reasoning"},
+        {"family": "Object Counting", "evidence": "arXiv 2609.37918v1 Table 4 (Habitat); section 2.1 Holistic Synthesis"},
+        {"family": "Route Planning", "evidence": "arXiv 2609.37918v1 Table 4 (Habitat); section 2.1 Holistic Synthesis"}
+      ],
+      "removed": [],
+      "kept": ["Kinematic Comparison", "Multi-Angle Synchronization", "Numerical Comparison", "Object Counting", "Object Re-identification", "Route Planning", "Sequential Ordering", "Spatial Measurement"],
+      "notes": [
+        "The paper groups the eight tasks into four 'diagnostic families' (section 2.1), but section 2 says SYNCR uses 'eight task generators', each computing its answer its own way (section 2.2). Under main section 3 a family has one generator and one gold rule, so each task is a family; the paper's four groups are not.",
+        "All eight give the model fixed RGB clips, a question and options (section 2.2), with answers computed from simulator annotations; none shows an I2-I4 failure."
+      ]
+    },
+    "arxiv:2409.20163": {
+      "name": "MemSim (MemDaily)",
+      "list_source": "paper: arXiv 2409.20163v1, Table 2 (Summary of the MemDaily dataset: six sub-datasets) with section 3.4; QA construction per type in section 3.3 and Table 1",
+      "registry_check": "repo nuster1128/MemSim @ db9d5d5: data_generation/generate_memory_and_questions_01_02.py, _03, _04, _05, _06; final_dataset/messages_and_QAs/01_simple_*, 02_conditional_*, 03_comparative_*, 04_aggregative_*, 05_post_processing_*, 06_noisy_*",
+      "listed": [
+        {"family": "Simple", "evidence": "arXiv 2409.20163v1 section 3.4 item (1) and Table 2; single-hop construction in section 3.3 (i)"},
+        {"family": "Conditional", "evidence": "arXiv 2409.20163v1 section 3.4 item (2) and Table 2; multi-hop construction in section 3.3 (ii)"},
+        {"family": "Comparative", "evidence": "arXiv 2409.20163v1 section 3.4 item (3) and Table 2; section 3.3 (iii)"},
+        {"family": "Aggregative", "evidence": "arXiv 2409.20163v1 section 3.4 item (4) and Table 2; section 3.3 (iv)"},
+        {"family": "Post-processing", "evidence": "arXiv 2409.20163v1 section 3.4 item (5) and Table 2; section 3.3 (v)"},
+        {"family": "Noisy", "evidence": "arXiv 2409.20163v1 section 3.4 item (6) and Table 2; repo data_generation/generate_memory_and_questions_06.py (functions generate_noise_condition_facts_role_06a and _event_06b)"}
+      ],
+      "removed": [],
+      "kept": ["Aggregative", "Comparative", "Conditional", "Noisy", "Post-processing", "Simple"],
+      "notes": [
+        "Each sub-dataset has its own construction and answer rule (section 3.3) and is reported separately (Table 2 and the results tables).",
+        "Noisy is multi-hop QA with irrelevant text added inside the question (section 3.4). It has its own generator functions in the repository, so it is listed as its own family; a reader who treats it as a difficulty variant of Conditional would merge the two. This is a sampler judgement.",
+        "All six give the model a fixed list of user messages and a question; none shows an I2-I4 failure."
+      ]
+    },
+    "doi:10.1609/aaai.v40i37.40358": {
+      "name": "FinMathBench",
+      "list_source": "paper not readable by script: ojs.aaai.org closed every scripted connection (LOG.md, seven tries 2026-10-09T23:32:14Z to 23:35:46Z, then stopped), and Semantic Scholar lists no arXiv version; list taken from the repository registry instead",
+      "registry_check": "repo ant-research/FinMathBench @ 66b7ee3: README 'Output Files' (question_n1.xlsx to question_n4.xlsx) and 'Main Features'; one generator, Data-Generator/.../task/QuestionBuilderTask.java",
+      "listed": [
+        {"family": "Formula-driven financial math questions (N1-N4 formula combinations)", "evidence": "repo README sections 'Main Features' and 'Output Files': single-formula (N1) and multi-formula (N2-N4) questions from one question builder"}
+      ],
+      "removed": [],
+      "kept": ["Formula-driven financial math questions (N1-N4 formula combinations)"],
+      "notes": "N1-N4 (number of combined formulas) and L1/L2 (formula difficulty) are difficulty parameters of one generator, so one family."
+    },
+    "arxiv:2305.10355": {
+      "name": "POPE",
+      "list_source": "paper: arXiv 2305.10355v3, section 5.1 (Overview of POPE) with Table 3 (annotation-based POPE) and Table 5 / Table 11 (SEEM-based POPE)",
+      "registry_check": "repo RUCAIBox/POPE @ 08d957b: output/coco (annotation-based) and output/seem (SEEM-based) files; main.py builds both; POPEv2/ is a later addition not described in the pinned paper",
+      "listed": [
+        {"family": "POPE with ground-truth annotations (random, popular and adversarial negative sampling)", "evidence": "arXiv 2305.10355v3 section 5.1 (Definition, Pipeline) and Table 3"},
+        {"family": "SEEM-based POPE (objects from automatic segmentation)", "evidence": "arXiv 2305.10355v3 section 5.1 ('obtained either from annotations or ... SEEM') and section 5.3, Tables 5 and 11"}
+      ],
+      "removed": [
+        {"family": "SEEM-based POPE (objects from automatic segmentation)", "criterion": "I3", "code": "X-gold", "evidence": "arXiv 2305.10355v3 sections 5.1 and 5.3: the yes/no gold comes from a segmentation model's predicted objects, not from generator state, a solver or annotations; by the main I3 rule and S2's reading, a model-written answer with no generated structure fixing it does not count. Sampler judgement, flagged."}
+      ],
+      "kept": ["POPE with ground-truth annotations (random, popular and adversarial negative sampling)"],
+      "notes": "Random, popular and adversarial are negative-sampling settings of one generator (section 5.1), and the image source (MSCOCO, A-OKVQA, GQA) is a parameter, so they are one family. The object source changes where the gold comes from, so the two object sources are listed separately."
+    },
+    "arxiv:2506.05746": {
+      "name": "TempTabQA-C",
+      "list_source": "paper: arXiv 2506.05746v1, section 2 (2.1 creation pipeline, 2.2 composition and splits) and Table 1 (splits)",
+      "registry_check": "repo CoRAL-ASU/TEMPTABQA-C @ 4e9ced9 (linked as 'Code + Data' from coral-lab-asu.github.io/llm_symbolic): Dataset_Creation/Questions/Questions_Templates.tsv, SQL_with_Types.tsv; Test_Dataset_with_Splits/{Original, CounterFactual, Easy, Medium, Hard, Original_Small_Table, Original_Large_Table}.tsv",
+      "listed": [
+        {"family": "Template questions over the infobox database with SQL-computed answers (original and counterfactual, all table sizes and difficulties)", "evidence": "arXiv 2506.05746v1 sections 2.1 (Question and Answer Generation) and 2.2; Table 1"}
+      ],
+      "removed": [],
+      "kept": ["Template questions over the infobox database with SQL-computed answers (original and counterfactual, all table sizes and difficulties)"],
+      "notes": "The splits (original vs counterfactual, small vs large table, easy, medium, hard) are parameters or difficulty levels of one template-and-SQL generator, so one family."
+    },
+    "arxiv:2605.19341": {
+      "name": "HalluWorld",
+      "list_source": "paper: arXiv 2605.19341v1, Table 1 ('Instantiation ... across the three HalluWorld families') and sections 3.1-3.3",
+      "registry_check": "repo DegenAI-Labs/HalluWorld @ 9706712: halluworld/tracks/{grid, chess, terminal, innav}",
+      "listed": [
+        {"family": "HalluWorld-Grid", "evidence": "arXiv 2605.19341v1 Table 1; section 3.1"},
+        {"family": "HalluWorld-Chess", "evidence": "arXiv 2605.19341v1 Table 1; section 3.2"},
+        {"family": "HalluWorld-Terminal", "evidence": "arXiv 2605.19341v1 Table 1; section 3.3"}
+      ],
+      "removed": [
+        {"family": "HalluWorld-Grid", "criterion": "I2", "code": "X-gen", "evidence": "arXiv 2605.19341v1 section 3.1: 'a family of hand-crafted gridworld environments' with 33 levels written one by one (list in Appendix C)"},
+        {"family": "HalluWorld-Terminal", "criterion": "I2", "code": "X-gen", "evidence": "arXiv 2605.19341v1 section 3.3: probes derived from 132 recorded Terminal-Bench trajectories, a mined collection (reading (h))"}
+      ],
+      "kept": ["HalluWorld-Chess"],
+      "notes": "Chess positions come from a pool of Lichess puzzle positions advanced by k random legal moves, with answers computed by a chess engine (section 3.2; Table 1). The seven probe types share that generator and gold rule, so Chess is one family. The InNav setting (section 5.6) belongs to Grid."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+ "group": "E2893",
+ "started": "2026-10-09T20:00:07+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2606.23321",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.23321",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2893\\paper-2606.23321.html"
+ },
+ "arxiv_all": [
+  "2606.23321"
+ ],
+ "repo_candidates": [
+  "hamishivi/tmax",
+  "anthropics/claude-code"
+ ],
+ "repos": [
+  {
+   "repo": "hamishivi/tmax",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2893\\repo-hamishivi__tmax-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2893\\repo-hamishivi__tmax-page.html",
+   "page_final_url": "https://github.com/hamishivi/tmax"
+  },
+  {
+   "repo": "anthropics/claude-code",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2893\\repo-anthropics__claude-code-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2893\\repo-anthropics__claude-code-page.html",
+   "page_final_url": "https://github.com/anthropics/claude-code"
+  }
+ ],
+ "finished": "2026-10-09T20:00:13+00:00"
+}

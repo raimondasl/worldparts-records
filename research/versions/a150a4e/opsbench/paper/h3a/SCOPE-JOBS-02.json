@@ -1,0 +1,31 @@
+[
+ {
+  "name": "scope-b02",
+  "cmd": [
+   "D:/worldparts-data/mutation/venv-branch/Scripts/python.exe",
+   "-P",
+   "research/census_reported.py",
+   "draw",
+   "--block",
+   "E3",
+   "--version-src",
+   "D:/worldparts-data/census/src-6613304",
+   "--klists",
+   "C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/KLISTS-H3A.json",
+   "--klists-sha256",
+   "d1c1215e49e7ad98a9706fd51e2d342b539d67699413c981a71faa17da7bb4e9",
+   "--pairing-only",
+   "--out",
+   "D:/worldparts-data/census/h3a-scope/batch-02",
+   "--cells",
+   "F3/G-ind",
+   "--k",
+   "2926,2859,2384,1683,1886,2402,1242,1528,2962,1451,2536,1350,1979,2491,1520,2936,1275,2562,2776,2878,1782,2746,1539,1770,2538,2682,2099,2059,1264,2787,2818,2026,2186,1602,2112,1192,1171,2730,1619,1715,1550,1138,2267,2400,2970,1146,1035,2107,2210,2378,2142,1787,1658,1218,2235,1608,1024,2592,1704,1762"
+  ],
+  "cwd": "C:/Users/raimo/world-model/_work/opsbench-h3a",
+  "env": {
+   "PYTHONPATH": "C:/Users/raimo/world-model/_work/opsbench-h3a",
+   "PYTHONIOENCODING": "utf-8"
+  }
+ }
+]

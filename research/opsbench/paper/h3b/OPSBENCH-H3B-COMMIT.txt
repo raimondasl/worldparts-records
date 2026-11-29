@@ -1,0 +1,10 @@
+H3b stage-1 run commit of the private opsbench folder (PREREG-H3B 2.3, 15.5), in the form of paper/h3a/OPSBENCH-RUN-COMMIT.txt.
+
+Repository: raimondasl/worldparts-opsbench (private).
+Build: opsbench master after PRs #27-#32 (labeller source 32e330c; AV-min 46a5e82 as 7e1dd8e; wrappers and stage-1 code e416f1a; E3 draws manifest writer 1bb1760; its tests, PR #32, merged 2026-10-23T00:15:53Z).
+Commit: bd96ffa3c1cff1ff00f3c04ad89d1b5726400c8d
+Tree: d158b54a7c114dda3d6821e2d608e21cbc388d53
+Archive hash: 1f10e2d17c41bb80956bbdde2f0105470ba44775d7c5bf919ad84fd86a446a12
+  (the SHA-256 of `git -c core.autocrlf=false archive --format=tar bd96ffa3c1cff1ff00f3c04ad89d1b5726400c8d`, made with git version 2.54.0.windows.1)
+Byte identity: each opsbench file the manifest lists has the same bytes here as at the commit PREREG-H3B cites for it (46a5e82; bc00aa1 and e416f1a; 1bb1760); the trees of agentview/, opsim/, generators/ and validation/ equal 46a5e82's.
+Frozen worktree: C:/Users/raimo/world-model/_work/opsbench-h3b, detached at this commit; never edited; removed only after stage 1, the replacement runs and the full gate have ended (as PREREG-H3A 10.3).

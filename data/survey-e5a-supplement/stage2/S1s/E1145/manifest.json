@@ -1,0 +1,37 @@
+{
+ "group": "E1145",
+ "started": "2026-10-09T19:48:15+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2503.11094",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2503.11094",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1145\\paper-2503.11094.html"
+ },
+ "arxiv_all": [
+  "2503.11094"
+ ],
+ "repo_candidates": [
+  "EmbodiedCity/Open3D-VQA.code",
+  "remyxai/VQASynth"
+ ],
+ "repos": [
+  {
+   "repo": "EmbodiedCity/Open3D-VQA.code",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1145\\repo-EmbodiedCity__Open3D-VQA.code-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1145\\repo-EmbodiedCity__Open3D-VQA.code-page.html",
+   "page_final_url": "https://github.com/EmbodiedCity/Open3D-VQA.code"
+  },
+  {
+   "repo": "remyxai/VQASynth",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1145\\repo-remyxai__VQASynth-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1145\\repo-remyxai__VQASynth-page.html",
+   "page_final_url": "https://github.com/remyxai/VQASynth"
+  }
+ ],
+ "finished": "2026-10-09T19:48:21+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E2726",
+ "started": "2026-10-09T19:58:56+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.19341",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.19341",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2726\\paper-2605.19341.html"
+ },
+ "arxiv_all": [
+  "2605.19341"
+ ],
+ "repo_candidates": [
+  "DegenAI-Labs/HalluWorld"
+ ],
+ "repos": [
+  {
+   "repo": "DegenAI-Labs/HalluWorld",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2726\\repo-DegenAI-Labs__HalluWorld-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2726\\repo-DegenAI-Labs__HalluWorld-page.html",
+   "page_final_url": "https://github.com/DegenAI-Labs/HalluWorld"
+  }
+ ],
+ "finished": "2026-10-09T19:59:01+00:00"
+}

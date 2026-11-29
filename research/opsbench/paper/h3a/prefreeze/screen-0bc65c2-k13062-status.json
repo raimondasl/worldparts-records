@@ -1,0 +1,11 @@
+{
+ "pid": 37304,
+ "phase": "done",
+ "time_utc": "2026-10-16T23:46:59Z",
+ "part": null,
+ "cpu_total_s": 329.625,
+ "cpu_parts_s": {
+  "screen": 324.422
+ },
+ "last_job": "job_f3_fit[oracle]"
+}

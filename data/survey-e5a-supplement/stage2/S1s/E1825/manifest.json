@@ -1,0 +1,46 @@
+{
+ "group": "E1825",
+ "started": "2026-10-09T19:53:08+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2509.21016",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2509.21016",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1825\\paper-2509.21016.html"
+ },
+ "arxiv_all": [
+  "2509.21016"
+ ],
+ "repo_candidates": [
+  "sunblaze-ucb/rl-grok-recipe",
+  "project-numina/aimo-progress-prize",
+  "allenai/open-instruct"
+ ],
+ "repos": [
+  {
+   "repo": "sunblaze-ucb/rl-grok-recipe",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1825\\repo-sunblaze-ucb__rl-grok-recipe-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1825\\repo-sunblaze-ucb__rl-grok-recipe-page.html",
+   "page_final_url": "https://github.com/sunblaze-ucb/rl-grok-recipe"
+  },
+  {
+   "repo": "project-numina/aimo-progress-prize",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\project-numina__aimo-progress-prize.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1825\\repo-project-numina__aimo-progress-prize-page.html",
+   "page_final_url": "https://github.com/project-numina/aimo-progress-prize"
+  },
+  {
+   "repo": "allenai/open-instruct",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1825\\repo-allenai__open-instruct-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1825\\repo-allenai__open-instruct-page.html",
+   "page_final_url": "https://github.com/allenai/open-instruct"
+  }
+ ],
+ "finished": "2026-10-09T19:53:18+00:00"
+}

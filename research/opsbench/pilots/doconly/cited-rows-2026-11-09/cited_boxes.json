@@ -1,0 +1,206 @@
+{
+  "draws": {
+    "D1": {
+      "opsim_version": "0bc65c2",
+      "opsim_resolved": "inputs/opsim-0bc65c2/opsim/__init__.py",
+      "elements": {
+        "row8.beta": {
+          "status": "cited",
+          "narrow": [
+            0.5,
+            2.5
+          ],
+          "wide": [
+            0.5,
+            2.79
+          ],
+          "wide_lower_edge_is_G": true,
+          "narrow_lower_edge_is_G": true,
+          "sources": [
+            {
+              "source": "S18",
+              "range": [
+                0.5,
+                2.79
+              ],
+              "where": "design section 2.2 row 8 (frozen reading, 'typically')",
+              "rule": "item 4: S18 as the design reads it counts as one source"
+            },
+            {
+              "source": "L8",
+              "range": [
+                0.5,
+                2.5
+              ],
+              "where": "manuscript p. 12 (range of the leak exponent, reported from field data)",
+              "rule": "item 3 'as printed'; ranges by leak type taken as their hull"
+            }
+          ]
+        }
+      }
+    },
+    "D3": {
+      "opsim_version": "0bc65c2",
+      "opsim_resolved": "inputs/opsim-0bc65c2/opsim/__init__.py",
+      "elements": {
+        "row8.beta": {
+          "status": "cited",
+          "narrow": [
+            0.5,
+            2.5
+          ],
+          "wide": [
+            0.5,
+            2.79
+          ],
+          "wide_lower_edge_is_G": true,
+          "narrow_lower_edge_is_G": true,
+          "sources": [
+            {
+              "source": "S18",
+              "range": [
+                0.5,
+                2.79
+              ],
+              "where": "design section 2.2 row 8 (frozen reading, 'typically')",
+              "rule": "item 4: S18 as the design reads it counts as one source"
+            },
+            {
+              "source": "L8",
+              "range": [
+                0.5,
+                2.5
+              ],
+              "where": "manuscript p. 12 (range of the leak exponent, reported from field data)",
+              "rule": "item 3 'as printed'; ranges by leak type taken as their hull"
+            }
+          ]
+        }
+      }
+    },
+    "D3-H1": {
+      "opsim_version": "0bc65c2",
+      "opsim_resolved": "inputs/opsim-0bc65c2/opsim/__init__.py",
+      "elements": {
+        "row8.beta": {
+          "status": "cited",
+          "narrow": [
+            0.5,
+            2.5
+          ],
+          "wide": [
+            0.5,
+            2.79
+          ],
+          "wide_lower_edge_is_G": true,
+          "narrow_lower_edge_is_G": true,
+          "sources": [
+            {
+              "source": "S18",
+              "range": [
+                0.5,
+                2.79
+              ],
+              "where": "design section 2.2 row 8 (frozen reading, 'typically')",
+              "rule": "item 4: S18 as the design reads it counts as one source"
+            },
+            {
+              "source": "L8",
+              "range": [
+                0.5,
+                2.5
+              ],
+              "where": "manuscript p. 12 (range of the leak exponent, reported from field data)",
+              "rule": "item 3 'as printed'; ranges by leak type taken as their hull"
+            }
+          ]
+        }
+      }
+    },
+    "k10022-clean": {
+      "opsim_version": "d877b26",
+      "opsim_resolved": "inputs/opsim-d877b26/opsim/__init__.py",
+      "elements": {
+        "row8.beta": {
+          "status": "cited",
+          "narrow": [
+            0.5,
+            2.5
+          ],
+          "wide": [
+            0.5,
+            2.79
+          ],
+          "wide_lower_edge_is_G": true,
+          "narrow_lower_edge_is_G": true,
+          "sources": [
+            {
+              "source": "S18",
+              "range": [
+                0.5,
+                2.79
+              ],
+              "where": "design section 2.2 row 8 (frozen reading, 'typically')",
+              "rule": "item 4: S18 as the design reads it counts as one source"
+            },
+            {
+              "source": "L8",
+              "range": [
+                0.5,
+                2.5
+              ],
+              "where": "manuscript p. 12 (range of the leak exponent, reported from field data)",
+              "rule": "item 3 'as printed'; ranges by leak type taken as their hull"
+            }
+          ]
+        }
+      }
+    },
+    "k13064": {
+      "opsim_version": "d877b26",
+      "opsim_resolved": "inputs/opsim-d877b26/opsim/__init__.py",
+      "elements": {
+        "row8.beta": {
+          "status": "cited",
+          "narrow": [
+            0.5,
+            2.5
+          ],
+          "wide": [
+            0.5,
+            2.79
+          ],
+          "wide_lower_edge_is_G": true,
+          "narrow_lower_edge_is_G": true,
+          "sources": [
+            {
+              "source": "S18",
+              "range": [
+                0.5,
+                2.79
+              ],
+              "where": "design section 2.2 row 8 (frozen reading, 'typically')",
+              "rule": "item 4: S18 as the design reads it counts as one source"
+            },
+            {
+              "source": "L8",
+              "range": [
+                0.5,
+                2.5
+              ],
+              "where": "manuscript p. 12 (range of the leak exponent, reported from field data)",
+              "rule": "item 3 'as printed'; ranges by leak type taken as their hull"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "rows_keeping_G": {
+    "3": "as-built shape terms s_h, f_l, s_l: no eligible source",
+    "4": "installed head curve strictly falling: no eligible source",
+    "6": "pipe roughness ratio, every pipe of every draw: no eligible source",
+    "7": "minor-loss multiplier, every K: no eligible source",
+    "10": "drift of AT-001 and AIT-201: no eligible source"
+  }
+}

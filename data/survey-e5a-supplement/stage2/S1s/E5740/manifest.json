@@ -1,0 +1,46 @@
+{
+ "group": "E5740",
+ "started": "2026-10-09T20:23:41+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2606.22883",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.22883",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\paper-2606.22883.html"
+ },
+ "arxiv_all": [
+  "2606.22883"
+ ],
+ "repo_candidates": [
+  "google-gemini/gemini-cli",
+  "openai/codex",
+  "SWE-agent/mini-swe-agent"
+ ],
+ "repos": [
+  {
+   "repo": "google-gemini/gemini-cli",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\repo-google-gemini__gemini-cli-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\repo-google-gemini__gemini-cli-page.html",
+   "page_final_url": "https://github.com/google-gemini/gemini-cli"
+  },
+  {
+   "repo": "openai/codex",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\repo-openai__codex-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\repo-openai__codex-page.html",
+   "page_final_url": "https://github.com/openai/codex"
+  },
+  {
+   "repo": "SWE-agent/mini-swe-agent",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\repo-SWE-agent__mini-swe-agent-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5740\\repo-SWE-agent__mini-swe-agent-page.html",
+   "page_final_url": "https://github.com/SWE-agent/mini-swe-agent"
+  }
+ ],
+ "finished": "2026-10-09T20:23:48+00:00"
+}

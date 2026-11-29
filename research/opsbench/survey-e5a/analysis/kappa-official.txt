@@ -1,0 +1,202 @@
+# Coder agreement on the official sample, before final adjudication (E5(a) survey)
+
+Python 3.12.13
+coding-A.json sha256 ce706d42d38c76e6f7e987255418ddd11c265772a43a1e071c31de9fb6e4f6f1
+coding-B.json sha256 2839f42f4b25f204c262fa35b0cc818efc5574ec455ec687329527028e76829a
+sample/sample.json sha256 36db3389a7b233397aaaa1eb0f694c356c0d73b075e9468bd86513525e58fcea
+Official coding units: 15 (PeerGuard replaced by SSLogic, DEVIATIONS item 63)
+
+## Units and the sheet items used
+- arxiv:2603.20133 (BOULDER), official family: Distance
+  - A: official item, family 'Distance'
+  - B: official item, family 'Distance'
+- arxiv:2604.12312 (CompliBench), official family: Turn-level guideline and violation labelling
+  - A: provisional item, family 'Turn-level guideline identification and violation detection in simulated contact'
+  - B: provisional item, family 'compliance-violation dialogues (single family; airlines, healthcare, insurance a'
+- arxiv:2506.23139 (HERB), official family: customer-search
+  - A: official item, family 'customer-search'
+  - B: official item, family 'customer-search'
+- arxiv:2601.04809 (SCALER), official family: Programming-problem reasoning environments (one synthesis pipeline)
+  - A: official item, family 'Programming-problem reasoning environments (one synthesis pipeline)'
+  - B: official item, family 'Programming-problem reasoning environments (one synthesis pipeline)'
+- arxiv:2406.17271 (DARG), official family: Spatial Reasoning (BBH Navigate)
+  - A: official item, family 'Spatial Reasoning (BBH Navigate)'
+  - B: official item, family 'Spatial Reasoning (BBH Navigate)'
+- arxiv:2507.05515 (LEGO Co-builder), official family: T3 State Detection
+  - A: provisional item, family 'T3 State Detection'
+  - B: provisional item, family 'T3 state detection'
+- arxiv:2604.14144 (SpatialEvo), official family: Room Size Estimation
+  - A: official item, family 'Room Size Estimation'
+  - B: official item, family 'Room Size Estimation'
+- arxiv:2507.04023 (LLMThinkBench), official family: Median
+  - A: provisional item, family 'median'
+  - B: provisional item, family 'median'
+- arxiv:2505.19914 (Enigmata), official family: Crypto KKA
+  - A: provisional item, family 'crypto_KKA'
+  - B: provisional item, family 'crypto_KKA'
+- arxiv:2510.16476 (NP-Engine / NP-Bench), official family: Meeting Scheduling
+  - A: official item, family 'Meeting Scheduling'
+  - B: official item, family 'Meeting Scheduling'
+- arxiv:2507.11932 (Hyperphantasia), official family: Seven Segments
+  - A: provisional item, family 'Seven Segments'
+  - B: official item, family 'Seven Segments'
+- arxiv:2604.02118 (TSQueryBench), official family: Multi-Anomaly Detection
+  - A: official item, family 'Multi-Anomaly Detection'
+  - B: official item, family 'Multi-Anomaly Detection'
+- arxiv:2306.01069 (TimelineQA), official family: Atomic QA
+  - A: official item, family 'Atomic QA'
+  - B: official item, family 'Atomic QA'
+- arxiv:2510.02356 (EAPrivacy), official family: Tier 1: Sensitive Object Identification
+  - A: official item, family 'Tier 1: Sensitive Object Identification'
+  - B: official item, family 'Tier 1: Sensitive Object Identification'
+- arxiv:2602.13218 (SSLogic), official family: Agent-synthesized logic task families (one synthesis pipeline)
+  - A: official item, family 'Agent-synthesized logic task families (one synthesis pipeline)'
+  - B: official item, family 'Agent-synthesized logic task families (one synthesis pipeline)'
+
+## All 15 official units (the protocol's statistic)
+
+### R1
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.578; Cohen's kappa 0.842
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              4               1               
+yes             0               10              
+Disagreements: arxiv:2510.16476 (A no, B yes)
+
+### R2
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.378; Cohen's kappa 0.893
+Confusion table (rows: coder A, columns: coder B)
+                no              not_applicable  yes             
+no              2               0               0               
+not_applicable  0               7               0               
+yes             1               0               5               
+Disagreements: arxiv:2601.04809 (A yes, B no)
+
+### R3
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.520; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                 agent_view       none             privileged_view  
+agent_view       1                0                0                
+none             0                10               0                
+privileged_view  0                0                4                
+Disagreements: none
+
+### R4
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.769; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              13              0               
+yes             0               2               
+Disagreements: none
+
+### H
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.578; Cohen's kappa 0.842
+Confusion table (rows: coder A, columns: coder B)
+                0               1               
+0               4               1               
+1               0               10              
+Disagreements: arxiv:2510.16476 (A 0, B 1)
+
+### R4a_undetermined_option (supplementary)
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.876; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              14              0               
+yes             0               1               
+Disagreements: none
+
+### R4b_multiple_accepted (supplementary)
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.876; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              14              0               
+yes             0               1               
+Disagreements: none
+
+Summary, All 15 official units (the protocol's statistic):
+
+| Item | n | Agreement | Kappa |
+|---|---|---|---|
+| R1 | 15 | 14/15 (93%) | 0.842 |
+| R2 | 15 | 14/15 (93%) | 0.893 |
+| R3 | 15 | 15/15 (100%) | 1.000 |
+| R4 | 15 | 15/15 (100%) | 1.000 |
+| H | 15 | 14/15 (93%) | 0.842 |
+| R4a_undetermined_option (supplementary) | 15 | 15/15 (100%) | 1.000 |
+| R4b_multiple_accepted (supplementary) | 15 | 15/15 (100%) | 1.000 |
+
+## Supplementary: the 10 units both coders coded in the official round
+
+### R1
+n = 10; agreement 9/10 = 90.0%; chance agreement 0.620; Cohen's kappa 0.737
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              2               1               
+yes             0               7               
+Disagreements: arxiv:2510.16476 (A no, B yes)
+
+### R2
+n = 10; agreement 9/10 = 90.0%; chance agreement 0.380; Cohen's kappa 0.839
+Confusion table (rows: coder A, columns: coder B)
+                no              not_applicable  yes             
+no              1               0               0               
+not_applicable  0               4               0               
+yes             1               0               4               
+Disagreements: arxiv:2601.04809 (A yes, B no)
+
+### R3
+n = 10; agreement 10/10 = 100.0%; chance agreement 0.680; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                 none             privileged_view  
+none             8                0                
+privileged_view  0                2                
+Disagreements: none
+
+### R4
+n = 10; agreement 10/10 = 100.0%; chance agreement 0.680; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              8               0               
+yes             0               2               
+Disagreements: none
+
+### H
+n = 10; agreement 9/10 = 90.0%; chance agreement 0.620; Cohen's kappa 0.737
+Confusion table (rows: coder A, columns: coder B)
+                0               1               
+0               2               1               
+1               0               7               
+Disagreements: arxiv:2510.16476 (A 0, B 1)
+
+### R4a_undetermined_option (supplementary)
+n = 10; agreement 10/10 = 100.0%; chance agreement 0.820; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              9               0               
+yes             0               1               
+Disagreements: none
+
+### R4b_multiple_accepted (supplementary)
+n = 10; agreement 10/10 = 100.0%; chance agreement 0.820; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              9               0               
+yes             0               1               
+Disagreements: none
+
+Summary, Supplementary: the 10 units both coders coded in the official round:
+
+| Item | n | Agreement | Kappa |
+|---|---|---|---|
+| R1 | 10 | 9/10 (90%) | 0.737 |
+| R2 | 10 | 9/10 (90%) | 0.839 |
+| R3 | 10 | 10/10 (100%) | 1.000 |
+| R4 | 10 | 10/10 (100%) | 1.000 |
+| H | 10 | 9/10 (90%) | 0.737 |
+| R4a_undetermined_option (supplementary) | 10 | 10/10 (100%) | 1.000 |
+| R4b_multiple_accepted (supplementary) | 10 | 10/10 (100%) | 1.000 |
+
+## Headline from each sheet before adjudication (sensitivity analysis 4)
+- Coder A: H = 1 for 10 of 15
+- Coder B: H = 1 for 11 of 15
+

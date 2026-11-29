@@ -1,0 +1,26 @@
+{
+ "group": "E3286",
+ "started": "2026-10-09T20:04:20+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "AISafetyHub/agent-tool-selection-bias"
+ ],
+ "repos": [
+  {
+   "repo": "AISafetyHub/agent-tool-selection-bias",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\aisafetyhub__agent-tool-selection-bias.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3286\\repo-AISafetyHub__agent-tool-selection-bias-page.html",
+   "page_final_url": "https://github.com/AISafetyHub/agent-tool-selection-bias"
+  }
+ ],
+ "readme_arxiv": "2606.20023",
+ "paper": {
+  "arxiv": "2606.20023",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.20023",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3286\\paper-2606.20023.html"
+ },
+ "finished": "2026-10-09T20:04:23+00:00"
+}

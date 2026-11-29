@@ -1,0 +1,196 @@
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-iae9e80c2h16tband4-impae9e80c28457.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 4.4548865292026777e-07
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-overlapping-b14-s1.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 4.46776317980879e-07
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-tol-dependent-h04-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 37258164.35299612
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-h19bufhi-s4+bufhi.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.004117809443376492,
+ "flip": {
+  "hi": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  },
+  "lo": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-ifebd7815h19bufhi-impfebd7815702c.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.004117809443376492,
+ "flip": {
+  "hi": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-lo-iae9e80c2h16tband4band5-impae9e80c28457+band4+band4.25+band4.5+band4.75+band5.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 3.709772207584833e-05,
+ "flip": {
+  "lo": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-h16bufhit--s1+bufhi+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.00011158257321367259
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-h19bufhit--s4+bufhi+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.0015932293953194645
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-ifebd7815h19bufhit--impfebd7815702c+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.0015932293953194645
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-h16bufhit-s1+bufhi+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.00010630623721269708
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-h19bufhit-s4+bufhi+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.0015920121206664324
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-ifebd7815h19bufhit-impfebd7815702c+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.0015920121206664324
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-reading-best-disjoint-h16-s1.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 4.458888721880824e-07
+}
+{"verified": 13, "failed": 0}

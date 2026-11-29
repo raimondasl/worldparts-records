@@ -1,0 +1,28 @@
+{
+ "group": "E3151",
+ "started": "2026-10-09T20:02:56+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.10016",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.10016",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3151\\paper-2609.10016.html"
+ },
+ "arxiv_all": [
+  "2609.10016"
+ ],
+ "repo_candidates": [
+  "continker/metrollm-bench"
+ ],
+ "repos": [
+  {
+   "repo": "continker/metrollm-bench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3151\\repo-continker__metrollm-bench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3151\\repo-continker__metrollm-bench-page.html",
+   "page_final_url": "https://github.com/continker/metrollm-bench"
+  }
+ ],
+ "finished": "2026-10-09T20:02:59+00:00"
+}

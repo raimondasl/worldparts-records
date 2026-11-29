@@ -1,0 +1,99 @@
+{
+ "schema": "avmin-families/1",
+ "note": "AV-min's documented worlds W_D (AVMIN.md section 7), development build 1, 2026-10-08. Copied (never imported) from the labeller's labeller-families/1 (worldparts-opsbench PR #7, research/labeller_families.json) where it has a counterpart, so that AV-min and the labeller do not disagree by construction; rows marked 'assumption' have no labeller counterpart (the labeller holds the filter, deposit and UV-sleeve leaves at their realised values) and are listed as divergences. Every row carries a label: generator_prior (privileged: the generator's own prior, used only in the narrow reading), stated_tolerance, print_precision or assumption.",
+ "margins": {
+  "kl": {"power_0.10": 0.0659942, "ln3": 1.0986123, "ln10": 2.3025851},
+  "dchi2": {"power_0.10": 0.1319884, "ln3": 2.1972246, "ln10": 4.6051702},
+  "primary": "per_claim",
+  "per_claim": {"reject": "power_0.10", "accept": "ln3", "between": "margin-dependent", "dchi2": "expected",
+                "label": "owner decision OD2 (c), 2026-10-17: an R3 rejection needs a competitor within power 0.10, an ACCEPT needs none within ln 3, anything between is margin-dependent (reported apart); on the expected delta chi2 (2 x KL between the two worlds' noise-free predictions), the observed one with a flag where the expected one could not be computed. Decided on the documented setting; a wide-primary run (decide --setting both, build 5) keeps build 5's ln 3 on the observed delta chi2"},
+  "note": "data units: delta chi2 = 2 x KL (labeller-families/1 margins). Until 2026-10-17 'primary' was 'ln3' (build 5); the labeller's own families file keeps its 'ln3' string unedited (its hash is checked by every certificate)"
+ },
+ "settings": {
+  "narrow": {
+   "label": "the generator's priors (privileged; a reported reading)",
+   "asbuilt": {"box": {"f_q": [0.95, 1.05], "f_h": [0.97, 1.03], "s_h": [-0.03, 0.03], "f_l": [0.90, 1.25], "s_l": [-0.10, 0.10]},
+               "label": "generator_prior", "source": "labeller-families/1 narrow.asbuilt (opsim.pump.ASBUILT_PRIOR)",
+               "also": "ISO 9906:2012 grade 2B at the catalogue guarantee point and a strictly falling curve (stated_tolerance)"},
+   "dol_df_hz": [0.0, 0.0], "dol_df_label": "convention: a direct-on-line motor runs at the nameplate 50 Hz",
+   "roughness_ratio": [0.5, 2.0], "roughness_label": "generator_prior (labeller-families/1 narrow.roughness_ratio)",
+   "u_minor": [0.9, 1.1], "u_minor_label": "generator_prior (labeller-families/1 narrow.u_minor)",
+   "leak_beta": [0.5, 1.0], "leak_beta_label": "generator_prior (labeller-families/1)",
+   "held_level_m": 0.005, "held_level_label": "print_precision (half the last printed digit, 0.01 m)",
+   "bias": {"rule": "kinds", "label": "generator_prior: realised-bias half-widths (labeller-families/1 narrow.bias_rule = kinds)",
+            "half_width": {"flow": [0.4, "% of reading"], "pressure": [0.2, "% of span"], "dp": [0.4, "% of span"],
+                           "power": [0.8, "% of reading"], "level": [0.004, "m"], "temperature": [0.15, "degC"],
+                           "uv": [3.0, "% of the new-lamp reading"], "uvt": [0.3, "%"], "position": [0.8, "%"],
+                           "speed": [0.2, "% of reading"], "turbidity": [1.5, "% of reading"]}},
+   "uv_window_drift_pct_30d": [-5.0, 0.0], "drift_label": "generator_prior (labeller-families/1 narrow.drift_rule = kinds)",
+   "filter_share": [0.1, 0.3], "filter_share_label": "generator_prior (no labeller counterpart: the labeller holds the realised filter)",
+   "a_dep": [0.2, 0.8], "b_dep": [0.0, 0.15], "deposit_label": "generator_prior (no labeller counterpart)",
+   "f_irr": [0.0, 0.05], "f_irr_label": "generator_prior (no labeller counterpart)",
+   "sleeve_rate_per_day": [0.01, 0.01], "sleeve0": [0.0, 0.0], "sleeve_label": "generator_prior (no labeller counterpart)"
+  },
+  "wide": {
+   "label": "stated tolerances and physical ranges (primary)",
+   "asbuilt": {"box": {"f_q": [0.92, 1.08], "f_h": [0.95, 1.05], "s_h": [-0.05, 0.05], "f_l": [0.85, 1.30], "s_l": [-0.15, 0.15]},
+               "small_pump_widen": {"p2_max_w": 10000.0, "box": {"f_q": [0.90, 1.10], "f_h": [0.92, 1.08]}},
+               "label": "assumption intersected with the stated tolerance", "source": "labeller-families/1 wide.asbuilt",
+               "also": "ISO 9906:2012 grade 2B at the catalogue guarantee point and a strictly falling curve (stated_tolerance)"},
+   "dol_df_hz": [-0.5, 0.5], "dol_df_label": "print_precision: half the last printed digit of '50 Hz' (labeller-families/1 wide)",
+   "roughness_ratio": [0.25, 4.0], "roughness_label": "assumption (labeller-families/1 wide.roughness_ratio)",
+   "u_minor": [0.7, 1.3], "u_minor_label": "assumption (labeller-families/1 wide.u_minor)",
+   "leak_beta": [0.5, 1.0], "leak_beta_label": "physical range (labeller-families/1)",
+   "held_level_m": 0.005, "held_level_label": "print_precision",
+   "bias": {"rule": "stated", "label": "stated_tolerance: the stated accuracy in instruments.csv as the bias half-width (labeller-families/1 wide.bias_rule = stated)"},
+   "uv_window_drift_pct_30d": [-10.0, 0.0], "drift_label": "generator-derived assumption: 2 x the generator's drift range, kept equal to the labeller's wide reading (labeller-families/1 wide.drift_rule = double) so the two do not disagree by construction; no physical range is documented (H3 item)",
+   "filter_share": [0.05, 0.5], "filter_share_label": "assumption (no labeller counterpart)",
+   "a_dep": [0.1, 1.2], "b_dep": [0.0, 0.31], "deposit_label": "generator-derived assumption (no labeller counterpart): with c_tss x capture held fixed, the boxes cover a_dep x s and b_dep x s^2 over the generator's c_tss x capture range (s = 0.623-1.421: a_dep x s 0.125-1.137, b_dep x s^2 up to 0.303); no physical range is documented (H3 item)",
+   "f_irr": [0.0, 0.1], "f_irr_label": "assumption (no labeller counterpart)",
+   "sleeve_rate_per_day": [0.0, 0.05], "sleeve0": [0.0, 0.1], "sleeve_label": "assumption (no labeller counterpart)"
+  },
+  "documented": {
+   "label": "documented-only (primary since 2026-10-17, owner decision OD1 (b)): the documents' stated values and tolerances, published tolerances where the documents name a rating, AV-min's boxes where they leave a quantity open (Decision A (a)); fitted once at the EN 50160 band with the IEC slip (the reading for absence claims, so for an ACCEPT); a rejection is checked at the second-answer band (setting 'tight', below)",
+   "source": "worldparts-opsbench research/labeller_documented.json (labeller-documented/1, sha256 16c2f49f6ec0419ac41737c9fa1f7c773469f5016f937db8c111db5aa0896bab; the numbers copied, never imported) and DOCONLY-DESIGN-2026-10-15 sections 2.2, 2.3 and 6 (research repository); the rows only AV-min has take their basis code from design section 6 item 5 and keep AV-min's wide numbers. Those are judgments made knowing the generator's ranges (design section 8 item 1), and two are numerically tied to them: the deposit law (derived from the generator's priors) and the irreversible fraction (twice the narrow setting's generator prior), both G (review of the H3b build, 2026-10-17)",
+   "basis_codes": "D stated in the documents; C a published citation; J our judgment, no citation found; G a box derived from, or numerically tied to, the generator's settings (an ACCEPT that a G row could bind is censored, framework section 6); T held at the true hidden value (AV-min holds nothing at the truth)",
+   "asbuilt": {"box": {"f_q": [0.92, 1.08], "f_h": [0.95, 1.05], "s_h": [-0.05, 0.05], "f_l": [0.85, 1.30], "s_l": [-0.15, 0.15]},
+               "small_pump_widen": {"p2_max_w": 10000.0, "box": {"f_q": [0.90, 1.10], "f_h": [0.92, 1.08]}},
+               "label": "rows 2-3: f_q and f_h, the 2B cross's half-widths read as bounds (J); s_h, f_l and s_l, the F4 tickets' box (G)",
+               "basis": {"f_q": "J", "f_h": "J", "s_h": "G", "f_l": "G", "s_l": "G"},
+               "source": "labeller-documented/1 setting.asbuilt (design section 2.2 rows 2-3)",
+               "also": "row 1: ISO 9906:2012 grade 2B at the catalogue guarantee point (D+C), the code's either-bar test; row 4: a strictly falling curve (G)",
+               "iso_basis": "D+C", "monotone_basis": "G"},
+   "monotone_required": true, "iso_bars": "either", "sensor_fault_x_accuracy": [2.0, 6.0],
+   "rule_label": "copied from labeller-documented/1 setting (rows 1, 4, 11): the code applies them as model.nuisance.iso_member (opsim's ISO 9906 2B test, either bar, and a strictly falling curve) and the ticket's pressure_sensor_fault rows (counted from 2 x, at most 6 x the stated accuracy); the values here are the record, not read by the code",
+   "dol_df_hz": [-0.5, 0.5],
+   "dol_df_label": "row 5a: one constant supply-frequency offset per record; EN 50160's +-0.5 Hz (99.5 % of a year), the band for absence claims (Decision B1 (a))",
+   "dol_df_basis": "D+C",
+   "slip": "iec",
+   "slip_factor": [0.8, 1.2], "slip_factor_small": [0.7, 1.3], "slip_small_p_rated_w": 1000.0,
+   "slip_label": "row 5b: each running motor's full-load slip, n_fl = n_sync(f_nom) - k_s (n_sync(f_nom) - n_fl,print); IEC 60034-1:2010 Table 20, k_s 0.8-1.2 (0.7-1.3 below 1 kW), the reading for absence claims (Decision B2 (i))",
+   "slip_basis": "D+C",
+   "bands": {
+    "absence": {"setting": "documented", "dol_df_hz": [-0.5, 0.5], "slip": "iec", "label": "EN 50160 +-0.5 Hz, IEC slip: the fit, and every ACCEPT"},
+    "second_answers": {"setting": "tight", "dol_df_hz": [-0.05, 0.05], "slip": "print", "label": "grid code +-0.05 Hz (EU 2017/1485 Art. 3), slip at print: the refit of the worlds behind an R2 or R3 rejection that lie off it (OD1 (b): |delta f| > 0.05 Hz; since the review of the H3b build also a slip factor off print, decide.band.BAND_TRIGGER); a rejection that does not survive it is band-dependent"}
+   },
+   "roughness_ratio": [0.25, 4.0], "roughness_label": "row 6: realised over stated roughness, the generator's prior box squared (G, numerically tied)", "roughness_basis": "G",
+   "u_minor": [0.7, 1.3], "u_minor_label": "row 7: realised over printed minor-loss K, three times the generator's prior half-width (G, numerically tied)", "u_minor_basis": "G",
+   "leak_beta": [0.5, 2.79], "leak_beta_label": "row 8: the leak exponent, 'typically' 0.5-2.79 (S18); plant.inp's Emitter Exponent 0.75 is attached to no emitter (Default 5); the lower edge 0.5 equals the generator's (G, numerically tied)", "leak_beta_basis": "C", "leak_beta_lo_basis": "G",
+   "held_level_m": 0.005, "held_level_label": "held levels: print precision, half the last printed digit (0.01 m) (D; design section 6 item 5)", "held_level_basis": "D",
+   "bias": {"rule": "stated", "label": "row 9 and the level and temperature input biases: the stated accuracy in instruments.csv as the bias half-width (D; the bias-only reading is J, Default 7)", "basis": "D"},
+   "uv_window_drift_pct_30d": [-10.0, 0.0], "drift_label": "row 10: [0, 2 x] the generator's KINDS drift range (G); the documents state wipe times only", "drift_basis": "G",
+   "filter_share": [0.05, 0.5], "filter_share_label": "filter underdrain share of the clean drop: no citation (J; design section 6 item 5); AV-min's wide box", "filter_share_basis": "J",
+   "a_dep": [0.1, 1.2], "b_dep": [0.0, 0.31], "deposit_label": "deposit law: no citation; AV-min's wide boxes are derived from the generator's priors (G; design section 6 item 5)", "deposit_basis": "G",
+   "f_irr": [0.0, 0.1], "f_irr_label": "irreversible fraction: no citation (design section 6 item 5 lists it as J); AV-min's wide box [0, 0.1] is twice the narrow setting's generator prior [0, 0.05], so its upper edge 0.1 is numerically tied, as rows 7 and 10 are (G; review of the H3b build, 2026-10-17); its lower edge 0 is the physical limit of a fraction, which cannot be negative, so the row's own basis, J (design section 6 item 5; A6 fixes, 2026-10-17: both edges were coded G, as the UV sleeve rate's were before the review)", "f_irr_basis": "G", "f_irr_lo_basis": "J",
+   "sleeve_rate_per_day": [0.0, 0.05], "sleeve0": [0.0, 0.1], "sleeve_label": "UV sleeve rate and initial state: no citation (J; design section 6 item 5); the documents state wipe times only; AV-min's wide boxes", "sleeve_basis": "J",
+   "noise": "estimated from the data (no box; design section 6 item 5)"
+  },
+  "tight": {
+   "label": "documented-only at the second-answer band (grid code +-0.05 Hz, slip at print): only the refits of the worlds behind a rejection (OD1 (b)); every other row as 'documented'",
+   "derived_from": "documented",
+   "band": "second_answers"
+  }
+ },
+ "fixed": {
+  "c_tss_x_capture": [0.0015, 0.91],
+  "basis": "G",
+  "label": "generator-derived assumption held at the generator's narrow midpoints (c_tss 1.0e-3 to 2.0e-3 kg/m3 per NTU, capture 0.85 to 0.97); no train bundle logs effluent turbidity, so the filter drop depends on the product only through a_dep x s and b_dep x s^2 (a reparametrisation), and the wide a_dep and b_dep boxes cover the product's range"
+ }
+}

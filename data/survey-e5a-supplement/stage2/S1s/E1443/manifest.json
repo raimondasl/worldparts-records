@@ -1,0 +1,37 @@
+{
+ "group": "E1443",
+ "started": "2026-10-09T19:50:11+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.02921",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.02921",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1443\\paper-2506.02921.html"
+ },
+ "arxiv_all": [
+  "2506.02921"
+ ],
+ "repo_candidates": [
+  "Thomasyyj/LongBio-Benchmark",
+  "gkamradt/LLMTest_NeedleInAHaystack"
+ ],
+ "repos": [
+  {
+   "repo": "Thomasyyj/LongBio-Benchmark",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1443\\repo-Thomasyyj__LongBio-Benchmark-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1443\\repo-Thomasyyj__LongBio-Benchmark-page.html",
+   "page_final_url": "https://github.com/Thomasyyj/LongBio-Benchmark"
+  },
+  {
+   "repo": "gkamradt/LLMTest_NeedleInAHaystack",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1443\\repo-gkamradt__LLMTest_NeedleInAHaystack-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1443\\repo-gkamradt__LLMTest_NeedleInAHaystack-page.html",
+   "page_final_url": "https://github.com/gkamradt/needle-in-a-haystack"
+  }
+ ],
+ "finished": "2026-10-09T19:50:17+00:00"
+}

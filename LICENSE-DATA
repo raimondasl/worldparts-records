@@ -1,0 +1,39 @@
+Records and data in this release
+
+The records and data in this release are licensed under the Creative
+Commons Attribution 4.0 International licence (CC BY 4.0). The legal
+code is at:
+
+    https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt them for any purpose, if you give appropriate
+credit, link to the licence, and say whether you made changes. Cite the
+paper "Checking the key is not enough" and this release.
+
+What counts as code, and what as records and data:
+
+- Code: everything under opsbench/ and checker/, including the data
+  and documents there, such as the truth files and the sealed
+  appendix. Also every script (files ending in .py, .sh, .ps1 or
+  .js) anywhere else. Code is under the Apache License 2.0, in the
+  file LICENSE.
+- Records and data: every other file. That includes the plans,
+  amendments, predictions, protocols, results, hash lists, run
+  outputs, certificates, whole worlds and shown files.
+
+The file NOTICE names the material of others, and our files derived
+from it. The others' material keeps its own terms:
+
+- CLadder's question text and model parameters, inside our CLadder
+  records;
+- our function that follows CLadder's code, which is under the MIT
+  License;
+- the puzzles generated with Reasoning Gym;
+- our records of Corr2Cause items, and our re-implementation of
+  Corr2Cause's label logic;
+- in the survey's records, others' titles, names, descriptions, file
+  listings, list entries and short quotes;
+- the markup of the two saved web pages (.html) under
+  data/h3b-captures/.
+
+Our two licences do not replace the terms of that material.

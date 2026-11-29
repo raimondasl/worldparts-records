@@ -1,0 +1,28 @@
+{
+ "group": "E2935",
+ "started": "2026-10-09T20:00:39+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2607.04383",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2607.04383",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2935\\paper-2607.04383.html"
+ },
+ "arxiv_all": [
+  "2607.04383"
+ ],
+ "repo_candidates": [
+  "MoonshotAI/Kimi-Audio"
+ ],
+ "repos": [
+  {
+   "repo": "MoonshotAI/Kimi-Audio",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2935\\repo-MoonshotAI__Kimi-Audio-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2935\\repo-MoonshotAI__Kimi-Audio-page.html",
+   "page_final_url": "https://github.com/MoonshotAI/Kimi-Audio"
+  }
+ ],
+ "finished": "2026-10-09T20:00:42+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "group": "E0466",
+ "started": "2026-10-09T19:43:33+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2405.15064",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2405.15064",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0466\\paper-2405.15064.html"
+ },
+ "arxiv_all": [
+  "2405.15064"
+ ],
+ "repo_candidates": [
+  "python-constraint/python-constraint",
+  "Fangjun-Li/RoomSpace"
+ ],
+ "repos": [
+  {
+   "repo": "python-constraint/python-constraint",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0466\\repo-python-constraint__python-constraint-README.rst",
+   "readme_source": "raw HEAD README.rst",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0466\\repo-python-constraint__python-constraint-page.html",
+   "page_final_url": "https://github.com/python-constraint/python-constraint"
+  },
+  {
+   "repo": "Fangjun-Li/RoomSpace",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0466\\repo-Fangjun-Li__RoomSpace-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0466\\repo-Fangjun-Li__RoomSpace-page.html",
+   "page_final_url": "https://github.com/Fangjun-Li/RoomSpace"
+  }
+ ],
+ "finished": "2026-10-09T19:43:49+00:00"
+}

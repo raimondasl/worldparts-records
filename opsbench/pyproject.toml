@@ -1,0 +1,51 @@
+[project]
+name = "opsbench"
+version = "0.1.0"
+description = "Private operations benchmark: opsim independent plant simulator (G-ind), generators and validation."
+authors = [{ name = "Raimondas Lencevicius" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.6",
+    "pandas>=3.0.6",
+    "pyyaml>=6.0.3",
+    "scipy>=1.17.1",
+    "wntr>=1.5.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.21,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "opsim"
+module-root = ""
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-ra"
+markers = ["slow: long-running statistical or WNTR checks"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "NPY"]
+ignore = ["E741"]
+
+[tool.ruff.lint.per-file-ignores]
+# the bundle text (tickets, plant documents, reports) is kept as whole sentences in f-strings
+"generators/ticket.py" = ["E501"]
+"generators/plantdoc.py" = ["E501"]
+"generators/bundle.py" = ["E501"]
+"generators/reports.py" = ["E501"]
+"tests/test_generators.py" = ["E501"]
+# frozen at freeze-0a (commit 30a5143) and covered by the content hash: zip(strict=) would change a hashed file
+"validation/models/station.py" = ["B905"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.8",
+]

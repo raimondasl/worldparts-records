@@ -1,0 +1,519 @@
+{
+  "task_id": "ops-f3-002",
+  "set": "dev",
+  "attempt": 0,
+  "cell": [
+    "F3",
+    "G-ind"
+  ],
+  "stratum": "single",
+  "group": "inside",
+  "archetype": "train",
+  "realisation_index": {
+    "r1": 1,
+    "r2": 2,
+    "r3": 3
+  },
+  "bundle_bytes": {
+    "r1": 1353082,
+    "r2": 1353411,
+    "r3": 1351437
+  },
+  "faults": [
+    {
+      "name": "throttled_valve",
+      "target": null,
+      "magnitude": 37.116,
+      "mode": "offset",
+      "sign": 1.0,
+      "t_start": null,
+      "beta": null
+    }
+  ],
+  "report": {
+    "truth": {
+      "label": "identified",
+      "faults": [
+        "throttled_valve"
+      ],
+      "resolving": [],
+      "magnitudes": {
+        "throttled_valve": {
+          "value": 37.116,
+          "tol": 5.0
+        }
+      }
+    },
+    "stats": null,
+    "rates": {
+      "oracle": 1.0,
+      "R-a": 1.0,
+      "R-b": 1.0,
+      "naive": 0.06
+    },
+    "rejections": [],
+    "accepted": true,
+    "timing": {
+      "asimov_s": 0.004785200013429858,
+      "asimov_refs_s": 0.0051364999962970614,
+      "mc_s": 5089.56252539999,
+      "total_s": 5090.027135700002
+    },
+    "info": {
+      "screen": {
+        "label": "identified",
+        "faults": [
+          "throttled_valve"
+        ],
+        "consistent": [
+          "throttled_valve"
+        ],
+        "dchi2": {
+          "throttled_valve": 0.0,
+          "pipe_scaling": 136808780.846,
+          "pressure_sensor_fault@PT-102": 233386116.507,
+          "flow_sensor_fault@FT-002": 240262150.233,
+          "flow_sensor_fault@FT-001": 240300695.703,
+          "wrong_impeller_or_trim@TP1": 259606181.999,
+          "none": 259620244.271,
+          "pressure_sensor_fault@PT-101": 259627539.746
+        },
+        "n_hypotheses": 16,
+        "pairs_fitted": false,
+        "bins": {
+          "bins_available": 192,
+          "samples_available": 2864,
+          "steady_intervals": 2864,
+          "intervals": 2880,
+          "max_bins": null,
+          "bins_used": 192,
+          "samples_used": 2864
+        },
+        "magnitude_profiles": {
+          "throttled_valve": [
+            38.11075,
+            36.20107,
+            38.31908
+          ]
+        },
+        "seconds": 0.0
+      },
+      "bins": {
+        "bins_available": 192,
+        "samples_available": 2864,
+        "steady_intervals": 2864,
+        "intervals": 2880,
+        "max_bins": null,
+        "bins_used": 192,
+        "samples_used": 2864
+      },
+      "asimov": {
+        "throttled_valve": 0.0,
+        "none": 259620244.271,
+        "worn_pump@TP1": 260025249.803,
+        "wrong_impeller_or_trim@TP1": 259606181.999,
+        "reverse_rotation@TP1": 1404284948.793,
+        "blocked_suction_strainer@TP1": 260020630.266,
+        "low_suction_level": 259778664.435,
+        "air_entrainment@TP1": 259695249.23,
+        "clogged_filter@F1": 347644843.736,
+        "pipe_scaling": 136808780.846,
+        "leak": 268567917.557,
+        "uv_lamp_degraded": 260675739.434,
+        "pressure_sensor_fault@PT-101": 259627539.746,
+        "pressure_sensor_fault@PT-102": 233386116.507,
+        "flow_sensor_fault@FT-001": 240300695.703,
+        "flow_sensor_fault@FT-002": 240262150.233
+      },
+      "magnitude_profiles": {
+        "throttled_valve": [
+          38.11075,
+          36.20107,
+          38.31908
+        ]
+      },
+      "skip_candidates": {
+        "oracle": [
+          "air_entrainment@TP1",
+          "blocked_suction_strainer@TP1",
+          "clogged_filter@F1",
+          "flow_sensor_fault@FT-001",
+          "flow_sensor_fault@FT-002",
+          "leak",
+          "low_suction_level",
+          "none",
+          "pipe_scaling",
+          "pressure_sensor_fault@PT-101",
+          "pressure_sensor_fault@PT-102",
+          "reverse_rotation@TP1",
+          "uv_lamp_degraded",
+          "worn_pump@TP1",
+          "wrong_impeller_or_trim@TP1"
+        ]
+      },
+      "sequential": {
+        "rates": {
+          "oracle": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "label": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "R-a": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R-b": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "naive": {
+            "decision": "pass",
+            "x": 47,
+            "n": 50,
+            "rate": 0.94,
+            "ci": [
+              0.8345,
+              0.9875
+            ],
+            "threshold": 0.7
+          }
+        },
+        "rules": {
+          "oracle_pass": "pass",
+          "label": "pass",
+          "reference_pass": "pass",
+          "naive_fail": "pass"
+        },
+        "started": {
+          "oracle": 0,
+          "naive": 0,
+          "R-a": 0,
+          "R-b": 0
+        },
+        "history": [
+          {
+            "n": 25,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": null,
+              "naive_fail": null
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 25,
+                "n": 25,
+                "rate": 1.0,
+                "ci": [
+                  0.8628,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 50,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 47,
+                "n": 50,
+                "rate": 0.94,
+                "ci": [
+                  0.8345,
+                  0.9875
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 75,
+            "rules": {
+              "oracle_pass": "pass",
+              "label": "pass",
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 47,
+                "n": 50,
+                "rate": 0.94,
+                "ci": [
+                  0.8345,
+                  0.9875
+                ],
+                "threshold": 0.7
+              }
+            }
+          }
+        ],
+        "n": 75
+      },
+      "refits": {
+        "oracle": {
+          "converged": 0.25333333333333335,
+          "n": 75,
+          "max_cold_gain": 9.76074691979511
+        },
+        "R-a": {
+          "converged": 0.26,
+          "n": 50,
+          "max_cold_gain": 7.33615598553979
+        },
+        "R-b": {
+          "converged": 0.08,
+          "n": 50,
+          "max_cold_gain": 13.74674343074139
+        }
+      },
+      "magnitude_stats": {
+        "throttled_valve": {
+          "sd": 0.37680813641426614,
+          "W": 0.026475126416784713,
+          "half95": 1.0590050566713884,
+          "determinable": true,
+          "tol": 5.0,
+          "floor": 5.0,
+          "range": [
+            0.0,
+            80.0
+          ]
+        }
+      },
+      "chi2_red_median": 1.0183851066092389,
+      "label_reproduced": 1.0,
+      "bundle_bytes": 1431077,
+      "r2_first_three": {
+        "realisations": [
+          1,
+          2,
+          3
+        ],
+        "ran": [],
+        "passes": {}
+      }
+    }
+  },
+  "screen": {
+    "label": "identified",
+    "faults": [
+      "throttled_valve"
+    ],
+    "consistent": [
+      "throttled_valve"
+    ],
+    "dchi2": {
+      "throttled_valve": 0.0,
+      "pipe_scaling": 136808780.846,
+      "pressure_sensor_fault@PT-102": 233386116.507,
+      "flow_sensor_fault@FT-002": 240262150.233,
+      "flow_sensor_fault@FT-001": 240300695.703,
+      "wrong_impeller_or_trim@TP1": 259606181.999,
+      "none": 259620244.271,
+      "pressure_sensor_fault@PT-101": 259627539.746
+    },
+    "n_hypotheses": 16,
+    "pairs_fitted": false,
+    "bins": {
+      "bins_available": 192,
+      "samples_available": 2864,
+      "steady_intervals": 2864,
+      "intervals": 2880,
+      "max_bins": null,
+      "bins_used": 192,
+      "samples_used": 2864
+    },
+    "magnitude_profiles": {
+      "throttled_valve": [
+        38.11075,
+        36.20107,
+        38.31908
+      ]
+    },
+    "seconds": 0.0
+  },
+  "n_real": 75,
+  "n_max": 200,
+  "seed_stream": "dev",
+  "datasheet": {},
+  "seconds": 5091.095254700005,
+  "checkpoint": "checkpoints/dev/ops-f3-002/a000",
+  "r1_moved_from": null,
+  "screen_passed": "2026-09-26 14:11:52",
+  "content_hash": "396e1b34b697a57e",
+  "content_hash_full": "396e1b34b697a57e93911ebfd8425c8ca305ae3c050b819da38d733ee3d3dadc"
+}

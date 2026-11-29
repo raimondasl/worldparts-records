@@ -1,0 +1,28 @@
+{
+ "group": "E0521",
+ "started": "2026-10-09T19:44:04+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2406.10621",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2406.10621",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0521\\paper-2406.10621.html"
+ },
+ "arxiv_all": [
+  "2406.10621"
+ ],
+ "repo_candidates": [
+  "MikeGu721/StrucText-Eval"
+ ],
+ "repos": [
+  {
+   "repo": "MikeGu721/StrucText-Eval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0521\\repo-MikeGu721__StrucText-Eval-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0521\\repo-MikeGu721__StrucText-Eval-page.html",
+   "page_final_url": "https://github.com/MikeGu721/StrucText-Eval"
+  }
+ ],
+ "finished": "2026-10-09T19:44:07+00:00"
+}

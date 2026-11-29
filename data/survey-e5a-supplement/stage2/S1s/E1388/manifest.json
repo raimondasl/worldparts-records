@@ -1,0 +1,28 @@
+{
+ "group": "E1388",
+ "started": "2026-10-09T19:49:52+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.20122",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.20122",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1388\\paper-2505.20122.html"
+ },
+ "arxiv_all": [
+  "2505.20122"
+ ],
+ "repo_candidates": [
+  "ngailapdi/MEBench"
+ ],
+ "repos": [
+  {
+   "repo": "ngailapdi/MEBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1388\\repo-ngailapdi__MEBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1388\\repo-ngailapdi__MEBench-page.html",
+   "page_final_url": "https://github.com/ngailapdi/MEBench"
+  }
+ ],
+ "finished": "2026-10-09T19:49:56+00:00"
+}

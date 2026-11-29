@@ -1,0 +1,28 @@
+{
+ "group": "E4095",
+ "started": "2026-10-09T20:06:45+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2305.10355",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2305.10355",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4095\\paper-2305.10355.html"
+ },
+ "arxiv_all": [
+  "2305.10355"
+ ],
+ "repo_candidates": [
+  "RUCAIBox/POPE"
+ ],
+ "repos": [
+  {
+   "repo": "RUCAIBox/POPE",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4095\\repo-RUCAIBox__POPE-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4095\\repo-RUCAIBox__POPE-page.html",
+   "page_final_url": "https://github.com/RUCAIBox/POPE"
+  }
+ ],
+ "finished": "2026-10-09T20:06:48+00:00"
+}

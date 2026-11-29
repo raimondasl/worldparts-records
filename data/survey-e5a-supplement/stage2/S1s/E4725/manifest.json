@@ -1,0 +1,29 @@
+{
+ "group": "E4725",
+ "started": "2026-10-09T20:08:19+00:00",
+ "anonymous_links": [],
+ "arxiv_from": "S1s, from the entry (checked against the fetched title)",
+ "paper": {
+  "arxiv": "2305.13062",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2305.13062",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4725\\paper-2305.13062.html"
+ },
+ "arxiv_all": [
+  "2305.13062"
+ ],
+ "repo_candidates": [
+  "microsoft/TableProvider"
+ ],
+ "repos": [
+  {
+   "repo": "microsoft/TableProvider",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4725\\repo-microsoft__TableProvider-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4725\\repo-microsoft__TableProvider-page.html",
+   "page_final_url": "https://github.com/microsoft/TableProvider"
+  }
+ ],
+ "finished": "2026-10-09T20:08:23+00:00"
+}

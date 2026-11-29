@@ -1,0 +1,28 @@
+{
+ "group": "E0130",
+ "started": "2026-10-09T19:41:40+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2309.07974",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2309.07974",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0130\\paper-2309.07974.html"
+ },
+ "arxiv_all": [
+  "2309.07974"
+ ],
+ "repo_candidates": [
+  "facebookresearch/neuralmemory"
+ ],
+ "repos": [
+  {
+   "repo": "facebookresearch/neuralmemory",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0130\\repo-facebookresearch__neuralmemory-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0130\\repo-facebookresearch__neuralmemory-page.html",
+   "page_final_url": "https://github.com/facebookresearch/neuralmemory"
+  }
+ ],
+ "finished": "2026-10-09T19:41:44+00:00"
+}

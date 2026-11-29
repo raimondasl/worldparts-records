@@ -1,0 +1,28 @@
+{
+ "group": "E1336",
+ "started": "2026-10-09T19:49:34+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.10989",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.10989",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1336\\paper-2505.10989.html"
+ },
+ "arxiv_all": [
+  "2505.10989"
+ ],
+ "repo_candidates": [
+  "abhinand5/MedEmbed"
+ ],
+ "repos": [
+  {
+   "repo": "abhinand5/MedEmbed",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1336\\repo-abhinand5__MedEmbed-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1336\\repo-abhinand5__MedEmbed-page.html",
+   "page_final_url": "https://github.com/abhinand5/MedEmbed"
+  }
+ ],
+ "finished": "2026-10-09T19:49:37+00:00"
+}

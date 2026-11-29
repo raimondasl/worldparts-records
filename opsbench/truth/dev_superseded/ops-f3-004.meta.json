@@ -1,0 +1,507 @@
+{
+  "task_id": "ops-f3-004",
+  "set": "dev",
+  "attempt": 0,
+  "cell": [
+    "F3",
+    "G-epa"
+  ],
+  "stratum": "single",
+  "group": "outside",
+  "archetype": "station",
+  "realisation_index": {
+    "r1": 1,
+    "r2": 2,
+    "r3": 3
+  },
+  "bundle_bytes": {
+    "r1": 1438326,
+    "r2": 1438940,
+    "r3": 1437976
+  },
+  "faults": [
+    {
+      "name": "blocked_suction_strainer",
+      "target": "P1",
+      "magnitude": 0.717,
+      "mode": "offset",
+      "sign": 1.0,
+      "t_start": null,
+      "beta": null
+    }
+  ],
+  "report": {
+    "truth": {
+      "label": "identified",
+      "faults": [
+        "blocked_suction_strainer"
+      ],
+      "resolving": [],
+      "magnitudes": {
+        "blocked_suction_strainer": {
+          "value": 0.717,
+          "tol": 0.1434
+        }
+      }
+    },
+    "stats": null,
+    "rates": {
+      "oracle": 1.0,
+      "R-a": 1.0,
+      "R-b": 1.0,
+      "naive": 0.0
+    },
+    "rejections": [],
+    "accepted": true,
+    "timing": {
+      "asimov_s": 105.40865820000181,
+      "asimov_refs_s": 48.02275380000356,
+      "mc_s": 3342.542898499989,
+      "total_s": 3496.6472265999764
+    },
+    "info": {
+      "screen": {
+        "label": "identified",
+        "faults": [
+          "blocked_suction_strainer"
+        ],
+        "consistent": [
+          "blocked_suction_strainer@P1"
+        ],
+        "dchi2": {
+          "blocked_suction_strainer@P1": 0.0,
+          "pressure_sensor_fault@PT-211": 314827.73,
+          "check_valve_passing@P2": 1625991.496,
+          "none": 1677443.175,
+          "worn_pump@P2": 1677478.785,
+          "air_entrainment@P2": 1680222.51,
+          "flow_sensor_fault@FT-102": 1680917.645,
+          "flow_sensor_fault@FT-101": 1681346.105
+        },
+        "n_hypotheses": 22,
+        "pairs_fitted": false,
+        "bins": {
+          "bins_available": 197,
+          "samples_available": 2867,
+          "steady_intervals": 2872,
+          "intervals": 2880,
+          "max_bins": null,
+          "bins_used": 197,
+          "samples_used": 2867
+        },
+        "magnitude_profiles": {
+          "blocked_suction_strainer": [
+            0.70707,
+            0.68282,
+            0.73272
+          ]
+        },
+        "seconds": 105.4
+      },
+      "bins": {
+        "bins_available": 197,
+        "samples_available": 2867,
+        "steady_intervals": 2872,
+        "intervals": 2880,
+        "max_bins": null,
+        "bins_used": 197,
+        "samples_used": 2867
+      },
+      "asimov": {
+        "blocked_suction_strainer@P1": 0.0,
+        "none": 1677443.175,
+        "worn_pump@P1": 2143367.99,
+        "worn_pump@P2": 1677478.785,
+        "pump_running_slow@P2": 3102449.074,
+        "wrong_impeller_or_trim@P1": 1831129.78,
+        "wrong_impeller_or_trim@P2": 1733813.452,
+        "reverse_rotation@P1": 1849228498.961,
+        "reverse_rotation@P2": 90502897.919,
+        "blocked_suction_strainer@P2": 1687633.962,
+        "low_suction_level": 2081000.361,
+        "air_entrainment@P1": 1748774.064,
+        "air_entrainment@P2": 1680222.51,
+        "throttled_valve": 1886581.202,
+        "check_valve_passing@P2": 1625991.496,
+        "pipe_scaling": 20306978.02,
+        "leak": 1751077.041,
+        "pressure_sensor_fault@PT-101": 1685613.263,
+        "pressure_sensor_fault@PT-211": 314827.73,
+        "pressure_sensor_fault@PT-221": 1685917.34,
+        "flow_sensor_fault@FT-101": 1681346.105,
+        "flow_sensor_fault@FT-102": 1680917.645
+      },
+      "magnitude_profiles": {
+        "blocked_suction_strainer": [
+          0.70707,
+          0.68282,
+          0.73272
+        ]
+      },
+      "pruned": {
+        "fitted": [
+          "blocked_suction_strainer@P1",
+          "none"
+        ],
+        "screened": 22
+      },
+      "sequential": {
+        "rates": {
+          "oracle": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "label": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "R-a": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R-b": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R2": {
+            "decision": null,
+            "x": 0,
+            "n": 0,
+            "rate": null,
+            "ci": [
+              0.0,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "naive": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.7
+          }
+        },
+        "rules": {
+          "oracle_pass": "pass",
+          "label": "pass",
+          "reference_pass": "pass",
+          "naive_fail": "pass"
+        },
+        "started": {
+          "oracle": 0,
+          "naive": 0,
+          "R-a": 0,
+          "R-b": 0
+        },
+        "history": [
+          {
+            "n": 25,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": null,
+              "naive_fail": null
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 25,
+                "n": 25,
+                "rate": 1.0,
+                "ci": [
+                  0.8628,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R2": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 50,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R2": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 75,
+            "rules": {
+              "oracle_pass": "pass",
+              "label": "pass",
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R2": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          }
+        ],
+        "n": 75
+      },
+      "refits": {
+        "oracle": {
+          "converged": 0.7466666666666667,
+          "n": 75,
+          "max_cold_gain": 1.6644531815602477
+        },
+        "R-a": {
+          "converged": 0.76,
+          "n": 50,
+          "max_cold_gain": 5.095642748716955
+        },
+        "R-b": {
+          "converged": 0.62,
+          "n": 50,
+          "max_cold_gain": 4.593502972378246
+        }
+      },
+      "magnitude_stats": {
+        "blocked_suction_strainer": {
+          "sd": 0.01639869904067323,
+          "W": 0.016632442045325695,
+          "half95": 0.02494866306798854,
+          "determinable": true,
+          "tol": 0.1434,
+          "floor": 0.1434,
+          "range": [
+            0.0,
+            3.0
+          ]
+        }
+      },
+      "chi2_red_median": 0.9019362889635775,
+      "label_reproduced": 1.0,
+      "bundle_bytes": 1513973
+    }
+  },
+  "screen": {},
+  "n_real": 75,
+  "n_max": 200,
+  "seed_stream": "dev",
+  "datasheet": {},
+  "seconds": 3501.342748700001,
+  "checkpoint": "checkpoints\\dev\\ops-f3-004\\a000"
+}

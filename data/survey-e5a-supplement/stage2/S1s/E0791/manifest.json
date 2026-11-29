@@ -1,0 +1,37 @@
+{
+ "group": "E0791",
+ "started": "2026-10-09T19:45:36+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2410.13502",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2410.13502",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0791\\paper-2410.13502.html"
+ },
+ "arxiv_all": [
+  "2410.13502"
+ ],
+ "repo_candidates": [
+  "eth-lre/mathgap-experiments",
+  "dominictarr/random-name"
+ ],
+ "repos": [
+  {
+   "repo": "eth-lre/mathgap-experiments",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0791\\repo-eth-lre__mathgap-experiments-Readme.md",
+   "readme_source": "raw HEAD Readme.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0791\\repo-eth-lre__mathgap-experiments-page.html",
+   "page_final_url": "https://github.com/eth-lre/mathgap-experiments"
+  },
+  {
+   "repo": "dominictarr/random-name",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0791\\repo-dominictarr__random-name-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0791\\repo-dominictarr__random-name-page.html",
+   "page_final_url": "https://github.com/dominictarr/random-name"
+  }
+ ],
+ "finished": "2026-10-09T19:45:48+00:00"
+}

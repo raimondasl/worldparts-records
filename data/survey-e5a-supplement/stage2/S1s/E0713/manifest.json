@@ -1,0 +1,28 @@
+{
+ "group": "E0713",
+ "started": "2026-10-09T19:45:11+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2409.20163",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2409.20163",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0713\\paper-2409.20163.html"
+ },
+ "arxiv_all": [
+  "2409.20163"
+ ],
+ "repo_candidates": [
+  "nuster1128/MemSim"
+ ],
+ "repos": [
+  {
+   "repo": "nuster1128/MemSim",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0713\\repo-nuster1128__MemSim-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0713\\repo-nuster1128__MemSim-page.html",
+   "page_final_url": "https://github.com/nuster1128/MemSim"
+  }
+ ],
+ "finished": "2026-10-09T19:45:15+00:00"
+}

@@ -1,0 +1,4 @@
+# normal text files: LF in the repo and in every checkout, whatever the machine's core.autocrlf
+* text=auto eol=lf
+# the truth files are checked against public SHA-256 manifests: keep their bytes exact
+truth/** -text

@@ -1,0 +1,174 @@
+# Coder agreement on the five re-coded units, before adjudication (E5(a) survey)
+
+Python 3.12.13
+coding/recode-A2.json sha256 d332a67f4987fd0453a1c3eb9d54f333601962e798b2a3a56aa0bd0674376e59
+coding/recode-B2.json sha256 a8af6519c293649a7901fddf08a46700891449dd4a2b7d865d93c734ed391ffc
+coding-A.json sha256 ce706d42d38c76e6f7e987255418ddd11c265772a43a1e071c31de9fb6e4f6f1 (official-round items of the other 10 units, supplementary block only)
+coding-B.json sha256 2839f42f4b25f204c262fa35b0cc818efc5574ec455ec687329527028e76829a (same)
+sample/sample.json sha256 36db3389a7b233397aaaa1eb0f694c356c0d73b075e9468bd86513525e58fcea
+Written before any adjudication of the re-coded units. 'A' below is coder A2 (paper first), 'B' is coder B2 (code first) for the five units.
+
+## The five units
+- arxiv:2604.12312 (CompliBench), official family: Turn-level guideline and violation labelling
+  - A2: family 'Turn-level guideline and violation labelling'; R1 yes, R2 no, R3 privileged_view, R4 no (no/no), H 1
+  - B2: family 'Turn-level guideline and violation labelling'; R1 yes, R2 no, R3 privileged_view, R4 yes (no/yes), H 1
+- arxiv:2507.05515 (LEGO Co-builder), official family: T3 State Detection
+  - A2: family 'T3 State Detection'; R1 yes, R2 not_applicable, R3 privileged_view, R4 no (no/no), H 1
+  - B2: family 'T3 State Detection'; R1 yes, R2 not_applicable, R3 privileged_view, R4 no (no/no), H 1
+- arxiv:2507.04023 (LLMThinkBench), official family: Median
+  - A2: family 'Median'; R1 no, R2 yes, R3 agent_view, R4 no (no/no), H 0
+  - B2: family 'Median'; R1 no, R2 yes, R3 agent_view, R4 no (no/no), H 0
+- arxiv:2505.19914 (Enigmata), official family: Crypto KKA
+  - A2: family 'Crypto KKA'; R1 no, R2 not_applicable, R3 none, R4 no (no/no), H 0
+  - B2: family 'Crypto KKA'; R1 yes, R2 not_applicable, R3 none, R4 no (no/no), H 1
+- arxiv:2507.11932 (Hyperphantasia), official family: Seven Segments
+  - A2: family 'Seven Segments'; R1 no, R2 not_applicable, R3 none, R4 no (no/no), H 0
+  - B2: family 'Seven Segments'; R1 no, R2 not_applicable, R3 none, R4 no (no/no), H 0
+
+## The five re-coded units (coders A2 and B2)
+
+### R1
+n = 5; agreement 4/5 = 80.0%; chance agreement 0.480; Cohen's kappa 0.615
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              2               1               
+yes             0               2               
+Disagreements: arxiv:2505.19914 Enigmata (A no, B yes)
+
+### R2
+n = 5; agreement 5/5 = 100.0%; chance agreement 0.440; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              not_applicable  yes             
+no              1               0               0               
+not_applicable  0               3               0               
+yes             0               0               1               
+Disagreements: none
+
+### R3
+n = 5; agreement 5/5 = 100.0%; chance agreement 0.360; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                 agent_view       none             privileged_view  
+agent_view       1                0                0                
+none             0                2                0                
+privileged_view  0                0                2                
+Disagreements: none
+
+### R4
+n = 5; agreement 4/5 = 80.0%; chance agreement 0.800; Cohen's kappa 0.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              4               1               
+yes             0               0               
+Disagreements: arxiv:2604.12312 CompliBench (A no, B yes)
+
+### H
+n = 5; agreement 4/5 = 80.0%; chance agreement 0.480; Cohen's kappa 0.615
+Confusion table (rows: coder A, columns: coder B)
+                0               1               
+0               2               1               
+1               0               2               
+Disagreements: arxiv:2505.19914 Enigmata (A 0, B 1)
+
+### R4a_undetermined_option (supplementary)
+n = 5; agreement 5/5 = 100.0%; chance agreement 1.000; Cohen's kappa undefined (chance agreement = 1)
+Confusion table (rows: coder A, columns: coder B)
+                no              
+no              5               
+Disagreements: none
+
+### R4b_multiple_accepted (supplementary)
+n = 5; agreement 4/5 = 80.0%; chance agreement 0.800; Cohen's kappa 0.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              4               1               
+yes             0               0               
+Disagreements: arxiv:2604.12312 CompliBench (A no, B yes)
+
+Summary, The five re-coded units (coders A2 and B2):
+
+| Item | n | Agreement | Kappa |
+|---|---|---|---|
+| R1 | 5 | 4/5 (80%) | 0.615 |
+| R2 | 5 | 5/5 (100%) | 1.000 |
+| R3 | 5 | 5/5 (100%) | 1.000 |
+| R4 | 5 | 4/5 (80%) | 0.000 |
+| H | 5 | 4/5 (80%) | 0.615 |
+| R4a_undetermined_option (supplementary) | 5 | 5/5 (100%) | undefined (chance agreement = 1) |
+| R4b_multiple_accepted (supplementary) | 5 | 4/5 (80%) | 0.000 |
+
+## Supplementary: all 15 official units, re-coded pairs in place of the first-round pairs
+
+### R1
+n = 15; agreement 13/15 = 86.7%; chance agreement 0.547; Cohen's kappa 0.706
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              4               2               
+yes             0               9               
+Disagreements: arxiv:2505.19914 Enigmata (A no, B yes), arxiv:2510.16476 NP-Engine / NP-Bench (A no, B yes)
+
+### R2
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.378; Cohen's kappa 0.893
+Confusion table (rows: coder A, columns: coder B)
+                no              not_applicable  yes             
+no              2               0               0               
+not_applicable  0               7               0               
+yes             1               0               5               
+Disagreements: arxiv:2601.04809 SCALER (A yes, B no)
+
+### R3
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.520; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                 agent_view       none             privileged_view  
+agent_view       1                0                0                
+none             0                10               0                
+privileged_view  0                0                4                
+Disagreements: none
+
+### R4
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.720; Cohen's kappa 0.762
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              12              1               
+yes             0               2               
+Disagreements: arxiv:2604.12312 CompliBench (A no, B yes)
+
+### H
+n = 15; agreement 13/15 = 86.7%; chance agreement 0.547; Cohen's kappa 0.706
+Confusion table (rows: coder A, columns: coder B)
+                0               1               
+0               4               2               
+1               0               9               
+Disagreements: arxiv:2505.19914 Enigmata (A 0, B 1), arxiv:2510.16476 NP-Engine / NP-Bench (A 0, B 1)
+
+### R4a_undetermined_option (supplementary)
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.876; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              14              0               
+yes             0               1               
+Disagreements: none
+
+### R4b_multiple_accepted (supplementary)
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.818; Cohen's kappa 0.634
+Confusion table (rows: coder A, columns: coder B)
+                no              yes             
+no              13              1               
+yes             0               1               
+Disagreements: arxiv:2604.12312 CompliBench (A no, B yes)
+
+Summary, Supplementary: all 15 official units, re-coded pairs in place of the first-round pairs:
+
+| Item | n | Agreement | Kappa |
+|---|---|---|---|
+| R1 | 15 | 13/15 (87%) | 0.706 |
+| R2 | 15 | 14/15 (93%) | 0.893 |
+| R3 | 15 | 15/15 (100%) | 1.000 |
+| R4 | 15 | 14/15 (93%) | 0.762 |
+| H | 15 | 13/15 (87%) | 0.706 |
+| R4a_undetermined_option (supplementary) | 15 | 15/15 (100%) | 1.000 |
+| R4b_multiple_accepted (supplementary) | 15 | 14/15 (93%) | 0.634 |
+
+## Headline indicator from each sheet before adjudication
+- Coder A2 on the five: H = 1 for 2 of 5; coder A official-round sheet plus A2 on the five: H = 1 for 9 of 15
+- Coder B2 on the five: H = 1 for 3 of 5; coder B official-round sheet plus B2 on the five: H = 1 for 11 of 15
+

@@ -1,0 +1,129 @@
+{
+ "schema": "labeller-documented/1",
+ "note": "The documented-only setting of the witness labeller (--setting documented), design v3 of 2026-10-15 (reports/opsbench/pilots/DOCONLY-DESIGN-2026-10-15.md) with the owner's decisions of 2026-10-15: A (a), B1 (a), B2 (i), Defaults 1-29. Hashed into every record and certificate of the setting; --verify of a documented certificate refuses a changed file. The families file and the submin file are untouched, so every earlier certificate keeps verifying. A run names its supply band and slip reading with --doc-override (dol_band=<Hz>, slip=print|iec); nothing is assumed.",
+ "decisions": {
+  "date": "2026-10-15",
+  "A": "a: the open rows keep our boxes; absence claims a G or T row could bind are censored",
+  "B1": "a: second answers at the grid-code band, absence claims at the EN 50160 band",
+  "B2": "i: second answers with the slip at print (k_s = 1), absence claims with IEC slip"
+ },
+ "setting": {
+  "label": "documented-only: the documents' stated values and tolerances, published tolerances where the documents name a rating, our boxes where they leave a quantity open (A(a))",
+  "asbuilt": {
+   "box": {"f_q": [0.92, 1.08], "f_h": [0.95, 1.05], "s_h": [-0.05, 0.05], "f_l": [0.85, 1.30], "s_l": [-0.15, 0.15]},
+   "small_pump_widen": {"p2_max_w": 10000.0, "box": {"f_q": [0.90, 1.10], "f_h": [0.92, 1.08]}},
+   "label": "rows 2-3: the 2B cross's half-widths read as bounds on f_q and f_h (J, argued from the named standard; equal to the F4 tickets' box); the shape terms s_h, f_l, s_l are the F4 tickets' box (G)",
+   "also": "row 1: ISO 9906 grade 2B at the catalogue guarantee point (D: plant.md 'Acceptance: ISO 9906:2012 grade 2B at the catalogue best-efficiency point'), the code's either-bar test; both bars recorded per certificate (Default 9). Row 4: a strictly falling curve (G)",
+   "source": "design section 2.2 rows 1-4"
+  },
+  "monotone_required": true,
+  "iso_bars": "either",
+  "dol_frequency_half_width_hz": null,
+  "dol_frequency_label": "row 5a: one constant supply-frequency offset per record within the run's band (--doc-override dol_band): the grid code's standard frequency range +-0.05 Hz (EU 2017/1485 Art. 3) for second answers, EN 50160's +-0.5 Hz (99.5 % of a year) for absence claims (Decision B1 (a))",
+  "slip_reading": null,
+  "slip_label": "row 5b: each running motor's full-load slip, n_fl = n_sync(f_nom) - k_s (n_sync(f_nom) - n_fl,print); print: k_s = 1 (second answers); iec: IEC 60034-1 Table 20, k_s in 0.8-1.2, 0.7-1.3 below 1 kW (absence claims) (Decision B2 (i))",
+  "slip_factor": [0.8, 1.2],
+  "slip_factor_small": [0.7, 1.3],
+  "slip_small_p_rated_w": 1000.0,
+  "roughness_ratio": [0.25, 4.0],
+  "roughness_label": "row 6: realised over stated roughness, the generator's prior box squared (G, numerically tied)",
+  "u_minor": [0.7, 1.3],
+  "u_minor_label": "row 7: realised over printed minor-loss K, three times the generator's prior half-width (G, numerically tied)",
+  "leak_beta": [0.5, 2.79],
+  "leak_beta_label": "row 8: the leak exponent, 'typically' 0.5-2.79 (S18, secondary for Farley and Trow 2003); plant.inp's Emitter Exponent 0.75 is attached to no emitter (Default 5); the lower edge 0.5 equals the generator's (G, numerically tied)",
+  "bias_rule": "stated",
+  "bias_label": "row 9: the stated accuracy as the bias half-width (bias-only reading, Default 7); the turbidity floor (at least 0.02 NTU) is recorded, not implemented (Default 6)",
+  "drift_rule": "double",
+  "drift_label": "row 10: [0, 2 x] the generator's KINDS drift range (G)",
+  "pair_rule": "any_distinct",
+  "pair_label": "row 14: 'a pair of faults may be present' (D); at most two physical faults and one sensor fault per world (J, sub-minimum Default 6)",
+  "sensor_fault_x_accuracy": [2.0, 6.0],
+  "sensor_onset": {"offset": [0.0, 0.99], "drift": [0.0, 0.99]},
+  "sensor_label": "rows 11-12: 2-6 x the stated accuracy counted, below 2 x as twins only; offset, or drift reached at the end of the record, onset anywhere (D)"
+ },
+ "bands": {
+  "second_answers": {"dol_band": 0.05, "slip": "print", "label": "grid code +-0.05 Hz, slip at print"},
+  "absence": {"dol_band": 0.5, "slip": "iec", "label": "EN 50160 +-0.5 Hz, IEC slip"}
+ },
+ "requires_sub_minimum": true,
+ "primary_margin": "power_0.10",
+ "iso_bars_recorded": "both",
+ "claim_rule": "Default 24: D1 counts as having an interior second answer only if its primary label in the documented setting, at hi, at the band and slip reading for second answers, is interior at power <= 0.10 and is neither 2B-reading-dependent nor slip-dependent",
+ "slow_line": {
+  "text": "a direct-on-line motor cannot run 3-15 % slow",
+  "archetypes": ["train"],
+  "threshold_pct": 3.0,
+  "reading": "reading (i) of design section 2.5: slow against the speed expected at the nameplate frequency with the nameplate slip at the actual load; listed in w_star_outside only where task.md carries the line"
+ },
+ "overrides": {
+  "dol_band": "a half-width in Hz (0.05 second answers, 0.5 absence claims; 0 and 0.2 are curve points, not cited bands)",
+  "slip": ["print", "iec"],
+  "open_rows": ["exact", "widest"],
+  "iso_bars": ["either", "both"]
+ },
+ "open_rows": {
+  "widest": {
+   "label": "A(c), the widest physically meaningful boxes (design section 2.4 column c); row 10 stays G; main-pipe roughness capped below the ticket's pipe_scaling minimum of 8 (Default 27)",
+   "asbuilt": {
+    "box": {"f_q": [0.80, 1.20], "f_h": [0.80, 1.20], "s_h": [-0.15, 0.15], "f_l": [0.70, 1.60], "s_l": [-0.30, 0.30]},
+    "small_pump_widen": null
+   },
+   "monotone_required": false,
+   "roughness_ratio": [0.1, 10.0],
+   "roughness_ratio_main": [0.1, 7.999999992],
+   "u_minor": [0.5, 2.0],
+   "drift_rule": "widest",
+   "drift_widest_pct_per_30d": {"negative": -20.0, "positive": 20.0}
+  },
+  "exact": {
+   "label": "A(b), printed design values read as exact (design section 2.4 column b): f_q and f_h limited only by 2B (search box 0.80-1.20), s_h = s_l = 0, f_l limited only by 2B (search box 0.70-1.60), roughness and minor-loss ratios 1, no drift; exact values as boxes of relative width 1e-9 (Default 26)",
+   "asbuilt": {
+    "box": {"f_q": [0.80, 1.20], "f_h": [0.80, 1.20], "s_h": [0.0, 1e-9], "f_l": [0.70, 1.60], "s_l": [0.0, 1e-9]},
+    "small_pump_widen": null
+   },
+   "monotone_required": true,
+   "roughness_ratio": [1.0, 1.000000001],
+   "u_minor": [1.0, 1.000000001],
+   "drift_rule": "zero"
+  }
+ },
+ "rows": [
+  {"id": "1", "quantity": "pump acceptance", "range": "ISO 9906:2012 grade 2B at the catalogue BEP; small pumps 10 % / 8 %", "basis": "D+C", "lines": "D1 plant.md:27; HT plant.md:27; HS plant.md:37, 57, 77; S1, S2", "bounded_by": "the code's either-bar test (both bars recorded); the small-pump efficiency formula as coded (Default 8)"},
+  {"id": "2", "quantity": "as-built f_q, f_h", "range": "0.92-1.08, 0.95-1.05 (small pumps 0.90-1.10, 0.92-1.08)", "basis": "J", "lines": "the 2B cross's half-widths", "bounded_by": "row 2 box (J)"},
+  {"id": "3", "quantity": "as-built s_h, f_l, s_l", "range": "+-0.05, 0.85-1.30, +-0.15", "basis": "G", "lines": "generators/f4.py:25, 43", "bounded_by": "row 3 box (G): absence claims censored"},
+  {"id": "4", "quantity": "strictly falling installed curve", "range": "required", "basis": "G", "lines": "draw_asbuilt's rejection rule", "bounded_by": "row 4 (G): absence claims censored"},
+  {"id": "5a", "quantity": "DOL supply frequency", "range": "run's band: +-0.05 Hz second answers, +-0.5 Hz absence claims; one constant offset per record", "basis": "D+C", "lines": "D1 plant.md:29, 30, 97; HT plant.md:93; HS plant.md:119; D1 and HT task.md:41; EN 50160 (S3); EU 2017/1485 Arts. 3, 18, 127, Annex III (S4); EU 2017/2196 (S5)", "bounded_by": "one constant offset per record (J); the band on records shorter than 43.8 h (Default 17); EN 50160 applies and Continental Europe inferred from Europe/Berlin (J); D1's 'fixed frequency command' read as the grid frequency (Default 16)"},
+  {"id": "5b", "quantity": "full-load slip per running motor", "range": "print (k_s = 1) for second answers; IEC 60034-1 0.8-1.2 (0.7-1.3 below 1 kW) for absence claims", "basis": "D+C", "lines": "nameplate full-load speed (D1 plant.md:29); IEC 60034-1:2010 Table 20 (S7)", "bounded_by": "slip at print where the run's reading is print; on a lone DOL motor the slip enters stage 1 through one speed parameter (Default 29)"},
+  {"id": "6", "quantity": "pipe roughness ratio", "range": "0.25-4", "basis": "G", "lines": "D1 plant.md:12 ('stated'); task.md:28 (pipe_scaling minimum 8)", "bounded_by": "row 6 box (G): absence claims censored; which pipes are main (J)"},
+  {"id": "7", "quantity": "minor-loss multiplier", "range": "0.7-1.3", "basis": "G", "lines": "D1 plant.md:12, 31, 50, 66; HS plant.md:30", "bounded_by": "row 7 box (G): absence claims censored; the four unqualified equipment K read like the pipe K (J)"},
+  {"id": "8", "quantity": "leak exponent", "range": "0.5-2.79", "basis": "C", "lines": "D1 task.md:29; plant.inp:43-44, 121; S18", "bounded_by": "the lower edge 0.5 equals the generator's (G); the leak location at plant.inp's LEAK junction (J)"},
+  {"id": "9", "quantity": "output sensor bias half-width", "range": "stated accuracy", "basis": "D", "lines": "D1 tables/instruments.csv:2-13; plant.md:107-118", "bounded_by": "the bias-only reading (J); the turbidity floor not implemented (Default 6)"},
+  {"id": "10", "quantity": "sensor drift (turbidity AT-001; UV window AIT-201)", "range": "0 to +6; -10 to 0 % per 30 d", "basis": "G", "lines": "D1 plant.md:69 (wipe times only); S26", "bounded_by": "row 10 box (G): absence claims censored"},
+  {"id": "11", "quantity": "pressure and flow sensor-fault magnitude", "range": "counted 2-6 x accuracy; below 2 x as twins only", "basis": "D", "lines": "D1 task.md:31-32, 34, 36; task.json:122", "bounded_by": ""},
+  {"id": "12", "quantity": "sensor-fault onset and form", "range": "0-0.99, offset or drift", "basis": "D", "lines": "D1 task.md:31-32", "bounded_by": ""},
+  {"id": "13", "quantity": "physical fault magnitudes", "range": "[L_eff, U], sub-minimum admitted", "basis": "D", "lines": "D1 task.md:13, 18-30; labeller_submin.json ranges", "bounded_by": ""},
+  {"id": "14", "quantity": "pair rule", "range": "any two distinct names", "basis": "D", "lines": "D1 task.md:13, 45", "bounded_by": "at most two physical faults and one sensor fault per world (J)"},
+  {"id": "15", "quantity": "parsimony", "range": "as stated: HEAD tickets only", "basis": "D", "lines": "HT task.md:49", "bounded_by": ""}
+ ],
+ "held": {
+  "X": ["motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11)", "valve Kv table, Kvs and positioner deadband", "UV lamp end-of-life factor and lamp hours", "catalogue curve points, pipe lengths, diameters, elevations, instrument ranges"],
+  "T": ["filter clean-bed and deposit law", "UV sleeve fouling rate and initial state", "operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands)", "held levels on stations", "curves of pumps that never run", "noise sigma per tag", "the time profile of physical faults", "the rated clean-bed drop"]
+ },
+ "bounded_by": [
+  "G rows 3, 4, 6, 7, 10 and the G edge of row 8: absence claims they could bind are censored (framework section 6)",
+  "T rows held at w*'s values (hidden information): absence claims they could bind are censored",
+  "X rows read as exact: motor efficiency, valve table, UV lamp factor, catalogue points, geometry",
+  "one constant supply-frequency offset per record",
+  "the supply band applied to every record length (Default 17)",
+  "EN 50160 applies, and the grid code's Continental European values (inferred from Europe/Berlin)",
+  "D1's 'fixed frequency command' read as the grid frequency (Default 16)",
+  "'Parallel pumps run at one speed' read as one supply frequency with one slip leaf per motor",
+  "which pipes are main for pipe_scaling; the leak location at plant.inp's LEAK junction",
+  "the catalogue-curve interpolation and the NPSH model of opsim",
+  "at most two physical faults and one sensor fault per world"
+ ],
+ "out_of_scope": {
+  "F4": "its readings already use the F4 ticket's printed boxes (not checked against an F4 bundle)",
+  "G-epa": "out of the documented setting's first build"
+ }
+}

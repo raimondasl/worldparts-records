@@ -1,0 +1,38 @@
+{
+ "schema": "h3b-stage1-config/1",
+ "campaign": "s1",
+ "python": "D:/worldparts-data/mutation/venv-branch/Scripts/python.exe",
+ "checkout": "C:/Users/raimo/world-model/_work/opsbench-h3b",
+ "klists_h3b": {
+  "path": "D:/worldparts-data/h3b-stage1/klists/KLISTS-H3B.json",
+  "sha256": "a19a8e57852f2f7695e444e8ab436393ea08841341bb15e42d72b6adbbbb4e6b"
+ },
+ "subsample": {
+  "path": "D:/worldparts-data/h3b-handoff/from-operator/SUBSAMPLE-H3A.json",
+  "sha256": "ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549"
+ },
+ "subsample_ext": {
+  "path": "D:/worldparts-data/avmin/reported/e3-draws-s1-rep/SUBSAMPLE-EXT.json",
+  "sha256": "5db18cf2dd9ea561268835c00e347791498902d601ceb75767e20e6222f0e031"
+ },
+ "exports": {
+  "head": "D:/worldparts-data/census/src-6613304",
+  "0bc65c2": "D:/worldparts-data/census/src-0bc65c2"
+ },
+ "e3_draws": "D:/worldparts-data/avmin/reported/e3-draws-s1-rep/e3-draws-manifest.json",
+ "e2_screens": null,
+ "e2_admission": "screen",
+ "regrade": {
+  "E4": [
+   "D:/worldparts-data/avmin/regrade/e4-avmin-s1-tfit/regrade.jsonl"
+  ],
+  "E2": [
+   "D:/worldparts-data/avmin/regrade/e2-avmin-s1-tfit/regrade.jsonl"
+  ],
+  "E3W": [
+   "D:/worldparts-data/avmin/regrade/e3w-head-s1-tfit/regrade.jsonl"
+  ]
+ },
+ "t_r_prime": "2026-10-26T00:00:00Z",
+ "note": "H3b stage 1, campaign s1. KLISTS-H3B.json of R' 33389812 (committed f84fb57) from 2026-10-26T00:03Z. From 2026-10-26T13:2xZ: E3 from the writer's second run e3-draws-s1-rep (the 46 subsample draws and the 14 replacements at HEAD), with its SUBSAMPLE-EXT.json."
+}

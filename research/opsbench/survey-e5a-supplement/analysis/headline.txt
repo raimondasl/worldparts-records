@@ -1,0 +1,133 @@
+# Headline and tables (E5(a) supplementary round)
+
+Python 3.12.13; input coding/adjudication/final-codes.json (10 units). Owner changes: none (no coding/owner/CHANGES.md).
+
+## Headline
+
+k = units with R1 = yes and R3 = privileged view or none; n = coded units. Units with 'unclear' on R1 or R3: 0.
+
+| Set | k of n | Share | Exact 95 % interval (Clopper-Pearson) | Wording rule (main section 11, applied to this round) |
+|---|---|---|---|---|
+| This round: the 10 coded units | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+
+Clopper-Pearson bounds to four places: 0.0667 to 0.6525.
+
+Secondary (exact hypergeometric, 95 %): in this round's new eligible pool of 192 benchmarks, between 14 and 123 would have this design (7% to 64%).
+Check of the hypergeometric routine on the main figures (11 of 15, pool 203): 94 to 186.
+
+## Counts per item
+
+- R1: no 3, yes 7
+- R2: no 2, not_applicable 3, yes 5
+- R3: agent_view 4, none 5, privileged_view 1
+- R4: no 9, yes 1
+- R4a: no 10
+- R4b: no 9, yes 1
+- H: 0 7, 1 3
+- R3 agent view resting on an audit only: 3 (MuSR, SYNCR, MemSim / MemDaily)
+- Items settled by J3: MemSim / MemDaily R2, HalluWorld-Chess R3
+
+## R1 by R3
+
+| R1 \ R3 | agent_view | privileged_view | none | unclear | total |
+|---|---|---|---|---|---|
+| yes | 4 | 1 | 2 | 0 | 7 |
+| no | 0 | 0 | 3 | 0 | 3 |
+| unclear | 0 | 0 | 0 | 0 | 0 |
+
+## R1 by R2
+
+| R1 \ R2 | yes | no | not_applicable | unclear | total |
+|---|---|---|---|---|---|
+| yes | 2 | 2 | 3 | 0 | 7 |
+| no | 3 | 0 | 0 | 0 | 3 |
+
+## H by kind of generator
+
+| kind of generator | H = 1 | n |
+|---|---|---|
+| language-model pipeline | 1 | 2 |
+| physical simulator | 0 | 1 |
+| procedural program | 0 | 2 |
+| procedural program with LLM rewriting | 0 | 1 |
+| template over curated problems | 0 | 1 |
+| template over real data | 2 | 3 |
+
+## H by year of first public version
+
+| year of first public version | H = 1 | n |
+|---|---|---|
+| 2023 | 1 | 2 |
+| 2024 | 1 | 3 |
+| 2025 | 1 | 2 |
+| 2026 | 0 | 3 |
+
+## H by domain
+
+| domain | H = 1 | n |
+|---|---|---|
+| aspect-based sentiment in dialogue | 1 | 1 |
+| chess position probes | 0 | 1 |
+| cross-video reasoning (simulated scenes) | 0 | 1 |
+| financial math | 0 | 1 |
+| image geolocation (street view) | 1 | 1 |
+| math word problems | 0 | 1 |
+| narrative reasoning (object placements, beliefs) | 0 | 1 |
+| object hallucination in images | 1 | 1 |
+| personal-assistant memory QA | 0 | 1 |
+| temporal table QA | 0 | 1 |
+
+## H by how the benchmark was found (arm)
+
+| arm | H = 1 | n |
+|---|---|---|
+| list | 1 | 3 |
+| query | 2 | 7 |
+
+## Per-unit table
+
+| Benchmark | Family | Found by | R1 | R2 | R3 | R4 (a/b) | H | Settled by J3 |
+|---|---|---|---|---|---|---|---|---|
+| ABSA conversations (arxiv:2505.24701) | Synthetic multi-domain ABSA conversations (topic and sentime | query | yes | not_applicable | privileged_view | no (no/no) | 1 | - |
+| CityBench (arxiv:2406.13945) | Image Geolocalization | query | yes | not_applicable | none | no (no/no) | 1 | - |
+| POPE (arxiv:2305.10355) | POPE with ground-truth annotations (random, popular and adve | list | yes | not_applicable | none | no (no/no) | 1 | - |
+| FinMathBench (doi:10.1609/aaai.v40i37.40358) | Formula-driven financial math questions (N1-N4 formula combi | query | yes | no | agent_view | no (no/no) | 0 | - |
+| Functional MATH() (arxiv:2402.19450) | MATH() functional snapshots | list | no | yes | none | no (no/no) | 0 | - |
+| HalluWorld-Chess (arxiv:2605.19341) | HalluWorld-Chess | query | no | yes | none | yes (no/yes) | 0 | R3 |
+| MemSim / MemDaily (arxiv:2409.20163) | Post-processing | query | yes | no | agent_view (audit) | no (no/no) | 0 | R2 |
+| MuSR (arxiv:2310.16049) | Object Placements | list | yes | yes | agent_view (audit) | no (no/no) | 0 | - |
+| SYNCR (arxiv:2609.37918) | Object Re-identification | query | yes | yes | agent_view (audit) | no (no/no) | 0 | - |
+| TempTabQA-C (arxiv:2506.05746) | Template questions over the infobox database with SQL-comput | query | no | yes | none | no (no/no) | 0 | - |
+
+## Sensitivity rows
+
+S rows are fixed by ADDENDUM section 11. J rows are the judgement calls the coders flagged in their notes; they are not pre-registered.
+
+| Set | k of n | Share | Exact 95 % interval | Wording rule |
+|---|---|---|---|---|
+| Primary: the 10 coded units | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+| S1 'unclear' on R1 or R3 counts toward k (no unit has 'unclear') | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+| S2a without the main section 9 example benchmarks (none was sampled) | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+| S2b without Appendix A benchmarks (drops MuSR) | 3 of 9 | 33% | 7% to 70% | we found 3 of 9; this round cannot say whether this design is common |
+| S3 audit-only agent-view checks count as not agent view (MuSR, SYNCR, MemSim) | 6 of 10 | 60% | 26% to 88% | common: at least about one in five |
+| S4 coder A3's sheet before adjudication | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+| S4 coder B3's sheet before adjudication | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+| S5 strict I5 (owner default O1): drop Functional MATH() | 3 of 9 | 33% | 7% to 70% | we found 3 of 9; this round cannot say whether this design is common |
+| S6 unverified code links (rule (c)): drop none (no sampled unit has one) | 3 of 10 | 30% | 7% to 65% | we found 3 of 10; this round cannot say whether this design is common |
+| J1a solving audits count only under R2 (A3 reading 1): MuSR R3 none, SYNCR R3 privileged view | 5 of 10 | 50% | 19% to 81% | we found 5 of 10; this round cannot say whether this design is common |
+| J1b borderline R1 = no read as yes (A3 reading 2): MATH() solution functions unreleased; TempTabQA-C unstated age convention | 5 of 10 | 50% | 19% to 81% | we found 5 of 10; this round cannot say whether this design is common |
+| J1c FinMathBench expert screen read as not covering the multi-formula texts (A3 reading 4): R3 none | 4 of 10 | 40% | 12% to 74% | we found 4 of 10; this round cannot say whether this design is common |
+| J1 all flagged calls toward H = 1 (J1a + J1b + J1c) | 8 of 10 | 80% | 44% to 97% | common: at least about one in five |
+| J2 highest combination: S3 + J1 | 9 of 10 | 90% | 55% to 100% | most generated benchmarks in this round's frame have this design |
+
+No coder flagged a reading that would lower k, so there is no downward J row.
+
+## Pooled sensitivity P: not the result of either round
+
+Main final codes (805f62a:opsbench/survey-e5a/adjudication-official.json): k = 11, n = 15.
+
+| Set | k of n | Share | Exact 95 % interval | Wording |
+|---|---|---|---|---|
+| Pooled sensitivity P (main 11 of 15 + this round 3 of 10): not the result of either round | 14 of 25 | 56% | 35% to 76% | no wording (labelled sensitivity) |
+
+Weighted point estimate (description only, no interval): (203 x 11/15 + 192 x 3/10) / (203 + 192) = 0.523 (52%).

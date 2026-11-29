@@ -1,0 +1,37 @@
+{
+ "group": "E3168",
+ "started": "2026-10-09T20:02:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.16076",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.16076",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3168\\paper-2609.16076.html"
+ },
+ "arxiv_all": [
+  "2609.16076"
+ ],
+ "repo_candidates": [
+  "zjy1298/MIMIC",
+  "project-numina/aimo-progress-prize"
+ ],
+ "repos": [
+  {
+   "repo": "zjy1298/MIMIC",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3168\\repo-zjy1298__MIMIC-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3168\\repo-zjy1298__MIMIC-page.html",
+   "page_final_url": "https://github.com/zjy1298/MIMIC"
+  },
+  {
+   "repo": "project-numina/aimo-progress-prize",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\project-numina__aimo-progress-prize.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3168\\repo-project-numina__aimo-progress-prize-page.html",
+   "page_final_url": "https://github.com/project-numina/aimo-progress-prize"
+  }
+ ],
+ "finished": "2026-10-09T20:03:05+00:00"
+}

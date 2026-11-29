@@ -1,0 +1,28 @@
+{
+ "group": "E3221",
+ "started": "2026-10-09T20:03:39+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.34492",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.34492",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3221\\paper-2609.34492.html"
+ },
+ "arxiv_all": [
+  "2609.34492"
+ ],
+ "repo_candidates": [
+  "open-compass/PowerBench"
+ ],
+ "repos": [
+  {
+   "repo": "open-compass/PowerBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3221\\repo-open-compass__PowerBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3221\\repo-open-compass__PowerBench-page.html",
+   "page_final_url": "https://github.com/open-compass/PowerBench"
+  }
+ ],
+ "finished": "2026-10-09T20:03:43+00:00"
+}

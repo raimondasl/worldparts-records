@@ -1,0 +1,37 @@
+{
+ "group": "E0333",
+ "started": "2026-10-09T19:43:02+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2403.01139",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2403.01139",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0333\\paper-2403.01139.html"
+ },
+ "arxiv_all": [
+  "2403.01139"
+ ],
+ "repo_candidates": [
+  "orensul/ParallelPARC",
+  "allenai/propara"
+ ],
+ "repos": [
+  {
+   "repo": "orensul/ParallelPARC",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0333\\repo-orensul__ParallelPARC-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0333\\repo-orensul__ParallelPARC-page.html",
+   "page_final_url": "https://github.com/orensul/ParallelPARC"
+  },
+  {
+   "repo": "allenai/propara",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0333\\repo-allenai__propara-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0333\\repo-allenai__propara-page.html",
+   "page_final_url": "https://github.com/allenai/propara"
+  }
+ ],
+ "finished": "2026-10-09T19:43:08+00:00"
+}

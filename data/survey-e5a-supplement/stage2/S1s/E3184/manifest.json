@@ -1,0 +1,37 @@
+{
+ "group": "E3184",
+ "started": "2026-10-09T20:03:08+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.23367",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.23367",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3184\\paper-2609.23367.html"
+ },
+ "arxiv_all": [
+  "2609.23367"
+ ],
+ "repo_candidates": [
+  "earendil-works/pi",
+  "huggingface/trl"
+ ],
+ "repos": [
+  {
+   "repo": "earendil-works/pi",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3184\\repo-earendil-works__pi-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3184\\repo-earendil-works__pi-page.html",
+   "page_final_url": "https://github.com/earendil-works/pi"
+  },
+  {
+   "repo": "huggingface/trl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\huggingface__trl.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3184\\repo-huggingface__trl-page.html",
+   "page_final_url": "https://github.com/huggingface/trl"
+  }
+ ],
+ "finished": "2026-10-09T20:03:14+00:00"
+}

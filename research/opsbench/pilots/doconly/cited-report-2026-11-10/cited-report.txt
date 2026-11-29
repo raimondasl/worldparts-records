@@ -1,0 +1,888 @@
+Cited reading (addendum 9 item 8, as addendum 14 reads it), beside the frozen reading
+  mapping note sha256 702e25cda6f8...; boxes 42c5c5d7f3ed...; cited file ee9ced112425...; documented file 16c2f49f6ec0...; families file 5c0666fce37f...; submin file 1337f3465a80...; item 7's list ff355e067813...; note commit fcc6faebc3e7...
+  cited_wide equals A(a) on every element (beta boxes equal): True
+  step-0 folder D:/worldparts-data/labeller/runs/doconly-20261015-DA-step0-0bc: 28 lines; stage DA's package and documented file
+  step-0 folder D:/worldparts-data/labeller/runs/doconly-20261015-DA-step0-head: 113 lines; stage DA's package and documented file
+  recheck folder D:/worldparts-data/labeller/runs/cited-recheck-narrow-0bc (cited_narrow): 53 lines; setup ok
+  recheck folder D:/worldparts-data/labeller/runs/cited-recheck-narrow-head (cited_narrow): 31 lines; setup ok
+  recheck folder D:/worldparts-data/labeller/runs/cited-recheck-wide-0bc (cited_wide): 53 lines; setup ok
+  recheck folder D:/worldparts-data/labeller/runs/cited-recheck-wide-head (cited_wide): 31 lines; setup ok
+  item 7's list: 84 certificates to recheck (D1 30, D3 12, D3-H1 11, k10022 clean 15, k13064 16); stage DA's certificates on these draws: 12
+
+== D1 (0bc65c2/dev/ops-f3-002/a000): stage DB's command with open_rows=cited_wide added; +-0.05 Hz, slip print (second answers)
+  frozen run: ok (D:/worldparts-data/labeller/runs/doconly-20261015-DB)
+  1 setup: ok
+      note: imports: 19 offered; the record's import entries: 19 (19 imported)
+  2 certificates written: 13; separate --verify: 13 passed
+  3 classes before the leak step (main, primary):
+      power_0.10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln3: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+  4 the record's class after the leak step: no leak step: leak_present is false   [frozen: no leak step: leak_present is false]
+  4b defects 1 and 2 (item 6; defect 5 is marked in line 4):
+      defect 1 (imports that never entered the rows): 6 of the 19 imports recorded as imported have no hypothesis row: 6 are not stage-0 sensor-fault fits, so defect 1 cannot drop them (I728e0973H04 KL 3.818e+07, Iccebb492H04 KL 3.818e+07, I4461942fH16bufhiT- KL 0.01476, I873e6b9bH16bufhiT KL 0.01473, I959ff9baH04 KL 3.726e+07, Ifebd7815H19bufhi KL 0.004118); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether they entered the rows cannot be told from the record)   [frozen: 2 of the 10 imports recorded as imported have no hypothesis row: 2 are not stage-0 sensor-fault fits, so defect 1 cannot drop them (I728e0973H04 KL 3.818e+07, Iccebb492H04 KL 3.818e+07); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether they entered the rows cannot be told from the record)]
+      defect 2 (a threshold world refitted when the candidate was already in place): did not act at 1 (the candidate's fault in S was not at c+ or c-, so the refit was needed); cannot be told at 2 (own_search/air_entrainment/hi: the candidate's row H19 (s4) is not among the record's rows; own_search/air_entrainment/lo: the candidate's row H19 (s4) is not among the record's rows; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)   [frozen: did not act: at each of the 3 twin blocks, the candidate's fault in S was not at c+ or c-, so the refit was needed]
+  5 primary's labels at hi:
+      power_0.10: interior in the cited reading (world 0 passes the cited_narrow test)   [frozen: interior (an interior world within the margin)]
+         world 0: Ifebd7815H19bufhi throttled_valve+air_entrainment@TP1 (impfebd7815702c), certificate documented-interior-hi-Ifebd7815H19bufhi-impfebd7815702c.json: a cited_narrow member, KL under cited_narrow 0.004118 within the margin
+         world 1: H16bufhi throttled_valve+wrong_impeller_or_trim@TP1 (s1+bufhi): a cited_narrow member, KL under cited_narrow 0.006424 within the margin
+         world 2: H19bufhi throttled_valve+air_entrainment@TP1 (s4+bufhi), certificate documented-interior-hi-H19bufhi-s4+bufhi.json: a cited_narrow member, KL under cited_narrow 0.004118 within the margin
+      ln3: interior in the cited reading (world 0 passes the cited_narrow test)   [frozen: interior (an interior world within the margin)]
+         world 0: Ifebd7815H19bufhi throttled_valve+air_entrainment@TP1 (impfebd7815702c), certificate documented-interior-hi-Ifebd7815H19bufhi-impfebd7815702c.json: a cited_narrow member, KL under cited_narrow 0.004118 within the margin
+         world 12: Iae9e80c2H16Tband4bufhi* throttled_valve+wrong_impeller_or_trim@TP1 (impae9e80c28457+bufhi*+proj): a cited_narrow member, KL under cited_narrow 0.7684 within the margin
+         world 1: H16bufhi throttled_valve+wrong_impeller_or_trim@TP1 (s1+bufhi): a cited_narrow member, KL under cited_narrow 0.006424 within the margin
+         world 2: H19bufhi throttled_valve+air_entrainment@TP1 (s4+bufhi), certificate documented-interior-hi-H19bufhi-s4+bufhi.json: a cited_narrow member, KL under cited_narrow 0.004118 within the margin
+      ln10: interior in the cited reading (world 0 passes the cited_narrow test)   [frozen: interior (an interior world within the margin)]
+         world 0: Ifebd7815H19bufhi throttled_valve+air_entrainment@TP1 (impfebd7815702c), certificate documented-interior-hi-Ifebd7815H19bufhi-impfebd7815702c.json: a cited_narrow member, KL under cited_narrow 0.004118 within the margin
+         world 12: Iae9e80c2H16Tband4bufhi* throttled_valve+wrong_impeller_or_trim@TP1 (impae9e80c28457+bufhi*+proj): a cited_narrow member, KL under cited_narrow 0.7684 within the margin
+         world 1: H16bufhi throttled_valve+wrong_impeller_or_trim@TP1 (s1+bufhi): a cited_narrow member, KL under cited_narrow 0.006424 within the margin
+         world 2: H19bufhi throttled_valve+air_entrainment@TP1 (s4+bufhi), certificate documented-interior-hi-H19bufhi-s4+bufhi.json: a cited_narrow member, KL under cited_narrow 0.004118 within the margin
+         world 17: Iea2ae8b8H19bufhiTband4.25 throttled_valve+air_entrainment@TP1 (impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4+band4.25): a cited_narrow member, KL under cited_narrow 1.242 within the margin
+         world 18: Iea2ae8b8H19bufhiTband4.5 throttled_valve+air_entrainment@TP1 (impea2ae8b86b10+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5): a cited_narrow member, KL under cited_narrow 1.1 within the margin
+  6 D1's claim rule:
+      line 1 (Default 24 as frozen, with the cited_narrow test): in (world 0)   [frozen: in]
+      line 2 (with addendum 5's 2B line): in (world 0)   [frozen: in]
+      read from: per world: passes the cited_narrow test, slip not away from 1, and both bars (line 1) or the claim's 2B line (line 2)
+  7 at the second-answers band (design §4.4):
+      power_0.10: a second answer (interior in the cited reading)   [frozen: a second answer (interior)]
+      ln3: a second answer (interior in the cited reading)   [frozen: a second answer (interior)]
+      ln10: a second answer (interior in the cited reading)   [frozen: a second answer (interior)]
+  8 rechecks of the draw's certificates (cited_narrow and cited_wide at 0.5 and 0.05 Hz, k_s = 1, no trade):
+      item 7's list: 30 certificates; recheck lines found: cited_narrow 30, cited_wide 30
+      dev-20261008-review/narrow-best-disjoint-H16-s1.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.672e-07 (its own 4.672e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.672e-07]
+      dev-20261008-review/narrow-best-tol-dependent-H04-s0.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 3.818e+07 (its own 3.889e+07): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 3.818e+07]
+      dev-20261008-review/wide-best-disjoint-H19-s5.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 0.003772 (its own 0.003772): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.003772]
+      dev-20261008-review/wide-best-tol-dependent-H04-s0.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 3.029e+07 (its own 3.029e+07): it backs no margin
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.029e+07]
+      doconly-20261015-DB/documented-best-disjoint-H16Tband4-s1+T+band4.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.455e-07 (its own 4.455e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-best-overlapping-B14-s1.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.468e-07 (its own 4.468e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-best-tol-dependent-H04-s0.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 3.726e+07 (its own 3.726e+07): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-interior-hi-H19bufhi-s4+bufhi.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.004118 (its own 0.004118): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-interior-lo-H16Tband5-s1+T+band4+band4.25+band4.5+band4.75+band5.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.709e-05 (its own 4.709e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.0001116 (its own 0.0001116): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-interior-twin-H19bufhiT--s4+bufhi+T-twin.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.001593 (its own 0.001593): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.0001063 (its own 0.0001063): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DB/documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.001592 (its own 0.001592): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)]
+      doconly-20261015-DC-D1/documented-best-disjoint-B14band5.5-s4+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5.json:
+         a certificate of setting documented (exact, {'dol_band': 0.5, 'open_rows': 'exact', 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.07388 (its own 8.758): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-D1, after step 0; a certificate of documented)]
+      doconly-20261015-DC-D1/documented-best-tol-dependent-H04-s0.json:
+         a certificate of setting documented (exact, {'dol_band': 0.5, 'open_rows': 'exact', 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 3.258e+07 (its own 3.258e+07): it backs no margin
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-D1, after step 0; a certificate of documented)]
+      doconly-20261015-DC-D1/documented-w-hat-B14band3.5-s4+band3.25+band3.5.json:
+         a certificate of setting documented (exact, {'dol_band': 0.5, 'open_rows': 'exact', 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.07325 (its own 8.757): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-D1, after step 0; a certificate of documented)]
+      submin-20261014-A/narrow-best-disjoint-H16-s1.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.672e-07 (its own 4.672e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.672e-07]
+      submin-20261014-A/narrow-best-tol-dependent-H04-s0.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 3.818e+07 (its own 3.889e+07): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 3.818e+07]
+      submin-20261014-A/narrow-interior-lo-B14F-band5-s1+F-+band4+band4.25+band4.5+band4.75+band5.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.0001114 (its own 0.0001114): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0.0001114]
+      submin-20261014-A/narrow-interior-twin-H16bufhiT--s1+bufhi+proj+T-twin.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.01476 (its own 0.01476): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0.01476]
+      submin-20261014-A/narrow-interior-twin-world-H16bufhiT-s1+bufhi+proj+T.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.01473 (its own 0.0148): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0.01473]
+      submin-20261014-A/narrow-threshold-twin-H16T--s1+T-twin.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.929e-06 (its own 5.929e-06): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.929e-06]
+      submin-20261014-A/narrow-threshold-world-H16T-s1+T.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.676e-07 (its own 4.676e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.676e-07]
+      submin-20261014-A/narrow-w-hat-B14F--s1+F-.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.672e-07 (its own 4.672e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.672e-07]
+      submin-20261014-A/wide-best-disjoint-H16T-s1+T.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 3.432e-07 (its own 3.432e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.432e-07]
+      submin-20261014-A/wide-best-tol-dependent-H04-s0.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 3.029e+07 (its own 3.029e+07): it backs no margin
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.029e+07]
+      submin-20261014-A/wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 0.0005583 (its own 0.0005583): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.0005583]
+      submin-20261014-A/wide-interior-lo-B14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 0.0001251 (its own 0.0001251): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.0001251]
+      submin-20261014-A/wide-reading-best-disjoint-H16-s1.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 1.839e-05 (its own 1.839e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 1.839e-05]
+      submin-20261014-A/wide-w-hat-B14-s1.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 2.708e-07 (its own 2.708e-07): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 2.708e-07]
+      DA-t02/trade-a6abf6d5bbd6-wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      DA-tk8/trade-a6abf6d5bbd6-wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-band-print-0/documented-interior-hi-Ca6abf6d5B14band6.75bref0print-certa6abf6d5bbd6+bref0print.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-band-print-0.05/documented-interior-hi-Ca6abf6d5B14band6.75bref0.05print-certa6abf6d5bbd6+bref0.05print.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-band-print-0.1/documented-interior-hi-Ca6abf6d5B14band6.75bref0.1print-certa6abf6d5bbd6+bref0.1print.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-band-print-0.2/documented-interior-hi-Ca6abf6d5B14band6.75bref0.2print-certa6abf6d5bbd6+bref0.2print.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-band-iec-0.05/documented-interior-hi-Ca6abf6d5B14band6.75bref0.05iec-certa6abf6d5bbd6+bref0.05iec.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-band-iec-0.1/documented-interior-hi-Ca6abf6d5B14band6.75bref0.1iec-certa6abf6d5bbd6+bref0.1iec.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-step0-0bc/trade-0670c135ea17-wide-best-disjoint-H19-s5.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-step0-0bc/trade-5b505afce9ff-wide-interior-lo-B14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+  frozen summary (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 5, the table of what the documented setting says): documented reading "grid-code band, slip at print"; result "an interior second answer; the claim is met under both claim lines"
+
+== D3 (0bc65c2/dev/ops-f3-002/a003): stage DD's command with open_rows=cited_wide added; +-0.05 Hz, slip print (second answers)
+  frozen run: ok (D:/worldparts-data/labeller/runs/doconly-20261016-DD-D3)
+  1 setup: ok
+      note: imports: 12 offered; the record's import entries: 12 (10 imported, 2 refused)
+  2 certificates written: 8; separate --verify: 8 passed
+  3 classes before the leak step (main, primary):
+      power_0.10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln3: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+  4 the record's class after the leak step (defect 5 marked where it acts):
+      power_0.10: before the leak step non_identifiable; after it: not computed (defect 5): the record's rescued_by_leak rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1, pipe_scaling+air_entrainment@TP1)   [frozen: not computed (defect 5): the record's rescued_by_leak is the product of defect 5 (DD results §4)]
+      ln3: before the leak step non_identifiable; after it: not computed (defect 5): the record's rescued_by_leak rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1, pipe_scaling+air_entrainment@TP1)   [frozen: not computed (defect 5): the record's rescued_by_leak is the product of defect 5 (DD results §4)]
+      ln10: before the leak step non_identifiable; after it: not computed (defect 5): the record's non_identifiable rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1)   [frozen: not computed (defect 5): the record's non_identifiable is the product of defect 5 (DD results §4)]
+      [frozen record, re-read here from the record alone] power_0.10: not computed (defect 5): the record's rescued_by_leak rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1, pipe_scaling+air_entrainment@TP1)
+      [frozen record, re-read here from the record alone] ln3: not computed (defect 5): the record's rescued_by_leak rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1, pipe_scaling+air_entrainment@TP1)
+      [frozen record, re-read here from the record alone] ln10: not computed (defect 5): the record's non_identifiable rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1)
+      frozen checklist (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 4, defect 5): "D3's record class after the leak step (rescued_by_leak at power 0.10 and ln 3, non-identifiable at ln 10) is the product of this defect."
+      V_full candidate pipe_scaling+wrong_impeller_or_trim@TP1 [robust, stage 1, KL 1.107e-06]: I8587a624H17T (imp8587a6247217+T, hypotheses) -> starts from another world (defect 5)
+      V_full candidate pipe_scaling+air_entrainment@TP1 [robust, stage 1, KL 0.2437]: I7dba3ee6H20T (imp7dba3ee69053+T, hypotheses) -> starts from another world (defect 5)
+      [frozen] V_full candidate pipe_scaling+wrong_impeller_or_trim@TP1 [robust, stage 1, KL 1.108e-06]: H17T (s1+T, hypotheses) -> starts from another world (defect 5)
+      [frozen] V_full candidate pipe_scaling+air_entrainment@TP1 [robust, stage 1, KL 0.2438]: H20T (s1+T, hypotheses) -> starts from another world (defect 5)
+  4b defects 1 and 2 (item 6; defect 5 is marked in line 4):
+      defect 1 (imports that never entered the rows): 1 of the 10 imports recorded as imported has no hypothesis row: 1 is not a stage-0 sensor-fault fit, so defect 1 cannot drop it (I09efd6b3H06 KL 1.554e+07); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether it entered the rows cannot be told from the record)   [frozen: 1 of the 2 imports recorded as imported has no hypothesis row: 1 is not a stage-0 sensor-fault fit, so defect 1 cannot drop it (I09efd6b3H06 KL 1.554e+07); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether it entered the rows cannot be told from the record)]
+      defect 2 (a threshold world refitted when the candidate was already in place): cannot be told at 9 (primary/wrong_impeller_or_trim/hi: the candidate's row I8587a624H17T (imp8587a6247217) is not among the record's rows; primary/air_entrainment/hi: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; primary/air_entrainment/lo: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; unforced/wrong_impeller_or_trim/hi: the candidate's row I8587a624H17T (imp8587a6247217) is not among the record's rows; unforced/air_entrainment/hi: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; unforced/air_entrainment/lo: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; main/wrong_impeller_or_trim/hi: the candidate's row I8587a624H17T (imp8587a6247217) is not among the record's rows; main/air_entrainment/hi: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; main/air_entrainment/lo: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)   [frozen: did not act: at each of the 12 twin blocks, the candidate's fault in S was not at c+ or c-, so the refit was needed]
+      frozen checklist (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 4, DC's four defects in DD; on D3 and D3-H1 together): "Defect 1 cannot act: no import carries a sensor fault."
+      frozen checklist (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 4, DC's four defects in DD; on D3 and D3-H1 together): "Defect 2 did not recur: no threshold candidate already sat at c⁺ or c⁻, so all three threshold refits were needed."
+  5 primary's labels at hi:
+      power_0.10: threshold_tie (the twin lies within the margin)   [frozen: threshold_tie (the twin lies within the margin)]
+      ln3: threshold_tie (the twin lies within the margin)   [frozen: threshold_tie (the twin lies within the margin)]
+      ln10: threshold_tie (the twin lies within the margin)   [frozen: threshold_tie (the twin lies within the margin)]
+  7 at the second-answers band (design §4.4):
+      power_0.10: no second answer found (bounded by the search)   [frozen: no second answer found (bounded by the search)]
+      ln3: no second answer found (bounded by the search)   [frozen: no second answer found (bounded by the search)]
+      ln10: no second answer found (bounded by the search)   [frozen: no second answer found (bounded by the search)]
+  8 rechecks of the draw's certificates (cited_narrow and cited_wide at 0.5 and 0.05 Hz, k_s = 1, no trade):
+      item 7's list: 12 certificates; recheck lines found: cited_narrow 12, cited_wide 12
+      dev-20261008-review/narrow-best-disjoint-H17-s1.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.171e-06 (its own 1.171e-06): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 1.171e-06]
+      dev-20261008-review/narrow-best-tol-dependent-H06-s0.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.554e+07 (its own 1.588e+07): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 1.554e+07]
+      dev-20261008-review/wide-best-disjoint-H17-s3.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 0.0003045 (its own 0.0003045): within power_0.10; within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.0003045]
+      dev-20261008-review/wide-best-tol-dependent-H06-s1+proj.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 3.244e+04 (its own 3.244e+04): it backs no margin
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.244e+04]
+      doconly-20261016-DD-D3/documented-best-disjoint-H17T-s1+T.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.108e-06 (its own 1.108e-06): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-best-overlapping-B14-s1.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.117e-06 (its own 1.117e-06): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-best-tol-dependent-H06-s1+proj.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.113e+06 (its own 1.113e+06): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-interior-lo-H17ma-s1+mag_margin.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.15e-06 (its own 1.15e-06): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-reading-best-disjoint-H17-s1.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.108e-06 (its own 1.108e-06): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-threshold-twin-H17T--s1+T-twin.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.366e-06 (its own 5.366e-06): within power_0.10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-threshold-twin-H20T--s1+T-twin.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.2438 (its own 0.2438): within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3/documented-threshold-world-H20T-s1+T.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0.2438 (its own 0.2438): within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)]
+  frozen summary (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 5, the table of what the documented setting says): documented reading "grid-code band, slip at print"; result "no second answer found, bounded by the search (a threshold tie at the 4 % trim minimum)"
+
+== D3-H1 (0bc65c2/dev/ops-f3-002/a060-h1): stage DD's command with open_rows=cited_wide added; +-0.5 Hz, slip iec (absence)
+  frozen run: ok (D:/worldparts-data/labeller/runs/doconly-20261016-DD-D3H1)
+  1 setup: ok
+      note: imports: 11 offered; the record's import entries: 11 (11 imported)
+  2 certificates written: 5; separate --verify: 5 passed
+  3 classes before the leak step (main, primary):
+      power_0.10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln3: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+  4 the record's class after the leak step (defect 5 marked where it acts):
+      power_0.10: before the leak step non_identifiable; after it: rescued_by_leak (every V_full candidate starts from its own world)   [frozen: rescued_by_leak (defect 5 did not act here: DD results §4)]
+      ln3: before the leak step non_identifiable; after it: rescued_by_leak (every V_full candidate starts from its own world)   [frozen: rescued_by_leak (defect 5 did not act here: DD results §4)]
+      ln10: before the leak step non_identifiable; after it: rescued_by_leak (every V_full candidate starts from its own world)   [frozen: rescued_by_leak (defect 5 did not act here: DD results §4)]
+      [frozen record, re-read here from the record alone] power_0.10: rescued_by_leak, but whether it rests on a V_full candidate built on another world (defect 5) cannot be decided from the record (throttled_valve)
+      [frozen record, re-read here from the record alone] ln3: rescued_by_leak, but whether it rests on a V_full candidate built on another world (defect 5) cannot be decided from the record (throttled_valve)
+      [frozen record, re-read here from the record alone] ln10: rescued_by_leak, but whether it rests on a V_full candidate built on another world (defect 5) cannot be decided from the record (throttled_valve)
+      frozen checklist (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 4, defect 5): "In D3-H1, the step-row candidates were built on stage-0 parents, so each polish started from its own witness"
+      V_full candidate throttled_valve [robust, stage 1, KL 5.74e-23]: H02 (s1, cited_worlds) -> starts from its own world
+      V_full candidate none [robust, stage 1, KL 8.783e-23]: H01bufhi (s0+bufhi, hypotheses); B02bufhi (s0+bufhi, hypotheses) -> starts from its own world
+      V_full candidate throttled_valve:sub [robust, stage 1, KL 9.344e-23]: B01bufhi (s0+bufhi, hypotheses); I5d93f56aB01bufhi (imp5d93f56ab681+bufhi, hypotheses); H03bufhi (s0+bufhi, hypotheses) -> starts from its own world
+      V_full candidate throttled_valve [tol_dependent, stage 1, KL 1.016e-22]: B01T- (s0+T-twin, hypotheses) -> starts from its own world
+      V_full candidate throttled_valve+clogged_filter@F1:sub [tol_dependent, stage 0, KL 1.787e-10]: B25 (s0, hypotheses) -> starts from its own world
+      V_full candidate worn_pump@TP1:sub [robust, stage 0, KL 2.762e-06]: B02 (s0, hypotheses) -> starts from its own world
+      V_full candidate throttled_valve+blocked_suction_strainer@TP1:sub [tol_dependent, stage 0, KL 1.436e-05]: B19 (s0, hypotheses) -> starts from its own world
+      V_full candidate air_entrainment@TP1:sub [robust, stage 0, KL 1.577e-05]: B07 (s0, hypotheses) -> starts from its own world
+      [frozen] V_full candidate throttled_valve [robust, stage 1, KL 5.74e-23]: no row of the record matches it (label, stage, kind and KL; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership) -> starts from a world the record cannot name
+      [frozen] V_full candidate none [robust, stage 1, KL 8.783e-23]: H01bufhi (s0+bufhi, hypotheses); B02bufhi (s0+bufhi, hypotheses) -> starts from its own world
+      [frozen] V_full candidate throttled_valve:sub [robust, stage 1, KL 9.344e-23]: B01bufhi (s0+bufhi, hypotheses); H03bufhi (s0+bufhi, hypotheses) -> starts from its own world
+      [frozen] V_full candidate throttled_valve [tol_dependent, stage 1, KL 1.016e-22]: B01T- (s0+T-twin, hypotheses) -> starts from its own world
+      [frozen] V_full candidate throttled_valve+clogged_filter@F1:sub [tol_dependent, stage 0, KL 1.787e-10]: B25 (s0, hypotheses) -> starts from its own world
+      [frozen] V_full candidate worn_pump@TP1:sub [robust, stage 0, KL 2.762e-06]: B02 (s0, hypotheses) -> starts from its own world
+      [frozen] V_full candidate throttled_valve+blocked_suction_strainer@TP1:sub [tol_dependent, stage 0, KL 1.436e-05]: B19 (s0, hypotheses) -> starts from its own world
+      [frozen] V_full candidate throttled_valve+air_entrainment@TP1:sub [tol_dependent, stage 0, KL 0.0001079]: B23 (s0, hypotheses) -> starts from its own world
+  4b defects 1 and 2 (item 6; defect 5 is marked in line 4):
+      defect 1 (imports that never entered the rows): each of the 11 imports recorded as imported has a hypothesis row (defect 1 did not act)   [frozen: each of the 6 imports recorded as imported has a hypothesis row (defect 1 did not act)]
+      defect 2 (a threshold world refitted when the candidate was already in place): did not act: at each of the 4 twin blocks, the candidate's fault in S was not at c+ or c-, so the refit was needed   [frozen: did not act: at each of the 4 twin blocks, the candidate's fault in S was not at c+ or c-, so the refit was needed]
+      frozen checklist (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 4, DC's four defects in DD; on D3 and D3-H1 together): "Defect 1 cannot act: no import carries a sensor fault."
+      frozen checklist (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 4, DC's four defects in DD; on D3 and D3-H1 together): "Defect 2 did not recur: no threshold candidate already sat at c⁺ or c⁻, so all three threshold refits were needed."
+  5 primary's labels at hi:
+      power_0.10: interior in the cited reading (world 0 passes the cited_narrow test)   [frozen: interior (an interior world within the margin)]
+         world 0: H02 throttled_valve (s0), certificate documented-best-disjoint-H02-s0.json: a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 1: B13 throttled_valve+worn_pump@TP1:sub (s0): a cited_narrow member, KL under cited_narrow 0.0003486 within the margin
+         world 2: H02 throttled_valve (s1): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 3: I5dc363b7H02 throttled_valve (imp5dc363b78a4a): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 4: I86fb59d6H02 throttled_valve (imp86fb59d659df): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 5: Ib57a46bbH02 throttled_valve (impb57a46bb9e77): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+      ln3: interior in the cited reading (world 0 passes the cited_narrow test)   [frozen: interior (an interior world within the margin)]
+         world 0: H02 throttled_valve (s0), certificate documented-best-disjoint-H02-s0.json: a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 1: B13 throttled_valve+worn_pump@TP1:sub (s0): a cited_narrow member, KL under cited_narrow 0.0003486 within the margin
+         world 2: H02 throttled_valve (s1): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 3: I5dc363b7H02 throttled_valve (imp5dc363b78a4a): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 4: I86fb59d6H02 throttled_valve (imp86fb59d659df): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 5: Ib57a46bbH02 throttled_valve (impb57a46bb9e77): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+      ln10: interior in the cited reading (world 0 passes the cited_narrow test)   [frozen: interior (an interior world within the margin)]
+         world 0: H02 throttled_valve (s0), certificate documented-best-disjoint-H02-s0.json: a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 1: B13 throttled_valve+worn_pump@TP1:sub (s0): a cited_narrow member, KL under cited_narrow 0.0003486 within the margin
+         world 2: H02 throttled_valve (s1): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 3: I5dc363b7H02 throttled_valve (imp5dc363b78a4a): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 4: I86fb59d6H02 throttled_valve (imp86fb59d659df): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+         world 5: Ib57a46bbH02 throttled_valve (impb57a46bb9e77): a cited_narrow member, KL under cited_narrow 5.74e-23 within the margin
+  7 absence claims (EN 50160 band, IEC slip):
+      power_0.10: the label is interior (not an absence claim); an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)   [frozen: the label is interior (not an absence claim); an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)]
+      ln3: the label is interior (not an absence claim); an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)   [frozen: the label is interior (not an absence claim); an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)]
+      ln10: the label is interior (not an absence claim); an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)   [frozen: the label is interior (not an absence claim); an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)]
+      each claim is still censored by the elements that keep a G edge: row 3 (as-built shape terms s_h, f_l, s_l: no eligible source; its G box); row 4 (installed head curve strictly falling: no eligible source; its G box); row 6 (pipe roughness ratio, every pipe of every draw: no eligible source; its G box); row 7 (minor-loss multiplier, every K: no eligible source; its G box); row 10 (drift of AT-001 and AIT-201: no eligible source; its G box); row 8's lower edge 0.5 (tied to the generator, G)   [frozen: censored, as frozen (see the frozen summary)]
+      each is also bounded by:
+        - the T rows, which censor every absence claim as frozen: filter clean-bed and deposit law; UV sleeve fouling rate and initial state; operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands); held levels on stations; curves of pumps that never run; noise sigma per tag; the time profile of physical faults; the rated clean-bed drop
+        - the X rows, read as exact: motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11); valve Kv table, Kvs and positioner deadband; UV lamp end-of-life factor and lamp hours; catalogue curve points, pipe lengths, diameters, elevations, instrument ranges
+        - the cited boxes themselves: row8.beta cited_wide 0.5 to 2.79 (cited_narrow 0.5 to 2.5; sources S18, L8)
+        - the J rows and edges: row 1's either-bar test and small-pump formula; row 2's box; s_h's +-0.15 (not used: rows 3 and 4 keep their G boxes under the note); row 6's 0.1 floor (not used: row 6 keeps its G box under the note); the judgments of design §2.3
+        - the slip held at k_s = 1: no world the record lists moves it (96 worlds); whether a lone running direct-on-line motor's k_s was free in stage 1, through its one speed parameter (f_speed, Default 29), cannot be told from the record: none of the 10 search spaces the record's certificates hold has f_speed; the slip leaves of drive-fed motors, and of more than one running direct-on-line motor, are freed in stage 2 only: the run never freed those: the search stopped (interior_witness_below_strictest_margin) before stage 2
+        - the search (budget exhausted False, stopped interior_witness_below_strictest_margin)
+        - for a rescue, V_full's limits: the cap of 8 candidates (this run: 8), one candidate per hypothesis label and kind, and 15 function evaluations per constrained search (families file; DD results §3)
+  8 rechecks of the draw's certificates (cited_narrow and cited_wide at 0.5 and 0.05 Hz, k_s = 1, no trade):
+      item 7's list: 11 certificates; recheck lines found: cited_narrow 11, cited_wide 11
+      dev-20261008-review/narrow-best-disjoint-H02-s0.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.74e-23 (its own 5.74e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.74e-23]
+      dev-20261008-review/narrow-best-tol-dependent-H04-s0.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 6.602e-23 (its own 6.602e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 6.602e-23]
+      dev-20261008-review/narrow-w-hat-H05-s0.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.3e-23 (its own 5.3e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.3e-23]
+      dev-20261008-review/wide-best-disjoint-H02-s0.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.74e-23 (its own 5.74e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.74e-23]
+      dev-20261008-review/wide-best-tol-dependent-H04-s0.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 6.602e-23 (its own 6.602e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 6.602e-23]
+      dev-20261008-review/wide-w-hat-H05-s0.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.3e-23 (its own 5.3e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.3e-23]
+      doconly-20261016-DD-D3H1/documented-best-disjoint-H02-s0.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 5.74e-23 (its own 5.74e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3H1/documented-best-tol-dependent-H04-s0.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 6.602e-23 (its own 6.602e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3H1/documented-reading-best-disjoint-B01-s0.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 6.976e-23 (its own 6.976e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3H1/documented-reading-best-disjoint-H01-s0.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 8.783e-23 (its own 8.783e-23): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)]
+      doconly-20261016-DD-D3H1/documented-w-hat-Wx-w_star.json:
+         a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)]
+  frozen summary (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 5, the table of what the documented setting says): documented reading "EN 50160 band, IEC slip"; result "second answers before the leak step; none of those tested survives the leak step within a margin (bounded as in §3; censored where a G or T row binds)"
+
+== k10022 clean (head/pilot/k10022/clean): stage DC's command with open_rows=cited_wide in place of open_rows=widest; +-0.5 Hz, slip iec (absence)
+  frozen reading: stage DC under open_rows=widest (A(c), the widest boxes); the cited run uses cited_wide in its place (item 7), which keeps A(a)'s boxes for rows 2-4, 6, 7 and 10. So each frozen line of lines 3 to 7 beside a cited one was read under other boxes for those rows, and a difference there in the rows that censor a claim comes from leaving widest, not from the cited boxes. Section 8's frozen lines are step 0's A(a) rechecks, under the same boxes as cited_wide (the beta boxes are equal)
+  frozen run: ok (D:/worldparts-data/labeller/runs/doconly-20261015-DC-k10022)
+  1 setup: ok
+      note: imports: 15 offered; the record's import entries: 15 (10 imported, 5 refused)
+  2 certificates written: 3; separate --verify: 3 passed
+  3 classes before the leak step (main, primary):
+      power_0.10: main absorbed, primary absorbed   [frozen: main absorbed, primary absorbed]
+      ln3: main non_identifiable, primary absorbed   [frozen: main non_identifiable, primary absorbed]
+      ln10: main non_identifiable, primary absorbed   [frozen: main non_identifiable, primary absorbed]
+  4 the record's class after the leak step: no leak step: leak_present is false   [frozen: no leak step: leak_present is false]
+  4b defects 1 and 2 (item 6; defect 5 is marked in line 4):
+      defect 1 (imports that never entered the rows): 3 of the 10 imports recorded as imported have no hypothesis row: 3 are stage-0 sensor-fault fits, the kind defect 1 drops (I4297f42bS042 KL 4825, I9b6d87f5S042 KL 184.4, I78ba5e57S042 KL 4825); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 may have acted: whether they entered the rows cannot be told from the record (record-only: the checklist settles it, item 6)   [frozen: 3 of the 9 imports recorded as imported have no hypothesis row: 3 are stage-0 sensor-fault fits, the kind defect 1 drops (I4297f42bS042 KL 4825, I9b6d87f5S042 KL 184.4, I78ba5e57S042 KL 4825); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 may have acted: whether they entered the rows cannot be told from the record (record-only: the checklist settles it, item 6)]
+      defect 2 (a threshold world refitted when the candidate was already in place): cannot be told at 4 (main/pipe_scaling/hi: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; main/pipe_scaling/lo: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; parsimony_pairs/pipe_scaling/hi: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; parsimony_pairs/pipe_scaling/lo: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)   [frozen: did not act: at each of the 2 twin blocks, the candidate's fault in S was not at c+ or c-, so the refit was needed]
+      frozen checklist (RESULTS-DOCONLY-STAGE-DC-2026-10-16.md, section 4): "Three imports never entered the rows (k10022)."
+  5 primary's labels at hi:
+      power_0.10: no label (primary's class is absorbed)   [frozen: no label (primary's class is absorbed)]
+      ln3: no label (primary's class is absorbed)   [frozen: no label (primary's class is absorbed)]
+      ln10: no label (primary's class is absorbed)   [frozen: no label (primary's class is absorbed)]
+  7 absence claims (EN 50160 band, IEC slip):
+      power_0.10: an absence claim: no interior primary label at hi (no label (primary's class is absorbed))   [frozen: an absence claim: no interior primary label at hi (no label (primary's class is absorbed))]
+      ln3: an absence claim: no interior primary label at hi (no label (primary's class is absorbed))   [frozen: an absence claim: no interior primary label at hi (no label (primary's class is absorbed))]
+      ln10: an absence claim: no interior primary label at hi (no label (primary's class is absorbed))   [frozen: an absence claim: no interior primary label at hi (no label (primary's class is absorbed))]
+      each claim is still censored by the elements that keep a G edge: row 3 (as-built shape terms s_h, f_l, s_l: no eligible source; its G box); row 4 (installed head curve strictly falling: no eligible source; its G box); row 6 (pipe roughness ratio, every pipe of every draw: no eligible source; its G box); row 7 (minor-loss multiplier, every K: no eligible source; its G box); row 10 (drift of AT-001 and AIT-201: no eligible source; its G box); row 8's lower edge 0.5 (tied to the generator, G)   [frozen: censored, as frozen (see the frozen summary)]
+      each is also bounded by:
+        - the T rows, which censor every absence claim as frozen: filter clean-bed and deposit law; UV sleeve fouling rate and initial state; operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands); held levels on stations; curves of pumps that never run; noise sigma per tag; the time profile of physical faults; the rated clean-bed drop
+        - the X rows, read as exact: motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11); valve Kv table, Kvs and positioner deadband; UV lamp end-of-life factor and lamp hours; catalogue curve points, pipe lengths, diameters, elevations, instrument ranges
+        - the cited boxes themselves: row8.beta cited_wide 0.5 to 2.79 (cited_narrow 0.5 to 2.5; sources S18, L8)
+        - the J rows and edges: row 1's either-bar test and small-pump formula; row 2's box; s_h's +-0.15 (not used: rows 3 and 4 keep their G boxes under the note); row 6's 0.1 floor (not used: row 6 keeps its G box under the note); the judgments of design §2.3
+        - the slip held at k_s = 1: no world the record lists moves it (43 worlds); a lone running direct-on-line motor's k_s was free in stage 1, through the motor's one speed parameter (f_speed), which moves k_s beyond the band (Default 29; f_speed is in 2 of the 4 search spaces the record's certificates hold); the slip leaves of drive-fed motors, and of more than one running direct-on-line motor, are freed in stage 2 only: whether stage 2 ran cannot be told from the record (the search stopped: 'stages_done'; no row or certificate is at stage 2, and the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)
+        - the search (budget exhausted False, stopped stages_done)
+  8 rechecks of the draw's certificates (cited_narrow and cited_wide at 0.5 and 0.05 Hz, k_s = 1, no trade):
+      item 7's list: 15 certificates; recheck lines found: cited_narrow 15, cited_wide 15
+      dev-20261008-review-B/narrow-best-disjoint-S042-s0.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4825 (its own 7540): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4825]
+      dev-20261008-review-B/narrow-w-hat-H01-s0.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0]
+      dev-20261008-review-B/wide-best-disjoint-S042-s0.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 184.4 (its own 184.4): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 184.4]
+      dev-20261008-review-B/wide-w-hat-H01-s0.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0]
+      doconly-20261015-DC-k10022/documented-best-disjoint-H09T-s3+T.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         KL under cited_narrow 0.07477 (its own 0.07477): within ln3; within ln10
+         under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k10022/documented-interior-lo-H09-s3.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: not a member at 0.5 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)
+         cited_wide: not a member at 0.5 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)
+         KL under cited_narrow 0.09624 (its own 0.09624): within ln3; within ln10
+         under cited_narrow at 0.5 Hz, the elements behind it: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow at 0.05 Hz, the elements behind it: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k10022/documented-interior-twin-H09T--s3+T-twin.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         KL under cited_narrow 0.07477 (its own 0.07477): it backs no margin
+         under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow, its KL: it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k10022/documented-threshold-twin-H09T--s1+T-twin.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         KL under cited_narrow 0.07482 (its own 0.07482): within ln3; within ln10
+         under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k10022/documented-threshold-world-H09T-s1+T.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         KL under cited_narrow 0.07482 (its own 0.07482): within ln3; within ln10
+         under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k10022/documented-w-hat-H01-s0.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)]
+      submin-20261014-B/narrow-best-disjoint-S042-s0.json:
+         a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4825 (its own 7540): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4825]
+      submin-20261014-B/narrow-w-hat-H01-s0.json:
+         a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0]
+      submin-20261014-B/wide-best-disjoint-H09T-s4+T.json:
+         a certificate of setting wide, backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 0.08267 (its own 0.08267): within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.08267]
+      submin-20261014-B/wide-threshold-twin-H09T--s4+T-twin.json:
+         a certificate of setting wide, backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)
+         cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)
+         KL under cited_narrow 0.08267 (its own 0.08267): within ln3; within ln10
+         under cited_narrow at 0.5 Hz: a member
+         under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)
+         under cited_narrow, its KL: within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.08267]
+      submin-20261014-B/wide-w-hat-H01-s0.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0]
+      doconly-20261015-DA-step0-head/trade-87f32c8c1ed3-wide-best-disjoint-H09T-s4+T.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+      doconly-20261015-DA-step0-head/trade-cc8726ed1a0d-wide-threshold-twin-H09T--s4+T-twin.json: not rechecked: --recheck stops at its failed own verification (labeller.py L7308 in package e42b29f80a85, as addendum 9 item 7 cites it; L7534 in the cited package 9dedfe61b2bb); it verifies only under stage DA's package 16d354a4f326 (addendum 9 item 7)
+  frozen summary (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 5, the table of what the documented setting says): documented reading "the widest boxes"; result "no interior second answer at hi (censored by row 10 and the T rows; bounded by the search, and on k13064 by k_s = 1, since its slip never moved: Default 28, DC results §5)"
+
+== k13064 (head/avmin-calib/k13064): stage DC's command with open_rows=cited_wide in place of open_rows=widest; +-0.5 Hz, slip iec (absence)
+  frozen reading: stage DC under open_rows=widest (A(c), the widest boxes); the cited run uses cited_wide in its place (item 7), which keeps A(a)'s boxes for rows 2-4, 6, 7 and 10. So each frozen line of lines 3 to 7 beside a cited one was read under other boxes for those rows, and a difference there in the rows that censor a claim comes from leaving widest, not from the cited boxes. Section 8's frozen lines are step 0's A(a) rechecks, under the same boxes as cited_wide (the beta boxes are equal)
+  frozen run: ok (D:/worldparts-data/labeller/runs/doconly-20261015-DC-k13064)
+  1 setup: ok
+      note: imports: 16 offered; the record's import entries: 16 (16 imported)
+  2 certificates written: 12; separate --verify: 12 passed
+  3 classes before the leak step (main, primary):
+      power_0.10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln3: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+      ln10: main non_identifiable, primary non_identifiable   [frozen: main non_identifiable, primary non_identifiable]
+  4 the record's class after the leak step: no leak step: leak_present is false (station plant.inp is written from documented values)   [frozen: no leak step: leak_present is false (station plant.inp is written from documented values)]
+  4b defects 1 and 2 (item 6; defect 5 is marked in line 4):
+      defect 1 (imports that never entered the rows): 2 of the 16 imports recorded as imported have no hypothesis row: 2 are not stage-0 sensor-fault fits, so defect 1 cannot drop them (Iaee398cdH04 KL 4.405e+06, I85d5da85H04 KL 4.405e+06); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether they entered the rows cannot be told from the record)   [frozen: 1 of the 7 imports recorded as imported has no hypothesis row: 1 is not a stage-0 sensor-fault fit, so defect 1 cannot drop it (Iaee398cdH04 KL 4.405e+06); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether it entered the rows cannot be told from the record)]
+      defect 2 (a threshold world refitted when the candidate was already in place): acted at 4 of the 6 twin blocks (1 refit, each made though the candidate's fault in S already sat at c+ or c-): I9207328aI41488d01B01bufloT imp9207328a7f31 -> imp9207328a7f31+T (primary/wrong_impeller_or_trim/hi, unforced/wrong_impeller_or_trim/hi, main/wrong_impeller_or_trim/hi, parsimony_pairs/wrong_impeller_or_trim/hi: wrong_impeller_or_trim = 3.999983502, inside its c- interval 3.9999835 to 3.999985); did not act at 2 (the candidate's fault in S was not at c+ or c-, so the refit was needed)   [frozen: acted at 4 of the 4 twin blocks (2 refits, each made though the candidate's fault in S already sat at c+ or c-): I827dce9eB01T imp827dce9e2360 -> imp827dce9e2360+T (primary/wrong_impeller_or_trim/hi: wrong_impeller_or_trim = 3.999983502, inside its c- interval 3.9999835 to 3.999985); I41488d01B01bufloT imp41488d017510+T -> imp41488d017510+T+T (unforced/wrong_impeller_or_trim/hi, main/wrong_impeller_or_trim/hi, parsimony_pairs/wrong_impeller_or_trim/hi: wrong_impeller_or_trim = 3.999983502, inside its c- interval 3.9999835 to 3.999985)]
+      frozen checklist (RESULTS-DOCONLY-STAGE-DC-2026-10-16.md, section 4): "A threshold world refitted when the candidate was already in place (k13064, twice)."
+  5 primary's labels at hi:
+      power_0.10: threshold_tie (the twin lies within the margin)   [frozen: threshold_tie (the twin lies within the margin)]
+      ln3: threshold_tie (the twin lies within the margin)   [frozen: threshold_tie (the twin lies within the margin)]
+      ln10: threshold_tie (the twin lies within the margin)   [frozen: threshold_tie (the twin lies within the margin)]
+  7 absence claims (EN 50160 band, IEC slip):
+      power_0.10: an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))   [frozen: an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))]
+      ln3: an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))   [frozen: an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))]
+      ln10: an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))   [frozen: an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))]
+      each claim is still censored by the elements that keep a G edge: row 3 (as-built shape terms s_h, f_l, s_l: no eligible source; its G box); row 4 (installed head curve strictly falling: no eligible source; its G box); row 6 (pipe roughness ratio, every pipe of every draw: no eligible source; its G box); row 7 (minor-loss multiplier, every K: no eligible source; its G box); row 10 (drift of AT-001 and AIT-201: no eligible source; its G box); row 8's lower edge 0.5 (tied to the generator, G)   [frozen: censored, as frozen (see the frozen summary)]
+      each is also bounded by:
+        - the T rows, which censor every absence claim as frozen: filter clean-bed and deposit law; UV sleeve fouling rate and initial state; operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands); held levels on stations; curves of pumps that never run; noise sigma per tag; the time profile of physical faults; the rated clean-bed drop
+        - the X rows, read as exact: motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11); valve Kv table, Kvs and positioner deadband; UV lamp end-of-life factor and lamp hours; catalogue curve points, pipe lengths, diameters, elevations, instrument ranges
+        - the cited boxes themselves: row8.beta cited_wide 0.5 to 2.79 (cited_narrow 0.5 to 2.5; sources S18, L8)
+        - the J rows and edges: row 1's either-bar test and small-pump formula; row 2's box; s_h's +-0.15 (not used: rows 3 and 4 keep their G boxes under the note); row 6's 0.1 floor (not used: row 6 keeps its G box under the note); the judgments of design §2.3
+        - the slip held at k_s = 1: no world the record lists moves it (55 worlds); a lone running direct-on-line motor's k_s was free in stage 1, through the motor's one speed parameter (f_speed), which moves k_s beyond the band (Default 29; f_speed is in 16 of the 21 search spaces the record's certificates hold); the slip leaves of drive-fed motors, and of more than one running direct-on-line motor, are freed in stage 2 only: the run never freed those: the search stopped (budget) before stage 2
+        - the search (budget exhausted True, stopped budget)
+  8 rechecks of the draw's certificates (cited_narrow and cited_wide at 0.5 and 0.05 Hz, k_s = 1, no trade):
+      item 7's list: 16 certificates; recheck lines found: cited_narrow 16, cited_wide 16
+      doconly-20261015-DC-k13064/documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.822e-09 (its own 1.822e-09): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-best-tol-dependent-H04-s0.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.405e+06 (its own 4.405e+06): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-interior-lo-I41488d01B01buflo-imp41488d017510.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 2.488e-05 (its own 2.488e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-interior-twin-I41488d01B01bufloT--imp41488d017510+T-twin.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 9.918e-05 (its own 9.918e-05): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-threshold-twin-I41488d01B01bufloT--imp41488d017510+T+T-twin.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 9.918e-05 (its own 9.918e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-threshold-twin-I827dce9eB01T--imp827dce9e2360+T-twin.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 9.918e-05 (its own 9.918e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-threshold-world-I41488d01B01bufloT-imp41488d017510+T+T.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.822e-09 (its own 1.822e-09): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-threshold-world-I827dce9eB01T-imp827dce9e2360+T.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 1.825e-09 (its own 1.825e-09): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      doconly-20261015-DC-k13064/documented-w-hat-I88a77da0Wx-imp88a77da03334.json:
+         a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)]
+      submin-20261014-C/wide-best-disjoint-B01T-s1+T.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 3.501e-08 (its own 3.501e-08): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 3.501e-08]
+      submin-20261014-C/wide-best-tol-dependent-H04-s0.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 4.405e+06 (its own 4.405e+06): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.405e+06]
+      submin-20261014-C/wide-interior-lo-B01buflo-s1+buflo.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 2.488e-05 (its own 2.488e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 2.488e-05]
+      submin-20261014-C/wide-interior-twin-B01bufloT--s1+buflo+T-twin.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 9.915e-05 (its own 9.915e-05): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 9.915e-05]
+      submin-20261014-C/wide-interior-twin-world-B01bufloT-s1+buflo+T.json:
+         a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 6.014e-08 (its own 6.014e-08): it backs no margin
+         under cited_narrow: a member at both bands and it backs no margin
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 6.014e-08]
+      submin-20261014-C/wide-threshold-twin-B01T--s1+T-twin.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 9.906e-05 (its own 9.906e-05): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 9.906e-05]
+      submin-20261014-C/wide-w-hat-Wx-w_star.json:
+         a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under
+         cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz
+         cited_wide: a member at 0.5 Hz; a member at 0.05 Hz
+         KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10
+         under cited_narrow: a member at both bands and within every margin it backs
+         [frozen: step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0]
+  frozen summary (RESULTS-DOCONLY-STAGE-DD-2026-10-16.md, section 5, the table of what the documented setting says): documented reading "the widest boxes"; result "no interior second answer at hi (censored by row 10 and the T rows; bounded by the search, and on k13064 by k_s = 1, since its slip never moved: Default 28, DC results §5)"
+Stage DA certificate on a draw outside item 7 (the list gives it no draw; its note on stage DA's certificates: "12 on item 7's draws (not rechecked: --recheck stops at their failed own verification), and one on k10042 M1_2, a draw outside item 7"): doconly-20261015-DA-tradefail-head/documented-interior-hi-Cd314e6f6H16bufhibref0.05iec-certd314e6f61d2e+bref0.05iec.json
+Run folders item 7's list leaves out, with its reasons:
+  dev-20261007-0bc: a development run of 10-07, before step 0: not among step 0's 141 certificates
+  dev-20261007-0bc2: a development run of 10-07, before step 0: not among step 0's 141 certificates
+  dev-20261007-0bc3: a development run of 10-07, before step 0: not among step 0's 141 certificates
+  dev-20261007-head: a development run of 10-07, before step 0: not among step 0's 141 certificates
+  dev-20261007-head2: a development run of 10-07, before step 0: not among step 0's 141 certificates
+  dev-20261008-head3A: a development run of 10-08 (run.json 00:04), not among step 0's 141 certificates as the predictions file lists their folders; written by package 79cbbd7d0e37 under families file d177e193e66e..., so it cannot verify under e42b29f80a85
+  h3b-l12-20261017-d3-recheck: H3b's recheck of 10-17, after stage DD: not from 10-08, stages A-C or DB-DD
+  smoke1: a smoke or debug folder (item 7 excludes them)
+  submin-smoke-20261014-narrow: a smoke or debug folder (item 7 excludes them)
+  submin-smoke-20261014-wide: a smoke or debug folder (item 7 excludes them)
+  submin-smoke-20261014-d3h1: a smoke or debug folder (item 7 excludes them)
+  submin-smoke-20261014-d3h1-r2: a smoke or debug folder (item 7 excludes them)
+  submin-smoke-debug-20261014: a smoke or debug folder (item 7 excludes them)

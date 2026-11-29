@@ -1,0 +1,46 @@
+{
+ "group": "E2768",
+ "started": "2026-10-09T19:59:08+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.26086",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.26086",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\paper-2605.26086.html"
+ },
+ "arxiv_all": [
+  "2605.26086"
+ ],
+ "repo_candidates": [
+  "LiberCoders/Claw-Anything",
+  "InternLM/WildClawBench",
+  "evolvent-ai/ClawMark"
+ ],
+ "repos": [
+  {
+   "repo": "LiberCoders/Claw-Anything",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\repo-LiberCoders__Claw-Anything-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\repo-LiberCoders__Claw-Anything-page.html",
+   "page_final_url": "https://github.com/LiberCoders/Claw-Anything"
+  },
+  {
+   "repo": "InternLM/WildClawBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\repo-InternLM__WildClawBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\repo-InternLM__WildClawBench-page.html",
+   "page_final_url": "https://github.com/InternLM/WildClawBench"
+  },
+  {
+   "repo": "evolvent-ai/ClawMark",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\repo-evolvent-ai__ClawMark-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2768\\repo-evolvent-ai__ClawMark-page.html",
+   "page_final_url": "https://github.com/evolvent-ai/ClawMark"
+  }
+ ],
+ "finished": "2026-10-09T19:59:18+00:00"
+}

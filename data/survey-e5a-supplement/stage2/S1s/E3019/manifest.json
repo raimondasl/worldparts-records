@@ -1,0 +1,46 @@
+{
+ "group": "E3019",
+ "started": "2026-10-09T20:01:45+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2608.01684",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2608.01684",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\paper-2608.01684.html"
+ },
+ "arxiv_all": [
+  "2608.01684"
+ ],
+ "repo_candidates": [
+  "anthropics/claude-code",
+  "nousresearch/hermes-agent",
+  "openclaw/openclaw"
+ ],
+ "repos": [
+  {
+   "repo": "anthropics/claude-code",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\repo-anthropics__claude-code-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\repo-anthropics__claude-code-page.html",
+   "page_final_url": "https://github.com/anthropics/claude-code"
+  },
+  {
+   "repo": "nousresearch/hermes-agent",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\repo-nousresearch__hermes-agent-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\repo-nousresearch__hermes-agent-page.html",
+   "page_final_url": "https://github.com/nousresearch/hermes-agent"
+  },
+  {
+   "repo": "openclaw/openclaw",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\repo-openclaw__openclaw-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3019\\repo-openclaw__openclaw-page.html",
+   "page_final_url": "https://github.com/openclaw/openclaw"
+  }
+ ],
+ "finished": "2026-10-09T20:01:53+00:00"
+}

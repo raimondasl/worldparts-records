@@ -1,0 +1,46 @@
+{
+ "group": "E5875",
+ "started": "2026-10-09T20:28:27+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2603.07191",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2603.07191",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\paper-2603.07191.html"
+ },
+ "arxiv_all": [
+  "2603.07191"
+ ],
+ "repo_candidates": [
+  "openclaw/openclaw",
+  "langchain-ai/langchain",
+  "Significant-Gravitas/AutoGPT"
+ ],
+ "repos": [
+  {
+   "repo": "openclaw/openclaw",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\repo-openclaw__openclaw-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\repo-openclaw__openclaw-page.html",
+   "page_final_url": "https://github.com/openclaw/openclaw"
+  },
+  {
+   "repo": "langchain-ai/langchain",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\repo-langchain-ai__langchain-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\repo-langchain-ai__langchain-page.html",
+   "page_final_url": "https://github.com/langchain-ai/langchain"
+  },
+  {
+   "repo": "Significant-Gravitas/AutoGPT",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\repo-Significant-Gravitas__AutoGPT-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5875\\repo-Significant-Gravitas__AutoGPT-page.html",
+   "page_final_url": "https://github.com/Significant-Gravitas/AutoGPT"
+  }
+ ],
+ "finished": "2026-10-09T20:28:34+00:00"
+}

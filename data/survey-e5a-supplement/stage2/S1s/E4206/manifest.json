@@ -1,0 +1,28 @@
+{
+ "group": "E4206",
+ "started": "2026-10-09T20:07:21+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "google-research/google-research",
+  "princeton-nlp/LLMBar"
+ ],
+ "repos": [
+  {
+   "repo": "google-research/google-research",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\google-research__google-research.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4206\\repo-google-research__google-research-page.html",
+   "page_final_url": "https://github.com/google-research/google-research"
+  },
+  {
+   "repo": "princeton-nlp/LLMBar",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\princeton-nlp__llmbar.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4206\\repo-princeton-nlp__LLMBar-page.html",
+   "page_final_url": "https://github.com/princeton-nlp/LLMBar"
+  }
+ ],
+ "finished": "2026-10-09T20:07:27+00:00"
+}

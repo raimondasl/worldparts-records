@@ -1,0 +1,292 @@
+{
+ "version": "0bc65c2",
+ "code": {
+  "census_sha256": "94b5cfced224bbdef2d34b1b6cc1bc8d583b39893d899fef459f94ea6fe56035",
+  "registry_sha256": "71449114dfd2e7f7f70f4d9142010f7533bfafc14d53ace70d58fcb96a13688b",
+  "commit": "c009b9e0bf5629a77ecde807ad7368d51c0bda7a",
+  "research_dirty": false
+ },
+ "tally": {
+  "pass": 7,
+  "pass_modulo_standing": 0,
+  "fail": 0
+ },
+ "plan_declared": [
+  "f4_flip_1d",
+  "f4_flip_box",
+  "f4_gray_reachable",
+  "gray_at_truth",
+  "quantised_span"
+ ],
+ "results": [
+  {
+   "control": "dev ops-f3-002 a0",
+   "what": "D1: direct-on-line fixed train at 48 Hz against a documented 50 Hz",
+   "version": "0bc65c2",
+   "s": 2.0,
+   "X_inputs": [
+    "gold_rule:rule_unstated:f3.parsimony_order",
+    "input_boundary:convention_mismatch:drivers.f",
+    "input_boundary:convention_mismatch:log.f",
+    "input_boundary:convention_mismatch:ref_drivers.f",
+    "leak:exact_logged_value_in_document:plant.inp",
+    "plant_inp:not_documented_reference:plant.inp CW head",
+    "plant_inp:not_documented_reference:plant.inp SRC head"
+   ],
+   "declared": [
+    "gold_rule:grading_convention_unstated",
+    "input_boundary:sensor_drift_unstated",
+    "input_boundary:uv_sleeve_fouling",
+    "leak:quantised_span",
+    "plant_inp:precision_leak"
+   ],
+   "errors": [],
+   "census_code": {
+    "census_sha256": "94b5cfced224bbdef2d34b1b6cc1bc8d583b39893d899fef459f94ea6fe56035",
+    "registry_sha256": "71449114dfd2e7f7f70f4d9142010f7533bfafc14d53ace70d58fcb96a13688b",
+    "commit": "c009b9e0bf5629a77ecde807ad7368d51c0bda7a",
+    "research_dirty": false
+   },
+   "expected_flags": {
+    "input_boundary:convention_mismatch:drivers.f": true,
+    "input_boundary:convention_mismatch:log.f": true,
+    "input_boundary:convention_mismatch:ref_drivers.f": true
+   },
+   "pass": true,
+   "verdict": "pass"
+  },
+  {
+   "control": "dev ops-f3-002 a3",
+   "what": "valve_flow train: unlogged valve position; plant.inp from the true state",
+   "version": "0bc65c2",
+   "s": 2.1,
+   "X_inputs": [
+    "gold_rule:rule_unstated:f3.parsimony_order",
+    "input_boundary:convention_mismatch:drivers.f",
+    "input_boundary:convention_mismatch:log.f",
+    "input_boundary:convention_mismatch:ref_drivers.f",
+    "input_boundary:no_source:log.extra.x_cmd",
+    "input_boundary:no_source:log.x_valve",
+    "leak:exact_logged_value_in_document:plant.inp",
+    "leak:hidden_input_changes_document:plant.inp",
+    "plant_inp:not_documented_reference:plant.inp CW head",
+    "plant_inp:not_documented_reference:plant.inp SRC head",
+    "plant_inp:not_documented_reference:plant.inp V1 setting (valve position)"
+   ],
+   "declared": [
+    "gold_rule:grading_convention_unstated",
+    "input_boundary:sensor_drift_unstated",
+    "input_boundary:uv_sleeve_fouling",
+    "plant_inp:precision_leak"
+   ],
+   "errors": [],
+   "census_code": {
+    "census_sha256": "94b5cfced224bbdef2d34b1b6cc1bc8d583b39893d899fef459f94ea6fe56035",
+    "registry_sha256": "71449114dfd2e7f7f70f4d9142010f7533bfafc14d53ace70d58fcb96a13688b",
+    "commit": "c009b9e0bf5629a77ecde807ad7368d51c0bda7a",
+    "research_dirty": false
+   },
+   "expected_flags": {
+    "input_boundary:no_source:log.x_valve": true,
+    "input_boundary:no_source:log.extra.x_cmd": true,
+    "plant_inp:not_documented_reference:plant.inp V1 setting (valve position)": true,
+    "leak:hidden_input_changes_document:plant.inp:_v1_line": true
+   },
+   "pass": true,
+   "verdict": "pass"
+  },
+  {
+   "control": "dev ops-f4-001 a1",
+   "what": "D2: certified F4 pump with the as-built nuisance line (pre-fix wording)",
+   "version": "0bc65c2",
+   "s": 392.2,
+   "X_inputs": [
+    "contradiction:certified_pump_with_asbuilt_nuisance:pump P1 as built",
+    "gold_rule:rule_unstated:f4.wear_definition",
+    "gold_rule:rule_unstated:f4.wear_law"
+   ],
+   "declared": [
+    "f4_flip:f4_flip_1d",
+    "gold_rule:grading_convention_unstated",
+    "input_boundary:f4_second_point_coarse_print"
+   ],
+   "errors": [],
+   "census_code": {
+    "census_sha256": "94b5cfced224bbdef2d34b1b6cc1bc8d583b39893d899fef459f94ea6fe56035",
+    "registry_sha256": "71449114dfd2e7f7f70f4d9142010f7533bfafc14d53ace70d58fcb96a13688b",
+    "commit": "c009b9e0bf5629a77ecde807ad7368d51c0bda7a",
+    "research_dirty": false
+   },
+   "expected_flags": {
+    "contradiction:certified_pump_with_asbuilt_nuisance:pump P1 as built": true
+   },
+   "pass": true,
+   "verdict": "pass"
+  },
+  {
+   "control": "tag plant F4/G-epa k11002 SC-510: clean draw",
+   "plant": null,
+   "expected": "no X on log.f[P1]",
+   "got": [],
+   "errors": [],
+   "live": null,
+   "moving": [],
+   "other_X": [],
+   "s": 2.3,
+   "verdict": "pass",
+   "pass": true
+  },
+  {
+   "control": "tag plant F4/G-epa k11002 SC-510: frozen run, truth moves",
+   "plant": {
+    "i0": 107,
+    "n": 60,
+    "how": "freeze"
+   },
+   "expected": "X frozen_tag_truth_moves on log.f[P1]",
+   "got": [
+    "frozen_tag_truth_moves"
+   ],
+   "errors": [],
+   "live": {
+    "n": 174,
+    "n_out": 0,
+    "max_dev": 0.048424217296343386,
+    "first_out": []
+   },
+   "moving": [
+    {
+     "i0": 106,
+     "i1": 166,
+     "rows": 59,
+     "rows_running": 59,
+     "rows_out": 58,
+     "value": 44.47,
+     "gate_min": 44.505540318295175,
+     "gate_max": 47.43491792151919,
+     "max_dev": 2.964917921519188,
+     "minutes": 61.0
+    }
+   ],
+   "other_X": [],
+   "s": 2.4,
+   "verdict": "pass",
+   "pass": true
+  },
+  {
+   "control": "tag plant F4/G-epa k11002 SC-510: frozen run, truth within the tolerance",
+   "plant": {
+    "i0": 272,
+    "n": 10,
+    "how": "freeze"
+   },
+   "expected": "no X on log.f[P1]",
+   "got": [],
+   "errors": [],
+   "live": null,
+   "moving": [],
+   "other_X": [],
+   "s": 2.6,
+   "verdict": "pass",
+   "pass": true
+  },
+  {
+   "control": "tag plant F4/G-epa k11002 SC-510: partial-record offset, 2 Hz on 40 % of the record",
+   "plant": {
+    "i0": 100,
+    "n": 144,
+    "how": "offset",
+    "delta": 2.0
+   },
+   "expected": "X value_mismatch on log.f[P1]",
+   "got": [
+    "frozen_tag_truth_moves",
+    "value_mismatch"
+   ],
+   "errors": [],
+   "live": {
+    "n": 233,
+    "n_out": 119,
+    "max_dev": 1.9889290291272488,
+    "first_out": [
+     100,
+     101,
+     102,
+     103,
+     104,
+     105,
+     106,
+     107,
+     108,
+     109
+    ]
+   },
+   "moving": [
+    {
+     "i0": 210,
+     "i1": 211,
+     "rows": 2,
+     "rows_running": 2,
+     "rows_out": 2,
+     "value": 51.16,
+     "gate_min": 49.174538497373696,
+     "gate_max": 49.20470084216553,
+     "max_dev": 1.9854615026263005,
+     "minutes": 2.0
+    },
+    {
+     "i0": 212,
+     "i1": 213,
+     "rows": 2,
+     "rows_running": 2,
+     "rows_out": 2,
+     "value": 51.22,
+     "gate_min": 49.234362692749876,
+     "gate_max": 49.26351941668676,
+     "max_dev": 1.9856373072501228,
+     "minutes": 2.0
+    },
+    {
+     "i0": 221,
+     "i1": 222,
+     "rows": 2,
+     "rows_running": 2,
+     "rows_out": 2,
+     "value": 51.47,
+     "gate_min": 49.47805911193745,
+     "gate_max": 49.50247448168009,
+     "max_dev": 1.991940888062551,
+     "minutes": 2.0
+    },
+    {
+     "i0": 224,
+     "i1": 225,
+     "rows": 2,
+     "rows_running": 2,
+     "rows_out": 2,
+     "value": 51.53,
+     "gate_min": 49.549660496490354,
+     "gate_max": 49.57242377228137,
+     "max_dev": 1.9803395035096472,
+     "minutes": 2.0
+    },
+    {
+     "i0": 227,
+     "i1": 228,
+     "rows": 2,
+     "rows_running": 2,
+     "rows_out": 2,
+     "value": 51.59,
+     "gate_min": 49.61627308591542,
+     "gate_max": 49.637352275591184,
+     "max_dev": 1.9737269140845868,
+     "minutes": 2.0
+    }
+   ],
+   "other_X": [],
+   "s": 2.7,
+   "verdict": "pass",
+   "pass": true
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E1748",
+ "started": "2026-10-09T19:52:35+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2509.00375",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2509.00375",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1748\\paper-2509.00375.html"
+ },
+ "arxiv_all": [
+  "2509.00375"
+ ],
+ "repo_candidates": [
+  "VectorSpaceLab/InfoSeek"
+ ],
+ "repos": [
+  {
+   "repo": "VectorSpaceLab/InfoSeek",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1748\\repo-VectorSpaceLab__InfoSeek-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1748\\repo-VectorSpaceLab__InfoSeek-page.html",
+   "page_final_url": "https://github.com/VectorSpaceLab/Infomatica"
+  }
+ ],
+ "finished": "2026-10-09T19:52:38+00:00"
+}

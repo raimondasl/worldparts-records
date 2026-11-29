@@ -1,0 +1,503 @@
+{
+  "task_id": "ops-f3-006",
+  "set": "dev",
+  "attempt": 0,
+  "cell": [
+    "F3",
+    "G-ind"
+  ],
+  "stratum": "sensor",
+  "group": null,
+  "archetype": "filtration",
+  "realisation_index": {
+    "r1": 1,
+    "r2": 2,
+    "r3": 3
+  },
+  "bundle_bytes": {
+    "r1": 1336126,
+    "r2": 1335356,
+    "r3": 1334592
+  },
+  "faults": [
+    {
+      "name": "flow_sensor_fault",
+      "target": "FT-12",
+      "magnitude": 1.54,
+      "mode": "offset",
+      "sign": -1.0,
+      "t_start": 113880.0,
+      "beta": null
+    }
+  ],
+  "report": {
+    "truth": {
+      "label": "identified",
+      "faults": [
+        "flow_sensor_fault"
+      ],
+      "resolving": [],
+      "magnitudes": {
+        "flow_sensor_fault": {
+          "value": -1.54,
+          "tol": 0.25
+        }
+      }
+    },
+    "stats": null,
+    "rates": {
+      "oracle": 1.0,
+      "R-a": 1.0,
+      "R-b": 1.0,
+      "naive": 0.0
+    },
+    "rejections": [],
+    "accepted": true,
+    "timing": {
+      "asimov_s": 0.027228200000536162,
+      "asimov_refs_s": 19801.0347149,
+      "mc_s": 844.8410689000011,
+      "total_s": 20751.41091510001
+    },
+    "info": {
+      "screen": {
+        "label": "identified",
+        "faults": [
+          "flow_sensor_fault"
+        ],
+        "consistent": [
+          "flow_sensor_fault@FT-12"
+        ],
+        "dchi2": {
+          "flow_sensor_fault@FT-12": 0.0,
+          "flow_sensor_fault@FT-11": 83660.649,
+          "none": 102343.795,
+          "pipe_scaling": 102343.795,
+          "flow_sensor_fault@FT-001": 108194.299,
+          "leak": 490377.842,
+          "clogged_filter@F-2": 1979692.425,
+          "clogged_filter@F-1": 9329494.313
+        },
+        "n_hypotheses": 8,
+        "pairs_fitted": false,
+        "bins": {
+          "bins_available": 296,
+          "samples_available": 4312,
+          "steady_intervals": 4312,
+          "intervals": 4320,
+          "max_bins": null,
+          "bins_used": 296,
+          "samples_used": 4312
+        },
+        "magnitude_profiles": {
+          "flow_sensor_fault": [
+            -1.53999,
+            -1.55152,
+            -1.5285
+          ]
+        },
+        "seconds": 0.0
+      },
+      "bins": {
+        "bins_available": 296,
+        "samples_available": 4312,
+        "steady_intervals": 4312,
+        "intervals": 4320,
+        "max_bins": null,
+        "bins_used": 296,
+        "samples_used": 4312
+      },
+      "asimov": {
+        "flow_sensor_fault@FT-12": 0.0,
+        "none": 102343.795,
+        "clogged_filter@F-1": 9329494.313,
+        "clogged_filter@F-2": 1979692.425,
+        "pipe_scaling": 102343.795,
+        "leak": 490377.842,
+        "flow_sensor_fault@FT-001": 108194.299,
+        "flow_sensor_fault@FT-11": 83660.649
+      },
+      "magnitude_profiles": {
+        "flow_sensor_fault": [
+          -1.53999,
+          -1.55152,
+          -1.5285
+        ]
+      },
+      "skip_candidates": {
+        "oracle": [
+          "clogged_filter@F-1",
+          "clogged_filter@F-2",
+          "flow_sensor_fault@FT-001",
+          "flow_sensor_fault@FT-11",
+          "leak",
+          "none",
+          "pipe_scaling"
+        ]
+      },
+      "sequential": {
+        "rates": {
+          "oracle": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "label": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "R-a": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R-b": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "naive": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.7
+          }
+        },
+        "rules": {
+          "oracle_pass": "pass",
+          "label": "pass",
+          "reference_pass": "pass",
+          "naive_fail": "pass"
+        },
+        "started": {
+          "oracle": 0,
+          "naive": 0,
+          "R-a": 0,
+          "R-b": 0
+        },
+        "history": [
+          {
+            "n": 25,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": null,
+              "naive_fail": null
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 25,
+                "n": 25,
+                "rate": 1.0,
+                "ci": [
+                  0.8628,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 50,
+            "rules": {
+              "oracle_pass": null,
+              "label": null,
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 75,
+            "rules": {
+              "oracle_pass": "pass",
+              "label": "pass",
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "label": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          }
+        ],
+        "n": 75
+      },
+      "refits": {
+        "oracle": {
+          "converged": 1.0,
+          "n": 75,
+          "max_cold_gain": 0.06909093456147275
+        },
+        "R-a": {
+          "converged": 0.96,
+          "n": 50,
+          "max_cold_gain": 0.010221766099675733
+        },
+        "R-b": {
+          "converged": 1.0,
+          "n": 50,
+          "max_cold_gain": 0.05591331351070039
+        }
+      },
+      "magnitude_stats": {
+        "flow_sensor_fault": {
+          "sd": 0.006663663666743868,
+          "W": 0.003837072524612665,
+          "half95": 0.011511217573837995,
+          "determinable": true,
+          "tol": 0.25,
+          "floor": 0.25,
+          "range": [
+            -3.0,
+            3.0
+          ]
+        }
+      },
+      "chi2_red_median": 1.0020688983603994,
+      "label_reproduced": 1.0,
+      "bundle_bytes": 1418240,
+      "r2_first_three": {
+        "realisations": [
+          1,
+          2,
+          3
+        ],
+        "ran": [],
+        "passes": {}
+      }
+    }
+  },
+  "screen": {
+    "label": "identified",
+    "faults": [
+      "flow_sensor_fault"
+    ],
+    "consistent": [
+      "flow_sensor_fault@FT-12"
+    ],
+    "dchi2": {
+      "flow_sensor_fault@FT-12": 0.0,
+      "flow_sensor_fault@FT-11": 83660.649,
+      "none": 102343.795,
+      "pipe_scaling": 102343.795,
+      "flow_sensor_fault@FT-001": 108194.299,
+      "leak": 490377.842,
+      "clogged_filter@F-2": 1979692.425,
+      "clogged_filter@F-1": 9329494.313
+    },
+    "n_hypotheses": 8,
+    "pairs_fitted": false,
+    "bins": {
+      "bins_available": 296,
+      "samples_available": 4312,
+      "steady_intervals": 4312,
+      "intervals": 4320,
+      "max_bins": null,
+      "bins_used": 296,
+      "samples_used": 4312
+    },
+    "magnitude_profiles": {
+      "flow_sensor_fault": [
+        -1.53999,
+        -1.55152,
+        -1.5285
+      ]
+    },
+    "seconds": 0.0
+  },
+  "n_real": 75,
+  "n_max": 200,
+  "seed_stream": "dev",
+  "datasheet": {},
+  "seconds": 20759.801271800003,
+  "checkpoint": "checkpoints/dev/ops-f3-006/a000",
+  "r1_moved_from": null,
+  "screen_passed": "2026-09-26 14:23:59",
+  "content_hash": "ed64b3e257623db0",
+  "content_hash_full": "ed64b3e257623db020ef374f1b776b04a464b7fe2d406f0dbd2bbca90246bf8b"
+}

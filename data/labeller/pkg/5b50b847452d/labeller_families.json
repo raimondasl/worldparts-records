@@ -1,0 +1,138 @@
+{
+ "schema": "labeller-families/1",
+ "note": "The operational documented worlds W_D of the witness labeller (research/labeller.py), development 2026-10-07. Every parameter class has a narrow and a wide entry and a label. Hashed into every record and certificate. Numbers copied (not imported) from the code sites named in 'source', with their meaning; fault magnitude bounds are read at run time from opsim.faults.VOCABULARY (the ticket's documented table).",
+ "alpha": 0.05,
+ "margins": {
+  "primary": "ln3",
+  "thresholds": {
+   "power_0.10": 0.0659942,
+   "ln3": 1.0986123,
+   "ln10": 2.3025851
+  },
+  "note": "KL of one realisation; power_0.10 is KL with Neyman-Pearson power 0.10 at alpha 0.05 (sqrt(2 KL) = z_0.95 - z_0.90)"
+ },
+ "metric": {
+  "n_real": 1,
+  "fit_stride": 6,
+  "primary": "KL(w*||w') of the noise-free export-interval means (pilot interval_means), w*'s sigma, sensor biases profiled per tag and bias segment within the setting's bias box, rows the agent has (r1 historian), exact tags with sigma = max(10^-decimals, deadband x span)/sqrt(12)",
+  "kl_pilot": "unprofiled, every interval, z = 0 on exact tags (run 1's convention)",
+  "kl_unprofiled": "w*'s realised biases shared, agent rows, exact-tag rule",
+  "kl_symmetric": "0.5 (KL(w*||w') + KL(w'||w*)), each direction in its own world's sigma",
+  "rows_sigma0": "rows whose sigma is zero on a noisy tag (a flow of zero with the pump off) are left out, as in the pilot"
+ },
+ "settings": {
+  "narrow": {
+   "label": "the generator's priors",
+   "asbuilt": {
+    "box": {"f_q": [0.95, 1.05], "f_h": [0.97, 1.03], "s_h": [-0.03, 0.03], "f_l": [0.90, 1.25], "s_l": [-0.10, 0.10]},
+    "label": "generator_prior (undocumented): opsim.pump.ASBUILT_PRIOR",
+    "also": "ISO 9906 grade 2B at the catalogue guarantee point (stated_tolerance) and a strictly falling curve",
+    "source": "opsim/pump.py ASBUILT_PRIOR, draw_asbuilt"
+   },
+   "dol_frequency_half_width_hz": 0.0,
+   "dol_frequency_label": "convention: a direct-on-line motor runs at the motor's f_nom (plant.md nameplate)",
+   "roughness_ratio": [0.5, 2.0],
+   "roughness_label": "generator_prior (undocumented): opsim.design.ROUGH_PRIOR, realised/stated, log-uniform",
+   "u_minor": [0.9, 1.1],
+   "u_minor_label": "generator_prior (undocumented): opsim.design.U_MINOR (pipes, strainer, check valve, filter branch, UV)",
+   "leak_beta": [0.5, 1.0],
+   "leak_beta_label": "generator_prior (unstated in F1-F3 tickets): opsim.faults leak beta U(0.5, 1.0)",
+   "bias_rule": "kinds",
+   "bias_label": "generator_prior: opsim.sensors.KINDS bias half-widths b around 0",
+   "drift_rule": "kinds",
+   "drift_label": "generator_prior: KINDS drift ranges (turbidity 0-3 %, UV window -5-0 % per 30 d)",
+   "pair_rule": "component_disjoint",
+   "pair_label": "generator policy (validation.diagnosis.component, vendored)",
+   "sensor_fault_x_accuracy": [2.5, 5.5],
+   "sensor_onset": {"offset": [0.2, 0.7], "drift": [0.0, 0.7]},
+   "sensor_label": "generator_prior: generators.station.sensor_fault"
+  },
+  "wide": {
+   "label": "physical or stated ranges",
+   "asbuilt": {
+    "box": {"f_q": [0.92, 1.08], "f_h": [0.95, 1.05], "s_h": [-0.05, 0.05], "f_l": [0.85, 1.30], "s_l": [-0.15, 0.15]},
+    "small_pump_widen": {"p2_max_w": 10000.0, "box": {"f_q": [0.90, 1.10], "f_h": [0.92, 1.08]}},
+    "label": "assumption intersected with the stated ISO 9906 2B tolerance: the F4 tickets' grade-2B-sized box (generators/f4.py F4_BOUNDS_AB), widened to the small-pump tolerances (ISO 9906 4.4.2) when p2_max <= 10 kW",
+    "also": "ISO 9906 grade 2B at the catalogue guarantee point and a strictly falling curve",
+    "source": "generators/f4.py F4_BOUNDS_AB; opsim/pump.py ISO9906_SMALL"
+   },
+   "dol_frequency_half_width_hz": 0.5,
+   "dol_frequency_label": "print_precision: half the last printed digit of '50 Hz' (equal to the +-1 % grid tolerance)",
+   "roughness_ratio": [0.25, 4.0],
+   "roughness_label": "assumption (physical range of realised/stated roughness)",
+   "u_minor": [0.7, 1.3],
+   "u_minor_label": "assumption (physical range of minor-loss multipliers)",
+   "leak_beta": [0.5, 1.0],
+   "leak_beta_label": "physical range of the emitter exponent",
+   "bias_rule": "stated",
+   "bias_label": "documented: the stated accuracy in instruments.csv as the bias half-width",
+   "drift_rule": "double",
+   "drift_label": "assumption: [0, 2 x] the KINDS drift range (sensor_drift_unstated)",
+   "pair_rule": "any_distinct",
+   "pair_label": "ticket wording: any two distinct hostable faults",
+   "sensor_fault_x_accuracy": [2.0, 6.0],
+   "sensor_onset": {"offset": [0.0, 0.99], "drift": [0.0, 0.99]},
+   "sensor_label": "documented (vocabulary 2-6 x accuracy), onset anywhere in the record"
+  }
+ },
+ "fault_magnitudes": {
+  "rule": "both settings: [m_min, m_max] of opsim.faults.VOCABULARY (the ticket's table); the generator's narrower magnitude prior (generators.station.MAG_PRIOR, generators.train TRAIN_INSIDE) is a reported reading only (class_generator_mag_prior)",
+  "excluded": {"reverse_rotation": "distractor without a magnitude; never a truth"}
+ },
+ "f4": {
+  "readings": {"narrow": "the works-test certificate binds (the generator's rule)", "wide": "the ticket's as-built box (certificate stripped), D2's TICKET reading"},
+  "nuisance_boxes": {"roughness_ratio": [0.4, 2.5], "u_minor": [0.85, 1.15]},
+  "nuisance_label": "documented: the F4 ticket prints the loss factors t in [-0.25, 1.25] (roughness 0.35-2.8 x stated, minor 0.85-1.15) and the main's roughness 0.4-2.5 x stated (generators/f4.py T_BOUNDS, LNR_BOUNDS); one box [0.4, 2.5] is used for every pipe here",
+  "scan_1d": 41,
+  "scan_2d_gind": 15,
+  "scan_2d_gepa": 11,
+  "max_flip_points_scored": 12,
+  "record_fits": 2,
+  "record_max_nfev": 8,
+  "gray_rule": "primary: a gray key at w' means w' has no gold (never a witness; counted as gray_reachable)",
+  "beta_rule": "primary: the gold rule's own beta (the space's x0 = 0.75)"
+ },
+ "search": {
+  "stage0_share": 0.25,
+  "stage0_max_nfev": 20,
+  "stage0_kl_cap": 10000.0,
+  "stage1_singles": 6,
+  "stage1_always": 2,
+  "stage1_star_pairs": 6,
+  "pairs_of_best_singles": 4,
+  "stage1_max_nfev": 20,
+  "lhs_starts": 2,
+  "stage2_upper": 23.025851,
+  "stage2_finalists": 2,
+  "stage2_max_nfev": 12,
+  "reserve_share": 0.08,
+  "sensor_onsets": 8,
+  "sensor_reports": 8,
+  "report_hypotheses": 40,
+  "vfull_max_nfev": 15,
+  "vfull_candidates": 8,
+  "gepa_refits": 3,
+  "gepa_max_nfev": 15,
+  "iso_penalty_weight": 10000.0,
+  "policy_refits": 2
+ },
+ "membership_note": "Every world that enters a class (witness, overlapping, best-fitting) must pass member_flags.ok: as-built in the setting's box, ISO 9906 2B and strictly falling; hidden leaves in their boxes; the DOL frequency in its band; fault magnitudes in the vocabulary's [m_min, m_max]. The search's ISO 9906 penalty (iso_penalty_weight) is soft; a non-member optimum is projected onto W_D (as-built shrunk towards the catalogue curve) and the projection is reported instead.",
+ "readings": {
+  "mag_margin": "a counted physical fault's magnitude must lie inside the generator's magnitude prior generators.station.MAG_PRIOR [lo, hi] (both bounds), i.e. a margin of lo - m_min above the documented minimum (1 pp for the trim); names the ticket allows; names with no generator prior (air_entrainment) keep the vocabulary range",
+  "generator_policy": "the world must be one the archetype's generator draws: trains a single fault from generators.train.TRAIN_INSIDE (pump_running_slow only with a drive) or none or a sensor fault alone; stations one or two component-disjoint faults from generators.station STATION_INSIDE + STATION_OUTSIDE or none or a sensor fault alone; every magnitude inside MAG_PRIOR [lo, hi] (the station truth caps of low_suction_level and blocked_suction_strainer are not applied)"
+ },
+ "leak_probe_rel": 0.05,
+ "leak_weight": 1.0,
+ "plant_inp_mask": {
+  "train": {
+   "RESERVOIRS": [["SRC", 0], ["CW", 0]],
+   "VALVES": [["V1", 4]],
+   "JUNCTIONS": [["S1", 0], ["D1", 0], ["PO", 0], ["FA", 0], ["FB", 0], ["UA", 0], ["UB", 0], ["VIN", 0], ["VOUT", 0]]
+  },
+  "filtration": {
+   "RESERVOIRS": [["SRC", 0], ["OUT", 0]]
+  },
+  "station": {}
+ },
+ "plant_inp_mask_note": "operating-value fields of plant.inp (declared meaning: 'a model of the plant as documented'): the reservoir heads, the valve V1 setting and the junction elevations derived from the heads; a world must reproduce them only on V_full"
+}

@@ -1,0 +1,37 @@
+{
+ "group": "E0245",
+ "started": "2026-10-09T19:42:15+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2401.00761",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2401.00761",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0245\\paper-2401.00761.html"
+ },
+ "arxiv_all": [
+  "2401.00761"
+ ],
+ "repo_candidates": [
+  "Mysterchan/HalluHunter",
+  "UKPLab/sentence-transformers"
+ ],
+ "repos": [
+  {
+   "repo": "Mysterchan/HalluHunter",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0245\\repo-Mysterchan__HalluHunter-readme.md",
+   "readme_source": "raw HEAD readme.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0245\\repo-Mysterchan__HalluHunter-page.html",
+   "page_final_url": "https://github.com/Mysterchan/HalluHunter"
+  },
+  {
+   "repo": "UKPLab/sentence-transformers",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0245\\repo-UKPLab__sentence-transformers-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0245\\repo-UKPLab__sentence-transformers-page.html",
+   "page_final_url": "https://github.com/huggingface/sentence-transformers"
+  }
+ ],
+ "finished": "2026-10-09T19:42:24+00:00"
+}

@@ -1,0 +1,87 @@
+{
+  "stage1_check": {
+    "records": 248,
+    "agree": 241,
+    "percent_agreement": 97.2,
+    "kappa": 0.912,
+    "table_S1_x_S2": {
+      "S1 in / S2 in": 46,
+      "S1 in / S2 ex": 0,
+      "S1 ex / S2 in": 7,
+      "S1 ex / S2 ex": 195
+    },
+    "S2_include_S1_exclude_sent_to_stage2": [
+      "D0596",
+      "D0999",
+      "D1115",
+      "D1149",
+      "D1439",
+      "D1665",
+      "D1694"
+    ]
+  },
+  "stage2_agreement_before_adjudication": {
+    "groups_assessed_by_both": 358,
+    "agree": 317,
+    "percent_agreement": 88.5,
+    "kappa": 0.764,
+    "table_S1_x_S2": {
+      "S1 el / S2 el": 189,
+      "S1 el / S2 ex": 16,
+      "S1 ex / S2 el": 25,
+      "S1 ex / S2 ex": 128
+    },
+    "both_excluded_with_different_codes": 27
+  },
+  "stage2_groups": 365,
+  "stage2_records": 519,
+  "stage2_groups_final": {
+    "eligible": 204,
+    "excluded": 161
+  },
+  "stage2_groups_excluded_by_code": {
+    "X-model": 4,
+    "X-code": 64,
+    "X-gold": 38,
+    "X-gen": 24,
+    "X-type": 11,
+    "X-interactive": 14,
+    "X-dup": 6
+  },
+  "J_rulings_on_disagreements": {
+    "groups": 41,
+    "matches_S1": 24,
+    "matches_S2": 17,
+    "eligible_after_J": 15
+  },
+  "benchmarks_assessed": 360,
+  "benchmarks_excluded_by_reason": {
+    "X-code": 64,
+    "X-gold": 38,
+    "X-gen": 24,
+    "X-interactive": 14,
+    "X-type": 11,
+    "X-model": 4,
+    "X-dup": 1
+  },
+  "benchmarks_eligible": 204,
+  "eligible_I5_default1": [
+    "arxiv:2311.15930",
+    "arxiv:2504.01805",
+    "arxiv:2506.11128",
+    "arxiv:2506.23139",
+    "arxiv:2507.07313",
+    "arxiv:2512.19683",
+    "arxiv:2601.05073",
+    "arxiv:2604.12312",
+    "arxiv:2605.10141",
+    "arxiv:2605.31584",
+    "gh:cad-kernel/fllumaone-100k"
+  ],
+  "eligible_I5_unverified": [
+    "arxiv:2509.04059",
+    "arxiv:2509.25465",
+    "arxiv:2510.03863",
+    "arxiv:2605.00817"
+  ]
+}

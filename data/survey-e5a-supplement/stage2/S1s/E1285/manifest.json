@@ -1,0 +1,28 @@
+{
+ "group": "E1285",
+ "started": "2026-10-09T19:48:58+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2504.20183",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2504.20183",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1285\\paper-2504.20183.html"
+ },
+ "arxiv_all": [
+  "2504.20183"
+ ],
+ "repo_candidates": [
+  "XAI-liacs/BLADE"
+ ],
+ "repos": [
+  {
+   "repo": "XAI-liacs/BLADE",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1285\\repo-XAI-liacs__BLADE-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1285\\repo-XAI-liacs__BLADE-page.html",
+   "page_final_url": "https://github.com/XAI-liacs/BLADE"
+  }
+ ],
+ "finished": "2026-10-09T19:49:01+00:00"
+}

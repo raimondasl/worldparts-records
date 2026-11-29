@@ -1,0 +1,28 @@
+{
+ "group": "E2506",
+ "started": "2026-10-09T19:57:40+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2604.02709",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2604.02709",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2506\\paper-2604.02709.html"
+ },
+ "arxiv_all": [
+  "2604.02709"
+ ],
+ "repo_candidates": [
+  "stackupdown/ChomskyBench"
+ ],
+ "repos": [
+  {
+   "repo": "stackupdown/ChomskyBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2506\\repo-stackupdown__ChomskyBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2506\\repo-stackupdown__ChomskyBench-page.html",
+   "page_final_url": "https://github.com/stackupdown/ChomskyBench"
+  }
+ ],
+ "finished": "2026-10-09T19:57:43+00:00"
+}

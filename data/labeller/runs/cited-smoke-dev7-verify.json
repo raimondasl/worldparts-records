@@ -1,0 +1,40 @@
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-smoke-dev7/certs/0bc65c2_dev_ops-f3-002_a007/documented-best-disjoint-h17-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 1857627.6254864484
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-smoke-dev7/certs/0bc65c2_dev_ops-f3-002_a007/documented-best-tol-dependent-h05-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 1528652.5277434336
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-smoke-dev7/certs/0bc65c2_dev_ops-f3-002_a007/documented-w-hat-wx-w_star.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.0
+}
+{"verified": 3, "failed": 0}
