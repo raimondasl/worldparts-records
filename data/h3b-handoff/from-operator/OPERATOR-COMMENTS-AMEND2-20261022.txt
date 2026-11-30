@@ -1,0 +1,129 @@
+H3a run operator: comments on H3a amendment 2 (draft), research branch claude/h3a-amend2, commit 6261120, opsbench/paper/AMENDMENTS-H3A.md (SHA-256 b102cdaf071bf972a57766cbe45d7008817a5bd049ee12b2679358d4a09fbc76). Written 2026-10-22T19:33:37Z.
+
+Checked against the H3a record (PREREG-H3A.md), the operator brief, the H3a scripts and list files, the writer's code at opsbench 5376964 and the frozen wrappers and runner (opsbench c009b9e). Three independent read-only review agents of the operator's session did the same, and the operator spot-checked the code claims used below. The H3b references (OWNER-*, TODO-*, PREREG-H3B.md, AVMIN-H3B-FROZEN.md, S1.2, S1.5) and the contents of the H3b code files were not read (brief rule 4); only their hashes were taken. This file names no closed folder, no H3a job name and no census k. The exact lines the amendment needs are in the companion file OPERATOR-AMEND2-EXACT-LINES-20261022.txt (SHA-256 b2dfa49546a2bab107838b9267399239625f90541628909453ac1fb534dd9343), which does name them: closed-folder names and H3a job names, needed for the amendment's commands, and no run outputs.
+
+Verified as stated
+- The file's SHA-256 is as given. The branch changes only AMENDMENTS-H3A.md. The record, the brief and the three H3a scripts are unchanged since the freeze merge.
+- The writer research/e3_manifest.py at 5376964: SHA-256 73623c04...d85f, 34,859 bytes, as in 1.1.
+- The three 8+4-character fragments quoted from H3a's manifest (klists.py, build_jobs.py, courtesy_run.py) match the frozen manifest's lines.
+- The amendment has 0 hits in seal.py scan --mode embargo.
+- The frozen runner has --dry-run.
+- build_jobs.py scope --batch I names its job scope-b<II> and its output batch-<II> in the scope folder, with the pairing file batch-<II>-pairing.jsonl (II = I in two digits).
+
+YOUR TWO POINTS
+
+(1) The two census run folders in 1.3. Both are spelled right: each equals the --out of the F3/G-ind sub job at its version in JOBS-H3A.json. But each holds only 16 of the 23 subsample k. The other 7 at each version are in the X sample, and were drawn in four F3/G-ind template chunk jobs: j0 (1 k), j2 (2 k), j3 (1 k) and j6 (3 k), chunk c01. So the writer needs 10 --census-run folders, 5 at each version. With only the two given, it refuses (exit 2) at the second subsample k (plan_run, e3_manifest.py lines 433-456). The 10 folders are in the companion file, taken from JOBS-H3A.json. Please write them into 1.3 and drop "to be confirmed".
+
+(2) Does the scope job of 2.5 write into a closed folder? Yes. It writes into the scope folder of record 7.1, which is closed: its pairing file batch-<II>-pairing.jsonl (and a temporary batch-<II>-tmp that it removes), plus the runner's own files in the scope folder's runner subfolder. Batch 0 did the same. The record allows it for the scope pass ("not sealed, but closed", 6.5.3), and the operator reads it only through seal.py counts and klists.py scope-extract. The jobs of 2.7, by contrast, write into the sealed folder after unsealing (7.7.3). 1.2's sentence should say this.
+
+BLOCKERS: as written, the amendment would fail, or have the operator break a rule
+
+B1. 1.3: two census run folders instead of ten (point 1 above).
+
+B2. 2.5 is not in force when it runs.
+- Problem: the scope batch runs on census k 1000-2999 before unsealing, on Sat Oct 24, during the walk. The amendment is merged only after 2.9, so the batch would run under a draft. Brief rule 7 allows runs on those k only from the jobs files of steps 12, 14 and 23, or from a replacement jobs file of a dated amendment, committed and pushed before it runs. Step 13 allows batch 1 only when subsample exits 2, and the run log says "No further batch needed". The same holds for reading and handing over a new scope file.
+- Fix: put the rules (items 1, 2.1-2.8 and 3) in force before Oct 24, by merging them as amendment 2. Add the 2.9 values on Oct 24 as a separately dated addendum. Name SCOPE-JOBS-01.json (and -02) as files that rule 7 admits. Their bytes are deterministic and can be fixed now.
+- Then the operator can scope batches 1 and 2 as soon as 2.5 is in force (about 2 CPU-minutes each), off the walk's critical path. The walk still reads in order, so this changes nothing it takes.
+
+B3. 2.5's commands do not run as written.
+- They mix path bases: paper/h3a/build_jobs.py is relative to opsbench/, while KLISTS-H3A.json and --out are relative to $H.
+- $PY is redefined in 1.3 as the runner's interpreter, not the brief's script interpreter (with -I).
+- SCOPE-JOBS-<I>.json gives one digit, where the brief has SCOPE-JOBS-01.json.
+- Fix: run from $H with the brief's PY, build and commit as in steps 12 and 13, and run with step 12's command. The exact lines are in the companion file. Give the writer's interpreter its own name (for example RPY).
+
+B4. 2.8 gives no start command for the replacement jobs. Brief step 23.4 says "Run it as that amendment says", and the amendment names no runner folder, work folder, console file, workers, hidden start, pid check, counts command or retry rule.
+- Reusing the sealed run's runner folder would overwrite the ended sealed runner's state, log and console. It would also add runner folders that later show as changed or extra against the final manifest.
+- Fix: add a block in the form of brief step 23.3, with its own runner folder outside the closed ones. A suggestion is in the companion file.
+
+SHOULD FIX
+
+S1. Who writes JOBS-H3A-REPL.json (2.7).
+- Problem: if the owner's session writes it, closed-folder paths, sealed-form job names and census-k commands enter H3b transcripts before the freeze. Record 7.6.1 keeps closed paths out of H3b work, and the 7.6.3 scan counts all three as hits. Building jobs files is the operator's job (brief steps 12 and 14).
+- Proposal: the owner's session supplies only REPLACEMENTS-E3.json and SUBSAMPLE-EXT.json. The operator then:
+  - builds JOBS-H3A-REPL.json in $H with H3a's build_jobs (job, census_cmd and gate_cmd, CFG unchanged) and klists.py's file_bytes;
+  - checks build_jobs.accepts for every job;
+  - commits and pushes it, and logs its SHA-256;
+  - hands over the SHA-256 and a copy with each local path replaced by an exact, stated placeholder.
+
+S2. 2.9's placeholders. The published text has placeholders, but the SHA-256 given is that of the real file, so no reader can check it. Define each placeholder as an exact token with its exact replacement, and give both SHA-256 values: the placeholder text's and the real file's.
+
+S3. --dry-run (2.7).
+- What it checks: only the file's form (keys, names, cwd). Not the k rule, the digests, the interpreter or the output roots.
+- What it opens: DONE.json under its runner folder for every job, and it reads the work folder's control files. If run before unsealing with a runner folder inside a closed folder, it would open closed paths.
+- Fix: dry-run with the runner folder and the work folder both in scratch. Add a content check: build_jobs.accepts gives no complaint for any job, with SUBSAMPLE-EXT.json as the subsample. Also check that the job names are unique and disjoint from JOBS-H3A.json and JOBS-H3A-FULL.json.
+
+S4. The sealed folder after unsealing (2.7, 2.8).
+- The frozen wrappers accept no other root, so the replacement census X and screens write into the sealed folder after the final manifest. An exact verify against the final manifest then reports them as extra. Record 7.2 says only the sealed runner's jobs write there.
+- Fix: start the replacement runner only after brief steps 23.1-23.2 are done and logged. After it ends, add a logged seal.py verify --since check showing that every sealed file is unchanged and that new files appear only under the replacement jobs' folders. State that this extends 7.2.
+
+S5. The work-folder lock (2.8 and item 3).
+- Problem: the replacement runner and the full-gate runner both take the lock on the H3a work folder, so a second runner exits 3 (PoolBusy) into a console nobody reads. The replacement screens may still be running when the word to start the full gate comes; a double-fault station screen takes about 4,400 s at each version.
+- Fix: in item 3, say the full gate starts only after the replacement runner has ended, or on the owner's word to stop it first. In 2.8, say whether the replacement runner yields as the full gate does (9.6.2), and that PAUSE in the work folder pauses it.
+
+S6. When the writer runs (1.2). "After the unsealing checks of H3a 7.7 have passed" comes before the folders are opened, and nothing technical stops a program in that gap (7.6.2). Say: only after brief step 23.2 is complete (7.7.2 checks passed, deny rules lifted, manifests committed and pushed), and on the owner's word.
+
+S7. State the exception (item 1). The writer runs on census k 1000-2999 outside any jobs file, writes into the AV-min area, and produces H3b's stage-1 input. Brief rules 4 and 7 forbid each of these. "No H3a rule changes" would leave the operator facing a difference between the brief and the amendment, which is a stop-and-ask case. Add: "an exception to brief section 1 rules 4 and 7 for exactly the command lines of 1.3 and 1.7, and nothing else."
+
+S8. The writer's checkout (1.1).
+- Problem: "the commit that merges PR #31" does not exist yet, and no checkout path is given. The frozen worktree cannot be used (brief rule 8). The writer's exit-3 self-check compares its files only with the checkout's own commit, and only after every census run has been read and every draw hashed. So it guards what is written, not what is read.
+- Fix: name the full commit id: 5376964 itself, or the merge commit once it exists, before this amendment is merged. Name a dedicated detached worktree (for example _work/opsbench-e3m), with the operator's pre-run checks:
+  - rev-parse equals that commit;
+  - status --porcelain --ignored is empty;
+  - the six SHA-256 values equal those of 1.1.
+
+S9. 1.8 does not match the code.
+- (a) A refusal in the write phase comes after the run folder and its record exist (e3_manifest.py: os.makedirs at line 526, then the catch at line 579). So "exit 2 writes nothing" is not always true, and a re-run under the same --run is refused as existing.
+- (b) The writer does not refuse a census run folder that is not needed. It only lists it.
+- Fix: give fallback --run names now (for example e3-draws-s1b and e3-draws-s1-rep-b), used only on the owner's word. Say the operator gives exactly the folders listed, no more.
+
+S10. 1.7.
+- Its folders are fully determined once the walk is done, so write the full command into 2.9 with every folder.
+- Its trigger names one job's state, and the operator reads block counts only. Use "when seal.py counts shows census X with nothing not finished for JOBS-H3A-REPL.json". If 2.7 has no census X job, it runs right after unsealing.
+- Say what happens if n = 0: no files of 2.6-2.9 and no second run.
+
+S11. The kept types are hard-coded in the writer (e4_scope's KEPT; e3_manifest.py lines 280-282). If the final check of Oct 24 narrows them, the second run refuses, and only a code change, and so a new amendment, fixes it. In 2.9, state that the kept types equal KEPT at the 1.1 commit.
+
+S12. The writer has not been tested on the real files.
+- Its tests build a fake subsample and put all subsample k in one census run per version. The real case has 5 runs per version.
+- The tests import it through pytest, not with the real -P invocation.
+- The tests name the replacement run F3_G-ind-repl-c01, where the amendment says -rep-c01.
+- Fix:
+  - add a test with the subsample k split across several runs;
+  - align the name;
+  - before the merge, run its load and ext functions on copies of the real list files (no census path);
+  - permit the operator to run "<python> -B -P <checkout>/research/e3_manifest.py --help" before unsealing, to prove the import chain.
+
+S13. Reading the new files (record 7.3.2 and 7.6.3).
+- Problem: these files would be read before H3b, or handed to the H3b side: SCOPE-H3A-REPL.jsonl, SCOPE-JOBS-0I.json, REPLACEMENTS-E3.json, SUBSAMPLE-EXT.json and JOBS-H3A-REPL.json. None of them is among the list files of 7.3.2.
+- Fix: add them to 7.3.2 and to 7.6.3's skip set, in force before any is read.
+
+S14. Committing and checking (2.5, 2.7, 2.8).
+- Each new file goes in $H on claude/h3a-run and is committed and pushed, with its SHA-256 in the run log, before it is used.
+- Before each runner start, the operator runs the checks of brief step 16.2.
+- The files stay unchanged until the replacement runner has ended. Extend brief rule 9 and record 10.3 (keep the run and frozen worktrees) to the end of those jobs.
+
+S15. Record 3.3.5's k rule (2.7). As built, both wrappers read only the key "sub" of the --subsample file ("full_gate_k" for the full gate), checked only against its SHA-256. So any file whose "sub" lists the k is admitted. "The subsample" in 3.3.5 means SUBSAMPLE-H3A.json, so admitting k through SUBSAMPLE-EXT.json is a new reading of 3.3.5. State it, and add operator-side checks that need no H3b content. Every SUBSAMPLE-EXT k:
+- is in the E3-sub order after the last subsample k;
+- is not in SUBSAMPLE-H3A.json's "sub";
+- has k mod 8 in {0, 2, 3, 6}.
+
+S16. Fewer than 23 replacements (2.5). "If no further batch runs before unsealing ... W has fewer than 23 draws" departs from 6.5.8, which scopes the next batch until the count is back at 23. A batch takes minutes. Drop it, or state it as a departure with its condition.
+
+S17. Manifest fragments in a published text (2.2, 2.7, 2.8). The fragments are correct. But if AMENDMENTS-H3A.md becomes public before Tue Nov 10, 12:00 UTC, quoting parts of manifest lines is a partial printing of the listing (record 2.2.4; brief rule 12). Write "as frozen (git show 57c1547:<path>; opsbench c009b9e for courtesy_run.py)" instead, or keep the file unpublished until then.
+
+S18. Item 3 changes brief step 23.3's trigger, which starts the full gate right after unsealing. State that item 3 replaces only that trigger: the start comes on the owner's word after S1.5, under 9.6.2.
+
+MINOR
+
+M1. 2.5's positions "60I+1 to 60I+60" count from 1, while the record and build_jobs count from 0 ("60b to 60b + 59"). The set is the same, but write the record's form. Batch 1 is 0-based 60-119. Name only the pairing file as the job's output.
+M2. 1.6 leaves out some output.
+- The writer also prints "<n> pairs with no clean draw" (line 591), an H3a draw-status count (5.9.2).
+- On a stop, its stderr names the k, the version and source paths.
+- Its manifest holds pairing facts and source paths, though no census result.
+- All of this is fine after unsealing. List it, and say the operator passes the count on with the two config values.
+M3. 1.2 and 1.4 say "the only new program ... runs nothing". In fact it imports and runs the six files of 1.1 at load. Say "it loads and runs the six files of 1.1 and no other program, and starts no draw, census or gate".
+M4. 1.3's relative paths to the two list files need $H as the working folder; say so. The draw folders are named k<five digits>.<head|0bc65c2>.
+M5. 1.5: a 0bc65c2 draw whose archetype differs from HEAD's stops the writer with exit 3, whereas record 5.9.3 treats this as a pairing difference to report. Say this case goes to the owner as a known 5.9.3 case.
+M6. 2.6: the writer's ext_bytes copies scope_sha256 from SUBSAMPLE-H3A.json even if SCOPE-H3A-REPL.jsonl is used, and its note names the writer. To produce those bytes, the owner's session imports the module. Say so.
+M7. Give an expected CPU figure for the replacement screens (about 2n screens, by type) so S1.2 can be planned.
+M8. The operator's "Checked against H3a" covers the H3a side only. The H3b references were not checked.

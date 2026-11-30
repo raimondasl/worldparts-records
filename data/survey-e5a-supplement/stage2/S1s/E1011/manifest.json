@@ -1,0 +1,42 @@
+{
+ "group": "E1011",
+ "started": "2026-10-09T19:46:58+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2502.05252",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2502.05252",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1011\\paper-2502.05252.html"
+ },
+ "arxiv_all": [
+  "2502.05252"
+ ],
+ "repo_candidates": [
+  "Infini-AI-Lab/gsm_infinite",
+  "gkamradt/LLMTest_NeedleInAHaystack",
+  "gkamradt/LLMTestNeedleInAHaystack"
+ ],
+ "repos": [
+  {
+   "repo": "Infini-AI-Lab/gsm_infinite",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1011\\repo-Infini-AI-Lab__gsm_infinite-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1011\\repo-Infini-AI-Lab__gsm_infinite-page.html",
+   "page_final_url": "https://github.com/Infini-AI-Lab/gsm_infinite"
+  },
+  {
+   "repo": "gkamradt/LLMTest_NeedleInAHaystack",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1011\\repo-gkamradt__LLMTest_NeedleInAHaystack-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1011\\repo-gkamradt__LLMTest_NeedleInAHaystack-page.html",
+   "page_final_url": "https://github.com/gkamradt/needle-in-a-haystack"
+  },
+  {
+   "repo": "gkamradt/LLMTestNeedleInAHaystack",
+   "page_status": 404
+  }
+ ],
+ "finished": "2026-10-09T19:47:18+00:00"
+}

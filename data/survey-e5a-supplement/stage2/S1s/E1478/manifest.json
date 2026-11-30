@@ -1,0 +1,46 @@
+{
+ "group": "E1478",
+ "started": "2026-10-09T19:50:24+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.07664",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.07664",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1478\\paper-2506.07664.html"
+ },
+ "arxiv_all": [
+  "2506.07664"
+ ],
+ "repo_candidates": [
+  "OpenCausaLab/StructuralGeneration",
+  "mathllm/MathCoder",
+  "tatsu-lab/stanford_alpaca"
+ ],
+ "repos": [
+  {
+   "repo": "OpenCausaLab/StructuralGeneration",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1478\\repo-OpenCausaLab__StructuralGeneration-readme.md",
+   "readme_source": "raw HEAD readme.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1478\\repo-OpenCausaLab__StructuralGeneration-page.html",
+   "page_final_url": "https://github.com/OpenCausaLab/StructuralGeneration"
+  },
+  {
+   "repo": "mathllm/MathCoder",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1478\\repo-mathllm__MathCoder-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1478\\repo-mathllm__MathCoder-page.html",
+   "page_final_url": "https://github.com/mathllm/MathCoder"
+  },
+  {
+   "repo": "tatsu-lab/stanford_alpaca",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\tatsu-lab__stanford_alpaca.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1478\\repo-tatsu-lab__stanford_alpaca-page.html",
+   "page_final_url": "https://github.com/tatsu-lab/stanford_alpaca"
+  }
+ ],
+ "finished": "2026-10-09T19:50:36+00:00"
+}

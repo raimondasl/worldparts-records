@@ -1,0 +1,28 @@
+{
+ "group": "E1309",
+ "started": "2026-10-09T19:49:16+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.01812",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.01812",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1309\\paper-2505.01812.html"
+ },
+ "arxiv_all": [
+  "2505.01812"
+ ],
+ "repo_candidates": [
+  "huggingface/accelerate"
+ ],
+ "repos": [
+  {
+   "repo": "huggingface/accelerate",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\huggingface__accelerate.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1309\\repo-huggingface__accelerate-page.html",
+   "page_final_url": "https://github.com/huggingface/accelerate"
+  }
+ ],
+ "finished": "2026-10-09T19:49:19+00:00"
+}

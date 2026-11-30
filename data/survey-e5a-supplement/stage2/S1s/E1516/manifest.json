@@ -1,0 +1,28 @@
+{
+ "group": "E1516",
+ "started": "2026-10-09T19:50:47+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.14205",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.14205",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1516\\paper-2506.14205.html"
+ },
+ "arxiv_all": [
+  "2506.14205"
+ ],
+ "repo_candidates": [
+  "sunblaze-ucb/AgentSynth"
+ ],
+ "repos": [
+  {
+   "repo": "sunblaze-ucb/AgentSynth",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1516\\repo-sunblaze-ucb__AgentSynth-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1516\\repo-sunblaze-ucb__AgentSynth-page.html",
+   "page_final_url": "https://github.com/sunblaze-ucb/AgentSynth"
+  }
+ ],
+ "finished": "2026-10-09T19:50:49+00:00"
+}

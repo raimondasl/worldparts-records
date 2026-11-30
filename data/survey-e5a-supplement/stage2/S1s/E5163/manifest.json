@@ -1,0 +1,28 @@
+{
+ "group": "E5163",
+ "started": "2026-10-09T20:09:06+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.19846",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.19846",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5163\\paper-2506.19846.html"
+ },
+ "arxiv_all": [
+  "2506.19846"
+ ],
+ "repo_candidates": [
+  "huggingface/trl"
+ ],
+ "repos": [
+  {
+   "repo": "huggingface/trl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\huggingface__trl.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5163\\repo-huggingface__trl-page.html",
+   "page_final_url": "https://github.com/huggingface/trl"
+  }
+ ],
+ "finished": "2026-10-09T20:09:09+00:00"
+}

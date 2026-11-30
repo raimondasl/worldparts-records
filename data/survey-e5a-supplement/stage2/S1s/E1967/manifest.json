@@ -1,0 +1,28 @@
+{
+ "group": "E1967",
+ "started": "2026-10-09T19:54:22+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2510.25694",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2510.25694",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1967\\paper-2510.25694.html"
+ },
+ "arxiv_all": [
+  "2510.25694"
+ ],
+ "repo_candidates": [
+  "TencentYoutuResearch/EnConda-Bench"
+ ],
+ "repos": [
+  {
+   "repo": "TencentYoutuResearch/EnConda-Bench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1967\\repo-TencentYoutuResearch__EnConda-Bench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1967\\repo-TencentYoutuResearch__EnConda-Bench-page.html",
+   "page_final_url": "https://github.com/TencentYoutuResearch/EnConda-Bench"
+  }
+ ],
+ "finished": "2026-10-09T19:54:25+00:00"
+}

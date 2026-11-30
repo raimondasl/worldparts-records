@@ -1,0 +1,28 @@
+{
+ "group": "E5790",
+ "started": "2026-10-09T20:23:58+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.20744",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.20744",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5790\\paper-2605.20744.html"
+ },
+ "arxiv_all": [
+  "2605.20744"
+ ],
+ "repo_candidates": [
+  "MajoRoth/hack-verifiable-environments"
+ ],
+ "repos": [
+  {
+   "repo": "MajoRoth/hack-verifiable-environments",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5790\\repo-MajoRoth__hack-verifiable-environments-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5790\\repo-MajoRoth__hack-verifiable-environments-page.html",
+   "page_final_url": "https://github.com/MajoRoth/hack-verifiable-environments"
+  }
+ ],
+ "finished": "2026-10-09T20:24:01+00:00"
+}

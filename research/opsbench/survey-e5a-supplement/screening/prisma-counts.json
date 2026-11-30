@@ -1,0 +1,284 @@
+{
+ "records_total": 7235,
+ "records_per_source": {
+  "arxiv": 3247,
+  "semanticscholar": 1631,
+  "github": 766,
+  "web": 38,
+  "list": 1553
+ },
+ "records_per_query_or_list": {
+  "QA1": 119,
+  "QA2": 210,
+  "QA3": 202,
+  "QA4": 1973,
+  "QA5": 312,
+  "QA6": 142,
+  "QA7": 371,
+  "QA8": 106,
+  "QS1": 150,
+  "QS2": 349,
+  "QS3": 249,
+  "QS4": 171,
+  "QS5": 400,
+  "QS6": 165,
+  "QS7": 85,
+  "QS8": 128,
+  "QG1": 100,
+  "QG2": 100,
+  "QG3": 100,
+  "QG4": 100,
+  "QG5": 100,
+  "QG6": 100,
+  "QG7": 100,
+  "QG8": 100,
+  "QW1": 10,
+  "QW2": 9,
+  "QW3": 10,
+  "QW4": 9,
+  "L1": 234,
+  "L2": 531,
+  "L3": 85,
+  "L4": 567,
+  "L5": 136
+ },
+ "lists": {
+  "L1": {
+   "repository": "MLGroupJLU/LLM-eval-survey",
+   "commit": "b6cb329d08e3e91fb7f6d62b13a38a60c7a35844",
+   "status": "ok",
+   "entries_taken": 234
+  },
+  "L2": {
+   "repository": "onejune2018/Awesome-LLM-Eval",
+   "commit": "5b43a7e884e29339c9182d842a3dccb954a1f053",
+   "status": "ok",
+   "entries_taken": 531
+  },
+  "L3": {
+   "repository": "zhangxjohn/LLM-Agent-Benchmark-List",
+   "commit": "66b7dde6c5fa956ddc5c08ef6279a428e164b096",
+   "status": "ok",
+   "entries_taken": 85
+  },
+  "L4": {
+   "repository": "TsinghuaC3I/Awesome-RL-for-LRMs",
+   "commit": "3c4bb699e286ea3f6a39d14c59367c1ee2b89c40",
+   "status": "ok",
+   "entries_taken": 567
+  },
+  "L5": {
+   "repository": "lyy1994/awesome-data-contamination",
+   "commit": "57a4a705de74a74350639431a26a1846f8b5689f",
+   "status": "ok",
+   "entries_taken": 136
+  }
+ },
+ "dedup_groups": 5999,
+ "record_level_overlap_groups": 399,
+ "record_level_overlap_by_source": {
+  "arxiv+list+semanticscholar": 8,
+  "arxiv+semanticscholar": 150,
+  "arxiv": 60,
+  "arxiv+list": 3,
+  "arxiv+semanticscholar+web": 1,
+  "github": 100,
+  "list": 49,
+  "list+web": 2,
+  "semanticscholar": 26
+ },
+ "record_level_overlap_by_arm": {
+  "list+query": 11,
+  "query": 336,
+  "query+web": 1,
+  "list": 49,
+  "list+web": 2
+ },
+ "stage1_groups_screened": 5600,
+ "stage1_S1s_decisions": {
+  "unsure": 338,
+  "exclude": 5137,
+  "include": 125
+ },
+ "stage1_check_groups": 560,
+ "stage1_check_disagreements_sent_to_stage2": 16,
+ "stage1_groups_excluded": 5121,
+ "stage1_excluded_by_reason": {
+  "X-date": 156,
+  "X-type": 4055,
+  "X-model": 266,
+  "X-gen": 391,
+  "X-gold": 129,
+  "X-interactive": 107,
+  "X-lang": 2,
+  "X-access": 2,
+  "X-dup": 13
+ },
+ "stage2_groups_assessed": 479,
+ "stage2_groups_by_final_decision": {
+  "excluded": 278,
+  "eligible": 201
+ },
+ "stage2_groups_X-dup_folded": 6,
+ "benchmarks_assessed": 473,
+ "benchmarks_excluded": 272,
+ "benchmarks_excluded_by_reason": {
+  "X-date": 5,
+  "X-type": 39,
+  "X-model": 7,
+  "X-gen": 44,
+  "X-gold": 78,
+  "X-interactive": 16,
+  "X-code": 83
+ },
+ "benchmarks_eligible": 201,
+ "benchmark_level_overlap": 9,
+ "benchmark_level_overlap_by_main_decision": {
+  "main eligible": 8,
+  "main excluded at stage 2": 1
+ },
+ "benchmark_level_overlap_ids": {
+  "arxiv:2309.17167": "main eligible",
+  "arxiv:2405.00648": "main eligible",
+  "arxiv:2502.14678": "main eligible",
+  "arxiv:2505.19641": "main eligible",
+  "arxiv:2505.19914": "main eligible",
+  "arxiv:2505.24760": "main excluded at stage 2",
+  "arxiv:2506.18880": "main eligible",
+  "arxiv:2507.07313": "main eligible",
+  "arxiv:2509.03059": "main eligible"
+ },
+ "new_eligible_benchmarks": 192,
+ "new_eligible_by_arm": {
+  "only queries": 165,
+  "only lists": 22,
+  "more than one arm (list+query)": 3,
+  "only web": 1,
+  "more than one arm (query+web)": 1
+ },
+ "new_eligible_flag_O1": 24,
+ "new_eligible_flag_unverified_code": 6,
+ "sampled": "not yet (step 5)",
+ "replaced": "not yet",
+ "coded": "not yet",
+ "J3_rows": {
+  "eligibility": 69,
+  "S2s_only": 16,
+  "exclusion_code": 81,
+  "exclusion_code_rule_j_default": 69,
+  "benchmark_id": 4
+ },
+ "J3_on_eligibility_disagreements": {
+  "S1s eligible -> excluded": 7,
+  "S2s eligible -> excluded": 18,
+  "S1s eligible -> eligible": 34,
+  "S2s eligible -> eligible": 10
+ },
+ "known_item_recall": {
+  "list 1": {
+   "main_alone": {
+    "retrieved": 2,
+    "eligible_items": 12,
+    "items": [
+     "SynLogic",
+     "Enigmata"
+    ]
+   },
+   "this_round_alone": {
+    "retrieved": 7,
+    "eligible_items": 12,
+    "items": [
+     "Reasoning Gym",
+     "DiscoveryBench (synthetic split)",
+     "SWE-smith",
+     "MuSR",
+     "TimeSeriesExam",
+     "SynLogic",
+     "Enigmata"
+    ]
+   },
+   "this_round_by_arm": {
+    "query": {
+     "retrieved": 6,
+     "eligible_items": 12,
+     "items": [
+      "Reasoning Gym",
+      "DiscoveryBench (synthetic split)",
+      "SWE-smith",
+      "TimeSeriesExam",
+      "SynLogic",
+      "Enigmata"
+     ]
+    },
+    "list": {
+     "retrieved": 4,
+     "eligible_items": 12,
+     "items": [
+      "Reasoning Gym",
+      "MuSR",
+      "SynLogic",
+      "Enigmata"
+     ]
+    },
+    "web": {
+     "retrieved": 0,
+     "eligible_items": 12,
+     "items": []
+    }
+   },
+   "combined": {
+    "retrieved": 7,
+    "eligible_items": 12,
+    "items": [
+     "Reasoning Gym",
+     "DiscoveryBench (synthetic split)",
+     "SWE-smith",
+     "MuSR",
+     "TimeSeriesExam",
+     "SynLogic",
+     "Enigmata"
+    ]
+   }
+  },
+  "list 2": {
+   "main_alone": {
+    "retrieved": 0,
+    "eligible_items": 3,
+    "items": []
+   },
+   "this_round_alone": {
+    "retrieved": 1,
+    "eligible_items": 3,
+    "items": [
+     "CausalDS"
+    ]
+   },
+   "this_round_by_arm": {
+    "query": {
+     "retrieved": 1,
+     "eligible_items": 3,
+     "items": [
+      "CausalDS"
+     ]
+    },
+    "list": {
+     "retrieved": 0,
+     "eligible_items": 3,
+     "items": []
+    },
+    "web": {
+     "retrieved": 0,
+     "eligible_items": 3,
+     "items": []
+    }
+   },
+   "combined": {
+    "retrieved": 1,
+    "eligible_items": 3,
+    "items": [
+     "CausalDS"
+    ]
+   }
+  }
+ }
+}

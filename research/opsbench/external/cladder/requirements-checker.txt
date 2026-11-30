@@ -1,0 +1,29 @@
+# pip freeze of the checker environment D:/worldparts-data/h1/mech/src/.venv (Python 3.12.13), made 2026-10-08 with:
+#   uv pip freeze --offline --python D:/worldparts-data/h1/mech/src/.venv/Scripts/python.exe
+# The CLadder checker imports only numpy, scipy, pandas and pytest from this list.
+# The editable line of the original output is commented out: it is that environment's own project
+# (opsbench, a local path), which the CLadder checker does not import.
+colorama==0.4.6
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.66.0
+iniconfig==2.3.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.3
+# -e file:///D:/worldparts-data/h1/mech/src
+packaging==26.3
+pandas==3.0.6
+pillow==12.3.0
+pluggy==1.6.0
+pygments==2.21.0
+pyparsing==3.3.3
+pytest==9.1.1
+python-dateutil==2.9.0.post0
+pyyaml==6.0.3
+ruff==0.16.8
+scipy==1.18.1
+six==1.17.0
+tzdata==2026.4
+wntr==1.5.0

@@ -1,0 +1,28 @@
+{
+ "group": "E0925",
+ "started": "2026-10-09T19:46:24+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2412.16516",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2412.16516",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0925\\paper-2412.16516.html"
+ },
+ "arxiv_all": [
+  "2412.16516"
+ ],
+ "repo_candidates": [
+  "MadeAgents/HammerBench"
+ ],
+ "repos": [
+  {
+   "repo": "MadeAgents/HammerBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0925\\repo-MadeAgents__HammerBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0925\\repo-MadeAgents__HammerBench-page.html",
+   "page_final_url": "https://github.com/MadeAgents/HammerBench"
+  }
+ ],
+ "finished": "2026-10-09T19:46:28+00:00"
+}

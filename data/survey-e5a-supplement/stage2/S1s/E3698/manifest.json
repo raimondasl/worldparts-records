@@ -1,0 +1,26 @@
+{
+ "group": "E3698",
+ "started": "2026-10-09T20:05:29+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "mungg/OneRuler"
+ ],
+ "repos": [
+  {
+   "repo": "mungg/OneRuler",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\mungg__oneruler.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3698\\repo-mungg__OneRuler-page.html",
+   "page_final_url": "https://github.com/mungg/OneRuler"
+  }
+ ],
+ "readme_arxiv": "2503.01996",
+ "paper": {
+  "arxiv": "2503.01996",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2503.01996",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3698\\paper-2503.01996.html"
+ },
+ "finished": "2026-10-09T20:05:32+00:00"
+}

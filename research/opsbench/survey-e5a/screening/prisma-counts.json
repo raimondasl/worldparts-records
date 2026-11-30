@@ -1,0 +1,69 @@
+{
+  "records_total": 2473,
+  "records_per_source": {
+    "arxiv": 1219,
+    "semanticscholar": 761,
+    "web": 28,
+    "github": 465
+  },
+  "records_per_source_query": {
+    "arxiv Q1": 88,
+    "arxiv Q2": 103,
+    "arxiv Q3": 72,
+    "arxiv Q4": 39,
+    "arxiv Q5": 320,
+    "arxiv Q6": 627,
+    "github G1": 100,
+    "github G2": 100,
+    "github G3": 100,
+    "github G4": 100,
+    "github G5": 84,
+    "semanticscholar SS1": 97,
+    "semanticscholar SS2": 68,
+    "semanticscholar SS3": 21,
+    "semanticscholar SS4": 41,
+    "semanticscholar SS5": 503,
+    "semanticscholar SS6": 46,
+    "web W1": 10,
+    "web W2": 9,
+    "web W3": 9
+  },
+  "unique_records_dedup_groups_as_built": 2020,
+  "stage1_groups_include": 195,
+  "stage1_groups_unsure": 163,
+  "stage1_groups_excluded": 1662,
+  "stage1_excluded_by_code": {
+    "X-type": 1413,
+    "X-gen": 83,
+    "X-interactive": 82,
+    "X-gold": 50,
+    "X-model": 22,
+    "X-dup": 10,
+    "X-withdrawn": 1,
+    "X-date": 1
+  },
+  "stage2_groups_assessed": 358,
+  "stage2_records_assessed": 509,
+  "stage2_groups_by_decision": {
+    "EL": 205,
+    "EX": 153
+  },
+  "stage2_groups_excluded_by_code": {
+    "X-code": 67,
+    "X-gold": 38,
+    "X-gen": 16,
+    "X-type": 13,
+    "X-interactive": 13,
+    "X-dup": 6
+  },
+  "benchmarks_assessed": 353,
+  "benchmarks_excluded_by_reason": {
+    "X-code": 67,
+    "X-gold": 38,
+    "X-gen": 16,
+    "X-type": 13,
+    "X-interactive": 13,
+    "X-dup": 1
+  },
+  "benchmarks_eligible_provisional_S1": 205
+}

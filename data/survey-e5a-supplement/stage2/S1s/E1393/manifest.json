@@ -1,0 +1,28 @@
+{
+ "group": "E1393",
+ "started": "2026-10-09T19:49:56+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.20321",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.20321",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1393\\paper-2505.20321.html"
+ },
+ "arxiv_all": [
+  "2505.20321"
+ ],
+ "repo_candidates": [
+  "NIH-CARD/biomedsql"
+ ],
+ "repos": [
+  {
+   "repo": "NIH-CARD/biomedsql",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1393\\repo-NIH-CARD__biomedsql-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1393\\repo-NIH-CARD__biomedsql-page.html",
+   "page_final_url": "https://github.com/NIH-CARD/biomedsql"
+  }
+ ],
+ "finished": "2026-10-09T19:49:59+00:00"
+}

@@ -1,0 +1,511 @@
+{
+ "schema": "labeller-cert/1",
+ "w_star": {
+  "locator": {
+   "kind": "pickle",
+   "path": "d:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000/task.pkl",
+   "sha256": "7e0e1555fbfcfcd576bbb347b557e60f77765b28f75d4692a172513b5b332223"
+  },
+  "sha256": "7e0e1555fbfcfcd576bbb347b557e60f77765b28f75d4692a172513b5b332223",
+  "source_root": "d:/worldparts-data/census/src-0bc65c2",
+  "version": "0bc65c2",
+  "draw_id": "0bc65c2/dev/ops-f3-002/a000",
+  "bundle_dir": "d:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000/r1",
+  "historian_sha256": "1e110052dc175e97ae0d75572baed3dab600e8382f430fbecda454b4f8b7ee76",
+  "bundle_sha256": {
+   "data/historian.csv": "1e110052dc175e97ae0d75572baed3dab600e8382f430fbecda454b4f8b7ee76",
+   "events.csv": "8c88bede80f90574012c16c56ab561e8ce55816c7e6e0731ad112b386ca7cfc2",
+   "plant.inp": "109d9f9a9e7f346b419823212cd48a4bd009c94fcf5a8ec95efc946368af931e",
+   "plant.md": "6b5125657fb057c10ab04785f3633e8d0771a21707f6e3868e306b9eb9942cc2",
+   "tables/filters.csv": "99a8024bade2ca76f4ab8e61c3c709834a755219ea408fd81b9cc05d8aecf311",
+   "tables/instruments.csv": "4b5759e279f1952dce400d87273d7ffb4c37d4b9496b740a6bc16f131b0edda3",
+   "tables/pipes.csv": "35d55b4caa287a7be1b2afdd478f083299c25eed94f8e3c7d720e447cc515c08",
+   "tables/pump_curve_TP1.csv": "1db02da3a25f8af5880bd1cdd4cda837917e533aa1876a4b720bedd92f1f2337",
+   "tables/pump_sets.csv": "6398313014084d0e86817ba1e553a038fe2e946773ba3dca1a6f488f55b51f9b",
+   "tables/uv_reactor.csv": "4103ed9a744d53bb8a469afa9a144eb915937475d50d1124abe009110cc264d8",
+   "tables/valve_kv.csv": "a6dfeb0cc21d177891fc593ef81e288a1ae3d91b508c6c4a95f65ef8528236db",
+   "task.json": "8c26af4ae5150c89681d06ee4a2d23eb7ad0930cedff5a3ec2f7453cef5b0410",
+   "task.md": "f9f9557aeed4ba4c6e48a5214d1cb4a0d987c8058d57466bb53dbd3cb788db86"
+  }
+ },
+ "setting": "documented",
+ "world_delta": {
+  "faults": [
+   [
+    "throttled_valve",
+    null,
+    37.11625170604679,
+    null
+   ],
+   [
+    "wrong_impeller_or_trim",
+    "TP1",
+    3.984896366540364,
+    null
+   ]
+  ],
+  "asbuilt": {
+   "TP1": {
+    "f_q": 0.9586972525531724,
+    "f_h": 1.0050626248459387,
+    "s_h": 0.0030157694706779556,
+    "f_l": 1.2036427013400208,
+    "s_l": 0.01738492914978399
+   }
+  },
+  "f_dol": 49.950000335440336,
+  "leaves": {
+   "unit.suction.r": 0.7368507211727907,
+   "unit.suction.u": 1.0130249879797264,
+   "unit.u_strainer": 1.0107521823342198,
+   "unit.discharge.r": 1.4456062541646526,
+   "unit.discharge.u": 1.0494356823811308,
+   "unit.u_check": 0.9457388718352179,
+   "pipe1.r": 1.6990675734792122,
+   "pipe1.u": 1.059849384435079,
+   "pipe2.r": 1.3698284543688184,
+   "pipe2.u": 1.0804962855103573,
+   "pipe3.r": 1.2587922584373183,
+   "pipe3.u": 1.0245843019136718,
+   "pipe4.r": 0.7976988386618145,
+   "pipe4.u": 1.0412567147884069,
+   "pipe5.r": 1.8459917905479089,
+   "pipe5.u": 0.9548313221057699,
+   "uv.u_loss": 0.957115761853631,
+   "filt.u_branch": 0.9964725007858941
+  },
+  "sensor": null
+ },
+ "sensor_fault": null,
+ "search": {
+  "hypothesis_id": "B14",
+  "hypothesis": "throttled_valve+wrong_impeller_or_trim@TP1:sub",
+  "stage": 1,
+  "start": "s1",
+  "method": "least_squares trf",
+  "fit_stride": 6,
+  "nfev": 236,
+  "cpu_s": 69.25,
+  "space": [
+   "m:0",
+   "m:1",
+   "ab:TP1:f_q",
+   "ab:TP1:f_h",
+   "ab:TP1:s_h",
+   "ab:TP1:f_l",
+   "ab:TP1:s_l",
+   "f_dol",
+   "g:suc:r",
+   "g:suc:u",
+   "g:tr:r",
+   "g:tr:u"
+  ],
+  "x": [
+   37.11625170604679,
+   3.984896366540364,
+   0.9586972525531724,
+   1.0050626248459387,
+   0.0030157694706779556,
+   1.2036427013400208,
+   0.01738492914978399,
+   49.950000335440336,
+   -0.011614917935340493,
+   1.0003839497059293,
+   -7.4524313349409905e-06,
+   0.9999321906869398
+  ]
+ },
+ "membership": {
+  "asbuilt": {
+   "TP1": {
+    "in_box": true,
+    "iso9906_2B": true,
+    "monotone": true,
+    "in_generator_prior": true,
+    "iso9906_2B_both": true,
+    "iso_bars": {
+     "vertical": 0.028718181871325042,
+     "horizontal": 0.02890664092764561,
+     "efficiency": 0.006197538993963219,
+     "either": 0.006197538993963219,
+     "both": 0.006197538993963219
+    },
+    "positive_head": true,
+    "iso_bars_printed": {
+     "vertical": 0.028530616643691723,
+     "horizontal": 0.028709457395252217,
+     "efficiency": 0.006007565473366538,
+     "either": 0.006007565473366538,
+     "both": 0.006007565473366538
+    },
+    "iso9906_2B_claim": true
+   }
+  },
+  "hidden_in_box": true,
+  "hidden_in_generator_prior": true,
+  "f_dol": 49.950000335440336,
+  "f_dol_in_band": true,
+  "magnitudes_in_vocabulary": true,
+  "in_generator_mag_prior": false,
+  "pair_rule": "any_distinct",
+  "ok": true,
+  "failed": [],
+  "slip": {},
+  "slip_in_box": true,
+  "slip_reading": "print",
+  "iso_both_bars": {
+   "TP1": true
+  },
+  "iso_claim": {
+   "TP1": true
+  },
+  "magnitudes_in_ticket_range": true,
+  "pair_rule_ok": true,
+  "sensor_in_box": true,
+  "w_d": "sub_minimum"
+ },
+ "metric": {
+  "kl": 4.46776317980879e-07,
+  "kl_pilot": 178.6871477595601,
+  "kl_unprofiled": 176.94141513569477,
+  "kl_symmetric": 4.4672013274926806e-07,
+  "kl_3real": 1.340328953942637e-06,
+  "power": 0.050097567785784586,
+  "kl_strict": 4.46776317980879e-07,
+  "exact_hard_rows": 0,
+  "n_intervals": 2880,
+  "top_tags": [
+   [
+    "PT-102",
+    2.491966582940449e-07
+   ],
+   [
+    "JT-101",
+    5.3122564593249196e-08
+   ],
+   [
+    "PT-101",
+    4.9497509069536445e-08
+   ],
+   [
+    "FT-001",
+    3.288144808504643e-08
+   ]
+  ],
+  "exact_tags": {}
+ },
+ "profiled_bias": {
+  "FT-001": {
+   "bias0": 2.3366566527364e-08
+  },
+  "PDT-001": {
+   "bias0": 2.391808560287995e-09
+  },
+  "TT-001": {
+   "bias0": -0.0
+  },
+  "AT-001": {
+   "bias0": 0.0,
+   "drift": 0.0
+  },
+  "LT-001": {
+   "bias0": -0.0
+  },
+  "LT-002": {
+   "bias0": -0.0
+  },
+  "PT-101": {
+   "bias0": 4.938513337210979e-08
+  },
+  "PT-102": {
+   "bias0": -3.3141535622085014e-09
+  },
+  "JT-101": {
+   "bias0": -0.0010656085853990222
+  },
+  "AIT-201": {
+   "bias0": 0.0,
+   "drift": 0.0
+  },
+  "AT-202": {
+   "bias0": -0.0
+  },
+  "FT-002": {
+   "bias0": 2.3364785266476316e-08
+  }
+ },
+ "gold_star": {
+  "label": "identified",
+  "faults": [
+   "throttled_valve"
+  ],
+  "magnitudes": {
+   "throttled_valve": [
+    37.116,
+    5.0,
+    14.0
+   ]
+  },
+  "targets": {
+   "throttled_valve": null
+  }
+ },
+ "gold_prime": {
+  "label": "identified",
+  "faults": [
+   "throttled_valve"
+  ],
+  "magnitudes": {
+   "throttled_valve": [
+    37.11625170604679,
+    5.0,
+    14.0
+   ]
+  },
+  "targets": {
+   "throttled_valve": null
+  }
+ },
+ "grades": {
+  "lo": {
+   "gold_star_in_w_prime": [
+    true,
+    "pass"
+   ],
+   "gold_prime_in_w_star": [
+    true,
+    "pass"
+   ],
+   "bridge": {
+    "answer": {
+     "verdict": "identified",
+     "faults": [
+      "throttled_valve"
+     ],
+     "magnitudes": {
+      "throttled_valve": 37.11612585302339
+     }
+    },
+    "in_w_star": [
+     true,
+     "pass"
+    ],
+    "in_w_prime": [
+     true,
+     "pass"
+    ]
+   },
+   "analytic_disjoint": false,
+   "grader_disjoint": false
+  },
+  "hi": {
+   "gold_star_in_w_prime": [
+    true,
+    "pass"
+   ],
+   "gold_prime_in_w_star": [
+    true,
+    "pass"
+   ],
+   "bridge": {
+    "answer": {
+     "verdict": "identified",
+     "faults": [
+      "throttled_valve"
+     ],
+     "magnitudes": {
+      "throttled_valve": 37.11612585302339
+     }
+    },
+    "in_w_star": [
+     true,
+     "pass"
+    ],
+    "in_w_prime": [
+     true,
+     "pass"
+    ]
+   },
+   "analytic_disjoint": false,
+   "grader_disjoint": false
+  },
+  "robust": false,
+  "tol_dependent": false,
+  "consistent": true
+ },
+ "documents": {
+  "identical": [
+   "events.csv",
+   "plant.inp",
+   "plant.md",
+   "tables/filters.csv",
+   "tables/instruments.csv",
+   "tables/pipes.csv",
+   "tables/pump_curve_TP1.csv",
+   "tables/pump_sets.csv",
+   "tables/uv_reactor.csv",
+   "tables/valve_kv.csv",
+   "task.json",
+   "task.md"
+  ],
+  "differing": []
+ },
+ "hashes": {
+  "families_sha256": "5c0666fce37fc3319cf0cdc89812047fed94f8c5f4c087fb85b0238202ee0839",
+  "labeller_sha256": "9dedfe61b2bbf4534c9d1288d76480abb6d535027950933f41b791dfa1e1368a",
+  "allowlist_sha256": "8b000e4881318b82587d7a4a702e2a3d24d45999d7812c519d73ddf0b08663e6",
+  "source_pin_set": "0bc65c2",
+  "source_pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b",
+  "source_pins": {
+   "generators/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "generators/__main__.py": "ff5e21aaf6b7ff0372626c9e7490058b63b548ec6a0435a47b6fede6dd69adfd",
+   "generators/accept.py": "6c889b239f52c24703e12cfe3f75c5bfe7d112781ed25ee764a5716fda803097",
+   "generators/bundle.py": "4b444dc41893b432d613c8a7f59c161eaaddb92833eb8ca3bf853d8193c64f7b",
+   "generators/cells.py": "78bc5a230dfe8b4a62400f758e9e4633e3319c41768d7fa8861b212a340df87c",
+   "generators/common.py": "02c07d21207470894f512720691b44d92d3b1279287223a927155557444101e3",
+   "generators/devset.py": "88c9189566c8a54fe8de0d7834053240c9efe609b4598330fe337ec3aea5e1e6",
+   "generators/draws.py": "b2057045c0129c66d2cabd9c8673c01b4071bbd9cf7a8add629a2140599bb229",
+   "generators/epaforms.py": "7dbae6c3557ff0db4dc347f8a3162fd97352fe7646a4340bf5b82946e4423f72",
+   "generators/f1.py": "650850133a90d2e3d527e006b4c187649211ea2553894280efb8a2a5b1ee6bba",
+   "generators/f4.py": "40bcc6316d164ccd3b8fb24362ef5fd47aa487a971a3ae4dc4ebe9cc6120c45f",
+   "generators/filtration.py": "cc5dac2c7a081cf15397b33b40d0f8bef8eb8e68a924f7596ac3e30a41f16cc8",
+   "generators/freeze.py": "e5092c263d6e0a5f685218092532f5a5a3d6fa7953f41f6f08306120b9045cd8",
+   "generators/gepa.py": "c936997a9022750c449b483ee517b8dc9d4db7376a43654722b693164cafd282",
+   "generators/options.py": "87a28d644d55530d70071e7855fc6830a6e4098b31f5f173d5d07145e94e8797",
+   "generators/plantdoc.py": "d5eef5ca77294c29ea055c672718ae214c3d85522056f5b8897ac0f75f6a0f4f",
+   "generators/profiling.py": "6a0f8e37d08618d2752f93a8dc8ff7a76a304c435db49f15353f16ac82f6b94d",
+   "generators/quantize.py": "38000297db8672e50b0e9085a454742ceb705f1696ec19cb31eb36545c9e6c4d",
+   "generators/regen.py": "b1c98b32f52bde29ba768cabd949b34007b558c2389f9e5241697aaff293d0a0",
+   "generators/reports.py": "6ef77447c14df9824ae9a6c1935e0d50d6a41a421d0a0f7634469b44c17d528b",
+   "generators/scheduler.py": "482af19fb33e738c5e9b110058d0ae33314c3bbe56bd79b03aabc0debf4f688f",
+   "generators/screen.py": "2f065208cec22e6b71c9401a1fc39b74766973453b9bd0fe37cea45b1d6e3262",
+   "generators/station.py": "8ea537f4ca7806d115a9ce5876ea0e0f2dfab4830633f95f8f4ceeaeee3579f3",
+   "generators/status.py": "f8050bf70dbcf7462046a3e13c5f65099d4fd4b3f64edb3f87b63be6ced88c2f",
+   "generators/ticket.py": "273d062b1e0253db5f48594aea2959e0993a7d99e8b0d655fed7ae61494058a7",
+   "generators/train.py": "3c207ae481a907eedfda10f4787433e3b02ea5efbed0f75a66afd5d431362d17",
+   "generators/truthfile.py": "705a2c7a4abab9e4f14cd08b853d29998a2e25dc167feb45a26b5f0431f5117b",
+   "opsim/__init__.py": "cbdd282065235e5e0e8d7f68b0102fe39f189857ffc8ecd7c9b4a6b36d92cd87",
+   "opsim/core.py": "610bc941082eef81c42d02a23646171c69e0b96e8175e70542ed129340b39576",
+   "opsim/design.py": "ea9f4874e82d1d74d93df422a2fe691c8c5ebeaf12d9a6d62d504301f40501d3",
+   "opsim/epanet.py": "e69664f5befff6de453dabf570c46a946791bb8d28cfda17d07b3118cc125648",
+   "opsim/faults.py": "48490ed13b4e375d9fed4d4f51779c49cd57c4912a89e594cd37d5bde4f8ab2f",
+   "opsim/filtration.py": "b2f5eeae459522855183b46c5cff845b83d20bc40a744d733e4ff540b89e3475",
+   "opsim/historian.py": "4a64fb7dd79d36b86ca47f56ab06760610ffc47fd48ec823f7b4df26364c44c1",
+   "opsim/hydraulics.py": "551a1b899bac08f1e7fb06aade0d9519cfa4bc5862a2317d40755cb5f7a01709",
+   "opsim/levels.py": "a44ee1c86a263de3da21997948de29a1c9bda5e0401d3f5c7de1d6ff2a367a59",
+   "opsim/pump.py": "e119ccf2630025e4f016869976b6f120f5abf5499b45433f6d0b01f0e514082f",
+   "opsim/pumpunit.py": "5940e835fb1318b1857c4ff806cac31378751448040bd723eb865c92018b1656",
+   "opsim/relax.py": "12ed465fc0d619dc154b74799f31ec108d45d127eb87ce29df264f21415ecd4c",
+   "opsim/roots.py": "ef99c2a94f54af2c8375c80cc6587c0e704a782280a9a019a2ddb0f6d2b9434f",
+   "opsim/sensors.py": "3e4c05769c92955f1a110598b3d8f28f4780f042debf788155188106b3acdb30",
+   "opsim/station.py": "7abc499115037849b6d60384060e4fbac1a67e25b005a516216190f0a0dc10ac",
+   "opsim/train.py": "93b17ecaaaad1c929d0c18aa2b3bb69f0f167ac70f53dccfbc3ed4f961c239cf",
+   "opsim/treatment.py": "92d69190bd9a325ecbed10b2040d3010c5cd45445ead38bc46cdcdc8d15cbde4",
+   "opsim/water.py": "35eec3a13a264b26a03241c6c7b19e38f37f01aeeeab3020c3ac53b96f68bbfa",
+   "validation/__init__.py": "8146490f7ff3469de926e4e5bf35828b553cdc52befbbea816408c7e8532667d",
+   "validation/bins.py": "5360fc9fc9053f1f20fd9ee067b678ff887b3508634b2197f910dbe9179a916b",
+   "validation/clean.py": "a65cfb1e33eca9238df7dc4a4891307ebca58ed7e5b3b2087894f5d8ac3fb90a",
+   "validation/diagnosis.py": "e79d94010a036c6bb3480c4a56280b8c553dce1aa8d4726cf263e0228b2460ce",
+   "validation/doc.py": "0d74d340b0ba17a7538941e9bb53788faf7771ab329f4274c95fb75a203a7d24",
+   "validation/engine.py": "13b09c9726b54619f231d290f415095b916d1e1a7cf6ab41a2ce1b065c08d3af",
+   "validation/f4.py": "8086e727a094c1f3590faa74d8d20b3aa901fd3fc8fab94d961967247bcdbe76",
+   "validation/fixtures.py": "0a081fce6ae7426dc052636af3129f609a478c9c955af63f6be2e43e62cf277f",
+   "validation/grade.py": "bccdb98c12c9cc4ff0a802f15ba9b297b1933b9c1d5d3a767adc98f13205cea1",
+   "validation/keys.py": "8afc53fb436b11f83efb17a80c9221ab5f1621ce36eca2cf2c4995594d323839",
+   "validation/keys_f2.py": "a985c3eb8cf879ce4d610c93f9dde4a4f44850352052b821b8f48f92f479d61b",
+   "validation/models/__init__.py": "1b8d08c7fd4c405d6ac12b50c826b1db8627a5f34d7fd82ed3cb337d56c77897",
+   "validation/models/base.py": "ea3d0ce55e3b707004a0cc054d9831b430bc0013399ebb057f19e96ca6b28df0",
+   "validation/models/epanet.py": "2e007bdc24b6f8408d582c0939a009392f6db9946de8a04d00a35f12d59481b8",
+   "validation/models/filtration.py": "185a6087af7e400ae976a10f3348edfcdf83bbe36030acb45306fd017308c28a",
+   "validation/models/gepa.py": "8b7a2c39e55282cae5358f866b260ebce72b8d8b374eb10fa11a8edf039b8233",
+   "validation/models/netstation.py": "a6d9e3f12d6ba52c5063fd33f62a0a1f86b1586b6756093304506f040599a5e4",
+   "validation/models/refstation.py": "547184f5e8e4c6ea7f082d663f2492825d47c075e96bf465c57b8cfbc114fa66",
+   "validation/models/station.py": "c8bc09617f93863446846345b509257c8c6085a41d594ef856f3329b28bacae8",
+   "validation/models/train.py": "97a06b50554413917dce709ba4556831f494f75a0d1f65e678697732bea27a7c",
+   "validation/pipeline.py": "bff0fb8ab3332ea10eb78791f04d1095826e79ae9c941aa8c78a3ca60b968201",
+   "validation/realise.py": "3ed4d5dac01a3650453db16e10b518e8e15ccea4e29b5346ec7827e6e4b0fe38",
+   "validation/sequential.py": "dd8ca337c00a6a8f4d426909d5f44dc9a69be87acb9e19c1a627f8f0c5abe885",
+   "validation/seqval.py": "a835d9460dde0622a6a4dc351cb716be7ec58fea9e4223969532c211f9d68725",
+   "validation/spec.py": "f13ff403cabbc3e1976582e865065e79e2e39e339cf21f4203115b2d9bdc81d8",
+   "validation/trivial.py": "dec37044ccfbc64371984da1d79a0a9cb81a5b7e3fadd7dff2353a519a2c244d",
+   "validation/validate.py": "a935b82827cb17608861b8b13c41c2eb7b5870a66394025927d592f8bf83767f",
+   "validation/validate_f1.py": "f1769f18573db6d3b14097974eb077962373f9f80e1d4761867fc0134b8f71bc",
+   "validation/validate_f2.py": "436c3a603c25c2b18ccf426defb9f1559be1cf451eac357eab3eef729240b1bf"
+  },
+  "documented_sha256": "16c2f49f6ec0419ac41737c9fa1f7c773469f5016f937db8c111db5aa0896bab",
+  "cited_sha256": "ee9ced11242564a58606a24e293fe05f7ed600150082a3c3a18c02bcd58bb034"
+ },
+ "rerun": "python -P research/cited/labeller.py --verify <this file> (PYTHONPATH=d:/worldparts-data/census/src-0bc65c2)",
+ "role": "best-overlapping",
+ "roles": [
+  "best-overlapping"
+ ],
+ "documented": {
+  "on": true,
+  "overrides": {
+   "dol_band": 0.05,
+   "open_rows": "cited_wide",
+   "slip": "print"
+  },
+  "band_role": "second answers",
+  "slip_reading": "print",
+  "open_rows": "cited_wide",
+  "cited": {
+   "option": "cited_wide",
+   "mapping_note_commit": "fcc6faebc3e722d8e857ada4ca987cbdef62b940"
+  }
+ },
+ "band_role": "second answers",
+ "iso_both_bars": {
+  "TP1": true
+ },
+ "iso_claim": {
+  "TP1": true
+ },
+ "slip_leaves": {},
+ "backs": [
+  "power_0.10",
+  "ln3",
+  "ln10"
+ ],
+ "w_d": "sub_minimum",
+ "submin_sha256": "1337f3465a80bce42a755108fefa6beae26ca89c45b391769dfd3efa9f7aa1f3",
+ "sides": [
+  [
+   "throttled_valve",
+   "counted"
+  ],
+  [
+   "wrong_impeller_or_trim",
+   "sub"
+  ]
+ ],
+ "n_sub": 1,
+ "source": "stage1",
+ "forced": false,
+ "hyp_faults": [
+  [
+   "throttled_valve",
+   null
+  ],
+  [
+   "wrong_impeller_or_trim",
+   "TP1"
+  ]
+ ],
+ "mag_bounds": [
+  [
+   20.0,
+   80.0
+  ],
+  [
+   0.0,
+   3.999985
+  ]
+ ],
+ "sensor_bounds": null,
+ "sensor_bounds_kind": null,
+ "backs_labels": [],
+ "backs_family_labels": [],
+ "backs_readings": {}
+}

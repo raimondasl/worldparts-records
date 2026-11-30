@@ -1,0 +1,164 @@
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-best-disjoint-i9207328ai41488d01b01buflot-imp9207328a7f31.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 1.8219118365456982e-09
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-best-tol-dependent-h04-s0.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 4404953.6696958
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-lo-b01buflo-s1+buflo.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 2.3901059401622165e-05,
+ "flip": {
+  "lo": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-b01buflot--s1+buflo+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 9.918745157521187e-05
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-i41488d01b01buflot--imp41488d017510+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 9.913715000351963e-05
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-world-b01buflot-s1+buflo+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 7.006100659882753e-08
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-world-i41488d01b01buflot-imp41488d017510+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 5.5050614108985146e-08
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-b01t--s1+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 9.917895222459304e-05
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-i9207328ai41488d01b01buflot--imp9207328a7f31+t-twin.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 9.918102812411371e-05
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-b01t-s1+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 1.9502805927824345e-09
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-i9207328ai41488d01b01buflot-imp9207328a7f31+t.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 1.821915863474982e-09
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-w-hat-i88a77da0wx-imp88a77da03334.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-d877b26",
+  "used": "d:/worldparts-data/census/src-d877b26",
+  "pins_digest": "3ff7c9a6ea9c6ea31f4eca0a98906e1982e176506a6467e6fb77f02c261e0500"
+ },
+ "source_pin_set": "HEAD-28b89e2",
+ "member": true,
+ "kl": 0.0
+}
+{"verified": 12, "failed": 0}

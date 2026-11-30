@@ -1,0 +1,44 @@
+{
+ "extends": {
+  "replacements_sha256": "320626e6d364fc8207f372395fa16b23432244fcec1b21ab44378196c4bc89a7",
+  "subsample_sha256": "ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549"
+ },
+ "klists_digest": "83adf7f2ac0e3b16bb11f81906bb6ed553343ec427e62f70a67d8d71d1eee702",
+ "klists_sha256": "d1c1215e49e7ad98a9706fd51e2d342b539d67699413c981a71faa17da7bb4e9",
+ "note": "O21 replacements (PREREG-H3B 7.5), written by research/e3_manifest.py from R.json",
+ "replaces": {
+  "1424": 2474,
+  "1430": 2448,
+  "1515": 1126,
+  "1587": 1152,
+  "1784": 2147,
+  "2038": 2163,
+  "2040": 2824,
+  "2086": 2542,
+  "2098": 2976,
+  "2118": 2683,
+  "2456": 2512,
+  "2678": 1072,
+  "2686": 1702,
+  "2944": 2896
+ },
+ "scope_sha256": "8a0daa75b06114ac0b92361312239112c64ffcdaf92144703856ddbb47e2e826",
+ "status": "ok",
+ "sub": [
+  1430,
+  1515,
+  1587,
+  2038,
+  2686,
+  1784,
+  2040,
+  2086,
+  2118,
+  2678,
+  2098,
+  2456,
+  2944,
+  1424
+ ],
+ "sub_n": 14
+}

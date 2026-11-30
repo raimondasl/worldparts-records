@@ -1,0 +1,46 @@
+{
+ "group": "E3137",
+ "started": "2026-10-09T20:02:43+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.05576",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.05576",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\paper-2609.05576.html"
+ },
+ "arxiv_all": [
+  "2609.05576"
+ ],
+ "repo_candidates": [
+  "zeng-yirong/EnvCraft",
+  "pinchbench/skill",
+  "nousresearch/hermes-agent"
+ ],
+ "repos": [
+  {
+   "repo": "zeng-yirong/EnvCraft",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\repo-zeng-yirong__EnvCraft-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\repo-zeng-yirong__EnvCraft-page.html",
+   "page_final_url": "https://github.com/zeng-yirong/EnvCraft"
+  },
+  {
+   "repo": "pinchbench/skill",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\repo-pinchbench__skill-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\repo-pinchbench__skill-page.html",
+   "page_final_url": "https://github.com/pinchbench/skill"
+  },
+  {
+   "repo": "nousresearch/hermes-agent",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\repo-nousresearch__hermes-agent-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3137\\repo-nousresearch__hermes-agent-page.html",
+   "page_final_url": "https://github.com/nousresearch/hermes-agent"
+  }
+ ],
+ "finished": "2026-10-09T20:02:52+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E1420",
+ "started": "2026-10-09T19:50:04+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.24838",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.24838",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1420\\paper-2505.24838.html"
+ },
+ "arxiv_all": [
+  "2505.24838"
+ ],
+ "repo_candidates": [
+  "ghadinehme/VideoCAD"
+ ],
+ "repos": [
+  {
+   "repo": "ghadinehme/VideoCAD",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1420\\repo-ghadinehme__VideoCAD-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1420\\repo-ghadinehme__VideoCAD-page.html",
+   "page_final_url": "https://github.com/ghadinehme/VideoCAD"
+  }
+ ],
+ "finished": "2026-10-09T19:50:08+00:00"
+}

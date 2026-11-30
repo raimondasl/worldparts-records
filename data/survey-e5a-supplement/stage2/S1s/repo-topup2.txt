@@ -1,0 +1,13 @@
+E0616 sg-3d/sg3d
+E1058 jama1017/MoVer
+E1116 KodCode-AI/kodcode
+E1198 fudan-zvg/spar
+E1211 harsh1399/TransientTables
+E1294 SWE-bench/SWE-smith
+E1684 Tencent-Hunyuan/AutoCodeBenchmark
+E1834 Veri-Code/ReForm
+E2045 vineet2104/bopask
+E2065 microsoft/appselectbench
+E2823 hanxunyu/Stream3D-VLM
+E1244 ChicagoHAI/HypoBench-code
+E1244 ChicagoHAI/HypoBench-datasets

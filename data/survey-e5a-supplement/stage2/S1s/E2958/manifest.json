@@ -1,0 +1,28 @@
+{
+ "group": "E2958",
+ "started": "2026-10-09T20:01:03+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2607.10891",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2607.10891",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2958\\paper-2607.10891.html"
+ },
+ "arxiv_all": [
+  "2607.10891"
+ ],
+ "repo_candidates": [
+  "camel-ai/seta"
+ ],
+ "repos": [
+  {
+   "repo": "camel-ai/seta",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2958\\repo-camel-ai__seta-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2958\\repo-camel-ai__seta-page.html",
+   "page_final_url": "https://github.com/camel-ai/seta"
+  }
+ ],
+ "finished": "2026-10-09T20:01:07+00:00"
+}

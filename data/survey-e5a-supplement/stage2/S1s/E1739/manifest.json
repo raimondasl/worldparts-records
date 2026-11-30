@@ -1,0 +1,28 @@
+{
+ "group": "E1739",
+ "started": "2026-10-09T19:52:16+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2508.20583",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2508.20583",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1739\\paper-2508.20583.html"
+ },
+ "arxiv_all": [
+  "2508.20583"
+ ],
+ "repo_candidates": [
+  "Octavian-ai/clevr-graph"
+ ],
+ "repos": [
+  {
+   "repo": "Octavian-ai/clevr-graph",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1739\\repo-Octavian-ai__clevr-graph-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1739\\repo-Octavian-ai__clevr-graph-page.html",
+   "page_final_url": "https://github.com/Octavian-ai/clevr-graph"
+  }
+ ],
+ "finished": "2026-10-09T19:52:20+00:00"
+}

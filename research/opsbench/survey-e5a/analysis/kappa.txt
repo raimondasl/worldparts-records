@@ -1,0 +1,172 @@
+# Coder agreement before adjudication (E5(a) survey)
+
+Python 3.12.13
+coding-A.json sha256 744e926526e5eb773edd8db9a3730470decdc3335973eae83116cc9bc29a447b
+coding-B.json sha256 bf6c51826e30c5550a509bcf99877c90858706a5412b84c57f2fbc12c3beb9ac
+Benchmarks coded by both: 15
+
+## Families coded
+- arxiv:2306.01061 (TimelineQA): same. A: Multi-hop QA | B: multi-hop (complex) questions
+- arxiv:2406.17271 (DARG): same. A: GSM8K (mathematical reasoning) | B: GSM8K
+- arxiv:2505.19914 (Enigmata): same. A: crypto_KKA | B: crypto_KKA
+- arxiv:2506.23139 (HERB): same. A: people-search queries | B: people-search
+- arxiv:2507.04023 (LLMThinkBench): same. A: median | B: median
+- arxiv:2507.05515 (LEGO Co-builder): same. A: T3 State Detection | B: T3 state detection
+- arxiv:2507.11932 (Hyperphantasia): DIFFERENT. A: Seven Segments | B: triangle_completion (Linear Trajectory)
+- arxiv:2510.00507 (Graph2Eval): DIFFERENT. A: Document understanding tasks (LLM-generated from sampled knowledge-gra | B: summarization (document understanding)
+- arxiv:2510.10390 (RefusalBench): same. A: RefusalBench-GaRAGe | B: RefusalBench-GaRAGe
+- arxiv:2512.19683 (OpenBench / OSI-Bench): same. A: Absolute Displacement | B: absolute_displacement
+- arxiv:2603.20133 (BOULDER): same. A: Shortest walking path | B: shortest_walking_path
+- arxiv:2604.12312 (CompliBench): same. A: Turn-level guideline identification and violation detection in simulat | B: compliance-violation dialogues (single family; airlines, healthcare, i
+- arxiv:2606.03461 (Terminal-Lego): same. A: Terminal tasks generated from StackOverflow questions (single family) | B: terminal tasks from StackOverflow (single family)
+- gh:asoncode/se3env (se3env): same. A: loop_residual | B: loop_residual
+- gh:maziars/sibb (SIBB (Smartphone Interaction Benchmark for Bots)): DIFFERENT. A: gen_reminder_with_calendar_event | B: move_reminder_between_lists
+
+## All coded benchmarks (the protocol's statistic)
+
+### R1
+n = 15; agreement 14/15 = 93.3%; chance agreement 0.640; Cohen's kappa 0.815
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            3             1             
+yes           0             11            
+Disagreements: arxiv:2507.11932 (A no, B yes)
+
+### R2
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.342; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              not_applicable  yes             
+no              5               0               0               
+not_applicable  0               6               0               
+yes             0               0               4               
+Disagreements: none
+
+### R3
+n = 15; agreement 13/15 = 86.7%; chance agreement 0.316; Cohen's kappa 0.805
+Confusion table (rows: coder A, columns: coder B)
+                 agent_view       none             privileged_view  unclear          
+agent_view       2                1                1                0                
+none             0                6                0                0                
+privileged_view  0                0                4                0                
+unclear          0                0                0                1                
+Disagreements: arxiv:2406.17271 (A agent_view, B none), arxiv:2510.00507 (A agent_view, B privileged_view)
+
+### R4
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.680; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            12            0             
+yes           0             3             
+Disagreements: none
+
+### H
+n = 15; agreement 12/15 = 80.0%; chance agreement 0.489; Cohen's kappa 0.609
+Confusion table (rows: coder A, columns: coder B)
+              0             1             
+0             5             3             
+1             0             7             
+Disagreements: arxiv:2406.17271 (A 0, B 1), arxiv:2507.11932 (A 0, B 1), arxiv:2510.00507 (A 0, B 1)
+
+### R4a_undetermined_option (supplementary)
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.876; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            14            0             
+yes           0             1             
+Disagreements: none
+
+### R4b_multiple_accepted (supplementary)
+n = 15; agreement 15/15 = 100.0%; chance agreement 0.769; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            13            0             
+yes           0             2             
+Disagreements: none
+
+Summary, All coded benchmarks (the protocol's statistic):
+| Item | n | Agreement | Kappa |
+|---|---|---|---|
+| R1 | 15 | 14/15 (93%) | 0.815 |
+| R2 | 15 | 15/15 (100%) | 1.000 |
+| R3 | 15 | 13/15 (87%) | 0.805 |
+| R4 | 15 | 15/15 (100%) | 1.000 |
+| H | 15 | 12/15 (80%) | 0.609 |
+| R4a_undetermined_option (supplementary) | 15 | 15/15 (100%) | 1.000 |
+| R4b_multiple_accepted (supplementary) | 15 | 15/15 (100%) | 1.000 |
+
+## Supplementary: benchmarks where both coders coded the same family (12)
+
+### R1
+n = 12; agreement 12/12 = 100.0%; chance agreement 0.722; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            2             0             
+yes           0             10            
+Disagreements: none
+
+### R2
+n = 12; agreement 12/12 = 100.0%; chance agreement 0.347; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+                no              not_applicable  yes             
+no              5               0               0               
+not_applicable  0               3               0               
+yes             0               0               4               
+Disagreements: none
+
+### R3
+n = 12; agreement 11/12 = 91.7%; chance agreement 0.299; Cohen's kappa 0.881
+Confusion table (rows: coder A, columns: coder B)
+                 agent_view       none             privileged_view  unclear          
+agent_view       2                1                0                0                
+none             0                4                0                0                
+privileged_view  0                0                4                0                
+unclear          0                0                0                1                
+Disagreements: arxiv:2406.17271 (A agent_view, B none)
+
+### R4
+n = 12; agreement 12/12 = 100.0%; chance agreement 0.722; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            10            0             
+yes           0             2             
+Disagreements: none
+
+### H
+n = 12; agreement 11/12 = 91.7%; chance agreement 0.528; Cohen's kappa 0.824
+Confusion table (rows: coder A, columns: coder B)
+              0             1             
+0             4             1             
+1             0             7             
+Disagreements: arxiv:2406.17271 (A 0, B 1)
+
+### R4a_undetermined_option (supplementary)
+n = 12; agreement 12/12 = 100.0%; chance agreement 0.847; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            11            0             
+yes           0             1             
+Disagreements: none
+
+### R4b_multiple_accepted (supplementary)
+n = 12; agreement 12/12 = 100.0%; chance agreement 0.847; Cohen's kappa 1.000
+Confusion table (rows: coder A, columns: coder B)
+              no            yes           
+no            11            0             
+yes           0             1             
+Disagreements: none
+
+Summary, Supplementary: benchmarks where both coders coded the same family (12):
+| Item | n | Agreement | Kappa |
+|---|---|---|---|
+| R1 | 12 | 12/12 (100%) | 1.000 |
+| R2 | 12 | 12/12 (100%) | 1.000 |
+| R3 | 12 | 11/12 (92%) | 0.881 |
+| R4 | 12 | 12/12 (100%) | 1.000 |
+| H | 12 | 11/12 (92%) | 0.824 |
+| R4a_undetermined_option (supplementary) | 12 | 12/12 (100%) | 1.000 |
+| R4b_multiple_accepted (supplementary) | 12 | 12/12 (100%) | 1.000 |
+
+## Headline from each sheet before adjudication (sensitivity analysis 4)
+- Coder A: H = 1 for 7 of 15
+- Coder B: H = 1 for 10 of 15
+

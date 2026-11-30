@@ -1,0 +1,28 @@
+{
+ "group": "E0906",
+ "started": "2026-10-09T19:46:06+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2412.11988",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2412.11988",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0906\\paper-2412.11988.html"
+ },
+ "arxiv_all": [
+  "2412.11988"
+ ],
+ "repo_candidates": [
+  "DebarshiKunduPSU/SciFaultyQA"
+ ],
+ "repos": [
+  {
+   "repo": "DebarshiKunduPSU/SciFaultyQA",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0906\\repo-DebarshiKunduPSU__SciFaultyQA-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0906\\repo-DebarshiKunduPSU__SciFaultyQA-page.html",
+   "page_final_url": "https://github.com/DebarshiKunduPSU/SciFaultyQA"
+  }
+ ],
+ "finished": "2026-10-09T19:46:12+00:00"
+}

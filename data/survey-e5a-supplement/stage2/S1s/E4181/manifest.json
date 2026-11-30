@@ -1,0 +1,46 @@
+{
+ "group": "E4181",
+ "started": "2026-10-09T20:06:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2307.16125",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2307.16125",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4181\\paper-2307.16125.html"
+ },
+ "arxiv_all": [
+  "2307.16125"
+ ],
+ "repo_candidates": [
+  "ailab-cvc/seed-bench",
+  "lm-sys/FastChat",
+  "PaddlePaddle/PaddleOCR"
+ ],
+ "repos": [
+  {
+   "repo": "ailab-cvc/seed-bench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4181\\repo-ailab-cvc__seed-bench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4181\\repo-ailab-cvc__seed-bench-page.html",
+   "page_final_url": "https://github.com/ailab-cvc/seed-bench"
+  },
+  {
+   "repo": "lm-sys/FastChat",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\lm-sys__fastchat.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4181\\repo-lm-sys__FastChat-page.html",
+   "page_final_url": "https://github.com/lm-sys/FastChat"
+  },
+  {
+   "repo": "PaddlePaddle/PaddleOCR",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4181\\repo-PaddlePaddle__PaddleOCR-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4181\\repo-PaddlePaddle__PaddleOCR-page.html",
+   "page_final_url": "https://github.com/PaddlePaddle/PaddleOCR"
+  }
+ ],
+ "finished": "2026-10-09T20:07:08+00:00"
+}

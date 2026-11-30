@@ -1,0 +1,46 @@
+{
+ "group": "E1767",
+ "started": "2026-10-09T19:52:44+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2509.05303",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2509.05303",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\paper-2509.05303.html"
+ },
+ "arxiv_all": [
+  "2509.05303"
+ ],
+ "repo_candidates": [
+  "aws-cloudformation/cfn-lint",
+  "terraform-linters/tflint",
+  "aws-cloudformation/iac-model-evaluation"
+ ],
+ "repos": [
+  {
+   "repo": "aws-cloudformation/cfn-lint",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\repo-aws-cloudformation__cfn-lint-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\repo-aws-cloudformation__cfn-lint-page.html",
+   "page_final_url": "https://github.com/aws-cloudformation/cfn-lint"
+  },
+  {
+   "repo": "terraform-linters/tflint",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\repo-terraform-linters__tflint-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\repo-terraform-linters__tflint-page.html",
+   "page_final_url": "https://github.com/terraform-linters/tflint"
+  },
+  {
+   "repo": "aws-cloudformation/iac-model-evaluation",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\repo-aws-cloudformation__iac-model-evaluation-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1767\\repo-aws-cloudformation__iac-model-evaluation-page.html",
+   "page_final_url": "https://github.com/aws-cloudformation/iac-model-evaluation"
+  }
+ ],
+ "finished": "2026-10-09T19:52:53+00:00"
+}

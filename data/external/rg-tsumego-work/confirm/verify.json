@@ -1,0 +1,21 @@
+{
+ "phase": "confirm",
+ "tsumego_records": 2100,
+ "tsumego_expected": 2100,
+ "tsumego_checked": 2093,
+ "tsumego_agree": 2093,
+ "tsumego_generation_errors_agree": 7,
+ "control_records": 200,
+ "control_expected": 200,
+ "control_checked": 200,
+ "control_agree": 200,
+ "control_certificates": 0,
+ "positive_controls": {
+  "P1_fault_fires": true,
+  "P0_clean": true
+ },
+ "aggregate_differences": [],
+ "problems": [],
+ "n_problems": 0,
+ "all_agree": true
+}

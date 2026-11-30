@@ -1,0 +1,28 @@
+{
+ "group": "E3182",
+ "started": "2026-10-09T20:03:05+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.21509",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.21509",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3182\\paper-2609.21509.html"
+ },
+ "arxiv_all": [
+  "2609.21509"
+ ],
+ "repo_candidates": [
+  "google-a2a/A2A"
+ ],
+ "repos": [
+  {
+   "repo": "google-a2a/A2A",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3182\\repo-google-a2a__A2A-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3182\\repo-google-a2a__A2A-page.html",
+   "page_final_url": "https://github.com/a2aproject/A2A"
+  }
+ ],
+ "finished": "2026-10-09T20:03:08+00:00"
+}

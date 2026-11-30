@@ -1,0 +1,46 @@
+{
+ "group": "E1929",
+ "started": "2026-10-09T19:54:09+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2510.14620",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2510.14620",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1929\\paper-2510.14620.html"
+ },
+ "arxiv_all": [
+  "2510.14620"
+ ],
+ "repo_candidates": [
+  "141forever/CodeSeq2",
+  "open-compass/opencompass",
+  "volcengine/verl"
+ ],
+ "repos": [
+  {
+   "repo": "141forever/CodeSeq2",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1929\\repo-141forever__CodeSeq2-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1929\\repo-141forever__CodeSeq2-page.html",
+   "page_final_url": "https://github.com/141forever/CodeSeq"
+  },
+  {
+   "repo": "open-compass/opencompass",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\open-compass__opencompass.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1929\\repo-open-compass__opencompass-page.html",
+   "page_final_url": "https://github.com/open-compass/opencompass"
+  },
+  {
+   "repo": "volcengine/verl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1929\\repo-volcengine__verl-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1929\\repo-volcengine__verl-page.html",
+   "page_final_url": "https://github.com/verl-project/verl"
+  }
+ ],
+ "finished": "2026-10-09T19:54:19+00:00"
+}

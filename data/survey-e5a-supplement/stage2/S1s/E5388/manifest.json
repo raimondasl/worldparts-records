@@ -1,0 +1,28 @@
+{
+ "group": "E5388",
+ "started": "2026-10-09T20:10:26+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2604.17010",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2604.17010",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5388\\paper-2604.17010.html"
+ },
+ "arxiv_all": [
+  "2604.17010"
+ ],
+ "repo_candidates": [
+  "TrevorPoon/llm-self-play-liquidhaskell"
+ ],
+ "repos": [
+  {
+   "repo": "TrevorPoon/llm-self-play-liquidhaskell",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5388\\repo-TrevorPoon__llm-self-play-liquidhaskell-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5388\\repo-TrevorPoon__llm-self-play-liquidhaskell-page.html",
+   "page_final_url": "https://github.com/Baki-0501/llm-self-play-liquidhaskell"
+  }
+ ],
+ "finished": "2026-10-09T20:10:27+00:00"
+}

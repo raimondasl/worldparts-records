@@ -1,0 +1,46 @@
+{
+ "group": "E1116",
+ "started": "2026-10-09T19:48:02+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2503.02951",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2503.02951",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1116\\paper-2503.02951.html"
+ },
+ "arxiv_all": [
+  "2503.02951"
+ ],
+ "repo_candidates": [
+  "sahil280114/codealpaca",
+  "project-numina/aimo-progress-prize",
+  "tatsu-lab/stanford_alpaca"
+ ],
+ "repos": [
+  {
+   "repo": "sahil280114/codealpaca",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1116\\repo-sahil280114__codealpaca-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1116\\repo-sahil280114__codealpaca-page.html",
+   "page_final_url": "https://github.com/sahil280114/codealpaca"
+  },
+  {
+   "repo": "project-numina/aimo-progress-prize",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\project-numina__aimo-progress-prize.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1116\\repo-project-numina__aimo-progress-prize-page.html",
+   "page_final_url": "https://github.com/project-numina/aimo-progress-prize"
+  },
+  {
+   "repo": "tatsu-lab/stanford_alpaca",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\tatsu-lab__stanford_alpaca.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1116\\repo-tatsu-lab__stanford_alpaca-page.html",
+   "page_final_url": "https://github.com/tatsu-lab/stanford_alpaca"
+  }
+ ],
+ "finished": "2026-10-09T19:48:12+00:00"
+}

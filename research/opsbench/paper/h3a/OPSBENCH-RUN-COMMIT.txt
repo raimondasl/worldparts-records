@@ -1,0 +1,9 @@
+H3a run commit of the private opsbench folder (PREREG-H3A 2.2.3, 10.1-10.3), in the form FREEZES.md uses for freeze-0a.
+
+Repository: raimondasl/worldparts-opsbench (private).
+Build: opsbench PR #26 (claude/h3a-wrappers), research/census_reported.py and research/e3_gate_run.py with their tests; merged 2026-10-16T22:16:36Z.
+Commit: c009b9e0bf5629a77ecde807ad7368d51c0bda7a
+Tree: d4bea41948bab5aa350273d216cfd596faa8a116
+Archive hash: cacdf2c1cff0d2b1333ec8c75fe737961936adf943f8fbaf6ced1b44eb0aa0f6
+  (the SHA-256 of `git -c core.autocrlf=false archive --format=tar c009b9e0bf5629a77ecde807ad7368d51c0bda7a`, made with git 2.54.0.windows.1)
+Frozen worktree: C:/Users/raimo/world-model/_work/opsbench-h3a, detached at this commit; never edited; removed only after the full gate ends (PREREG-H3A 10.3).

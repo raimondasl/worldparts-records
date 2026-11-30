@@ -1,0 +1,26 @@
+{
+ "group": "E4302",
+ "started": "2026-10-09T20:07:33+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "angelina-wang/difference_awareness"
+ ],
+ "repos": [
+  {
+   "repo": "angelina-wang/difference_awareness",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\angelina-wang__difference_awareness.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4302\\repo-angelina-wang__difference_awareness-page.html",
+   "page_final_url": "https://github.com/angelina-wang/difference_awareness"
+  }
+ ],
+ "readme_arxiv": "2502.01926",
+ "paper": {
+  "arxiv": "2502.01926",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2502.01926",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4302\\paper-2502.01926.html"
+ },
+ "finished": "2026-10-09T20:07:36+00:00"
+}

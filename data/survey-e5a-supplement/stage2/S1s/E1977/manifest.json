@@ -1,0 +1,28 @@
+{
+ "group": "E1977",
+ "started": "2026-10-09T19:54:28+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2510.27544",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2510.27544",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1977\\paper-2510.27544.html"
+ },
+ "arxiv_all": [
+  "2510.27544"
+ ],
+ "repo_candidates": [
+  "SYNTCOMP/benchmarks"
+ ],
+ "repos": [
+  {
+   "repo": "SYNTCOMP/benchmarks",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1977\\repo-SYNTCOMP__benchmarks-readme.md",
+   "readme_source": "raw HEAD readme.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1977\\repo-SYNTCOMP__benchmarks-page.html",
+   "page_final_url": "https://github.com/SYNTCOMP/benchmarks"
+  }
+ ],
+ "finished": "2026-10-09T19:54:32+00:00"
+}

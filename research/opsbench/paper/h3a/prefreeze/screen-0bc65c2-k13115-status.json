@@ -1,0 +1,11 @@
+{
+ "pid": 28932,
+ "phase": "done",
+ "time_utc": "2026-10-17T01:05:34Z",
+ "part": null,
+ "cpu_total_s": 4618.938,
+ "cpu_parts_s": {
+  "screen": 4613.234
+ },
+ "last_job": "job_f3_profiles"
+}

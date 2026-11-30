@@ -1,0 +1,37 @@
+{
+ "group": "E1483",
+ "started": "2026-10-09T19:50:36+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.08249",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.08249",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1483\\paper-2506.08249.html"
+ },
+ "arxiv_all": [
+  "2506.08249"
+ ],
+ "repo_candidates": [
+  "kenqgu/RADAR",
+  "google/langfun"
+ ],
+ "repos": [
+  {
+   "repo": "kenqgu/RADAR",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1483\\repo-kenqgu__RADAR-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1483\\repo-kenqgu__RADAR-page.html",
+   "page_final_url": "https://github.com/kenqgu/RADAR"
+  },
+  {
+   "repo": "google/langfun",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1483\\repo-google__langfun-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1483\\repo-google__langfun-page.html",
+   "page_final_url": "https://github.com/google/langfun"
+  }
+ ],
+ "finished": "2026-10-09T19:50:42+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E2358",
+ "started": "2026-10-09T19:56:42+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2602.18745",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2602.18745",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2358\\paper-2602.18745.html"
+ },
+ "arxiv_all": [
+  "2602.18745"
+ ],
+ "repo_candidates": [
+  "would1920/GeoCode"
+ ],
+ "repos": [
+  {
+   "repo": "would1920/GeoCode",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2358\\repo-would1920__GeoCode-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2358\\repo-would1920__GeoCode-page.html",
+   "page_final_url": "https://github.com/would1920/GeoCode"
+  }
+ ],
+ "finished": "2026-10-09T19:56:45+00:00"
+}

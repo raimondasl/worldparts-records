@@ -1,0 +1,29 @@
+{
+ "group": "E4434",
+ "started": "2026-10-09T19:40:54+00:00",
+ "anonymous_links": [],
+ "arxiv_from": "S1s, from the entry (checked against the fetched title)",
+ "paper": {
+  "arxiv": "2401.08743",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2401.08743",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4434\\paper-2401.08743.html"
+ },
+ "arxiv_all": [
+  "2401.08743"
+ ],
+ "repo_candidates": [
+  "kingoflolz/mesh-transformer-jax"
+ ],
+ "repos": [
+  {
+   "repo": "kingoflolz/mesh-transformer-jax",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\kingoflolz__mesh-transformer-jax.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4434\\repo-kingoflolz__mesh-transformer-jax-page.html",
+   "page_final_url": "https://github.com/kingoflolz/mesh-transformer-jax"
+  }
+ ],
+ "finished": "2026-10-09T19:40:54+00:00"
+}

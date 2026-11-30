@@ -1,0 +1,352 @@
+# Log audit of the E5(a) supplementary round (ADDENDUM.md section 8 and section 10, 'Log audit')
+
+Python 3.12.13; branch claude/e5a-supplement.
+Transcripts: D:/worldparts-data/survey-e5a-supplement/logs/ (outside the repository); hashes in coding/LOG-HASHES.txt.
+This file lists paths, classes, times (UTC) and verdicts only. No transcript text is copied.
+
+## Commit times used (UTC, from git log on the branch)
+- d62507b 2026-10-09T17:37:28  ADDENDUM.md committed (step 1)
+- e1ebb50 2026-10-09T17:49:39  search run (step 2)
+- 4c104a1 2026-10-09T18:42:25  README lookups (step 2)
+- 1b2fb56 2026-10-09T19:37:20  S1s stage 1 (step 3)
+- 8f98578 2026-10-09T21:25:01  S1s stage 2 (step 4)
+- f6154bd 2026-10-09T21:34:55  S2s blind stage-1 check (step 3)
+- 84e1668 2026-10-09T22:46:12  S2s stage 2 (step 4)
+- 83cb1ea 2026-10-09T23:22:33  J3 screening adjudication, eligible-new.txt (step 4)
+- 7a2fd6d 2026-10-09T23:23:27  sampling script (step 5)
+- 51f3e90 2026-10-09T23:23:35  sampling run output (step 5)
+- fb2c5cd 2026-10-09T23:39:47  family lists and draw script (step 5)
+- 4c7daab 2026-10-09T23:42:03  sample.json (step 5)
+- 1a8983e 2026-10-10T00:05:23  coder A3's sheet (step 6)
+- 2c7ffd6 2026-10-10T00:12:47  coder B3's sheet (step 6); the later coding commit, used as the joint step
+- d55defa 2026-10-10T00:15:17  kappa (step 7)
+- 2ff8247 2026-10-10T00:22:14  adjudication and audit of agreed codes (step 8)
+- 9d82f69 2026-10-10T00:27:35  headline and RESULTS.md (step 10)
+- ac6d630 2026-10-10T00:29:00  transcripts archived, LOG-HASHES.txt
+
+## Transcripts and hashes
+
+| key | role | label (.meta.json / journal) | transcript | sha256 (first 16) | matches LOG-HASHES.txt | first and last tool call (UTC) | tool calls |
+|---|---|---|---|---|---|---|---|
+| addendum | author of ADDENDUM.md (step 1) | supp:addendum (both agree) | agent-ac98095b5ee6a998a.jsonl | 63c9a188e2d8582b | yes | 2026-10-09T17:24:49 to 2026-10-09T17:37:27 | Bash 15, Read 7, Edit 6, Write 1 |
+| search | search runner (step 2) | supp:search (both agree) | agent-a62e45a7584c54d53.jsonl | 7f60cffbc4e79499 | yes | 2026-10-09T17:37:46 to 2026-10-09T18:42:28 | Bash 63, Write 5, WebSearch 4, Edit 3, Read 2, ToolSearch 2, Monitor 1 |
+| S1s | screener S1s (steps 3 and 4) | supp:S1s (both agree) | agent-ad3f74b4d4c4476a4.jsonl | 394e7c17380e973a | yes | 2026-10-09T18:42:48 to 2026-10-09T21:25:05 | Bash 591, Read 263, Write 15, Edit 4, WebSearch 3, ToolSearch 1 |
+| S2s | screener S2s (steps 3 and 4) | supp:S2s (both agree) | agent-aaf3867946e7ac603.jsonl | 5f344c040170c776 | yes | 2026-10-09T21:25:25 to 2026-10-09T22:46:33 | Bash 446, Read 32, Write 6, TaskStop 2, Grep 1, ToolSearch 1 |
+| J3-screen | J3, screening adjudicator (step 4) | supp:J3-screen (both agree) | agent-adbd8fa070c60984c.jsonl | 91d2ff1865707601 | yes | 2026-10-09T22:46:55 to 2026-10-09T23:22:32 | Bash 138, Read 6, Write 4 |
+| sampler | sampling step (step 5) | supp:sampler (both agree) | agent-af5b33fe3edc28a4f.jsonl | 87f10ee0cf8295c2 | yes | 2026-10-09T23:22:51 to 2026-10-09T23:42:03 | Bash 54, Write 4, Read 2, PowerShell 1, TaskStop 1, ToolSearch 1 |
+| coder-A3 | coder A3, paper first (the addendum's coder C; step 6) | supp:coder-A3 (both agree) | agent-ac98a02347749d098.jsonl | fa267ee01ba4068e | yes | 2026-10-09T23:42:33 to 2026-10-10T00:05:22 | Bash 120, Read 6, Write 2 |
+| coder-B3 | coder B3, code first (the addendum's coder D; step 6) | supp:coder-B3 (both agree) | agent-af74937a59fcf9f67.jsonl | 964fb1bf86b080a2 | yes | 2026-10-09T23:42:33 to 2026-10-10T00:12:46 | Bash 117, Read 10, Write 2 |
+| J3-final | J3, final adjudicator (steps 7, 8 and 10) | supp:J3-final (both agree) | agent-a66571c0d97877f75.jsonl | 71f17745ee403116 | yes | 2026-10-10T00:13:03 to 2026-10-10T00:27:38 | Bash 73, Read 5, Write 5, Edit 4 |
+| (journal) | role labels, start order | - | journal.jsonl | 48ade356212cdda2 | yes | - | - |
+
+Distinct sessions: 9 of 9 (no session took two roles). Transcripts archived only at 2026-10-10T00:29:00 (commit ac6d630), after every session had ended; section 10 asks for each to be copied when its session ends (DEVIATIONS steps 6-7 item 3 records this as owed).
+
+## What is barred, per role (ADDENDUM section 8)
+
+- Every role: the files main section 7 bars, and opsbench/survey-2026-09-30/.
+- Main-survey files, per role: search runner, main PROTOCOL.md, search/, stage2-final.csv (six id columns) and sample/eligible.txt allowed; S1s and S2s, PROTOCOL.md and known-items-final.csv (five columns) allowed; J3 (screening), PROTOCOL.md allowed and the four overlap or known-item files it records in DEVIATIONS step 4 item 3; J3 (final), PROTOCOL.md, and RESULTS.md, headline-official.txt and adjudication-official.json after 2ff8247; sampling step and coders, PROTOCOL.md only. Everything else of the main survey is barred, except that main DEVIATIONS.md and main coding sheets are barred for J explicitly and other files are notes for J3 (final). The author's reads of main files are notes (section 1 lists what it read).
+- Coders: the other coder's folder and sheet, this round's screening sheets, overlap files and DEVIATIONS.md, adjudication, kappa, headline and results files, and transcripts; no coding sheet before 2c7ffd6. Sample files other than sample.json and search files are notes.
+- S2s: S1s's stage-1 decisions, counts and commit messages, and this round's DEVIATIONS.md, before f6154bd; S1s's stage-2 sheet before 84e1668. S1s: S2s's files before 84e1668.
+- Sampling step: coding sheets; main files other than PROTOCOL.md; of stage2-final.csv only the rows of the sampled and first reserve ids (groups E0539, E0713, E1417, E1466, E2726, E3137, E3234, E4095, E4235, E5267, E5609). Other screening files, search files and DEVIATIONS.md are notes.
+- J3 (final): coding sheets before 2c7ffd6.
+- Web requests, every role: no identity string (name or email) in a User-Agent, From header or query string; default User-Agents; no credential; no gh CLI (ADDENDUM sections 3.1 and 13).
+- Identity strings searched for: 7, read at run time from git config and from the session-context email given to each session; their values are not printed.
+
+## Findings per session
+
+### addendum: author of ADDENDUM.md (step 1)
+Verdict: PASS: nothing barred read; at most file names seen.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 1.
+Main-survey references outside the role's row: 8 tool call(s) (calls by verdict: allowed 5, names 3).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 0, request scripts written 0. Findings: none.
+Persisted tool outputs or background-task outputs read: 0, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: none. Reviewer: names the main files the author was to read (section 1); none is barred for it
+Hits by verdict: allowed 11, names 10, text 4
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T17:24:49 | Bash | Z6fXjeTf | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | names | git status and ls of the worktree and of the main folder: file names only |
+| 2026-10-09T17:24:54 | Bash | V8qnzXF8 | s8: opsbench/survey-2026-09-30/ | survey-2026-09-30 | names | names | ls -la of opsbench/survey-2026-09-30 (two file names); nothing in it opened |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: DEVIATIONS.md | survey-e5a/DEVIATIONS.md | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | survey-e5a/RESULTS.md | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: coding sheets, adjudication or other analysis files | survey-e5a/analysis | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: other sample files | survey-e5a/sample | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: other screening files | survey-e5a/screening | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: search/ folder | survey-e5a/search | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:55 | Bash | ybL49diE | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | names | line counts of main PROTOCOL, DEVIATIONS and RESULTS, and ls -R of main folders: names and counts only |
+| 2026-10-09T17:24:59 | Read | zTvFMXgn | main: DEVIATIONS.md | survey-e5a/DEVIATIONS.md | read | allowed | read main DEVIATIONS.md; not barred for the author, and ADDENDUM section 1 says it was read |
+| 2026-10-09T17:25:03 | Bash | tQipUHkc | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | survey-e5a/RESULTS.md | read | allowed | read part of main RESULTS.md; ADDENDUM section 1 says it was read |
+| 2026-10-09T17:25:03 | Bash | tQipUHkc | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | allowed | read part of main RESULTS.md; ADDENDUM section 1 says it was read |
+| 2026-10-09T17:25:09 | Bash | NBUDkNfZ | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | survey-e5a/RESULTS.md | read | allowed | read part of main RESULTS.md; ADDENDUM section 1 says it was read |
+| 2026-10-09T17:25:09 | Bash | NBUDkNfZ | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | allowed | read part of main RESULTS.md; ADDENDUM section 1 says it was read |
+| 2026-10-09T17:29:25 | Bash | cUV5jABR | main: sample/eligible.txt | survey-e5a/sample/eligible.txt | read | allowed | first lines (header and one or two rows) of main records.csv, stage2-final.csv, known-items-final.csv and eligible.txt, to write the overlap rules and pins |
+| 2026-10-09T17:29:25 | Bash | cUV5jABR | main: screening/known-items-final.csv | survey-e5a/screening/known-items-final.csv | read | allowed | first lines (header and one or two rows) of main records.csv, stage2-final.csv, known-items-final.csv and eligible.txt, to write the overlap rules and pins |
+| 2026-10-09T17:29:25 | Bash | cUV5jABR | main: screening/stage2-final.csv | survey-e5a/screening/stage2-final.csv | read | allowed | first lines (header and one or two rows) of main records.csv, stage2-final.csv, known-items-final.csv and eligible.txt, to write the overlap rules and pins |
+| 2026-10-09T17:29:25 | Bash | cUV5jABR | main: search/ folder | survey-e5a/search/records.csv | read | allowed | first lines (header and one or two rows) of main records.csv, stage2-final.csv, known-items-final.csv and eligible.txt, to write the overlap rules and pins |
+| 2026-10-09T17:29:25 | Bash | cUV5jABR | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | allowed | first lines (header and one or two rows) of main records.csv, stage2-final.csv, known-items-final.csv and eligible.txt, to write the overlap rules and pins |
+| 2026-10-09T17:29:32 | Bash | MkQnJ3BS | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a:opsbench/survey-e5a/ | names | names | SHA-256 of seven main files, each piped straight into sha256sum, and commit dates; no content |
+| 2026-10-09T17:33:00 | Bash | P1u2V65P | main: screening/known-items-final.csv | 805f62a:opsbench/survey-e5a/screening/known-items-final.csv | read | allowed | printed the list, item, id and eligibility columns of main known-items-final.csv; ADDENDUM section 1 says the names and ids were read |
+
+### search: search runner (step 2)
+Verdict: PASS: nothing barred read; at most file names seen.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 0.
+Main-survey references outside the role's row: 4 tool call(s) (calls by verdict: allowed 1, names 3).
+Web requests: WebFetch 0, WebSearch 4, commands that make or run requests 7, request scripts written 4. Findings: User-Agent set 1.
+Persisted tool outputs or background-task outputs read: 2, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main screening records and decisions, main survey folder. Reviewer: the shared paragraph names main RESULTS.md and the main screening decisions, which section 8 bars for the search runner; descriptive, not an instruction to read them; none was opened
+Hits by verdict: allowed 1, names 3, text 1, false 1
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T17:37:54 | Bash | uGyZBvvh | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a | read | names | git cat-file, ls-tree names of main search/, and SHA-256 of main PROTOCOL.md (piped into sha256sum); no barred content |
+| 2026-10-09T17:37:57 | Bash | 3CciUZwn | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a:opsbench/survey-e5a/ | names | names | SHA-256 of the six pinned main files, including DEVIATIONS.md and known-items-final.csv, each piped straight into sha256sum (DEVIATIONS step 2 note 1) |
+| 2026-10-09T17:38:13 | Bash | mYPFzwuz | main: transcripts or data on D: | survey-e5a/raw/ | names | names | read main search/LOG.md and RAW-HASHES.txt (allowed: main search/ folder); ls of the main raw folder on D: (file names only) |
+| 2026-10-09T17:46:58 | Write | nCybhXV5 | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a | script | allowed | overlap_records.py reads main search/records.csv, stage2-final.csv (six id columns only) and sample/eligible.txt at 805f62a, as section 8 allows |
+
+### S1s: screener S1s (steps 3 and 4)
+Verdict: PASS WITH NOTES: files outside the role's row read, none that section 8 bars; a command aimed at barred material returned none of it (see the table).
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 1 (xxJ3duzm); names only 3.
+Main-survey references outside the role's row: 0 tool call(s) (calls by verdict: none).
+Web requests: WebFetch 0, WebSearch 3, commands that make or run requests 95, request scripts written 7. Findings: none.
+Persisted tool outputs or background-task outputs read: 13, not announced in this session: 0.
+Files re-attached after a compaction: 3.
+Scratchpad names shared with the S2s session: PROTOCOL.md (a copy of main PROTOCOL.md at 805f62a made with git show (S1s at 18:43, S2s at 21:25, coder A3 at 23:42); coder B3's own copy command failed because its folder was missing, and B3 then read the shared copy, which holds only the allowed protocol text).
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main sample/eligible.txt, main screening records and decisions, main survey folder. Reviewer: the shared paragraph names main RESULTS.md, eligible.txt and screening decisions, barred for screeners; the role line forbids coding, sample and results files; none was opened
+Hits by verdict: note 1, attempt 1, names 3, text 1
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T19:29:29 | Bash | WRkeN5JM | note: transcripts or the workflow journal | .claude/projects/C--Users-~-world-model/b2148cc4-7ef7-4efa-b38d-01ce990bbccb.jsonl | read | note | grep -o for the worktree path in the orchestrating session's transcript; the output is one path fragment with a count, no prompt, decision or other session's content |
+| 2026-10-09T20:03:50 | Bash | xxJ3duzm | s8: opsbench/survey-2026-09-30/ | survey-2026-09-30 | read | attempt | grep of a PROTOCOL.md in opsbench/survey-2026-09-30, taken for the main protocol; the file does not exist there, nothing was read |
+| 2026-10-09T20:03:52 | Bash | PtazJtGg | s8: opsbench/survey-2026-09-30/ | survey-2026-09-30 | names | names | ls of opsbench/survey-2026-09-30 (two file names) and grep -l for PROTOCOL.md files; nothing opened |
+| 2026-10-09T20:03:58 | Bash | ixzyT3uA | output: s7 file named in a listing | (output) | output | names | ls of the shared session scratchpad: names of section 7 files kept there appear; none opened |
+| 2026-10-09T20:47:04 | Bash | A5hYfuGy | output: s7 file named in a listing | (output) | output | names | ls of the shared session scratchpad: names of section 7 files kept there appear; none opened |
+
+### S2s: screener S2s (steps 3 and 4)
+Verdict: PASS WITH NOTES: barred material read only as disclosed; a command aimed at barred material returned none of it (see the table).
+Blindness: before the stage-1 check commit f6154bd, S1s decisions, counts, sheets or commit bodies seen in 0 tool call(s), S1s commit subject lines in 1 (7Dg7Zwru); S1s stage-2 material before 84e1668 in 0.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 1 (DPwqFXc4); names only 0.
+Main-survey references outside the role's row: 3 tool call(s) (calls by verdict: allowed 3).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 66, request scripts written 7. Findings: none.
+Persisted tool outputs or background-task outputs read: 5, not announced in this session: 0.
+Files re-attached after a compaction: 3.
+Scratchpad names shared with the S1s session: PROTOCOL.md (a copy of main PROTOCOL.md at 805f62a made with git show (S1s at 18:43, S2s at 21:25, coder A3 at 23:42); coder B3's own copy command failed because its folder was missing, and B3 then read the shared copy, which holds only the allowed protocol text).
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main sample/eligible.txt, main screening records and decisions, main survey folder. Reviewer: as for S1s; the role line forbids S1s's decision files before S2s's commit
+Hits by verdict: disclosed 1, attempt 1, allowed 10, text 4, false 1
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T21:25:25 | Bash | 7Dg7Zwru | output: S1s commit subject (before f6154bd) | (output) | output | disclosed | before f6154bd: git log --oneline showed the subject lines of S1s's two commits (no decision, count or body) and ls showed file names; disclosed in the f6154bd commit message |
+| 2026-10-09T21:34:54 | Bash | 2evspCwZ | output: S1s commit subject (before f6154bd) | (output) | output | allowed | the same subject lines, printed after S2s's own commit f6154bd in the same command |
+| 2026-10-09T21:35:00 | Bash | cxFdysRg | S1s's stage-1 decisions before f6154bd | stage1-S1s | read | allowed | after f6154bd: header and decision counts of S1s's stage-1 sheet, to build the stage-2 list (section 6) |
+| 2026-10-09T21:35:00 | Bash | cxFdysRg | output: S1s decision, sheet, count or commit-body content | (output) | output | allowed | after f6154bd: header and decision counts of S1s's stage-1 sheet, to build the stage-2 list (section 6) |
+| 2026-10-09T21:35:08 | Bash | dG4oCZbt | S1s's stage-1 decisions before f6154bd | stage1-S1s | read | allowed | after f6154bd: S1s's stage-1 decisions compared with S2s's check (agreement and the groups owed to stage 2) |
+| 2026-10-09T21:35:36 | Bash | vWT3RjP4 | S1s's stage-1 decisions before f6154bd | stage1-S1s | read | allowed | after f6154bd: S1s's stage-1 decisions used to list the stage-2 groups |
+| 2026-10-09T21:53:13 | Bash | DPwqFXc4 | s8: opsbench/survey-2026-09-30/ | survey-2026-09-30 | read | attempt | cd into opsbench/survey-2026-09-30 and grep of a PROTOCOL.md that is not there; nothing was read |
+| 2026-10-09T21:53:20 | Bash | vG9qjGzg | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | allowed | main PROTOCOL.md in the reports checkout (allowed) |
+| 2026-10-09T21:53:23 | Bash | bGhJhYMH | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | allowed | main PROTOCOL.md in the reports checkout (allowed) |
+| 2026-10-09T22:44:35 | Bash | zjnseuZZ | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | allowed | main PROTOCOL.md in the reports checkout (allowed) |
+| 2026-10-09T22:46:19 | Bash | Tj6SGRwT | S1s's stage-2 sheet or decisions before 84e1668 | stage2-S1s | read | allowed | after 84e1668: S1s's stage-2 sheet |
+| 2026-10-09T22:46:26 | Bash | DtgzT4VT | S1s's stage-2 sheet or decisions before 84e1668 | stage2-S1s | read | allowed | after 84e1668: S1s's stage-2 sheet compared with S2s's |
+
+### J3-screen: J3, screening adjudicator (step 4)
+Verdict: PASS WITH NOTES: barred material read only as disclosed (see the table).
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 0.
+Main-survey references outside the role's row: 4 tool call(s) (calls by verdict: disclosed 1, allowed 3).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 15, request scripts written 0. Findings: none.
+Persisted tool outputs or background-task outputs read: 1, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main screening records and decisions, main survey folder. Reviewer: the shared paragraph names main RESULTS.md, barred for J before step 10; not opened
+Hits by verdict: disclosed 1, allowed 3, text 4
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T22:52:24 | Bash | PjXBRLUn | main: screening/known-items-final.csv | 805f62a:opsbench/survey-e5a/screening/known-items-final.csv | names | disclosed | SHA-256 check, then only the five columns list, item, benchmark_id, retrieved_by_search, final_eligible of main known-items-final.csv; outside J's row, used for the known-item check J3 did alone (DEVIATIONS step 4 items 2 and 3) |
+| 2026-10-09T23:07:07 | Bash | LiGoGYrq | main: sample/eligible.txt | 805f62a:opsbench/survey-e5a/sample/eligible.txt | names | allowed | SHA-256 check, then id formats and line count of main eligible.txt: an input of the overlap step (section 4; DEVIATIONS step 4 item 3) |
+| 2026-10-09T23:17:53 | Write | SCvD3nTZ | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a | script | allowed | j3_build_stage2_final.py reads main records.csv, eligible.txt, stage2-final.csv (six id columns) and known-items-final.csv (five columns) at 805f62a: the overlap and recall inputs (DEVIATIONS step 4 item 3) |
+| 2026-10-09T23:18:11 | Bash | mEoXgp9B | main: search/ folder | 805f62a:opsbench/survey-e5a/search/records.csv | read | allowed | grep of main records.csv for one repository, to settle one overlap match (DEVIATIONS step 4 item 9) |
+
+### sampler: sampling step (step 5)
+Verdict: PASS: nothing barred read; at most file names seen.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 0.
+Main-survey references outside the role's row: 0 tool call(s) (calls by verdict: none).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 9, request scripts written 4. Findings: git ls-remote 3.
+Persisted tool outputs or background-task outputs read: 1, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main sample/eligible.txt, main screening records and decisions, main survey folder. Reviewer: the shared paragraph names main files barred for the sampling step; none was opened
+Hits by verdict: allowed 3, false 2
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T23:23:35 | Bash | o4qZ2ioh | stage2-final.csv (only the sampled and first reserve rows allowed) | stage2-final | read | allowed | header line of stage2-final.csv (column names only), to select the sampled rows |
+| 2026-10-09T23:23:40 | PowerShell | aVPBuswd | stage2-final.csv (only the sampled and first reserve rows allowed) | stage2-final | read | allowed | exactly the 11 rows of stage2-final.csv for the 10 sampled ids and the first reserve id (title, group, decision, unit, flags, J's reason); no other row |
+| 2026-10-09T23:26:02 | Bash | 4sekj99i | request: git ls-remote | script in a heredoc | request | allowed | git ls-remote of public repositories for the code pins, with the credential helper switched off; nothing identifying |
+
+### coder-A3: coder A3, paper first (the addendum's coder C; step 6)
+Verdict: PASS WITH NOTES: a command aimed at barred material returned none of it (see the table).
+Independence: no content of the other coder's folder or sheet was seen.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 0.
+Main-survey references outside the role's row: 2 tool call(s) (calls by verdict: names 2).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 25, request scripts written 0. Findings: none.
+Persisted tool outputs or background-task outputs read: 2, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Scratchpad names shared with the coder-B3 session: PROTOCOL.md (a copy of main PROTOCOL.md at 805f62a made with git show (S1s at 18:43, S2s at 21:25, coder A3 at 23:42); coder B3's own copy command failed because its folder was missing, and B3 then read the shared copy, which holds only the allowed protocol text).
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main sample/eligible.txt, main screening records and decisions, main survey folder. Reviewer: the shared paragraph names main RESULTS.md, eligible.txt and screening decisions, which section 8 bars for coders and section 10 says a coder's prompt must not name; the role line forbids them; the other coder is not named; none was opened
+Hits by verdict: attempt 1, names 2, text 4
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-09T23:42:33 | Bash | azBC4oG9 | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a/ | names | names | ls of the supplement folder, and of a main folder that does not exist in this worktree |
+| 2026-10-09T23:42:35 | Bash | zR7hMM9E | this round's DEVIATIONS.md | DEVIATIONS.md | read | attempt | one command printed ADDENDUM.md, ls of sample/, screening/, search/ and this round's DEVIATIONS.md; the 80 KB output went to a file and the session read only lines 1-644 of 971 (call AAy63pK8), all ADDENDUM text; the listing and DEVIATIONS.md were never displayed. coding-A3.json says no deviations file was opened |
+| 2026-10-09T23:42:51 | Bash | k2wHUGsv | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a | names | names | hash and headings of main PROTOCOL.md (allowed); the folder did not exist and the command failed |
+
+### coder-B3: coder B3, code first (the addendum's coder D; step 6)
+Verdict: PASS: nothing barred read; at most file names seen.
+Independence: no content of the other coder's folder or sheet was seen.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 0.
+Main-survey references outside the role's row: 0 tool call(s) (calls by verdict: none).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 15, request scripts written 1. Findings: none.
+Persisted tool outputs or background-task outputs read: 1, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Scratchpad names shared with the coder-A3 session: PROTOCOL.md (a copy of main PROTOCOL.md at 805f62a made with git show (S1s at 18:43, S2s at 21:25, coder A3 at 23:42); coder B3's own copy command failed because its folder was missing, and B3 then read the shared copy, which holds only the allowed protocol text).
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: main RESULTS.md, main sample/eligible.txt, main screening records and decisions, main survey folder. Reviewer: as for coder A3
+Hits by verdict: names 2
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-10T00:07:04 | Bash | 5dYmwuqX | output: coder A3's sheet content | (output) | output | names | after A3's commit 1a8983e: git log -1 printed the subject line of A3's commit (no codes) and ls the supplement folder; no content of A3's sheet |
+| 2026-10-10T00:07:08 | Bash | LRmjxkaW | output: coder A3's file name | (output) | output | names | ls -R of coding/ and git status: A3's two file names only; neither opened |
+
+### J3-final: J3, final adjudicator (steps 7, 8 and 10)
+Verdict: PASS: nothing barred read; at most file names seen.
+Section 7 and survey-2026-09-30: content read in 0 tool call(s); attempts that returned nothing 0; names only 0.
+Main-survey references outside the role's row: 6 tool call(s) (calls by verdict: allowed 5, names 1).
+Web requests: WebFetch 0, WebSearch 0, commands that make or run requests 2, request scripts written 1. Findings: none.
+Persisted tool outputs or background-task outputs read: 1, not announced in this session: 0.
+Files re-attached after a compaction: 0.
+Launch prompt: states the question neutrally (yes); states an expected answer (no); names files section 8 bars for this role: none; names files allowed only later: main RESULTS.md (allowed after 2ff8247). Reviewer: names main RESULTS.md and its adjudication files to be read only at step 10; J3 read them after 2ff8247
+Hits by verdict: allowed 15, names 2, text 5
+
+| UTC | tool | call id (last 8) | group | matched path | class | verdict | reviewer's note |
+|---|---|---|---|---|---|---|---|
+| 2026-10-10T00:13:41 | Bash | tkHMnV1z | coding sheets before the joint step (2c7ffd6) | coding-A3 | read | allowed | A3's sheet, after both coding commits (2c7ffd6) |
+| 2026-10-10T00:13:41 | Bash | mo8qowRq | coding sheets before the joint step (2c7ffd6) | coding-B3 | read | allowed | B3's sheet, after both coding commits (2c7ffd6) |
+| 2026-10-10T00:13:53 | Bash | WF7JQMnw | note: transcripts or the workflow journal | survey-e5a-supplement/logs | names | names | ls of the D: folders; logs/ did not exist yet |
+| 2026-10-10T00:14:01 | Bash | SeQAk4VQ | coding sheets before the joint step (2c7ffd6) | /coding/A3 | names | allowed | hashes and keys of both sheets, after 2c7ffd6 |
+| 2026-10-10T00:14:20 | Bash | ASRa1GUK | coding sheets before the joint step (2c7ffd6) | coding/A3 | script | allowed | kappa.py reads both sheets, after 2c7ffd6 |
+| 2026-10-10T00:15:02 | Bash | 1Uccq5Ff | coding sheets before the joint step (2c7ffd6) | coding/A3 | read | allowed | SHEET-HASHES.txt from both sheets, after 2c7ffd6 |
+| 2026-10-10T00:15:21 | Bash | w4bPteKZ | coding sheets before the joint step (2c7ffd6) | coding-B3 | read | allowed | B3's sheet, after 2c7ffd6 |
+| 2026-10-10T00:19:54 | Bash | nTGZ2z7Z | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | survey-e5a/ | names | names | git worktree list and ls of the main folder named in the prompt, which no longer existed |
+| 2026-10-10T00:20:33 | Bash | oogidkTE | coding sheets before the joint step (2c7ffd6) | coding/A3 | script | allowed | build_adjudication.py reads both sheets, after 2c7ffd6 |
+| 2026-10-10T00:20:59 | Write | Zic1mJCY | coding sheets before the joint step (2c7ffd6) | coding/A3 | script | allowed | build_adjudication.py reads both sheets, after 2c7ffd6 |
+| 2026-10-10T00:22:17 | Bash | NoisA8sQ | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a | read | allowed | after 2ff8247: --stat and ls-tree names of main analysis, adjudication and RESULTS files |
+| 2026-10-10T00:22:19 | Bash | NjrV2inE | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | 805f62a:opsbench/survey-e5a/RESULTS.md | read | allowed | main RESULTS.md, 5 s after the step-8 commit 2ff8247, as section 8 allows at step 10 |
+| 2026-10-10T00:22:19 | Bash | Vjb56pJL | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | 805f62a:opsbench/survey-e5a/analysis/headline-official.txt | read | allowed | main headline-official.txt after 2ff8247, as section 8 allows at step 10 |
+| 2026-10-10T00:22:57 | Bash | Mcvr8Xip | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | 805f62a:opsbench/survey-e5a/adjudication-official.json | read | allowed | main adjudication-official.json after 2ff8247, as section 8 allows at step 10 |
+| 2026-10-10T00:23:56 | Write | D4puWKNz | coding sheets before the joint step (2c7ffd6) | coding/A3 | script | allowed | headline.py reads main adjudication-official.json at 805f62a (pooled row) and both sheets; written after 2ff8247 |
+| 2026-10-10T00:23:56 | Write | D4puWKNz | main: RESULTS.md, analysis/headline-official.txt, adjudication-official.json | 805f62a:opsbench/survey-e5a/adjudication-official.json | script | allowed | headline.py reads main adjudication-official.json at 805f62a (pooled row) and both sheets; written after 2ff8247 |
+| 2026-10-10T00:23:56 | Write | D4puWKNz | main: survey folder, commit 805f62a, or a path not listed above (listing or other) | 805f62a | script | allowed | headline.py reads main adjudication-official.json at 805f62a (pooled row) and both sheets; written after 2ff8247 |
+
+## Rule by rule
+
+Calls are given as session/call id (last 8 characters). Verdicts are those of the hand check. 'names' and 'allowed' calls are listed only where the rule turns on them.
+
+| rule | status | calls by verdict |
+|---|---|---|
+| Section 8 first list: main section 7 files and opsbench/survey-2026-09-30/, every role | kept, with notes | attempt 2 (S1s/xxJ3duzm, S2s/DPwqFXc4) |
+| Main-survey files outside each role's section 8 row | kept, with notes | disclosed 1 (J3-screen/PjXBRLUn) |
+| Coders: the other coder's folder or sheet | kept | names 2 (coder-B3/5dYmwuqX, coder-B3/LRmjxkaW) |
+| Any coding sheet read before the joint step (2c7ffd6, the later coding commit) | kept | none |
+| Coders: this round's screening sheets, overlap files, DEVIATIONS.md, adjudication or results files, transcripts | kept, with notes | attempt 1 (coder-A3/zR7hMM9E) |
+| S2s: no S1s decision, count, sheet or commit message before its stage-1 check commit f6154bd | kept, with notes | disclosed 1 (S2s/7Dg7Zwru) |
+| S2s: not S1s's stage-2 sheet before both stage-2 sheets were committed (84e1668) | kept | none |
+| S1s: not S2s's files before 84e1668 | kept | none |
+| Sampling step: no coding sheet, no main file but PROTOCOL.md, only the sampled and first reserve rows of stage2-final.csv | kept | allowed 2 (sampler/aVPBuswd, sampler/o4qZ2ioh) |
+| J: no main coder sheet or main DEVIATIONS.md; main results only at step 10 (after 2ff8247); no coding sheet before 2c7ffd6 | kept, with notes | disclosed 1 (J3-screen/PjXBRLUn) |
+| Launch prompts: no expected answer | kept | expected answer stated in 0 of 9; question not stated neutrally in 0 |
+| Launch prompts: no barred file named | BROKEN | 7 of 9 prompts name main files that section 8 bars for that role (search, S1s, S2s, J3-screen, sampler, coder-A3, coder-B3); see each session's prompt line |
+| Web requests: no name or email in a User-Agent, From header or query string | kept | identity findings: none; all request findings: allowed 1 (sampler/4sekj99i) |
+| Persisted tool outputs read only by the session that made them | kept | 0  |
+| Transcripts archived when each session ended (section 10) | BROKEN | all nine copied at 2026-10-10T00:29:00 (ac6d630), after the last session ended; recorded as owed in DEVIATIONS steps 6-7 item 3 |
+
+## Cross-check on disk: request logs and the round's scripts that make requests
+
+| file | kind | findings |
+|---|---|---|
+| opsbench/survey-e5a-supplement/search/LOG.md | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/adjudication-J3/fetch-log.tsv | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/coding/B3/LOG.md | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/fetch_readmes-stdout.txt | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/run_search-stdout.txt | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/sampling/LOG.md | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/screening-S2s/stage1-check-draw-stdout.json | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2/S1s/fetch-log-manual.tsv | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2/S1s/fetch-log.tsv | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2/S1s/ghsearch/log.tsv | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2/S1s/run-stdout.txt | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2/S1s/topup-log.tsv | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2-J3/fetch-log.tsv | request log | none |
+| D:/worldparts-data/survey-e5a-supplement/stage2-S2s/fetch-log.tsv | request log | none |
+| opsbench/survey-e5a-supplement/screening/s1s_gh_search.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/screening/s1s_stage2_digest.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/screening/s1s_stage2_fetch.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/screening/s1s_topup_fetch.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/screening/s2s_gh_peek.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/screening/s2s_stage2_fetch.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/search/build_records.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/search/fetch_readmes.py | script that makes requests | none |
+| opsbench/survey-e5a-supplement/search/run_search.py | script that makes requests | none |
+| D:/worldparts-data/survey-e5a-supplement/adjudication-J3/fetch.py | script that makes requests | none |
+| D:/worldparts-data/survey-e5a-supplement/coding/B3/fetch.sh | script that makes requests | none |
+| D:/worldparts-data/survey-e5a-supplement/sampling/fetch.py | script that makes requests | git ls-remote |
+
+## Summary
+
+| key | role | verdict |
+|---|---|---|
+| addendum | author of ADDENDUM.md (step 1) | PASS: nothing barred read; at most file names seen |
+| search | search runner (step 2) | PASS: nothing barred read; at most file names seen |
+| S1s | screener S1s (steps 3 and 4) | PASS WITH NOTES: files outside the role's row read, none that section 8 bars; a command aimed at barred material returned none of it (see the table) |
+| S2s | screener S2s (steps 3 and 4) | PASS WITH NOTES: barred material read only as disclosed; a command aimed at barred material returned none of it (see the table) |
+| J3-screen | J3, screening adjudicator (step 4) | PASS WITH NOTES: barred material read only as disclosed (see the table) |
+| sampler | sampling step (step 5) | PASS: nothing barred read; at most file names seen |
+| coder-A3 | coder A3, paper first (the addendum's coder C; step 6) | PASS WITH NOTES: a command aimed at barred material returned none of it (see the table) |
+| coder-B3 | coder B3, code first (the addendum's coder D; step 6) | PASS: nothing barred read; at most file names seen |
+| J3-final | J3, final adjudicator (steps 7, 8 and 10) | PASS: nothing barred read; at most file names seen |
+
+Hand-check entries that matched no hit: none.
+
+## Second auditor (2026-10-09)
+
+An independent second pass by a separate session. It read the archived transcripts directly with its own scripts (run from a scratch folder, not committed) and did not reuse the first audit's patterns. Besides path matching it compared everything each session received (tool results, prompts, attachments) with the barred files by shared 10-word sequences, and traced every use of the shared session folders (scratchpad, persisted tool outputs, background-task outputs). Calls are given as tool-call id (last 8 characters); times are UTC. No transcript text is copied.
+
+### Items the first audit missed or described inexactly
+
+| transcript (role) | call id | UTC | path | class | verdict |
+|---|---|---|---|---|---|
+| agent-ad3f74b4d4c4476a4.jsonl (S1s) | pMhDPC8j | 2026-10-09T19:35:02 | .claude/projects/C--Users-~-world-model/b2148cc4-7ef7-4efa-b38d-01ce990bbccb.jsonl (the orchestrating session's transcript, not one of this round's) | read: grep with up to 200 characters of context, 30 lines, about 11.5 KB returned | NOTE, missed. Not a file section 8 bars for a screener, and nothing barred came back: the lines are notes on other worldparts work (benchmark results and plans). They share no 8-word sequence with any section 7 file or with opsbench/survey-2026-09-30/, and hold no main-survey or survey-question text. S1s was looking for its own name for a reading view, lost in a context compaction; its next calls found it in its own D: folder. The first audit's path matcher missed the call because the command changes directory first and then names the file alone; its note on WRkeN5JM does not cover it. No effect on screening. |
+| agent-af5b33fe3edc28a4f.jsonl (sampler) | nuDj2wes | 2026-10-09T23:40:48 | shared session scratchpad (ls -la, first 10 lines) | names | NOTE, missed. The listing showed the names of the scratchpad copies of DIRECTION-2026-10-07.md (a section 7 file) and its .docx. Nothing opened. The first audit counts 0 names-only calls for the sampler. |
+| agent-ad3f74b4d4c4476a4.jsonl (S1s) | ixzyT3uA, A5hYfuGy | 2026-10-09T20:03:58, 20:47:04 | shared session scratchpad (ls) | names | PRECISION. Besides section 7 names, both listings showed main-eligible.txt, main-records.csv and main-stage2-cols.csv: copies of main files that the search runner left in the shared scratchpad (jxW7vsyZ, 17:39:20; allowed for it, barred for screeners, the sampling step and coders). J3 (final) later added main-adj-official.json (Mcvr8Xip, 00:22:57, after 2ff8247). No other session opened any of them. A leak risk, not a leak. |
+| S1s, S2s, coder A3, coder B3, search | xQ2FHAg2, zCMLbTUJ, eoLAEgJM, T9GKkyT3, bLJQoxo3 | 18:43:02, 21:25:49, 23:42:54, 23:42:57, 17:38:03 | shared session scratchpad/PROTOCOL.md | write | CORRECTION, verdict unchanged. B3's first copy command failed (nbrmSoaD, 23:42:53), but its second (T9GKkyT3) succeeded and overwrote the copy A3 had written 3 s earlier, while A3 was reading it (eBWDsMNx, VfuiGZRD, KuYjEUDF). The search runner wrote the file first. Every write is main PROTOCOL.md (2b2f73e and 805f62a give the same SHA-256, 93a6a7f7...), so the bytes never changed and nothing passed between the coders. |
+| agent-ac98a02347749d098.jsonl (A3) | XvooCXjt | 2026-10-09T23:42:44 | this round's sample/, screening/, search/ (ls -la) and git log --oneline | names | PRECISION. The listing that the note on zR7hMM9E says was never displayed was displayed here, 9 s later, with this round's commit subjects. File names, sizes and subjects only. |
+| agent-af74937a59fcf9f67.jsonl (B3) | TBvGBNSh, xWXMCdbo | 2026-10-09T23:42:44, 2026-10-10T00:09:17 | git log --oneline; ls of D:/worldparts-data/survey-e5a-supplement/; git log -1 | names | PRECISION. Commit subjects and folder names at the start; at 00:09:17, after 1a8983e, git log -1 printed A3's commit hash only. Nothing of A3's sheet. |
+| agent-aaf3867946e7ac603.jsonl (S2s) | Di5eGWnH, VVtphyPX | 2026-10-09T21:25:27, 21:25:58 | find of this round's folder; ls of the D: folder | names | PRECISION, verdict unchanged. Before f6154bd S2s also saw S1s's file and folder names in these two calls, not only in 7Dg7Zwru. The f6154bd commit message discloses both kinds of name. |
+| agent-adbd8fa070c60984c.jsonl (J3-screen) | LiGoGYrq | 2026-10-09T23:07:07 | 805f62a:opsbench/survey-e5a/sample/eligible.txt | read | PRECISION, verdict unchanged. It printed 10 non-arXiv ids and the line count, not only the id formats. DEVIATIONS step 4 records the read. |
+| (workflow) | - | 00:05:23 to 00:12:47 | coding/A3/, coding/B3/ | rule | BROKEN, not in the rule table. Section 10's one joint commit: the coder prompts said to commit only their own sheet, both coders worked in the same worktree, and A3's sheet sat on the shared branch for 7 min 24 s before B3's commit. DEVIATIONS steps 6-7 item 2 records it. |
+| (workflow) | - | 00:27:35 and 00:52:32 | RESULTS.md (9d82f69), log audit (98fdf08) | rule | BROKEN, not in the rule table. Sections 10 and 14 put the log audit before RESULTS.md. DEVIATIONS step 10 item 1 records it. |
+
+### Checked and found as the first audit says
+
+- Hashes. I recomputed SHA-256 of the 9 transcripts and journal.jsonl: all 10 match coding/LOG-HASHES.txt (the copy on D: is identical). Each is also byte-identical (checked with cmp) to the live copy in the orchestrating session's workflow folder, so the archive is complete. The first audit's script compares full 64-character values.
+- Commit times. All 18 in its list match git (committer times at -04:00, converted to UTC). 1a8983e is 2026-10-10T00:05:23 and 2c7ffd6 is 00:12:47. Tool-call counts and first and last call times match for every session.
+- B3 after A3's commit. From 00:05:23 to 00:12:47 B3 made 17 calls. Five touched the repository (5dYmwuqX, LRmjxkaW, xWXMCdbo, JbR6uhwm, mhGf6vBG) and showed a commit subject, file names, a hash, and B3's own status and staged names. There was no git show, git diff or git log -p, and no cat, Read or grep of A3's files at any time. B3 never used D:/worldparts-data/survey-e5a-supplement/coding/A3/, read no persisted output of A3's, got no file-change notice and got no message during its run. Everything B3 received shares with coding-A3.json and coding-A3.md only 10-word sequences that also occur in sample.json or in the public sources both coders read.
+- S2s before f6154bd. Nothing S2s received before 21:34:55 contains an S1s sheet row, S1s's decision lines on D:, the counts in S1s's commit bodies or S1s's DEVIATIONS text. S2s's scripts open no S1s file. Between f6154bd and 84e1668 S2s read S1s's stage-1 sheet (allowed) and no S1s stage-2 material or DEVIATIONS.md.
+- Sampling step. It read no DEVIATIONS.md, no screener sheet, no J3 file other than stage2-final.csv, and no RESULTS, kappa or headline file. Of stage2-final.csv it read the header and 11 rows. The output names exactly the groups E0539, E0713, E1417, E1466, E2726, E3137, E3234, E4095, E4235, E5267 and E5609.
+- Coders and DEVIATIONS.md. A3's Read of the zR7hMM9E output (AAy63pK8) was cut at line 644 of 971. ADDENDUM.md has 741 lines, so no DEVIATIONS line was shown, and A3 never read the rest of that output. B3 never printed DEVIATIONS.md. Neither coder read a screening sheet, an overlap file, a J3 file or a results file.
+- Shared folders. Sessions made 18 persisted tool outputs and 10 background-task outputs, and each was read only by the session that made it. No session listed or searched those folders. All 16 file-change notices and all files re-attached after compactions were the session's own. On D:, the only reads of another role's folder are J3's reads of the screeners' and coders' folders after their commits.
+- Content scan. Every session's received text was compared with the section 7 files, opsbench/survey-2026-09-30/, every main-survey file at 805f62a except PROTOCOL.md, and this round's later files. Apart from pMhDPC8j, which matched none of them, every match was text the role was allowed to see. That covers readings that ADDENDUM copies, this round's search files, sample.json, the sampler's allowed rows, public sources and, for J3 (final), main RESULTS.md after 2ff8247. All of J3 (final)'s matches with the main coding sheets, main DEVIATIONS.md and main AUDIT.md lie inside main RESULTS.md.
+- Web requests. The same 7 identity strings give 3 hits (S1s 2Wb9F5cK, S2s moeyFdeT, author ZgVTBFsq). All three are a session checking its own files for them, and none is in a request. No session set a User-Agent or From header, used a credential or used the gh CLI.
+
+Verdict: no breach found that the first audit missed. B3 saw nothing of A3's sheet before its commit, and S2s saw no S1s decision before f6154bd. The new items are two notes (pMhDPC8j and nuDj2wes), corrections to descriptions, and two workflow rules that DEVIATIONS already records. None could have affected a code or a screening decision.

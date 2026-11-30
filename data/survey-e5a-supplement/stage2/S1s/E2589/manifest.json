@@ -1,0 +1,37 @@
+{
+ "group": "E2589",
+ "started": "2026-10-09T19:58:05+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2604.18936",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2604.18936",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2589\\paper-2604.18936.html"
+ },
+ "arxiv_all": [
+  "2604.18936"
+ ],
+ "repo_candidates": [
+  "nswood/VerifiableTPData",
+  "axolotl-ai-cloud/axolotl"
+ ],
+ "repos": [
+  {
+   "repo": "nswood/VerifiableTPData",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2589\\repo-nswood__VerifiableTPData-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2589\\repo-nswood__VerifiableTPData-page.html",
+   "page_final_url": "https://github.com/nswood/VerifiableTPData"
+  },
+  {
+   "repo": "axolotl-ai-cloud/axolotl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2589\\repo-axolotl-ai-cloud__axolotl-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2589\\repo-axolotl-ai-cloud__axolotl-page.html",
+   "page_final_url": "https://github.com/axolotl-ai-cloud/axolotl"
+  }
+ ],
+ "finished": "2026-10-09T19:58:12+00:00"
+}

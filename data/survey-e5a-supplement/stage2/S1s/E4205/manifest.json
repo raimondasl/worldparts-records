@@ -1,0 +1,46 @@
+{
+ "group": "E4205",
+ "started": "2026-10-09T20:07:11+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2401.03065",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2401.03065",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4205\\paper-2401.03065.html"
+ },
+ "arxiv_all": [
+  "2401.03065"
+ ],
+ "repo_candidates": [
+  "thunlp/debugbench",
+  "Dai-shen/LAiW",
+  "deepseek-ai/DeepSeek-Coder"
+ ],
+ "repos": [
+  {
+   "repo": "thunlp/debugbench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\thunlp__debugbench.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4205\\repo-thunlp__debugbench-page.html",
+   "page_final_url": "https://github.com/thunlp/debugbench"
+  },
+  {
+   "repo": "Dai-shen/LAiW",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\dai-shen__laiw.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4205\\repo-Dai-shen__LAiW-page.html",
+   "page_final_url": "https://github.com/Dai-shen/LAiW"
+  },
+  {
+   "repo": "deepseek-ai/DeepSeek-Coder",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4205\\repo-deepseek-ai__DeepSeek-Coder-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4205\\repo-deepseek-ai__DeepSeek-Coder-page.html",
+   "page_final_url": "https://github.com/deepseek-ai/DeepSeek-Coder"
+  }
+ ],
+ "finished": "2026-10-09T20:07:21+00:00"
+}

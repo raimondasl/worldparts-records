@@ -1,0 +1,46 @@
+{
+ "group": "E0677",
+ "started": "2026-10-09T19:45:03+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2409.11726",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2409.11726",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0677\\paper-2409.11726.html"
+ },
+ "arxiv_all": [
+  "2409.11726"
+ ],
+ "repo_candidates": [
+  "WYRipple/rp_kw_errors",
+  "langchain-ai/langchain",
+  "tatsu-lab/alpaca_eval"
+ ],
+ "repos": [
+  {
+   "repo": "WYRipple/rp_kw_errors",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0677\\repo-WYRipple__rp_kw_errors-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0677\\repo-WYRipple__rp_kw_errors-page.html",
+   "page_final_url": "https://github.com/WYRipple/rp_kw_errors"
+  },
+  {
+   "repo": "langchain-ai/langchain",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0677\\repo-langchain-ai__langchain-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0677\\repo-langchain-ai__langchain-page.html",
+   "page_final_url": "https://github.com/langchain-ai/langchain"
+  },
+  {
+   "repo": "tatsu-lab/alpaca_eval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\tatsu-lab__alpaca_eval.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0677\\repo-tatsu-lab__alpaca_eval-page.html",
+   "page_final_url": "https://github.com/tatsu-lab/alpaca_eval"
+  }
+ ],
+ "finished": "2026-10-09T19:45:11+00:00"
+}

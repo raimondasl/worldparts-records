@@ -1,0 +1,28 @@
+{
+ "group": "E5038",
+ "started": "2026-10-09T20:08:53+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2509.09677",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2509.09677",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5038\\paper-2509.09677.html"
+ },
+ "arxiv_all": [
+  "2509.09677"
+ ],
+ "repo_candidates": [
+  "long-horizon-execution/measuring-execution"
+ ],
+ "repos": [
+  {
+   "repo": "long-horizon-execution/measuring-execution",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5038\\repo-long-horizon-execution__measuring-execution-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5038\\repo-long-horizon-execution__measuring-execution-page.html",
+   "page_final_url": "https://github.com/long-horizon-execution/measuring-execution"
+  }
+ ],
+ "finished": "2026-10-09T20:08:57+00:00"
+}

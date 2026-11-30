@@ -1,0 +1,28 @@
+{
+ "group": "E1696",
+ "started": "2026-10-09T19:52:10+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2508.11715",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2508.11715",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1696\\paper-2508.11715.html"
+ },
+ "arxiv_all": [
+  "2508.11715"
+ ],
+ "repo_candidates": [
+  "microsoft/prose-benchmarks"
+ ],
+ "repos": [
+  {
+   "repo": "microsoft/prose-benchmarks",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1696\\repo-microsoft__prose-benchmarks-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1696\\repo-microsoft__prose-benchmarks-page.html",
+   "page_final_url": "https://github.com/microsoft/prose-benchmarks"
+  }
+ ],
+ "finished": "2026-10-09T19:52:12+00:00"
+}

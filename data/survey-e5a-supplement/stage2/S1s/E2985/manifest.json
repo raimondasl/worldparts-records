@@ -1,0 +1,28 @@
+{
+ "group": "E2985",
+ "started": "2026-10-09T20:01:16+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2607.21105",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2607.21105",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2985\\paper-2607.21105.html"
+ },
+ "arxiv_all": [
+  "2607.21105"
+ ],
+ "repo_candidates": [
+  "wkinglin/HalluScope"
+ ],
+ "repos": [
+  {
+   "repo": "wkinglin/HalluScope",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2985\\repo-wkinglin__HalluScope-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2985\\repo-wkinglin__HalluScope-page.html",
+   "page_final_url": "https://github.com/wkinglin/HalluScope"
+  }
+ ],
+ "finished": "2026-10-09T20:01:20+00:00"
+}

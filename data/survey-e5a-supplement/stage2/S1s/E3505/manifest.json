@@ -1,0 +1,26 @@
+{
+ "group": "E3505",
+ "started": "2026-10-09T20:04:59+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "google-deepmind/unpuzzles_and_simple_reasoning"
+ ],
+ "repos": [
+  {
+   "repo": "google-deepmind/unpuzzles_and_simple_reasoning",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\google-deepmind__unpuzzles_and_simple_reasoning.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3505\\repo-google-deepmind__unpuzzles_and_simple_reasoning-page.html",
+   "page_final_url": "https://github.com/google-deepmind/unpuzzles_and_simple_reasoning"
+  }
+ ],
+ "readme_arxiv": "2507.07313",
+ "paper": {
+  "arxiv": "2507.07313",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2507.07313",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3505\\paper-2507.07313.html"
+ },
+ "finished": "2026-10-09T20:05:02+00:00"
+}

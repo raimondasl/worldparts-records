@@ -1,0 +1,28 @@
+{
+ "group": "E2879",
+ "started": "2026-10-09T19:59:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2606.20072",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.20072",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2879\\paper-2606.20072.html"
+ },
+ "arxiv_all": [
+  "2606.20072"
+ ],
+ "repo_candidates": [
+  "boradorish/STAGE-Eval"
+ ],
+ "repos": [
+  {
+   "repo": "boradorish/STAGE-Eval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2879\\repo-boradorish__STAGE-Eval-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2879\\repo-boradorish__STAGE-Eval-page.html",
+   "page_final_url": "https://github.com/boradorish/STAGE-Eval"
+  }
+ ],
+ "finished": "2026-10-09T20:00:02+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "group": "E2826",
+ "started": "2026-10-09T19:59:39+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2606.07314",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2606.07314",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2826\\paper-2606.07314.html"
+ },
+ "arxiv_all": [
+  "2606.07314"
+ ],
+ "repo_candidates": [
+  "Qiskit/qiskit-aer",
+  "qachub/qbuglm"
+ ],
+ "repos": [
+  {
+   "repo": "Qiskit/qiskit-aer",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2826\\repo-Qiskit__qiskit-aer-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2826\\repo-Qiskit__qiskit-aer-page.html",
+   "page_final_url": "https://github.com/Qiskit/qiskit-aer"
+  },
+  {
+   "repo": "qachub/qbuglm",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\qachub__qbuglm.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2826\\repo-qachub__qbuglm-page.html",
+   "page_final_url": "https://github.com/qachub/qbuglm"
+  }
+ ],
+ "finished": "2026-10-09T19:59:46+00:00"
+}

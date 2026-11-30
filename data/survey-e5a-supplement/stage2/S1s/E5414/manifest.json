@@ -1,0 +1,46 @@
+{
+ "group": "E5414",
+ "started": "2026-10-09T20:10:32+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2505.15960",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2505.15960",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\paper-2505.15960.html"
+ },
+ "arxiv_all": [
+  "2505.15960"
+ ],
+ "repo_candidates": [
+  "psunlpgroup/FoVer",
+  "wellecks/ntptutorial",
+  "RLHFlow/RLHF-Reward-Modeling"
+ ],
+ "repos": [
+  {
+   "repo": "psunlpgroup/FoVer",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\repo-psunlpgroup__FoVer-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\repo-psunlpgroup__FoVer-page.html",
+   "page_final_url": "https://github.com/psunlpgroup/FoVer"
+  },
+  {
+   "repo": "wellecks/ntptutorial",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\repo-wellecks__ntptutorial-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\repo-wellecks__ntptutorial-page.html",
+   "page_final_url": "https://github.com/wellecks/ntptutorial"
+  },
+  {
+   "repo": "RLHFlow/RLHF-Reward-Modeling",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\repo-RLHFlow__RLHF-Reward-Modeling-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5414\\repo-RLHFlow__RLHF-Reward-Modeling-page.html",
+   "page_final_url": "https://github.com/RLHFlow/RLHF-Reward-Modeling"
+  }
+ ],
+ "finished": "2026-10-09T20:10:39+00:00"
+}

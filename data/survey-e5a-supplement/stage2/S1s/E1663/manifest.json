@@ -1,0 +1,28 @@
+{
+ "group": "E1663",
+ "started": "2026-10-09T19:51:40+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2508.05269",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2508.05269",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1663\\paper-2508.05269.html"
+ },
+ "arxiv_all": [
+  "2508.05269"
+ ],
+ "repo_candidates": [
+  "ccho4702/B4DL"
+ ],
+ "repos": [
+  {
+   "repo": "ccho4702/B4DL",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1663\\repo-ccho4702__B4DL-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1663\\repo-ccho4702__B4DL-page.html",
+   "page_final_url": "https://github.com/ccho4702/B4DL"
+  }
+ ],
+ "finished": "2026-10-09T19:51:44+00:00"
+}

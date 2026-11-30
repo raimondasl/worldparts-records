@@ -1,0 +1,26 @@
+{
+ "group": "E3878",
+ "started": "2026-10-09T20:05:47+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "sunblaze-ucb/omega"
+ ],
+ "repos": [
+  {
+   "repo": "sunblaze-ucb/omega",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\sunblaze-ucb__omega.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3878\\repo-sunblaze-ucb__omega-page.html",
+   "page_final_url": "https://github.com/sunblaze-ucb/omega"
+  }
+ ],
+ "readme_arxiv": "2506.18880",
+ "paper": {
+  "arxiv": "2506.18880",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.18880",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3878\\paper-2506.18880.html"
+ },
+ "finished": "2026-10-09T20:05:50+00:00"
+}

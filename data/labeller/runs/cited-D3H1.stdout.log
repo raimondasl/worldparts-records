@@ -1,0 +1,83 @@
+2026-11-10 11:15:57 draw 0bc65c2/dev/ops-f3-002/a060-h1: F3/G-ind train stratum single; faults [('throttled_valve', None, 31.008)]
+2026-11-10 11:15:57 == setting documented (budget 30.0 CPU-min; sub-minimum on)
+2026-11-10 11:16:00   s0 H02 throttled_valve                                    [robust] KL_fit 8.675e-24 (10 ev, 2.8 s)
+2026-11-10 11:16:07   s0 H03 throttled_valve                                    [tol_dependent] KL_fit 1.085e-23 (24 ev, 6.6 s)
+2026-11-10 11:16:14   s0 H04 throttled_valve                                    [tol_dependent] KL_fit 1.022e-23 (25 ev, 7.3 s)
+2026-11-10 11:16:22   s0 H05 throttled_valve                                    [no] KL_fit 7.651e-24 (27 ev, 7.8 s)
+2026-11-10 11:17:12   s0 H16 throttled_valve+worn_pump@TP1                      [robust] KL_fit 4.32e+05 (33 ev, 49.2 s)
+2026-11-10 11:17:15   s0 H17 throttled_valve+pump_running_slow@TP1              [robust] KL_fit 2.111e+06 (9 ev, 2.8 s)
+2026-11-10 11:17:18   s0 H18 throttled_valve+wrong_impeller_or_trim@TP1         [robust] KL_fit 2.398e+06 (11 ev, 3.5 s)
+2026-11-10 11:17:27   s0 H18 pilot-convention trim fit: m 0.0001, kl_pilot 0.003852, KL 3.653e-05 (21 ev)
+2026-11-10 11:17:39   s0 H19 throttled_valve+blocked_suction_strainer@TP1       [robust] KL_fit 2.802e+04 (41 ev, 11.7 s)
+2026-11-10 11:17:50   s0 H20 throttled_valve+low_suction_level                  [robust] KL_fit 3.789e+07 (36 ev, 11.4 s)
+2026-11-10 11:17:59   s0 H21 throttled_valve+air_entrainment@TP1                [robust] KL_fit 1.311e+06 (27 ev, 8.9 s)
+2026-11-10 11:18:27   s0 H22 throttled_valve+clogged_filter@F1                  [robust] KL_fit 4.357e+06 (34 ev, 27.9 s)
+2026-11-10 11:18:42   s0 H23 throttled_valve+pipe_scaling                       [robust] KL_fit 97.09 (50 ev, 14.5 s)
+2026-11-10 11:19:02   s0 H24 throttled_valve+leak                               [robust] KL_fit 2.817e+04 (50 ev, 19.5 s)
+2026-11-10 11:19:09   s0 H25 throttled_valve+uv_lamp_degraded                   [robust] KL_fit 1.39e+05 (24 ev, 6.9 s)
+2026-11-10 11:19:09   s0 H01 none                                               [robust] KL_fit 1.436e-23 (1 ev, 0.3 s)
+2026-11-10 11:19:46   s0 H06 worn_pump@TP1                                      [robust] KL_fit 4.567e+05 (27 ev, 37.2 s)
+2026-11-10 11:19:54   s0 H07 pump_running_slow@TP1                              [robust] KL_fit 2.111e+06 (26 ev, 7.7 s)
+2026-11-10 11:20:01   s0 H08 wrong_impeller_or_trim@TP1                         [robust] KL_fit 2.398e+06 (25 ev, 7.1 s)
+2026-11-10 11:20:08   s0 H09 blocked_suction_strainer@TP1                       [robust] KL_fit 2.896e+04 (23 ev, 6.6 s)
+2026-11-10 11:20:14   s0 H10 low_suction_level                                  [robust] KL_fit 3.793e+07 (22 ev, 6.3 s)
+2026-11-10 11:20:21   s0 H11 air_entrainment@TP1                                [robust] KL_fit 1.375e+06 (23 ev, 6.5 s)
+2026-11-10 11:20:34   s0 H12 clogged_filter@F1                                  [robust] KL_fit 6.135e+06 (22 ev, 12.6 s)
+2026-11-10 11:20:42   s0 H13 pipe_scaling                                       [robust] KL_fit 97.09 (28 ev, 7.9 s)
+2026-11-10 11:20:51   s0 H14 leak                                               [robust] KL_fit 2.817e+04 (26 ev, 9.5 s)
+2026-11-10 11:20:59   s0 H15 uv_lamp_degraded                                   [robust] KL_fit 1.39e+05 (28 ev, 8.0 s)
+2026-11-10 11:22:17   s0 B13 throttled_valve+worn_pump@TP1:sub                  [no] KL_fit 5.993e-05 (56 ev, 73.8 s)
+2026-11-10 11:22:17   s0 B15 throttled_valve+pump_running_slow@TP1:sub          [no] KL_fit 1.711e-17 (3 ev, 0.5 s)
+2026-11-10 11:22:18   s0 B17 throttled_valve+wrong_impeller_or_trim@TP1:sub     [no] KL_fit 1.677e-17 (3 ev, 0.6 s)
+2026-11-10 11:22:34   s0 B19 throttled_valve+blocked_suction_strainer@TP1:sub   [no] KL_fit 2.446e-06 (56 ev, 16.0 s)
+2026-11-10 11:22:44   s0 B21 throttled_valve+low_suction_level:sub              [no] KL_fit 5.098e+06 (38 ev, 10.0 s)
+2026-11-10 11:23:01   s0 B23 throttled_valve+air_entrainment@TP1:sub            [no] KL_fit 1.859e-05 (58 ev, 17.0 s)
+2026-11-10 11:23:34   s0 B25 throttled_valve+clogged_filter@F1:sub              [no] KL_fit 3.043e-11 (56 ev, 32.2 s)
+2026-11-10 11:23:49   s0 B27 throttled_valve+pipe_scaling:sub                   [no] KL_fit 0.006414 (52 ev, 15.1 s)
+2026-11-10 11:24:09   s0 B29 throttled_valve+leak:sub                           [no] KL_fit 0.0001056 (54 ev, 19.8 s)
+2026-11-10 11:24:26   s0 B31 throttled_valve+uv_lamp_degraded:sub               [no] KL_fit 3.972e-09 (60 ev, 17.2 s)
+2026-11-10 11:24:34   s0 B01 throttled_valve:sub                                [robust] KL_fit 1.094e-23 (26 ev, 7.4 s)
+2026-11-10 11:25:08   s0 B02 worn_pump@TP1:sub                                  [robust] KL_fit 4.749e-07 (25 ev, 33.3 s)
+2026-11-10 11:25:14   s0 B03 pump_running_slow@TP1:sub                          [robust] KL_fit 6.477e-06 (24 ev, 6.9 s)
+2026-11-10 11:25:21   s0 B04 wrong_impeller_or_trim@TP1:sub                     [robust] KL_fit 2.91e-06 (24 ev, 7.0 s)
+2026-11-10 11:25:27   s0 B05 blocked_suction_strainer@TP1:sub                   [robust] KL_fit 3.585e-05 (20 ev, 5.6 s)
+2026-11-10 11:25:33   s0 B06 low_suction_level:sub                              [robust] KL_fit 5.101e+06 (19 ev, 5.4 s)
+2026-11-10 11:25:39   s0 B07 air_entrainment@TP1:sub                            [robust] KL_fit 2.717e-06 (24 ev, 6.7 s)
+2026-11-10 11:25:39   stage 1 order: ['H02:throttled_valve', 'H04:throttled_valve', 'B01:throttled_valve:sub', 'H03:throttled_valve', 'H01:none', 'H23:throttled_valve+pipe_scaling', 'H13:pipe_scaling', 'H19:throttled_valve+blocked_suction_strainer@TP1', 'H24:throttled_valve+leak', 'H25:throttled_valve+uv_lamp_degraded', 'H16:throttled_valve+worn_pump@TP1', 'H17:throttled_valve+pump_running_slow@TP1', 'B17:throttled_valve+wrong_impeller_or_trim@TP1:sub', 'B15:throttled_valve+pump_running_slow@TP1:sub', 'B25:throttled_valve+clogged_filter@F1:sub', 'B31:throttled_valve+uv_lamp_degraded:sub']
+2026-11-10 11:25:45   s1 H02 throttled_valve                          [robust] s1: KL 5.74e-23 (fit 8.675e-24; 19 ev, 5 s)
+2026-11-10 11:25:45   import narrow-best-disjoint-H02-s0.json (5dc363b78a4a): throttled_valve KL 5.74e-23
+2026-11-10 11:25:45   import narrow-best-tol-dependent-H04-s0.json (7907d1e27f3a): throttled_valve KL 6.602e-23
+2026-11-10 11:25:46   import narrow-w-hat-H05-s0.json (f4616373fd75): throttled_valve KL 5.3e-23
+2026-11-10 11:25:46   import wide-best-disjoint-H02-s0.json (86fb59d659df): throttled_valve KL 5.74e-23
+2026-11-10 11:25:46   import wide-best-tol-dependent-H04-s0.json (39d6604f7718): throttled_valve KL 6.602e-23
+2026-11-10 11:25:46   import wide-w-hat-H05-s0.json (ea0390d047ed): throttled_valve KL 5.3e-23
+2026-11-10 11:25:46   import documented-best-disjoint-H02-s0.json (b57a46bb9e77): throttled_valve KL 5.74e-23
+2026-11-10 11:25:46   import documented-best-tol-dependent-H04-s0.json (6292df566d9f): throttled_valve KL 6.602e-23
+2026-11-10 11:25:47   import documented-reading-best-disjoint-B01-s0.json (5d93f56ab681): throttled_valve KL 6.976e-23
+2026-11-10 11:25:47   import documented-reading-best-disjoint-H01-s0.json (d072ce9e402b): none KL 8.783e-23
+2026-11-10 11:25:47   import documented-w-hat-Wx-w_star.json (cef96a2c8487): throttled_valve KL 0
+2026-11-10 11:26:16   step T throttled_valve:sub from B01/s0: KL 1.034e-22 (21 ev, 6 s)
+2026-11-10 11:26:16   twin of throttled_valve:sub (s0+T): K_T 1.034e-22, K_twin 1.016e-22
+2026-11-10 11:26:22   step bufhi throttled_valve:sub from B01/s0: KL 9.344e-23 (20 ev, 6 s)
+2026-11-10 11:26:23   step bufhi throttled_valve:sub from I5d93f56aB01/imp5d93f56ab681: KL 9.344e-23 (20 ev, 0 s)
+2026-11-10 11:26:23   step bufhi throttled_valve:sub from H03/s0: KL 9.344e-23 (20 ev, 0 s)
+2026-11-10 11:26:27   step bufhi none from H01/s0: KL 8.783e-23 (12 ev, 4 s)
+2026-11-10 11:26:27   step bufhi none from B02/s0: KL 8.783e-23 (12 ev, 0 s)
+2026-11-10 11:26:45   V_full throttled_valve [robust] (witness polished): KL 4.028e+06, bytes equal False, kind tol_dependent, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': -17.961382743100003, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:27:08   V_full throttled_valve [robust] (constrained search): KL 1.252e+07, bytes equal False, kind tol_dependent, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': -16.3092430152, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:27:14   V_full none [robust] (witness polished): KL 1.34e+07, bytes equal False, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 7.337592131299999, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:27:46   V_full none [robust] (constrained search): KL 1.428e+07, bytes equal False, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 2.9355469938999974, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:27:52   V_full throttled_valve:sub [robust] (witness polished): KL 1.34e+07, bytes equal False, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 2.694198873799998, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:28:33   V_full throttled_valve:sub [robust] (constrained search): KL 1.257e+07, bytes equal True, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:28:39   V_full throttled_valve [tol_dependent] (witness polished): KL 2.738e+06, bytes equal True, kind tol_dependent, member True, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:29:21   V_full throttled_valve [tol_dependent] (constrained search): KL 2.954e+06, bytes equal True, kind tol_dependent, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:29:32   V_full throttled_valve+clogged_filter@F1:sub [tol_dependent] (witness polished): KL 1.787e-10, bytes equal True, kind None, member True, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:30:39   V_full throttled_valve+clogged_filter@F1:sub [tol_dependent] (constrained search): KL 1.43e+06, bytes equal True, kind None, member True, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:31:05   V_full worn_pump@TP1:sub [robust] (witness polished): KL 1.34e+07, bytes equal False, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 7.3375081968999964, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:33:19   V_full worn_pump@TP1:sub [robust] (constrained search): KL 1.997e+07, bytes equal True, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:33:26   V_full throttled_valve+blocked_suction_strainer@TP1:sub [tol_dependent] (witness polished): KL 1.436e-05, bytes equal True, kind None, member True, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:34:01   V_full throttled_valve+blocked_suction_strainer@TP1:sub [tol_dependent] (constrained search): KL 2.397e+06, bytes equal True, kind None, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:34:07   V_full air_entrainment@TP1:sub [robust] (witness polished): KL 1.34e+07, bytes equal False, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 7.337415741899996, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:34:59   V_full air_entrainment@TP1:sub [robust] (constrained search): KL 1.899e+07, bytes equal True, kind robust, member False, gap {'RESERVOIRS.SRC.0': 0.0, 'RESERVOIRS.CW.0': 0.0, 'VALVES.V1.4': 0.0, 'JUNCTIONS.S1.0': 0.0, 'JUNCTIONS.D1.0': 0.0, 'JUNCTIONS.PO.0': 0.0, 'JUNCTIONS.FA.0': 0.0, 'JUNCTIONS.FB.0': 0.0, 'JUNCTIONS.UA.0': 0.0, 'JUNCTIONS.UB.0': 0.0, 'JUNCTIONS.VIN.0': 0.0, 'JUNCTIONS.VOUT.0': 0.0}
+2026-11-10 11:35:01 == documented: class {'power_0.10': 'rescued_by_leak', 'ln3': 'rescued_by_leak', 'ln10': 'rescued_by_leak'} (V_int {'power_0.10': 'non_identifiable', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'}); 1135.1 CPU-s
+2026-11-10 11:35:04 record written: D:/worldparts-data/labeller/runs/cited-D3H1\records.jsonl ({'cpu_s': 1138.2, 'wall_s': 1147.4})

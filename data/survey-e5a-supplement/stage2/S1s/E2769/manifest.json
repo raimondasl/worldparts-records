@@ -1,0 +1,28 @@
+{
+ "group": "E2769",
+ "started": "2026-10-09T19:59:18+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.26176",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.26176",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2769\\paper-2605.26176.html"
+ },
+ "arxiv_all": [
+  "2605.26176"
+ ],
+ "repo_candidates": [
+  "vaclisinc/PitchBench"
+ ],
+ "repos": [
+  {
+   "repo": "vaclisinc/PitchBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2769\\repo-vaclisinc__PitchBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2769\\repo-vaclisinc__PitchBench-page.html",
+   "page_final_url": "https://github.com/vaclisinc/PitchBench"
+  }
+ ],
+ "finished": "2026-10-09T19:59:21+00:00"
+}

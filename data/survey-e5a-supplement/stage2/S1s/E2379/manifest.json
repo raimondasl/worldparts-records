@@ -1,0 +1,28 @@
+{
+ "group": "E2379",
+ "started": "2026-10-09T19:56:57+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2603.01045",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2603.01045",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2379\\paper-2603.01045.html"
+ },
+ "arxiv_all": [
+  "2603.01045"
+ ],
+ "repo_candidates": [
+  "jwyjohn/acl26-silo-bench"
+ ],
+ "repos": [
+  {
+   "repo": "jwyjohn/acl26-silo-bench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2379\\repo-jwyjohn__acl26-silo-bench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2379\\repo-jwyjohn__acl26-silo-bench-page.html",
+   "page_final_url": "https://github.com/jwyjohn/acl26-silo-bench"
+  }
+ ],
+ "finished": "2026-10-09T19:57:00+00:00"
+}

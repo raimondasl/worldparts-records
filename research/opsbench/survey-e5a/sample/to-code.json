@@ -1,0 +1,250 @@
+{
+  "about": "Official coding units (sample/sample.json) against the provisional coding (coding-A.json, coding-B.json). carry_over: both provisional coders coded this benchmark and family, so their codes and J's adjudication of them are kept. new_coding: the listed coders must code the unit under section 10. Made by sample/make_to_code.py.",
+  "carry_over": [
+    {
+      "benchmark_id": "arxiv:2604.12312",
+      "name": "CompliBench",
+      "family": "Turn-level guideline and violation labelling",
+      "provisional_family": {
+        "A": "Turn-level guideline identification and violation detection in simulated contact-centre dialogues (single family; three domains share one generator)",
+        "B": "compliance-violation dialogues (single family; airlines, healthcare, insurance are content variants of one pipeline)"
+      },
+      "status": "carry_over",
+      "coders_needed": [],
+      "reason": "both provisional coders coded this family at the official code pin"
+    },
+    {
+      "benchmark_id": "arxiv:2507.05515",
+      "name": "LEGO Co-builder",
+      "family": "T3 State Detection",
+      "provisional_family": {
+        "A": "T3 State Detection",
+        "B": "T3 state detection"
+      },
+      "status": "carry_over",
+      "coders_needed": [],
+      "reason": "both provisional coders coded this family at the official code pin"
+    },
+    {
+      "benchmark_id": "arxiv:2507.04023",
+      "name": "LLMThinkBench",
+      "family": "Median",
+      "provisional_family": {
+        "A": "median",
+        "B": "median"
+      },
+      "status": "carry_over",
+      "coders_needed": [],
+      "reason": "both provisional coders coded this family at the official code pin"
+    },
+    {
+      "benchmark_id": "arxiv:2505.19914",
+      "name": "Enigmata",
+      "family": "Crypto KKA",
+      "provisional_family": {
+        "A": "crypto_KKA",
+        "B": "crypto_KKA"
+      },
+      "status": "carry_over",
+      "coders_needed": [],
+      "reason": "both provisional coders coded this family at the official code pin"
+    }
+  ],
+  "new_coding": [
+    {
+      "benchmark_id": "arxiv:2603.20133",
+      "name": "BOULDER",
+      "family": "Distance",
+      "provisional_family": {
+        "A": "Shortest walking path",
+        "B": "shortest_walking_path"
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "provisional coders coded a different family"
+    },
+    {
+      "benchmark_id": "arxiv:2506.23139",
+      "name": "HERB",
+      "family": "customer-search",
+      "provisional_family": {
+        "A": "people-search queries",
+        "B": "people-search"
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "provisional coders coded a different family"
+    },
+    {
+      "benchmark_id": "arxiv:2601.04809",
+      "name": "SCALER",
+      "family": "Programming-problem reasoning environments (one synthesis pipeline)",
+      "provisional_family": {
+        "A": null,
+        "B": null
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "not in the provisional sample"
+    },
+    {
+      "benchmark_id": "arxiv:2406.17271",
+      "name": "DARG",
+      "family": "Spatial Reasoning (BBH Navigate)",
+      "provisional_family": {
+        "A": "GSM8K (mathematical reasoning)",
+        "B": "GSM8K"
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "provisional coders coded a different family"
+    },
+    {
+      "benchmark_id": "arxiv:2604.14144",
+      "name": "SpatialEvo",
+      "family": "Room Size Estimation",
+      "provisional_family": {
+        "A": null,
+        "B": null
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "not in the provisional sample"
+    },
+    {
+      "benchmark_id": "arxiv:2510.16476",
+      "name": "NP-Engine / NP-Bench",
+      "family": "Meeting Scheduling",
+      "provisional_family": {
+        "A": null,
+        "B": null
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "not in the provisional sample"
+    },
+    {
+      "benchmark_id": "arxiv:2507.11932",
+      "name": "Hyperphantasia",
+      "family": "Seven Segments",
+      "provisional_family": {
+        "A": "Seven Segments",
+        "B": "triangle_completion (Linear Trajectory)"
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "B"
+      ],
+      "reason": "only coder A coded this family",
+      "reusable_sheet": {
+        "A": "coding-A.json"
+      }
+    },
+    {
+      "benchmark_id": "arxiv:2604.02118",
+      "name": "TSQueryBench",
+      "family": "Multi-Anomaly Detection",
+      "provisional_family": {
+        "A": null,
+        "B": null
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "not in the provisional sample"
+    },
+    {
+      "benchmark_id": "arxiv:2306.01069",
+      "name": "TimelineQA",
+      "family": "Atomic QA",
+      "provisional_family": {
+        "A": "Multi-hop QA",
+        "B": "multi-hop (complex) questions"
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "provisional coders coded a different family"
+    },
+    {
+      "benchmark_id": "arxiv:2510.02356",
+      "name": "EAPrivacy",
+      "family": "Tier 1: Sensitive Object Identification",
+      "provisional_family": {
+        "A": null,
+        "B": null
+      },
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "not in the provisional sample"
+    },
+    {
+      "benchmark_id": "arxiv:2602.13218",
+      "name": "SSLogic (first reserve; prepared in case J confirms the PeerGuard replacement)",
+      "family": "Agent-synthesized logic task families (one synthesis pipeline)",
+      "provisional_family": {
+        "A": null,
+        "B": null
+      },
+      "condition": "replaces gh:bhavishya011/research-integrity-gym if J confirms",
+      "status": "new_coding",
+      "coders_needed": [
+        "A",
+        "B"
+      ],
+      "reason": "not in the provisional sample"
+    }
+  ],
+  "pending_J": {
+    "benchmark_id": "gh:bhavishya011/research-integrity-gym",
+    "name": "PeerGuard (research-integrity-gym)",
+    "issue": "no family passes I4 (DEVIATIONS item 56); section 8 needs J to confirm before replacement",
+    "if_J_confirms": "code arxiv:2602.13218 (SSLogic), family as in new_coding",
+    "if_J_does_not_confirm": {
+      "code": "gh:bhavishya011/research-integrity-gym",
+      "family": "task5_fda_approval",
+      "coders_needed": [
+        "A",
+        "B"
+      ]
+    }
+  },
+  "provisional_units_not_in_official_sample": [
+    "arxiv:2510.00507",
+    "arxiv:2510.10390",
+    "arxiv:2512.19683",
+    "arxiv:2606.03461",
+    "gh:asoncode/se3env",
+    "gh:maziars/sibb"
+  ],
+  "counts": {
+    "coding_units": 15,
+    "carry_over": 4,
+    "new_coding": 11
+  }
+}

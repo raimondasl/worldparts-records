@@ -1,0 +1,46 @@
+{
+ "group": "E0337",
+ "started": "2026-10-09T19:43:08+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2403.03514",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2403.03514",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\paper-2403.03514.html"
+ },
+ "arxiv_all": [
+  "2403.03514"
+ ],
+ "repo_candidates": [
+  "zexuanqiu/CLongEval",
+  "sherlcok314159/ChineseMRC-Data",
+  "01-ai/Yi"
+ ],
+ "repos": [
+  {
+   "repo": "zexuanqiu/CLongEval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\repo-zexuanqiu__CLongEval-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\repo-zexuanqiu__CLongEval-page.html",
+   "page_final_url": "https://github.com/zexuanqiu/CLongEval"
+  },
+  {
+   "repo": "sherlcok314159/ChineseMRC-Data",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\repo-sherlcok314159__ChineseMRC-Data-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\repo-sherlcok314159__ChineseMRC-Data-page.html",
+   "page_final_url": "https://github.com/sherlcok314159/ChineseMRC-Data"
+  },
+  {
+   "repo": "01-ai/Yi",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\repo-01-ai__Yi-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0337\\repo-01-ai__Yi-page.html",
+   "page_final_url": "https://github.com/01-ai/Yi"
+  }
+ ],
+ "finished": "2026-10-09T19:43:17+00:00"
+}

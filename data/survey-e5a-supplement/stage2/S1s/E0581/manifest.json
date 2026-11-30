@@ -1,0 +1,28 @@
+{
+ "group": "E0581",
+ "started": "2026-10-09T19:44:47+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2407.07053",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2407.07053",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0581\\paper-2407.07053.html"
+ },
+ "arxiv_all": [
+  "2407.07053"
+ ],
+ "repo_candidates": [
+  "zwq2018/Multi-modal-Self-instruct"
+ ],
+ "repos": [
+  {
+   "repo": "zwq2018/Multi-modal-Self-instruct",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0581\\repo-zwq2018__Multi-modal-Self-instruct-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0581\\repo-zwq2018__Multi-modal-Self-instruct-page.html",
+   "page_final_url": "https://github.com/zwq2018/Multi-modal-Self-instruct"
+  }
+ ],
+ "finished": "2026-10-09T19:44:51+00:00"
+}

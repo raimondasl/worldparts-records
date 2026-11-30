@@ -1,0 +1,28 @@
+{
+ "group": "E2936",
+ "started": "2026-10-09T20:00:42+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2607.04395",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2607.04395",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2936\\paper-2607.04395.html"
+ },
+ "arxiv_all": [
+  "2607.04395"
+ ],
+ "repo_candidates": [
+  "aws-neuron/nki-samples"
+ ],
+ "repos": [
+  {
+   "repo": "aws-neuron/nki-samples",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2936\\repo-aws-neuron__nki-samples-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2936\\repo-aws-neuron__nki-samples-page.html",
+   "page_final_url": "https://github.com/aws-neuron/nki-samples"
+  }
+ ],
+ "finished": "2026-10-09T20:00:45+00:00"
+}

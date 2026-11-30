@@ -1,0 +1,40 @@
+2026-11-10 01:55:03 QUEUE START step smoke
+2026-11-10 01:55:03 START smoke
+2026-11-10 02:02:19 END rc=0 smoke
+2026-11-10 02:02:19 START verify-smoke (3 certificates)
+2026-11-10 02:02:28 END rc=0 verify-smoke
+2026-11-10 02:02:28 QUEUE DONE step smoke
+2026-11-10 09:30:16 QUEUE START step runs
+2026-11-10 09:30:16 START D1
+2026-11-10 10:27:53 END rc=0 D1
+2026-11-10 10:27:53 START verify-D1 (13 certificates)
+2026-11-10 10:28:02 END rc=0 verify-D1
+2026-11-10 10:28:02 START D3
+2026-11-10 11:15:47 END rc=0 D3
+2026-11-10 11:15:47 START verify-D3 (8 certificates)
+2026-11-10 11:15:55 END rc=0 verify-D3
+2026-11-10 11:15:55 START D3-H1
+2026-11-10 11:35:04 END rc=0 D3-H1
+2026-11-10 11:35:04 START verify-D3-H1 (5 certificates)
+2026-11-10 11:35:10 END rc=0 verify-D3-H1
+2026-11-10 11:35:10 START k10022 clean
+2026-11-10 12:05:39 END rc=0 k10022 clean
+2026-11-10 12:05:39 START verify-k10022 clean (3 certificates)
+2026-11-10 12:05:43 END rc=0 verify-k10022 clean
+2026-11-10 12:05:43 START k13064
+2026-11-10 12:33:29 END rc=0 k13064
+2026-11-10 12:33:29 START verify-k13064 (12 certificates)
+2026-11-10 12:33:37 END rc=0 verify-k13064
+2026-11-10 12:33:37 START recheck-narrow-0bc
+2026-11-10 12:34:32 END rc=0 recheck-narrow-0bc
+2026-11-10 12:34:32 START recheck-narrow-head
+2026-11-10 12:35:00 END rc=0 recheck-narrow-head
+2026-11-10 12:35:00 START recheck-wide-0bc
+2026-11-10 12:35:55 END rc=0 recheck-wide-0bc
+2026-11-10 12:35:55 START recheck-wide-head
+2026-11-10 12:36:23 END rc=0 recheck-wide-head
+2026-11-10 12:36:23 QUEUE DONE step runs
+2026-11-10 12:37:13 QUEUE START step report
+2026-11-10 12:37:13 START report
+2026-11-10 12:37:13 END rc=0 report
+2026-11-10 12:37:13 QUEUE DONE step report

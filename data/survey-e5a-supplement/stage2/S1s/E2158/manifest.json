@@ -1,0 +1,28 @@
+{
+ "group": "E2158",
+ "started": "2026-10-09T19:55:30+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2512.24119",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2512.24119",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2158\\paper-2512.24119.html"
+ },
+ "arxiv_all": [
+  "2512.24119"
+ ],
+ "repo_candidates": [
+  "FrontierX-Lab/GeoBench"
+ ],
+ "repos": [
+  {
+   "repo": "FrontierX-Lab/GeoBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2158\\repo-FrontierX-Lab__GeoBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2158\\repo-FrontierX-Lab__GeoBench-page.html",
+   "page_final_url": "https://github.com/FrontierX-Lab/GeoBench"
+  }
+ ],
+ "finished": "2026-10-09T19:55:34+00:00"
+}

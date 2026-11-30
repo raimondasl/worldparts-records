@@ -1,0 +1,46 @@
+{
+ "group": "E0181",
+ "started": "2026-10-09T19:41:47+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2310.15147",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2310.15147",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0181\\paper-2310.15147.html"
+ },
+ "arxiv_all": [
+  "2310.15147"
+ ],
+ "repo_candidates": [
+  "lfy79001/s3eval",
+  "gkamradt/LLMTest_NeedleInAHaystack",
+  "open-compass/opencompass"
+ ],
+ "repos": [
+  {
+   "repo": "lfy79001/s3eval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0181\\repo-lfy79001__s3eval-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0181\\repo-lfy79001__s3eval-page.html",
+   "page_final_url": "https://github.com/lfy79001/s3eval"
+  },
+  {
+   "repo": "gkamradt/LLMTest_NeedleInAHaystack",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0181\\repo-gkamradt__LLMTest_NeedleInAHaystack-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0181\\repo-gkamradt__LLMTest_NeedleInAHaystack-page.html",
+   "page_final_url": "https://github.com/gkamradt/needle-in-a-haystack"
+  },
+  {
+   "repo": "open-compass/opencompass",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\open-compass__opencompass.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0181\\repo-open-compass__opencompass-page.html",
+   "page_final_url": "https://github.com/open-compass/opencompass"
+  }
+ ],
+ "finished": "2026-10-09T19:41:56+00:00"
+}

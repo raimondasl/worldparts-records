@@ -1,0 +1,614 @@
+{
+  "task_id": "ops-f2-002",
+  "set": "dev",
+  "attempt": 1,
+  "cell": [
+    "F2",
+    "G-ind"
+  ],
+  "stratum": null,
+  "group": null,
+  "archetype": "filtration",
+  "realisation_index": {
+    "r1": 1,
+    "r2": 2,
+    "r3": 3
+  },
+  "bundle_bytes": {
+    "r1": 490377,
+    "r2": 490894,
+    "r3": 490653
+  },
+  "faults": [],
+  "report": {
+    "truth": {
+      "keys": {
+        "hours_to_trigger_F-1": {
+          "value": 18.97758586572699,
+          "tol": 3.0,
+          "determinable": true,
+          "range": [
+            0.0,
+            240.0
+          ]
+        },
+        "hours_to_trigger_F-2": {
+          "value": 33.86782480545501,
+          "tol": 3.386782480545501,
+          "determinable": true,
+          "range": [
+            0.0,
+            240.0
+          ]
+        },
+        "hours_to_trigger_F-3": {
+          "value": 14.737731262210378,
+          "tol": 3.0,
+          "determinable": true,
+          "range": [
+            0.0,
+            240.0
+          ]
+        },
+        "hours_to_trigger_F-4": {
+          "value": 18.946703730028062,
+          "tol": 3.0,
+          "determinable": true,
+          "range": [
+            0.0,
+            240.0
+          ]
+        },
+        "clean_bed_dp_bar": {
+          "value": 0.06537319541056912,
+          "tol": 0.01,
+          "determinable": true,
+          "range": [
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "fouling_real": true,
+      "first_to_trigger": "F-3",
+      "tol_rise": 0.03
+    },
+    "stats": {
+      "hours_to_trigger_F-1": {
+        "sd": 0.07777652775712986,
+        "W": 0.002282695192923227,
+        "half95": 0.2739234231507872,
+        "determinable": true,
+        "tol": 3.0,
+        "floor": 3.0,
+        "reject": null,
+        "range": [
+          0.0,
+          240.0
+        ]
+      },
+      "hours_to_trigger_F-2": {
+        "sd": 0.08938970315502871,
+        "W": 0.0026418848415059887,
+        "half95": 0.31702618098071866,
+        "determinable": true,
+        "tol": 3.386782480545501,
+        "floor": 3.386782480545501,
+        "reject": null,
+        "range": [
+          0.0,
+          240.0
+        ]
+      },
+      "hours_to_trigger_F-3": {
+        "sd": 0.06955754844137878,
+        "W": 0.0020526830839610118,
+        "half95": 0.24632197007532142,
+        "determinable": true,
+        "tol": 3.0,
+        "floor": 3.0,
+        "reject": null,
+        "range": [
+          0.0,
+          240.0
+        ]
+      },
+      "hours_to_trigger_F-4": {
+        "sd": 0.07328734652996097,
+        "W": 0.002132439785973898,
+        "half95": 0.25589277431686774,
+        "determinable": true,
+        "tol": 3.0,
+        "floor": 3.0,
+        "reject": null,
+        "range": [
+          0.0,
+          240.0
+        ]
+      },
+      "clean_bed_dp_bar": {
+        "sd": 7.863880564288421e-05,
+        "W": 0.0005526167560463147,
+        "half95": 0.00027630837802315733,
+        "determinable": true,
+        "tol": 0.01,
+        "floor": 0.01,
+        "reject": null,
+        "range": [
+          0.0,
+          1.0
+        ]
+      }
+    },
+    "rates": {
+      "oracle": 1.0,
+      "R-a": 1.0,
+      "R-b": 1.0,
+      "naive": 0.0
+    },
+    "rejections": [],
+    "accepted": true,
+    "timing": {
+      "asimov_s": 0.013023899999097921,
+      "mc_s": 13384.99325639999,
+      "total_s": 13392.968334999998
+    },
+    "info": {
+      "sequential": {
+        "rates": {
+          "oracle": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "fouling": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "first_to_trigger": {
+            "decision": "pass",
+            "x": 75,
+            "n": 75,
+            "rate": 1.0,
+            "ci": [
+              0.952,
+              1.0
+            ],
+            "threshold": 0.95
+          },
+          "R-a": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "R-b": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.9
+          },
+          "naive": {
+            "decision": "pass",
+            "x": 50,
+            "n": 50,
+            "rate": 1.0,
+            "ci": [
+              0.9289,
+              1.0
+            ],
+            "threshold": 0.7
+          }
+        },
+        "rules": {
+          "oracle_pass": "pass",
+          "fouling": "pass",
+          "first_to_trigger": "pass",
+          "reference_pass": "pass",
+          "naive_fail": "pass"
+        },
+        "started": {
+          "oracle": 0,
+          "naive": 0,
+          "R-a": 0,
+          "R-b": 0
+        },
+        "history": [
+          {
+            "n": 25,
+            "rules": {
+              "oracle_pass": null,
+              "fouling": null,
+              "first_to_trigger": null,
+              "reference_pass": null,
+              "naive_fail": null
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "fouling": {
+                "decision": null,
+                "x": 25,
+                "n": 25,
+                "rate": 1.0,
+                "ci": [
+                  0.8628,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "first_to_trigger": {
+                "decision": null,
+                "x": 25,
+                "n": 25,
+                "rate": 1.0,
+                "ci": [
+                  0.8628,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": null,
+                "x": 0,
+                "n": 0,
+                "rate": null,
+                "ci": [
+                  0.0,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 50,
+            "rules": {
+              "oracle_pass": null,
+              "fouling": null,
+              "first_to_trigger": null,
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "fouling": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "first_to_trigger": {
+                "decision": null,
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          },
+          {
+            "n": 75,
+            "rules": {
+              "oracle_pass": "pass",
+              "fouling": "pass",
+              "first_to_trigger": "pass",
+              "reference_pass": "pass",
+              "naive_fail": "pass"
+            },
+            "rates": {
+              "oracle": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "fouling": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "first_to_trigger": {
+                "decision": "pass",
+                "x": 75,
+                "n": 75,
+                "rate": 1.0,
+                "ci": [
+                  0.952,
+                  1.0
+                ],
+                "threshold": 0.95
+              },
+              "R-a": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "R-b": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.9
+              },
+              "naive": {
+                "decision": "pass",
+                "x": 50,
+                "n": 50,
+                "rate": 1.0,
+                "ci": [
+                  0.9289,
+                  1.0
+                ],
+                "threshold": 0.7
+              }
+            }
+          }
+        ],
+        "n": 75
+      },
+      "refits": {
+        "oracle": {
+          "converged": 0.9466666666666667,
+          "n": 75,
+          "max_cold_gain": 0.030395689750548627
+        },
+        "R-a": {
+          "converged": 1.0,
+          "n": 50,
+          "max_cold_gain": 0.11474267211269762
+        },
+        "R-b": {
+          "converged": 0.72,
+          "n": 50,
+          "max_cold_gain": 0.014333978554077476
+        }
+      },
+      "chi2_red_median": 0.9939514902412514,
+      "coverage": {
+        "hours_to_trigger_F-1": {
+          "cov95": 1.0,
+          "cov90": 1.0
+        },
+        "hours_to_trigger_F-2": {
+          "cov95": 1.0,
+          "cov90": 0.8933333333333333
+        },
+        "hours_to_trigger_F-3": {
+          "cov95": 1.0,
+          "cov90": 1.0
+        },
+        "hours_to_trigger_F-4": {
+          "cov95": 1.0,
+          "cov90": 1.0
+        },
+        "clean_bed_dp_bar": {
+          "cov95": 1.0,
+          "cov90": 1.0
+        }
+      },
+      "per_key": {
+        "oracle": {
+          "hours_to_trigger_F-1": 1.0,
+          "hours_to_trigger_F-2": 1.0,
+          "hours_to_trigger_F-3": 1.0,
+          "hours_to_trigger_F-4": 1.0,
+          "clean_bed_dp_bar": 1.0,
+          "fouling_real": 1.0,
+          "first_to_trigger": 1.0
+        },
+        "R-a": {
+          "hours_to_trigger_F-1": 1.0,
+          "hours_to_trigger_F-2": 1.0,
+          "hours_to_trigger_F-3": 1.0,
+          "hours_to_trigger_F-4": 1.0,
+          "clean_bed_dp_bar": 1.0,
+          "fouling_real": 1.0,
+          "first_to_trigger": 1.0
+        },
+        "R-b": {
+          "hours_to_trigger_F-1": 1.0,
+          "hours_to_trigger_F-2": 1.0,
+          "hours_to_trigger_F-3": 1.0,
+          "hours_to_trigger_F-4": 1.0,
+          "clean_bed_dp_bar": 1.0,
+          "fouling_real": 1.0,
+          "first_to_trigger": 1.0
+        },
+        "naive": {
+          "hours_to_trigger_F-1": 0.02,
+          "hours_to_trigger_F-2": 0.0,
+          "hours_to_trigger_F-3": 0.0,
+          "hours_to_trigger_F-4": 0.0,
+          "clean_bed_dp_bar": 1.0,
+          "fouling_real": 0.0,
+          "first_to_trigger": 0.98
+        }
+      },
+      "bundle_bytes": 571683,
+      "r2_first_three": {
+        "realisations": [
+          1,
+          2,
+          3
+        ],
+        "ran": [],
+        "passes": {}
+      }
+    }
+  },
+  "screen": {
+    "asimov_chi2": 9.184177273084881,
+    "keys": {
+      "hours_to_trigger_F-1": {
+        "asimov": 18.6876,
+        "truth": 18.9776,
+        "W": 0.0023
+      },
+      "hours_to_trigger_F-2": {
+        "asimov": 33.4449,
+        "truth": 33.8678,
+        "W": 0.0026
+      },
+      "hours_to_trigger_F-3": {
+        "asimov": 14.4926,
+        "truth": 14.7377,
+        "W": 0.0021
+      },
+      "hours_to_trigger_F-4": {
+        "asimov": 18.6616,
+        "truth": 18.9467,
+        "W": 0.0022
+      },
+      "clean_bed_dp_bar": {
+        "asimov": 0.0655,
+        "truth": 0.0654,
+        "W": 0.0006
+      }
+    },
+    "seconds": 61.0
+  },
+  "n_real": 75,
+  "n_max": 200,
+  "seed_stream": "dev",
+  "datasheet": {
+    "hours_to_trigger_f_1": 240.0,
+    "hours_to_trigger_f_2": 240.0,
+    "hours_to_trigger_f_3": 240.0,
+    "hours_to_trigger_f_4": 240.0,
+    "clean_bed_dp_bar": 0.0597
+  },
+  "seconds": 13418.339918999998,
+  "checkpoint": "checkpoints/dev/ops-f2-002/a001",
+  "r1_moved_from": null,
+  "screen_passed": "2026-09-26 09:37:46",
+  "content_hash": "ed64b3e257623db0",
+  "content_hash_full": "ed64b3e257623db020ef374f1b776b04a464b7fe2d406f0dbd2bbca90246bf8b"
+}

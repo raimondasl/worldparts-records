@@ -1,0 +1,28 @@
+utc	group	url	status_or_location	bytes
+2026-10-09T22:51:47Z	E3184	https://doi.org/10.57967/hf/10524	200	
+2026-10-09T22:51:55Z	E3184	https://huggingface.co/api/datasets/rakab/FORM-bench	200	
+2026-10-09T22:56:52Z	E5963	https://api.github.com/repos/Franek18/ExKLoP	200	5347
+2026-10-09T22:56:56Z	E5963	https://api.github.com/repos/Franek18/ExKLoP/git/trees/master?recursive=1	200	288071
+2026-10-09T22:56:59Z	E5609	https://api.github.com/repos/ant-research/FinMathBench	200	7160
+2026-10-09T22:57:03Z	E5609	https://api.github.com/repos/ant-research/FinMathBench/git/trees/main?recursive=1	200	18554
+2026-10-09T22:57:07Z	E1597	https://api.github.com/repos/jha-lab/bottom-up-superintelligence	200	7582
+2026-10-09T22:57:10Z	E1597	https://api.github.com/repos/jha-lab/bottom-up-superintelligence/git/trees/master?recursive=1	200	4050961
+2026-10-09T22:57:14Z	E5512	https://api.github.com/repos/emilyallaway/DefReasInG	200	5887
+2026-10-09T22:57:18Z	E5512	https://api.github.com/repos/emilyallaway/DefReasInG/git/trees/main?recursive=1	200	1659
+2026-10-09T22:57:21Z	E5510	https://api.github.com/repos/Visot/BENCH4T3	404	132
+2026-10-09T22:57:25Z	E5510	https://api.github.com/repos/Visot/BENCH4T3/git/trees/HEAD?recursive=1	404	124
+2026-10-09T22:58:04Z	E1045	https://api.github.com/repos/HKUST-KnowComp/LogiDynamics	200	7402
+2026-10-09T22:58:07Z	E1045	https://api.github.com/repos/HKUST-KnowComp/LogiDynamics/git/trees/main?recursive=1	200	4174
+2026-10-09T23:02:58Z	E2881	https://zenodo.org/api/records/19348694	200	3319
+2026-10-09T23:03:08Z	E2881	https://zenodo.org/records/19348694/preview/QMFOL.zip	200	15822
+2026-10-09T23:03:19Z	E3108	https://huggingface.co/api/datasets/epiq-ai-labs/corporatebench	200	4594
+2026-10-09T23:05:18Z	E5899	https://arxiv.org/html/2504.14757	200	344278
+2026-10-09T23:06:07Z	E0961	https://zenodo.org/api/records/14642612	200	5310
+2026-10-09T23:06:12Z	E0961	HEAD https://bit.ly/vlm_canvas_bugs-code	Location: https://github.com/asgaardlab/vlm_canvas_bugs-code	0
+2026-10-09T23:06:21Z	E0961	https://api.github.com/repos/asgaardlab/vlm_canvas_bugs-code	200	7373
+2026-10-09T23:06:25Z	E0961	https://api.github.com/repos/asgaardlab/vlm_canvas_bugs-code/git/trees/main?recursive=1	200	50122
+2026-10-09T23:09:58Z	E4142	http://export.arxiv.org/api/query?id_list=2609.18605,2608.12323&max_results=10	301	0
+2026-10-09T23:10:05Z	E4142	https://export.arxiv.org/api/query?id_list=2609.18605,2608.12323&max_results=10	200	6382
+2026-10-09T23:10:50Z	known-items	https://export.arxiv.org/api/query?id_list=2312.04350,2504.10415,2505.24760,2407.01725,2504.21798,2310.16049,2406.07815,2410.14752,2502.01100,2306.05836,2505.19641,2505.19914,2608.07899,2607.08093&max_results=20	200	37933
+2026-10-09T23:12:29Z	E4395	https://api.github.com/repos/Alpha-Innovator/ChartVLM	200 (GitHub redirects the repository to InternScience/ChartVLM)	7200
+2026-10-09T23:12:34Z	E4395	https://api.github.com/repos/InternScience/ChartVLM/git/trees/main?recursive=1	200	35263

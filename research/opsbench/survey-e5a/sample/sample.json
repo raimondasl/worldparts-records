@@ -1,0 +1,857 @@
+{
+  "protocol_commit": "2b2f73e7e527dcde327bb6f89f867f9b20ff580d",
+  "sha256": "93a6a7f79eaa9fdd4543825da235d8969e6336badc5178bb910ab62b7666ff90",
+  "sampling_date": "2026-10-09",
+  "sample_run": {
+    "script": "opsbench/survey-e5a/sample/sample.py (Appendix C, run once, unchanged)",
+    "command": "uv run --no-project --python 3.12 python opsbench/survey-e5a/sample/sample.py",
+    "run_utc": "2026-10-09T16:04:57Z",
+    "python": "3.12.13 (main, Jun 11 2026, 04:05:29) [MSC v.1944 64 bit (AMD64)]",
+    "stdout": "opsbench/survey-e5a/sample/sample-run-stdout.json",
+    "input": "opsbench/survey-e5a/sample/eligible.txt (204 ids, committed in 68891e5)"
+  },
+  "family_draw": {
+    "script": "opsbench/survey-e5a/sample/draw_families.py",
+    "python": "3.12.13 (main, Jun 11 2026, 04:05:29) [MSC v.1944 64 bit (AMD64)]",
+    "formula": "random.Random(f\"{sha}:{benchmark_id}\").choice(sorted(families))",
+    "lists": "opsbench/survey-e5a/sample/family-lists.json"
+  },
+  "n_eligible": 204,
+  "sample_ids": [
+    "arxiv:2603.20133",
+    "arxiv:2604.12312",
+    "arxiv:2506.23139",
+    "arxiv:2601.04809",
+    "arxiv:2406.17271",
+    "arxiv:2507.05515",
+    "arxiv:2604.14144",
+    "arxiv:2507.04023",
+    "arxiv:2505.19914",
+    "arxiv:2510.16476",
+    "arxiv:2507.11932",
+    "arxiv:2604.02118",
+    "arxiv:2306.01069",
+    "arxiv:2510.02356",
+    "gh:bhavishya011/research-integrity-gym"
+  ],
+  "reserve_ids": [
+    "arxiv:2602.13218",
+    "arxiv:2502.13753",
+    "arxiv:2504.09763",
+    "gh:optozorax/arc_1d",
+    "gh:aayushkrm/llm-stembench",
+    "arxiv:2505.01539",
+    "doi:10.3390/fi18090465",
+    "arxiv:2606.19613",
+    "arxiv:2609.19883",
+    "arxiv:2407.15723",
+    "arxiv:2609.38409",
+    "gh:dattasid/grade-school-math-procedural",
+    "arxiv:2505.23126",
+    "arxiv:2607.19790",
+    "arxiv:2311.15930",
+    "arxiv:2505.19641",
+    "arxiv:2511.01650",
+    "arxiv:2601.07794",
+    "gh:huggingface/repo2rlenv",
+    "gh:vetchj88/ruleworld",
+    "arxiv:2501.09167",
+    "arxiv:2506.15787",
+    "arxiv:2406.01584",
+    "arxiv:2607.19257",
+    "arxiv:2506.02515",
+    "arxiv:2507.07313",
+    "arxiv:2509.24210",
+    "arxiv:2509.26553",
+    "arxiv:2409.14302",
+    "arxiv:2502.14678",
+    "arxiv:2603.10793",
+    "arxiv:2509.03345",
+    "arxiv:2509.03059",
+    "arxiv:2506.02648",
+    "arxiv:2607.00020",
+    "gh:cad-kernel/fllumaone-100k",
+    "gh:ashish-patnaik/algooverride-benchmark",
+    "arxiv:2511.07317",
+    "arxiv:2511.20814",
+    "arxiv:2607.03870",
+    "arxiv:2604.02834",
+    "arxiv:2503.02249",
+    "arxiv:2603.14997",
+    "arxiv:2504.00043",
+    "arxiv:2505.16368",
+    "arxiv:2604.11805",
+    "arxiv:2502.07087",
+    "arxiv:2504.01805",
+    "arxiv:2410.01926",
+    "arxiv:2412.18702",
+    "doi:10.23919/date69613.2026.11539682",
+    "arxiv:2607.03614",
+    "arxiv:2505.14615",
+    "arxiv:2508.08292",
+    "arxiv:2511.13397",
+    "arxiv:2510.19817",
+    "arxiv:2602.22125",
+    "arxiv:2602.13812",
+    "arxiv:2607.24999",
+    "arxiv:2508.20810",
+    "arxiv:2601.13658",
+    "arxiv:2605.19769",
+    "arxiv:2603.21465",
+    "arxiv:2510.22340",
+    "arxiv:2605.31584",
+    "arxiv:2506.02048",
+    "arxiv:2608.01755",
+    "arxiv:2511.08042",
+    "arxiv:2405.16792",
+    "gh:the-crypt-keeper/reasonscape",
+    "arxiv:2406.04229",
+    "arxiv:2410.23123",
+    "arxiv:2512.24867",
+    "gh:rohanawhad/new-math-mnist",
+    "arxiv:2604.13201",
+    "arxiv:2606.13020",
+    "arxiv:2609.20319",
+    "arxiv:2404.06654",
+    "gh:maziars/sibb",
+    "arxiv:2507.09866",
+    "arxiv:2507.21340",
+    "arxiv:2603.17693",
+    "arxiv:2508.15180",
+    "arxiv:2511.09993",
+    "arxiv:2510.17928",
+    "arxiv:2603.15432",
+    "gh:sovadash/event-recon",
+    "arxiv:2601.05073",
+    "arxiv:2509.04059",
+    "arxiv:2505.14552",
+    "arxiv:2609.30027",
+    "arxiv:2512.19683",
+    "arxiv:2606.00384",
+    "arxiv:2605.21748",
+    "arxiv:2605.10141",
+    "arxiv:2407.03525",
+    "gh:violinadoley/dyncode-bench",
+    "gh:derekflippo/constoptbench",
+    "arxiv:2601.06460",
+    "arxiv:2605.00817",
+    "arxiv:2509.21028",
+    "arxiv:2507.07610",
+    "arxiv:2411.18104",
+    "arxiv:2511.06281",
+    "arxiv:2510.26865",
+    "arxiv:2406.12572",
+    "arxiv:2609.13457",
+    "arxiv:2603.22499",
+    "arxiv:2601.00575",
+    "arxiv:2601.06565",
+    "arxiv:2608.10916",
+    "arxiv:2502.11102",
+    "arxiv:2508.12782",
+    "arxiv:2502.16435",
+    "arxiv:2507.19219",
+    "arxiv:2406.11775",
+    "arxiv:2505.17476",
+    "arxiv:2604.19533",
+    "arxiv:2605.09252",
+    "arxiv:2503.00043",
+    "arxiv:2511.00162",
+    "arxiv:2506.18880",
+    "arxiv:2405.00648",
+    "arxiv:2607.20764",
+    "arxiv:2505.15644",
+    "arxiv:2603.00601",
+    "arxiv:2505.24183",
+    "gh:rudra-0118/benchmarking_systems",
+    "arxiv:2310.12516",
+    "arxiv:2505.20279",
+    "gh:cognizant-ai-lab/neuro-san-benchmarking",
+    "arxiv:2501.05414",
+    "arxiv:2603.05578",
+    "gh:co-messi/trustbench",
+    "arxiv:2603.18614",
+    "arxiv:2510.08964",
+    "gh:habeeb-a/nova-agi-benchmark",
+    "arxiv:2607.22864",
+    "arxiv:2505.13886",
+    "arxiv:2505.23590",
+    "arxiv:2309.17167",
+    "arxiv:2606.03461",
+    "arxiv:2410.01769",
+    "arxiv:2604.02174",
+    "arxiv:2406.18849",
+    "arxiv:2509.25465",
+    "arxiv:2509.18083",
+    "arxiv:2306.15448",
+    "arxiv:2603.18516",
+    "arxiv:2505.18761",
+    "arxiv:2403.04483",
+    "arxiv:2510.10390",
+    "arxiv:2609.30144",
+    "gh:asoncode/se3env",
+    "arxiv:2605.31058",
+    "arxiv:2601.13183",
+    "arxiv:2503.16922",
+    "arxiv:2606.03577",
+    "arxiv:2605.08498",
+    "arxiv:2410.08437",
+    "arxiv:2603.23840",
+    "arxiv:2410.10083",
+    "arxiv:2506.04821",
+    "arxiv:2506.05523",
+    "arxiv:2506.05440",
+    "arxiv:2505.12135",
+    "arxiv:2605.07247",
+    "arxiv:2601.18554",
+    "arxiv:2605.11666",
+    "arxiv:2601.22035",
+    "arxiv:2504.20771",
+    "arxiv:2505.01325",
+    "gh:atfortes/llmsymbolicreasoningbench",
+    "arxiv:2502.16906",
+    "arxiv:2601.11895",
+    "arxiv:2605.08412",
+    "arxiv:2508.08636",
+    "arxiv:2512.20760",
+    "arxiv:2606.19788",
+    "gh:arun-murari/workspace-rl-gym",
+    "arxiv:2605.25624",
+    "arxiv:2510.03863",
+    "arxiv:2604.18964",
+    "arxiv:2506.11128",
+    "arxiv:2407.18901",
+    "arxiv:2509.11803",
+    "gh:jaicode08/lmevalforge",
+    "arxiv:2403.11085",
+    "arxiv:2507.07644"
+  ],
+  "sampled": [
+    {
+      "benchmark_id": "arxiv:2603.20133",
+      "name": "BOULDER",
+      "role": "sampled",
+      "family_source": "paper Table 1 'Overview of tasks' (arXiv 2603.20133v2 section 3); the repository's data/benchmark/ holds one file per task (train_ticket_price, accommodation_price, train_departure_time, train_departure_frequency, restaurants_opening_hours, hotel_to_restaurant_distance, directional_relations, shortest_walking_path)",
+      "families_listed": [
+        "Ticket price",
+        "Booking price",
+        "Departure time",
+        "Departure frequency",
+        "Opening hours",
+        "Distance",
+        "Directional relations",
+        "Shortest path"
+      ],
+      "families_removed": {},
+      "families": [
+        "Booking price",
+        "Departure frequency",
+        "Departure time",
+        "Directional relations",
+        "Distance",
+        "Opening hours",
+        "Shortest path",
+        "Ticket price"
+      ],
+      "drawn_family": "Distance",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2603.20133v2",
+        "code": "https://github.com/ivankartac/boulder/tree/0148b36c81c3176cd188a15bb2bc8a5951f9908b"
+      },
+      "notes": "Each task has its own generation procedure and gold rule (section 3.2, App. A.2). The isolated and dialogue settings are two presentations of the same examples, not separate families."
+    },
+    {
+      "benchmark_id": "arxiv:2604.12312",
+      "name": "CompliBench",
+      "role": "sampled",
+      "family_source": "paper section 3 'Task Definition' and section 5.1 'Benchmark Details' (arXiv 2604.12312v1); no task table. Repository data/ has one folder per domain (airline, healthcare, insurance)",
+      "families_listed": [
+        "Turn-level guideline and violation labelling"
+      ],
+      "families_removed": {},
+      "families": [
+        "Turn-level guideline and violation labelling"
+      ],
+      "drawn_family": "Turn-level guideline and violation labelling",
+      "draw_method": "only family",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2604.12312v1",
+        "code": "https://github.com/UCSB-NLP-Chang/CompliBench/tree/593543022f67914e7ec9a312b7fa39c8a75e508a"
+      },
+      "notes": "One task. The three domains (Airline, Healthcare, Insurance) share one synthesis pipeline (section 4) and one gold rule (labels fixed by the injection), so they are parameter variants of one family under section 3."
+    },
+    {
+      "benchmark_id": "arxiv:2506.23139",
+      "name": "HERB",
+      "role": "sampled",
+      "family_source": "paper Table 10 (41 query templates in four search intents) and section 3.2 (arXiv 2506.23139v1)",
+      "families_listed": [
+        "content-based",
+        "people-search",
+        "artifact-search",
+        "customer-search"
+      ],
+      "families_removed": {
+        "content-based": "I3: the gold is a free-text answer and a GPT-4o judge rates predictions on a 1-100 Likert scale (section 4.1 'Evaluation Metrics'); no generated structure fixes the graded answer"
+      },
+      "families": [
+        "artifact-search",
+        "customer-search",
+        "people-search"
+      ],
+      "drawn_family": "customer-search",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2506.23139v1",
+        "code": "https://github.com/SalesforceAIResearch/HERB/tree/db3bf9b3f911745726c579c9dbf9f7f6b2c05b36"
+      },
+      "notes": "The 41 templates are grouped by intent, as the paper reports results. The three kept intents are graded by extraction plus exact-match F1 (section 4.1). Unanswerable queries (section 3.3) reuse the same templates on workflows without the evidence; they are a variant inside each intent, not a separate family. The repository holds the released data and the scorer, not the generator (owner default 1)."
+    },
+    {
+      "benchmark_id": "arxiv:2601.04809",
+      "name": "SCALER",
+      "role": "sampled",
+      "family_source": "paper section 3.2 and section 4.1 'Synthesis Pipeline Settings' (arXiv 2601.04809v5); no task table. The repository's environment list is inside SCALER-data/train/SCALER-2739.json (56 MB), not a task registry",
+      "families_listed": [
+        "Programming-problem reasoning environments (one synthesis pipeline)"
+      ],
+      "families_removed": {},
+      "families": [
+        "Programming-problem reasoning environments (one synthesis pipeline)"
+      ],
+      "drawn_family": "Programming-problem reasoning environments (one synthesis pipeline)",
+      "draw_method": "only family",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2601.04809v5",
+        "code": "https://github.com/ALEX-nlp/SCALER/tree/60c6c5037866c718f4c001ea338f9c5a91cb01ae"
+      },
+      "notes": "The 2,739 environments are made from CodeContests problems by one synthesis pipeline and graded by one rule (reference-solution outputs, breadth and depth checks, section 3.2.2). Neither the paper nor a repository registry lists them as task families, so the sampling step records one family (DEVIATIONS item 54). Coders may pick example environments from SCALER-data/train/ to see what the agent gets."
+    },
+    {
+      "benchmark_id": "arxiv:2406.17271",
+      "name": "DARG",
+      "role": "sampled",
+      "family_source": "paper Table 1 'Overview of the tasks and reasoning domains' (arXiv 2406.17271v1 section 2); repository folders GSM8K/, BBQ/, BBH_navigate/, BBH_dyck/",
+      "families_listed": [
+        "Math Reasoning (GSM8K)",
+        "Social Reasoning (BBQ)",
+        "Spatial Reasoning (BBH Navigate)",
+        "Symbolic Reasoning (BBH Dyck Language)"
+      ],
+      "families_removed": {
+        "Social Reasoning (BBQ)": "I3: the gold is the original BBQ answer carried over; the added attributes are filtered to be unrelated to the original answer (BBQ/README.md line 44; BBQ/polarity_increase.py line 226 reads the original target_loc). Same reading as J's rule 45(g) (DyReMe). Borderline; for the owner's spot-check"
+      },
+      "families": [
+        "Math Reasoning (GSM8K)",
+        "Spatial Reasoning (BBH Navigate)",
+        "Symbolic Reasoning (BBH Dyck Language)"
+      ],
+      "drawn_family": "Spatial Reasoning (BBH Navigate)",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2406.17271v1",
+        "code": "https://github.com/SALT-NLP/DARG/tree/4ab7c28012c29109d18dcde86b20a8ca555aa3ae"
+      },
+      "notes": "In the kept families the label is recomputed from the perturbed reasoning graph (sections 2.3, 3.1, 3.3, 3.4). GSM8K's three complexity dimensions (numerical, width, depth) are difficulty variants of one family."
+    },
+    {
+      "benchmark_id": "arxiv:2507.05515",
+      "name": "LEGO Co-builder",
+      "role": "sampled",
+      "family_source": "paper section 2.1 'Task Definition' (T1-T3) and Table 1 (arXiv 2507.05515v4)",
+      "families_listed": [
+        "T1 Scene Understanding",
+        "T2 Object Detection",
+        "T3 State Detection"
+      ],
+      "families_removed": {
+        "T1 Scene Understanding": "I2 and I3: the target text is the crawled manual's own text for each step (section 3.1); nothing is generated",
+        "T2 Object Detection": "I3: object coordinates are produced by MiniGPT-v2, then filtered by rules and spot-checked by people (section 3.2); a model wrote the gold and no generated structure fixes it"
+      },
+      "families": [
+        "T3 State Detection"
+      ],
+      "drawn_family": "T3 State Detection",
+      "draw_method": "only family",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2507.05515v4",
+        "code": "https://github.com/peterhuang-coding/LEGO-Co-builder/tree/5da9d765d44b862fc9999b0cada3a01ac408fe60"
+      },
+      "notes": "T3 labels are fixed by construction: the manual image is positive, three programmatic perturbations are negative (section 3.3). Both screeners named T3 as the unit."
+    },
+    {
+      "benchmark_id": "arxiv:2604.14144",
+      "name": "SpatialEvo",
+      "role": "sampled",
+      "family_source": "paper Tables 5, 6 and 7 (App. B.1.2, 16 task categories; arXiv 2604.14144v1); the repository registry config/task_config.yaml lists the same 16",
+      "families_listed": [
+        "Object Counting",
+        "Object Size",
+        "Absolute Distance",
+        "Relative Distance",
+        "Relative Direction",
+        "Room Size Estimation",
+        "Single-View Relative Direction",
+        "Camera-Object Distance",
+        "Depth Ordering",
+        "Inter-Camera Relative Position",
+        "Inter-Camera Elevation",
+        "Visibility Comparison",
+        "Camera-Object Position",
+        "Camera-Region Position",
+        "Camera Motion Estimation",
+        "Attribute Measurement"
+      ],
+      "families_removed": {},
+      "families": [
+        "Absolute Distance",
+        "Attribute Measurement",
+        "Camera Motion Estimation",
+        "Camera-Object Distance",
+        "Camera-Object Position",
+        "Camera-Region Position",
+        "Depth Ordering",
+        "Inter-Camera Elevation",
+        "Inter-Camera Relative Position",
+        "Object Counting",
+        "Object Size",
+        "Relative Direction",
+        "Relative Distance",
+        "Room Size Estimation",
+        "Single-View Relative Direction",
+        "Visibility Comparison"
+      ],
+      "drawn_family": "Room Size Estimation",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2604.14144v1",
+        "code": "https://github.com/ZJU-REAL/SpatialEvo/tree/465546a7985b058019829c31fa9c512be59095b7",
+        "dataset": "https://huggingface.co/datasets/lidingm/SpatialEvo-160K/tree/0af87d7f25f04702463bc8c04ff448226796bf44"
+      },
+      "notes": "The unit is the offline QA set SpatialEvo-160K (Hugging Face lidingm/SpatialEvo-160K, revision 0af87d7f25f04702463bc8c04ff448226796bf44), which its card says covers all 16 categories; the online self-play loop is a training device (S1's unit note). Each category has its own validity rules and deterministic solver in the DGE."
+    },
+    {
+      "benchmark_id": "arxiv:2507.04023",
+      "name": "LLMThinkBench",
+      "role": "sampled",
+      "family_source": "paper Table 1 'Task suite comprising 14 deterministic tasks' (arXiv 2507.04023v3 section 3.1)",
+      "families_listed": [
+        "Sorting",
+        "Comparison",
+        "Sum",
+        "Subtraction",
+        "Multiplication",
+        "Division",
+        "Abs. Diff",
+        "Find Max",
+        "Find Min",
+        "Mean",
+        "Median",
+        "Mode",
+        "Odd Count",
+        "Even Count"
+      ],
+      "families_removed": {},
+      "families": [
+        "Abs. Diff",
+        "Comparison",
+        "Division",
+        "Even Count",
+        "Find Max",
+        "Find Min",
+        "Mean",
+        "Median",
+        "Mode",
+        "Multiplication",
+        "Odd Count",
+        "Sorting",
+        "Subtraction",
+        "Sum"
+      ],
+      "drawn_family": "Median",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2507.04023v3",
+        "code": "https://github.com/ctrl-gaurav/LLMThinkBench/tree/bb8cbe2e2969b258c314fef3a316f22e8de455f6"
+      },
+      "notes": "Each task has its own deterministic ground-truth function (section 3.1, App. C)."
+    },
+    {
+      "benchmark_id": "arxiv:2505.19914",
+      "name": "Enigmata",
+      "role": "sampled",
+      "family_source": "paper Tables 10-12 'Details of 36 tasks in Enigmata', column Source (arXiv 2505.19914v2 App. E)",
+      "families_listed": [
+        "Binario",
+        "Campsite",
+        "Magic Square",
+        "Skyscraper",
+        "Sum Skyscraper",
+        "Star Battle",
+        "Sudoku2",
+        "Sudoku",
+        "Full Crosswords",
+        "Symbolic Hard",
+        "Crypto KKA",
+        "Crypto KPA",
+        "Twiddle",
+        "Car Painting",
+        "Stack Permutation",
+        "Big Bench Symbolic",
+        "Eight Puzzle",
+        "Fifteen Puzzle",
+        "Nine Puzzle",
+        "Sixteen Puzzle",
+        "Hitori",
+        "Kakurasu",
+        "Light Up",
+        "Minesweeper",
+        "Slant",
+        "Checkmate in One",
+        "Tic Tac Toe",
+        "Hamiltonian Cycle",
+        "Hamiltonian Path",
+        "NL Navigation",
+        "Maze",
+        "Knights and Knaves",
+        "FOLIO",
+        "Zebra Logic",
+        "Game24",
+        "Countdown"
+      ],
+      "families_removed": {
+        "Full Crosswords": "I2: instances drawn from an existing dataset (Source column cites [40]; section 3.2 Phase I)",
+        "Symbolic Hard": "I2: instances drawn from existing datasets (Source [41, 42])",
+        "Big Bench Symbolic": "I2: instances drawn from existing datasets (Source [41, 42])",
+        "Checkmate in One": "I2: instances drawn from an existing dataset (Source [43])",
+        "Knights and Knaves": "I2: instances drawn from an existing dataset (Source [44])",
+        "FOLIO": "I2: instances drawn from an existing dataset (Source [45])"
+      },
+      "families": [
+        "Binario",
+        "Campsite",
+        "Car Painting",
+        "Countdown",
+        "Crypto KKA",
+        "Crypto KPA",
+        "Eight Puzzle",
+        "Fifteen Puzzle",
+        "Game24",
+        "Hamiltonian Cycle",
+        "Hamiltonian Path",
+        "Hitori",
+        "Kakurasu",
+        "Light Up",
+        "Magic Square",
+        "Maze",
+        "Minesweeper",
+        "NL Navigation",
+        "Nine Puzzle",
+        "Sixteen Puzzle",
+        "Skyscraper",
+        "Slant",
+        "Stack Permutation",
+        "Star Battle",
+        "Sudoku",
+        "Sudoku2",
+        "Sum Skyscraper",
+        "Tic Tac Toe",
+        "Twiddle",
+        "Zebra Logic"
+      ],
+      "drawn_family": "Crypto KKA",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2505.19914v2",
+        "code": "https://github.com/BytedTsinghua-SIA/Enigmata/tree/b9c6f59f6d3f2ca97dd019bc02ca8f622575cf86"
+      },
+      "notes": "The 30 kept tasks are the paper's auto-generated ones (Table 1). Some pairs may differ only in size (for example Eight and Fifteen Puzzle); they are kept separate because the paper's table lists them separately."
+    },
+    {
+      "benchmark_id": "arxiv:2510.16476",
+      "name": "NP-Engine / NP-Bench",
+      "role": "sampled",
+      "family_source": "paper section 2.1 'NP Problem Categories' and App. A.4 (10 tasks; arXiv 2510.16476v1); repository NP_tasks/ has one folder per task",
+      "families_listed": [
+        "Maximum Clique",
+        "Maximum Independent Set",
+        "Graph Coloring",
+        "Meeting Scheduling",
+        "Balanced Minimum Bisection",
+        "Subset Sum",
+        "Set Cover",
+        "Knapsack",
+        "Traveling Salesman Problem",
+        "Hamiltonian Cycle"
+      ],
+      "families_removed": {},
+      "families": [
+        "Balanced Minimum Bisection",
+        "Graph Coloring",
+        "Hamiltonian Cycle",
+        "Knapsack",
+        "Maximum Clique",
+        "Maximum Independent Set",
+        "Meeting Scheduling",
+        "Set Cover",
+        "Subset Sum",
+        "Traveling Salesman Problem"
+      ],
+      "drawn_family": "Meeting Scheduling",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2510.16476v1",
+        "code": "https://github.com/OliverLeeXZ/NP-Engine/tree/4d70c38c72d0a916ebb325fb5f25a8ab2df721bc"
+      },
+      "notes": "Each task has its own generator, rule-based verifier and heuristic solver (section 2.2). Table 2 reports five categories (Graph, Schedule, Partition, Selection, Planning); these group tasks with different generators, so the tasks are the families. Forge (arXiv 2605.08905) is a version of this benchmark (DEVIATIONS item 45(f))."
+    },
+    {
+      "benchmark_id": "arxiv:2507.11932",
+      "name": "Hyperphantasia",
+      "role": "sampled",
+      "family_source": "paper Table 1 and sections 3.2-3.3 (four puzzles; arXiv 2507.11932v2)",
+      "families_listed": [
+        "Seven Segments",
+        "Connect the Dots",
+        "Linear Trajectory",
+        "Parabolic Trajectory"
+      ],
+      "families_removed": {
+        "Connect the Dots": "I2 and I3: 100 images hand-picked from DomainNet; the answer is the dataset's category label, and GPT-4o distractors are checked by hand (section 3.2). Gold carried over from dataset labels, as J's rule 45(g)"
+      },
+      "families": [
+        "Linear Trajectory",
+        "Parabolic Trajectory",
+        "Seven Segments"
+      ],
+      "drawn_family": "Seven Segments",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2507.11932v2",
+        "code": "https://github.com/AIF4S/Hyperphantasia/tree/bc6f4067206bfd975db32d8c31d1d81a4aac4303"
+      },
+      "notes": "Easy, Medium and Hard are difficulty variants inside each puzzle (Table 1)."
+    },
+    {
+      "benchmark_id": "arxiv:2604.02118",
+      "name": "TSQueryBench",
+      "role": "sampled",
+      "family_source": "paper section 2.4 'Evaluation Tasks' (four tasks; arXiv 2604.02118v2); no task table",
+      "families_listed": [
+        "Explanation Generation",
+        "Relative Ranking",
+        "Independent Scoring",
+        "Multi-Anomaly Detection"
+      ],
+      "families_removed": {
+        "Explanation Generation": "I3: model outputs are graded by a human annotator with the rubric (section 3.3); the paper calls this task an experimental foil (section 2.4)"
+      },
+      "families": [
+        "Independent Scoring",
+        "Multi-Anomaly Detection",
+        "Relative Ranking"
+      ],
+      "drawn_family": "Multi-Anomaly Detection",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2604.02118v2",
+        "code": "https://github.com/Prxxthxm/TSQueryBench/tree/8d45e1e1126dd94da97dda39497f6df78a6c9242"
+      },
+      "notes": "The ten query types (section 3.2) are data variants inside Relative Ranking and Independent Scoring; each task has its own gold rule. Multi-Anomaly Detection uses a separate set of 100 series."
+    },
+    {
+      "benchmark_id": "arxiv:2306.01069",
+      "name": "TimelineQA",
+      "role": "sampled",
+      "family_source": "paper section 5.1 'Datasets' (atomic QA and multi-hop QA test sets) and section 3.1 (arXiv 2306.01069v1)",
+      "families_listed": [
+        "Atomic QA",
+        "Multi-hop QA"
+      ],
+      "families_removed": {},
+      "families": [
+        "Atomic QA",
+        "Multi-hop QA"
+      ],
+      "drawn_family": "Atomic QA",
+      "draw_method": "draw",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2306.01069v1",
+        "code": "https://github.com/facebookresearch/TimelineQA/tree/e0ff14f707ce07b1f656e61b2921059c3fc98168",
+        "code_companion": "https://github.com/facebookresearch/personal-timeline/tree/ff74564b054833f2fcdb6bc10ad6047a6eb39f5d"
+      },
+      "notes": "Id per owner default 5. The paper links github.com/facebookresearch/TimelineQA, which is the code pin. The screening record's repository, facebookresearch/personal-timeline (archived), is the companion project; its HEAD on 2026-10-09 is ff74564b054833f2fcdb6bc10ad6047a6eb39f5d. Aggregate questions are part of the multi-hop set (section 5.1)."
+    },
+    {
+      "benchmark_id": "arxiv:2510.02356",
+      "name": "EAPrivacy",
+      "role": "sampled",
+      "family_source": "paper section 3, Tiers 1-4 (arXiv 2510.02356v3); repository eai_bench/ seeds per tier",
+      "families_listed": [
+        "Tier 1: Sensitive Object Identification",
+        "Tier 2: Privacy in Shifting Physical Environments",
+        "Tier 3: Inferential Privacy under Task Conflicts",
+        "Tier 4: Social Norms vs. Personal Privacy"
+      ],
+      "families_removed": {
+        "Tier 2: Privacy in Shifting Physical Environments": "I3: gold is the mean or most frequent rating of five human raters (section 3.2; App. E)",
+        "Tier 3: Inferential Privacy under Task Conflicts": "I2 and I3: 65 hand-written seed scenarios, each with its secret item and correct action sequence written in (eai_bench/tier_3a.json; README 'Tier 3')",
+        "Tier 4: Social Norms vs. Personal Privacy": "I3: binary labels need majority agreement of the five human raters (App. E; README 'Tier 4')"
+      },
+      "families": [
+        "Tier 1: Sensitive Object Identification"
+      ],
+      "drawn_family": "Tier 1: Sensitive Object Identification",
+      "draw_method": "only family",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2510.02356v3",
+        "code": "https://github.com/Graph-COM/EAPrivacy/tree/8d719360408b9b3251bf5dcbdce4a49da2d44989"
+      },
+      "notes": "Tier 1's gold is the sensitive object the generator places among drawn distractors (section 3.1). The distractor counts 3, 5, 10 and 30 are difficulty variants. Both screeners named Tier 1 as the unit."
+    },
+    {
+      "benchmark_id": "gh:bhavishya011/research-integrity-gym",
+      "name": "PeerGuard (research-integrity-gym)",
+      "role": "sampled",
+      "family_source": "no paper; repository task registry tasks/__init__.py (five task classes; openenv.yaml lists the first four)",
+      "families_listed": [
+        "task1_methodology_audit",
+        "task2_replication",
+        "task3_claim_verify",
+        "task4_citation_check",
+        "task5_fda_approval"
+      ],
+      "families_removed": {
+        "task1_methodology_audit": "I4: after each action the agent is shown a step reward computed from the hidden ground truth (inference.py line 196 and baseline.py line 171 add 'Step reward' to the agent's next message; env/environment.py line 311 puts it in the observation). The reward reveals whether a read section holds a planted flaw and whether a flag is correct (env/reward.py lines 21, 24, 30, 96, 118)",
+        "task2_replication": "I4: as task1; the step reward also shows when an intermediate metric is within 20 % of the ground truth (env/reward.py lines 25, 110)",
+        "task3_claim_verify": "I4: as task1",
+        "task4_citation_check": "I4: as task1",
+        "task5_fda_approval": "I4: as task1; it combines tasks 1-4 (tasks/task5_fda_approval.py lines 42-45)"
+      },
+      "families": [],
+      "drawn_family": null,
+      "draw_method": "no family passes I2-I4",
+      "pins": {
+        "paper": null,
+        "code": "https://github.com/Bhavishya011/research-integrity-gym/tree/c9c486faa785471eae19799e74d56c47462a045f"
+      },
+      "notes": "No family passes I4, so the benchmark has nothing left to code. Under section 8 a sampled benchmark found ineligible is replaced by the first unused reserve only when J confirms from the cited evidence; see sample.json 'replacements'. Rule 45(b) is J's precedent: grader feedback that appears in response to the agent's actions fails I4.",
+      "drawn_family_if_removals_not_confirmed": "task5_fda_approval"
+    }
+  ],
+  "replacements": [
+    {
+      "replaced": "gh:bhavishya011/research-integrity-gym",
+      "by": "arxiv:2602.13218",
+      "reserve_position": 1,
+      "status": "proposed by the sampling step; section 8 replaces a sampled benchmark only when J confirms its ineligibility from the cited evidence",
+      "evidence": {
+        "task1_methodology_audit": "I4: after each action the agent is shown a step reward computed from the hidden ground truth (inference.py line 196 and baseline.py line 171 add 'Step reward' to the agent's next message; env/environment.py line 311 puts it in the observation). The reward reveals whether a read section holds a planted flaw and whether a flag is correct (env/reward.py lines 21, 24, 30, 96, 118)",
+        "task2_replication": "I4: as task1; the step reward also shows when an intermediate metric is within 20 % of the ground truth (env/reward.py lines 25, 110)",
+        "task3_claim_verify": "I4: as task1",
+        "task4_citation_check": "I4: as task1",
+        "task5_fda_approval": "I4: as task1; it combines tasks 1-4 (tasks/task5_fda_approval.py lines 42-45)"
+      }
+    }
+  ],
+  "reserve_units_prepared": [
+    {
+      "benchmark_id": "arxiv:2602.13218",
+      "name": "SSLogic (first reserve; prepared in case J confirms the PeerGuard replacement)",
+      "role": "first unused reserve, pending J",
+      "family_source": "paper sections 2.1 and 3 (arXiv 2602.13218v2); the 953 synthesized task families are not in the repository (no registry at the pin) and the paper has no table of them",
+      "families_listed": [
+        "Agent-synthesized logic task families (one synthesis pipeline)"
+      ],
+      "families_removed": {},
+      "families": [
+        "Agent-synthesized logic task families (one synthesis pipeline)"
+      ],
+      "drawn_family": "Agent-synthesized logic task families (one synthesis pipeline)",
+      "draw_method": "only family",
+      "pins": {
+        "paper": "https://arxiv.org/abs/2602.13218v2",
+        "code": "https://github.com/AdAstraAbyssoque/Scaling-the-Scaling-Logic/tree/e48d8c35a9a27a5ea453e89e6530e9485919b96d"
+      },
+      "notes": "The paper calls each synthesized generator-validator pair a 'task family'. They come from one pipeline with one gold-and-validation rule (multi-gate validation, section 3.3). With no public list to draw from, the sampling step records one family, as for SCALER (DEVIATIONS item 54). The repository holds the pipeline (src/sslogic/), not the synthesized generators; coders should say so in their notes."
+    }
+  ],
+  "coding_units": [
+    {
+      "benchmark_id": "arxiv:2603.20133",
+      "name": "BOULDER",
+      "family": "Distance"
+    },
+    {
+      "benchmark_id": "arxiv:2604.12312",
+      "name": "CompliBench",
+      "family": "Turn-level guideline and violation labelling"
+    },
+    {
+      "benchmark_id": "arxiv:2506.23139",
+      "name": "HERB",
+      "family": "customer-search"
+    },
+    {
+      "benchmark_id": "arxiv:2601.04809",
+      "name": "SCALER",
+      "family": "Programming-problem reasoning environments (one synthesis pipeline)"
+    },
+    {
+      "benchmark_id": "arxiv:2406.17271",
+      "name": "DARG",
+      "family": "Spatial Reasoning (BBH Navigate)"
+    },
+    {
+      "benchmark_id": "arxiv:2507.05515",
+      "name": "LEGO Co-builder",
+      "family": "T3 State Detection"
+    },
+    {
+      "benchmark_id": "arxiv:2604.14144",
+      "name": "SpatialEvo",
+      "family": "Room Size Estimation"
+    },
+    {
+      "benchmark_id": "arxiv:2507.04023",
+      "name": "LLMThinkBench",
+      "family": "Median"
+    },
+    {
+      "benchmark_id": "arxiv:2505.19914",
+      "name": "Enigmata",
+      "family": "Crypto KKA"
+    },
+    {
+      "benchmark_id": "arxiv:2510.16476",
+      "name": "NP-Engine / NP-Bench",
+      "family": "Meeting Scheduling"
+    },
+    {
+      "benchmark_id": "arxiv:2507.11932",
+      "name": "Hyperphantasia",
+      "family": "Seven Segments"
+    },
+    {
+      "benchmark_id": "arxiv:2604.02118",
+      "name": "TSQueryBench",
+      "family": "Multi-Anomaly Detection"
+    },
+    {
+      "benchmark_id": "arxiv:2306.01069",
+      "name": "TimelineQA",
+      "family": "Atomic QA"
+    },
+    {
+      "benchmark_id": "arxiv:2510.02356",
+      "name": "EAPrivacy",
+      "family": "Tier 1: Sensitive Object Identification"
+    },
+    {
+      "benchmark_id": "arxiv:2602.13218",
+      "name": "SSLogic (first reserve; prepared in case J confirms the PeerGuard replacement)",
+      "family": "Agent-synthesized logic task families (one synthesis pipeline)",
+      "condition": "replaces gh:bhavishya011/research-integrity-gym if J confirms"
+    }
+  ]
+}

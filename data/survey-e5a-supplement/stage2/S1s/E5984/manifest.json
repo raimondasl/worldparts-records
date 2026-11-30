@@ -1,0 +1,38 @@
+{
+ "group": "E5984",
+ "started": "2026-10-09T20:29:06+00:00",
+ "anonymous_links": [],
+ "arxiv_from": "S1s, from the entry (checked against the fetched title)",
+ "paper": {
+  "arxiv": "2502.14678",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2502.14678",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5984\\paper-2502.14678.html"
+ },
+ "arxiv_all": [
+  "2502.14678"
+ ],
+ "repo_candidates": [
+  "McGill-NLP/CHASE",
+  "gkamradt/LLMTest_NeedleInAHaystack"
+ ],
+ "repos": [
+  {
+   "repo": "McGill-NLP/CHASE",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5984\\repo-McGill-NLP__CHASE-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5984\\repo-McGill-NLP__CHASE-page.html",
+   "page_final_url": "https://github.com/McGill-NLP/CHASE"
+  },
+  {
+   "repo": "gkamradt/LLMTest_NeedleInAHaystack",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5984\\repo-gkamradt__LLMTest_NeedleInAHaystack-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5984\\repo-gkamradt__LLMTest_NeedleInAHaystack-page.html",
+   "page_final_url": "https://github.com/gkamradt/needle-in-a-haystack"
+  }
+ ],
+ "finished": "2026-10-09T20:29:12+00:00"
+}

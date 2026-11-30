@@ -1,0 +1,3433 @@
+{
+ "inputs": {
+  "files": {
+   "note": "702e25cda6f824752663e127e768d9ef6e2e3a557b0b5eee76b89004cb61bdd6",
+   "boxes": "42c5c5d7f3ed95daa0836348f5cd38c2a6f5fe4a43918f914f70d48f3bf65840",
+   "cited": "ee9ced11242564a58606a24e293fe05f7ed600150082a3c3a18c02bcd58bb034",
+   "documented": "16c2f49f6ec0419ac41737c9fa1f7c773469f5016f937db8c111db5aa0896bab",
+   "families": "5c0666fce37fc3319cf0cdc89812047fed94f8c5f4c087fb85b0238202ee0839",
+   "submin": "1337f3465a80bce42a755108fefa6beae26ca89c45b391769dfd3efa9f7aa1f3",
+   "item7": "ff355e067813ed1db506e4c13235d6e71ad3ca42f2dd4297ab0988fb4cbe6495"
+  },
+  "expect": {
+   "code": "9dedfe61b2bbf4534c9d1288d76480abb6d535027950933f41b791dfa1e1368a",
+   "families": "5c0666fce37fc3319cf0cdc89812047fed94f8c5f4c087fb85b0238202ee0839",
+   "documented": "16c2f49f6ec0419ac41737c9fa1f7c773469f5016f937db8c111db5aa0896bab",
+   "cited": "ee9ced11242564a58606a24e293fe05f7ed600150082a3c3a18c02bcd58bb034",
+   "note": "702e25cda6f824752663e127e768d9ef6e2e3a557b0b5eee76b89004cb61bdd6",
+   "boxes": "42c5c5d7f3ed95daa0836348f5cd38c2a6f5fe4a43918f914f70d48f3bf65840",
+   "submin": "1337f3465a80bce42a755108fefa6beae26ca89c45b391769dfd3efa9f7aa1f3",
+   "item7": "ff355e067813ed1db506e4c13235d6e71ad3ca42f2dd4297ab0988fb4cbe6495",
+   "note_commit": "fcc6faebc3e722d8e857ada4ca987cbdef62b940"
+  },
+  "problems": [],
+  "cited_wide_equals_aa": true
+ },
+ "draws": {
+  "d1": {
+   "runs": [
+    {
+     "folder": "D:/worldparts-data/labeller/runs/cited-D1",
+     "setup": {
+      "hard": [],
+      "soft": [
+       "imports: 19 offered; the record's import entries: 19 (19 imported)"
+      ],
+      "fail_kind": null
+     },
+     "verify": {
+      "written": 13,
+      "failed": [],
+      "missing": [],
+      "junk": [],
+      "absent": []
+     },
+     "classes": {
+      "power_0.10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln3": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      }
+     },
+     "leak": {
+      "ran": false,
+      "note": "no leak step: leak_present is false",
+      "margins": {
+       "power_0.10": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false)"
+       },
+       "ln3": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false)"
+       },
+       "ln10": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false)"
+       }
+      },
+      "candidates": [],
+      "flags": [],
+      "unfinished": []
+     },
+     "defects12": {
+      "defect1": "6 of the 19 imports recorded as imported have no hypothesis row: 6 are not stage-0 sensor-fault fits, so defect 1 cannot drop them (I728e0973H04 KL 3.818e+07, Iccebb492H04 KL 3.818e+07, I4461942fH16bufhiT- KL 0.01476, I873e6b9bH16bufhiT KL 0.01473, I959ff9baH04 KL 3.726e+07, Ifebd7815H19bufhi KL 0.004118); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether they entered the rows cannot be told from the record)",
+      "defect2": "did not act at 1 (the candidate's fault in S was not at c+ or c-, so the refit was needed); cannot be told at 2 (own_search/air_entrainment/hi: the candidate's row H19 (s4) is not among the record's rows; own_search/air_entrainment/lo: the candidate's row H19 (s4) is not among the record's rows; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)"
+     },
+     "labels": {
+      "power_0.10": {
+       "status": "interior (cited)",
+       "text": "interior in the cited reading (world 0 passes the cited_narrow test)",
+       "flags": []
+      },
+      "ln3": {
+       "status": "interior (cited)",
+       "text": "interior in the cited reading (world 0 passes the cited_narrow test)",
+       "flags": []
+      },
+      "ln10": {
+       "status": "interior (cited)",
+       "text": "interior in the cited reading (world 0 passes the cited_narrow test)",
+       "flags": []
+      }
+     },
+     "claim": {
+      "line1": "in (world 0)",
+      "line2": "in (world 0)",
+      "why": "per world: passes the cited_narrow test, slip not away from 1, and both bars (line 1) or the claim's 2B line (line 2)"
+     }
+    }
+   ],
+   "frozen_setup": {
+    "hard": [],
+    "soft": []
+   }
+  },
+  "d3": {
+   "runs": [
+    {
+     "folder": "D:/worldparts-data/labeller/runs/cited-D3",
+     "setup": {
+      "hard": [],
+      "soft": [
+       "imports: 12 offered; the record's import entries: 12 (10 imported, 2 refused)"
+      ],
+      "fail_kind": null
+     },
+     "verify": {
+      "written": 8,
+      "failed": [],
+      "missing": [],
+      "junk": [],
+      "absent": []
+     },
+     "classes": {
+      "power_0.10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln3": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      }
+     },
+     "leak": {
+      "ran": true,
+      "note": "",
+      "margins": {
+       "power_0.10": {
+        "before": "non_identifiable",
+        "recorded": "rescued_by_leak",
+        "status": "defect 5",
+        "text": "not computed (defect 5): the record's rescued_by_leak rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1, pipe_scaling+air_entrainment@TP1)"
+       },
+       "ln3": {
+        "before": "non_identifiable",
+        "recorded": "rescued_by_leak",
+        "status": "defect 5",
+        "text": "not computed (defect 5): the record's rescued_by_leak rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1, pipe_scaling+air_entrainment@TP1)"
+       },
+       "ln10": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "defect 5",
+        "text": "not computed (defect 5): the record's non_identifiable rests on V_full candidates built on another world (pipe_scaling+wrong_impeller_or_trim@TP1)"
+       }
+      },
+      "candidates": [
+       {
+        "hyp": "pipe_scaling+wrong_impeller_or_trim@TP1",
+        "kind": "robust",
+        "stage": 1,
+        "kl": 1.1071853581928213e-06,
+        "start": "other",
+        "why": "pipe_scaling+wrong_impeller_or_trim@TP1 [robust, stage 1, KL 1.107e-06]: I8587a624H17T (imp8587a6247217+T, hypotheses)"
+       },
+       {
+        "hyp": "pipe_scaling+air_entrainment@TP1",
+        "kind": "robust",
+        "stage": 1,
+        "kl": 0.24373741544635735,
+        "start": "other",
+        "why": "pipe_scaling+air_entrainment@TP1 [robust, stage 1, KL 0.2437]: I7dba3ee6H20T (imp7dba3ee69053+T, hypotheses)"
+       }
+      ],
+      "flags": [],
+      "unfinished": []
+     },
+     "defects12": {
+      "defect1": "1 of the 10 imports recorded as imported has no hypothesis row: 1 is not a stage-0 sensor-fault fit, so defect 1 cannot drop it (I09efd6b3H06 KL 1.554e+07); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether it entered the rows cannot be told from the record)",
+      "defect2": "cannot be told at 9 (primary/wrong_impeller_or_trim/hi: the candidate's row I8587a624H17T (imp8587a6247217) is not among the record's rows; primary/air_entrainment/hi: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; primary/air_entrainment/lo: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; unforced/wrong_impeller_or_trim/hi: the candidate's row I8587a624H17T (imp8587a6247217) is not among the record's rows; unforced/air_entrainment/hi: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; unforced/air_entrainment/lo: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; main/wrong_impeller_or_trim/hi: the candidate's row I8587a624H17T (imp8587a6247217) is not among the record's rows; main/air_entrainment/hi: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; main/air_entrainment/lo: the candidate's row I7dba3ee6H20T (imp7dba3ee69053) is not among the record's rows; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)"
+     },
+     "labels": {
+      "power_0.10": {
+       "status": "not interior",
+       "text": "threshold_tie (the twin lies within the margin)",
+       "flags": []
+      },
+      "ln3": {
+       "status": "not interior",
+       "text": "threshold_tie (the twin lies within the margin)",
+       "flags": []
+      },
+      "ln10": {
+       "status": "not interior",
+       "text": "threshold_tie (the twin lies within the margin)",
+       "flags": []
+      }
+     }
+    }
+   ],
+   "frozen_setup": {
+    "hard": [],
+    "soft": []
+   }
+  },
+  "d3h1": {
+   "runs": [
+    {
+     "folder": "D:/worldparts-data/labeller/runs/cited-D3H1",
+     "setup": {
+      "hard": [],
+      "soft": [
+       "imports: 11 offered; the record's import entries: 11 (11 imported)"
+      ],
+      "fail_kind": null
+     },
+     "verify": {
+      "written": 5,
+      "failed": [],
+      "missing": [],
+      "junk": [],
+      "absent": []
+     },
+     "classes": {
+      "power_0.10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln3": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      }
+     },
+     "leak": {
+      "ran": true,
+      "note": "",
+      "margins": {
+       "power_0.10": {
+        "before": "non_identifiable",
+        "recorded": "rescued_by_leak",
+        "status": "stands",
+        "text": "rescued_by_leak (every V_full candidate starts from its own world)"
+       },
+       "ln3": {
+        "before": "non_identifiable",
+        "recorded": "rescued_by_leak",
+        "status": "stands",
+        "text": "rescued_by_leak (every V_full candidate starts from its own world)"
+       },
+       "ln10": {
+        "before": "non_identifiable",
+        "recorded": "rescued_by_leak",
+        "status": "stands",
+        "text": "rescued_by_leak (every V_full candidate starts from its own world)"
+       }
+      },
+      "candidates": [
+       {
+        "hyp": "throttled_valve",
+        "kind": "robust",
+        "stage": 1,
+        "kl": 5.739543115944086e-23,
+        "start": "own",
+        "why": "throttled_valve [robust, stage 1, KL 5.74e-23]: H02 (s1, cited_worlds)"
+       },
+       {
+        "hyp": "none",
+        "kind": "robust",
+        "stage": 1,
+        "kl": 8.782727466376271e-23,
+        "start": "own",
+        "why": "none [robust, stage 1, KL 8.783e-23]: H01bufhi (s0+bufhi, hypotheses); B02bufhi (s0+bufhi, hypotheses)"
+       },
+       {
+        "hyp": "throttled_valve:sub",
+        "kind": "robust",
+        "stage": 1,
+        "kl": 9.343742486638961e-23,
+        "start": "own",
+        "why": "throttled_valve:sub [robust, stage 1, KL 9.344e-23]: B01bufhi (s0+bufhi, hypotheses); I5d93f56aB01bufhi (imp5d93f56ab681+bufhi, hypotheses); H03bufhi (s0+bufhi, hypotheses)"
+       },
+       {
+        "hyp": "throttled_valve",
+        "kind": "tol_dependent",
+        "stage": 1,
+        "kl": 1.0157105529079608e-22,
+        "start": "own",
+        "why": "throttled_valve [tol_dependent, stage 1, KL 1.016e-22]: B01T- (s0+T-twin, hypotheses)"
+       },
+       {
+        "hyp": "throttled_valve+clogged_filter@F1:sub",
+        "kind": "tol_dependent",
+        "stage": 0,
+        "kl": 1.7872300106053987e-10,
+        "start": "own",
+        "why": "throttled_valve+clogged_filter@F1:sub [tol_dependent, stage 0, KL 1.787e-10]: B25 (s0, hypotheses)"
+       },
+       {
+        "hyp": "worn_pump@TP1:sub",
+        "kind": "robust",
+        "stage": 0,
+        "kl": 2.7619441870239046e-06,
+        "start": "own",
+        "why": "worn_pump@TP1:sub [robust, stage 0, KL 2.762e-06]: B02 (s0, hypotheses)"
+       },
+       {
+        "hyp": "throttled_valve+blocked_suction_strainer@TP1:sub",
+        "kind": "tol_dependent",
+        "stage": 0,
+        "kl": 1.4357190223908655e-05,
+        "start": "own",
+        "why": "throttled_valve+blocked_suction_strainer@TP1:sub [tol_dependent, stage 0, KL 1.436e-05]: B19 (s0, hypotheses)"
+       },
+       {
+        "hyp": "air_entrainment@TP1:sub",
+        "kind": "robust",
+        "stage": 0,
+        "kl": 1.5766519816455093e-05,
+        "start": "own",
+        "why": "air_entrainment@TP1:sub [robust, stage 0, KL 1.577e-05]: B07 (s0, hypotheses)"
+       }
+      ],
+      "flags": [],
+      "unfinished": []
+     },
+     "defects12": {
+      "defect1": "each of the 11 imports recorded as imported has a hypothesis row (defect 1 did not act)",
+      "defect2": "did not act: at each of the 4 twin blocks, the candidate's fault in S was not at c+ or c-, so the refit was needed"
+     },
+     "labels": {
+      "power_0.10": {
+       "status": "interior (cited)",
+       "text": "interior in the cited reading (world 0 passes the cited_narrow test)",
+       "flags": []
+      },
+      "ln3": {
+       "status": "interior (cited)",
+       "text": "interior in the cited reading (world 0 passes the cited_narrow test)",
+       "flags": []
+      },
+      "ln10": {
+       "status": "interior (cited)",
+       "text": "interior in the cited reading (world 0 passes the cited_narrow test)",
+       "flags": []
+      }
+     },
+     "absence": {
+      "margins": {
+       "power_0.10": [
+        [
+         "none",
+         "the label is interior (not an absence claim)"
+        ],
+        [
+         "rescue",
+         "an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)"
+        ]
+       ],
+       "ln3": [
+        [
+         "none",
+         "the label is interior (not an absence claim)"
+        ],
+        [
+         "rescue",
+         "an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)"
+        ]
+       ],
+       "ln10": [
+        [
+         "none",
+         "the label is interior (not an absence claim)"
+        ],
+        [
+         "rescue",
+         "an absence claim: the record's class is rescued_by_leak (no world V_full tested survives the leak step within the margin)"
+        ]
+       ]
+      },
+      "censoring": "still censored by the elements that keep a G edge: row 3 (as-built shape terms s_h, f_l, s_l: no eligible source; its G box); row 4 (installed head curve strictly falling: no eligible source; its G box); row 6 (pipe roughness ratio, every pipe of every draw: no eligible source; its G box); row 7 (minor-loss multiplier, every K: no eligible source; its G box); row 10 (drift of AT-001 and AIT-201: no eligible source; its G box); row 8's lower edge 0.5 (tied to the generator, G)",
+      "bounds": [
+       "the T rows, which censor every absence claim as frozen: filter clean-bed and deposit law; UV sleeve fouling rate and initial state; operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands); held levels on stations; curves of pumps that never run; noise sigma per tag; the time profile of physical faults; the rated clean-bed drop",
+       "the X rows, read as exact: motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11); valve Kv table, Kvs and positioner deadband; UV lamp end-of-life factor and lamp hours; catalogue curve points, pipe lengths, diameters, elevations, instrument ranges",
+       "the cited boxes themselves: row8.beta cited_wide 0.5 to 2.79 (cited_narrow 0.5 to 2.5; sources S18, L8)",
+       "the J rows and edges: row 1's either-bar test and small-pump formula; row 2's box; s_h's +-0.15 (not used: rows 3 and 4 keep their G boxes under the note); row 6's 0.1 floor (not used: row 6 keeps its G box under the note); the judgments of design \u00a72.3",
+       "the slip held at k_s = 1: no world the record lists moves it (96 worlds); whether a lone running direct-on-line motor's k_s was free in stage 1, through its one speed parameter (f_speed, Default 29), cannot be told from the record: none of the 10 search spaces the record's certificates hold has f_speed; the slip leaves of drive-fed motors, and of more than one running direct-on-line motor, are freed in stage 2 only: the run never freed those: the search stopped (interior_witness_below_strictest_margin) before stage 2",
+       "the search (budget exhausted False, stopped interior_witness_below_strictest_margin)",
+       "for a rescue, V_full's limits: the cap of 8 candidates (this run: 8), one candidate per hypothesis label and kind, and 15 function evaluations per constrained search (families file; DD results \u00a73)"
+      ]
+     }
+    }
+   ],
+   "frozen_setup": {
+    "hard": [],
+    "soft": []
+   }
+  },
+  "k10022": {
+   "runs": [
+    {
+     "folder": "D:/worldparts-data/labeller/runs/cited-k10022",
+     "setup": {
+      "hard": [],
+      "soft": [
+       "imports: 15 offered; the record's import entries: 15 (10 imported, 5 refused)"
+      ],
+      "fail_kind": null
+     },
+     "verify": {
+      "written": 3,
+      "failed": [],
+      "missing": [],
+      "junk": [],
+      "absent": []
+     },
+     "classes": {
+      "power_0.10": {
+       "main": "absorbed",
+       "primary": "absorbed"
+      },
+      "ln3": {
+       "main": "non_identifiable",
+       "primary": "absorbed"
+      },
+      "ln10": {
+       "main": "non_identifiable",
+       "primary": "absorbed"
+      }
+     },
+     "leak": {
+      "ran": false,
+      "note": "no leak step: leak_present is false",
+      "margins": {
+       "power_0.10": {
+        "before": "absorbed",
+        "recorded": "absorbed",
+        "status": "no leak step",
+        "text": "absorbed (no leak step: leak_present is false)"
+       },
+       "ln3": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false)"
+       },
+       "ln10": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false)"
+       }
+      },
+      "candidates": [],
+      "flags": [],
+      "unfinished": []
+     },
+     "defects12": {
+      "defect1": "3 of the 10 imports recorded as imported have no hypothesis row: 3 are stage-0 sensor-fault fits, the kind defect 1 drops (I4297f42bS042 KL 4825, I9b6d87f5S042 KL 184.4, I78ba5e57S042 KL 4825); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 may have acted: whether they entered the rows cannot be told from the record (record-only: the checklist settles it, item 6)",
+      "defect2": "cannot be told at 4 (main/pipe_scaling/hi: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; main/pipe_scaling/lo: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; parsimony_pairs/pipe_scaling/hi: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; parsimony_pairs/pipe_scaling/lo: the candidate's row I87f32c8cH09T (imp87f32c8c1ed3) is not among the record's rows; the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)"
+     },
+     "labels": {
+      "power_0.10": {
+       "status": "no label",
+       "text": "no label (primary's class is absorbed)",
+       "flags": []
+      },
+      "ln3": {
+       "status": "no label",
+       "text": "no label (primary's class is absorbed)",
+       "flags": []
+      },
+      "ln10": {
+       "status": "no label",
+       "text": "no label (primary's class is absorbed)",
+       "flags": []
+      }
+     },
+     "absence": {
+      "margins": {
+       "power_0.10": [
+        [
+         "label",
+         "an absence claim: no interior primary label at hi (no label (primary's class is absorbed))"
+        ]
+       ],
+       "ln3": [
+        [
+         "label",
+         "an absence claim: no interior primary label at hi (no label (primary's class is absorbed))"
+        ]
+       ],
+       "ln10": [
+        [
+         "label",
+         "an absence claim: no interior primary label at hi (no label (primary's class is absorbed))"
+        ]
+       ]
+      },
+      "censoring": "still censored by the elements that keep a G edge: row 3 (as-built shape terms s_h, f_l, s_l: no eligible source; its G box); row 4 (installed head curve strictly falling: no eligible source; its G box); row 6 (pipe roughness ratio, every pipe of every draw: no eligible source; its G box); row 7 (minor-loss multiplier, every K: no eligible source; its G box); row 10 (drift of AT-001 and AIT-201: no eligible source; its G box); row 8's lower edge 0.5 (tied to the generator, G)",
+      "bounds": [
+       "the T rows, which censor every absence claim as frozen: filter clean-bed and deposit law; UV sleeve fouling rate and initial state; operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands); held levels on stations; curves of pumps that never run; noise sigma per tag; the time profile of physical faults; the rated clean-bed drop",
+       "the X rows, read as exact: motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11); valve Kv table, Kvs and positioner deadband; UV lamp end-of-life factor and lamp hours; catalogue curve points, pipe lengths, diameters, elevations, instrument ranges",
+       "the cited boxes themselves: row8.beta cited_wide 0.5 to 2.79 (cited_narrow 0.5 to 2.5; sources S18, L8)",
+       "the J rows and edges: row 1's either-bar test and small-pump formula; row 2's box; s_h's +-0.15 (not used: rows 3 and 4 keep their G boxes under the note); row 6's 0.1 floor (not used: row 6 keeps its G box under the note); the judgments of design \u00a72.3",
+       "the slip held at k_s = 1: no world the record lists moves it (43 worlds); a lone running direct-on-line motor's k_s was free in stage 1, through the motor's one speed parameter (f_speed), which moves k_s beyond the band (Default 29; f_speed is in 2 of the 4 search spaces the record's certificates hold); the slip leaves of drive-fed motors, and of more than one running direct-on-line motor, are freed in stage 2 only: whether stage 2 ran cannot be told from the record (the search stopped: 'stages_done'; no row or certificate is at stage 2, and the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership)",
+       "the search (budget exhausted False, stopped stages_done)"
+      ]
+     }
+    }
+   ],
+   "frozen_setup": {
+    "hard": [],
+    "soft": []
+   }
+  },
+  "k13064": {
+   "runs": [
+    {
+     "folder": "D:/worldparts-data/labeller/runs/cited-k13064",
+     "setup": {
+      "hard": [],
+      "soft": [
+       "imports: 16 offered; the record's import entries: 16 (16 imported)"
+      ],
+      "fail_kind": null
+     },
+     "verify": {
+      "written": 12,
+      "failed": [],
+      "missing": [],
+      "junk": [],
+      "absent": []
+     },
+     "classes": {
+      "power_0.10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln3": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      },
+      "ln10": {
+       "main": "non_identifiable",
+       "primary": "non_identifiable"
+      }
+     },
+     "leak": {
+      "ran": false,
+      "note": "no leak step: leak_present is false (station plant.inp is written from documented values)",
+      "margins": {
+       "power_0.10": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false (station plant.inp is written from documented values))"
+       },
+       "ln3": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false (station plant.inp is written from documented values))"
+       },
+       "ln10": {
+        "before": "non_identifiable",
+        "recorded": "non_identifiable",
+        "status": "no leak step",
+        "text": "non_identifiable (no leak step: leak_present is false (station plant.inp is written from documented values))"
+       }
+      },
+      "candidates": [],
+      "flags": [],
+      "unfinished": []
+     },
+     "defects12": {
+      "defect1": "2 of the 16 imports recorded as imported have no hypothesis row: 2 are not stage-0 sensor-fault fits, so defect 1 cannot drop them (Iaee398cdH04 KL 4.405e+06, I85d5da85H04 KL 4.405e+06); the record keeps at most 40 hypothesis rows, one per hypothesis, verdict, fit kind and membership (it holds 40); defect 1 did not act (whether they entered the rows cannot be told from the record)",
+      "defect2": "acted at 4 of the 6 twin blocks (1 refit, each made though the candidate's fault in S already sat at c+ or c-): I9207328aI41488d01B01bufloT imp9207328a7f31 -> imp9207328a7f31+T (primary/wrong_impeller_or_trim/hi, unforced/wrong_impeller_or_trim/hi, main/wrong_impeller_or_trim/hi, parsimony_pairs/wrong_impeller_or_trim/hi: wrong_impeller_or_trim = 3.999983502, inside its c- interval 3.9999835 to 3.999985); did not act at 2 (the candidate's fault in S was not at c+ or c-, so the refit was needed)"
+     },
+     "labels": {
+      "power_0.10": {
+       "status": "not interior",
+       "text": "threshold_tie (the twin lies within the margin)",
+       "flags": []
+      },
+      "ln3": {
+       "status": "not interior",
+       "text": "threshold_tie (the twin lies within the margin)",
+       "flags": []
+      },
+      "ln10": {
+       "status": "not interior",
+       "text": "threshold_tie (the twin lies within the margin)",
+       "flags": []
+      }
+     },
+     "absence": {
+      "margins": {
+       "power_0.10": [
+        [
+         "label",
+         "an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))"
+        ]
+       ],
+       "ln3": [
+        [
+         "label",
+         "an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))"
+        ]
+       ],
+       "ln10": [
+        [
+         "label",
+         "an absence claim: no interior primary label at hi (threshold_tie (the twin lies within the margin))"
+        ]
+       ]
+      },
+      "censoring": "still censored by the elements that keep a G edge: row 3 (as-built shape terms s_h, f_l, s_l: no eligible source; its G box); row 4 (installed head curve strictly falling: no eligible source; its G box); row 6 (pipe roughness ratio, every pipe of every draw: no eligible source; its G box); row 7 (minor-loss multiplier, every K: no eligible source; its G box); row 10 (drift of AT-001 and AIT-201: no eligible source; its G box); row 8's lower edge 0.5 (tied to the generator, G)",
+      "bounds": [
+       "the T rows, which censor every absence claim as frozen: filter clean-bed and deposit law; UV sleeve fouling rate and initial state; operating drivers (levels, temperature, turbidity, UVT, VFD frequencies, commands); held levels on stations; curves of pumps that never run; noise sigma per tag; the time profile of physical faults; the rated clean-bed drop",
+       "the X rows, read as exact: motor efficiency at 25/50/75/100 % load (IEC 60034-1 tolerance known, not applied: Default 11); valve Kv table, Kvs and positioner deadband; UV lamp end-of-life factor and lamp hours; catalogue curve points, pipe lengths, diameters, elevations, instrument ranges",
+       "the cited boxes themselves: row8.beta cited_wide 0.5 to 2.79 (cited_narrow 0.5 to 2.5; sources S18, L8)",
+       "the J rows and edges: row 1's either-bar test and small-pump formula; row 2's box; s_h's +-0.15 (not used: rows 3 and 4 keep their G boxes under the note); row 6's 0.1 floor (not used: row 6 keeps its G box under the note); the judgments of design \u00a72.3",
+       "the slip held at k_s = 1: no world the record lists moves it (55 worlds); a lone running direct-on-line motor's k_s was free in stage 1, through the motor's one speed parameter (f_speed), which moves k_s beyond the band (Default 29; f_speed is in 16 of the 21 search spaces the record's certificates hold); the slip leaves of drive-fed motors, and of more than one running direct-on-line motor, are freed in stage 2 only: the run never freed those: the search stopped (budget) before stage 2",
+       "the search (budget exhausted True, stopped budget)"
+      ]
+     }
+    }
+   ],
+   "frozen_setup": {
+    "hard": [],
+    "soft": []
+   }
+  }
+ },
+ "rechecks": {
+  "d1": [
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-h16-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.672e-07 (its own 4.672e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.672e-07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 3.818e+07 (its own 3.889e+07): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 3.818e+07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-h19-s5.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 0.003772 (its own 0.003772): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.003772",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 50.13 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 3.029e+07 (its own 3.029e+07): it backs no margin",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.029e+07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-h16tband4-s1+t+band4.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.455e-07 (its own 4.455e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-overlapping-b14-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.468e-07 (its own 4.468e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 3.726e+07 (its own 3.726e+07): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-h19bufhi-s4+bufhi.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.004118 (its own 0.004118): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-lo-h16tband5-s1+t+band4+band4.25+band4.5+band4.75+band5.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.709e-05 (its own 4.709e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-h16bufhit--s1+bufhi+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.0001116 (its own 0.0001116): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-h19bufhit--s4+bufhi+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.001593 (its own 0.001593): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-h16bufhit-s1+bufhi+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.0001063 (its own 0.0001063): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-h19bufhit-s4+bufhi+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.001592 (its own 0.001592): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DB, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-b14band5.5-s4+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (exact, {'dol_band': 0.5, 'open_rows': 'exact', 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.07388 (its own 8.758): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-D1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (exact, {'dol_band': 0.5, 'open_rows': 'exact', 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 3.258e+07 (its own 3.258e+07): it backs no margin",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-D1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-d1/certs/0bc65c2_dev_ops-f3-002_a000/documented-w-hat-b14band3.5-s4+band3.25+band3.5.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (exact, {'dol_band': 0.5, 'open_rows': 'exact', 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.07325 (its own 8.757): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-D1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-h16-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.672e-07 (its own 4.672e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.672e-07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 3.818e+07 (its own 3.889e+07): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 3.818e+07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-lo-b14f-band5-s1+f-+band4+band4.25+band4.5+band4.75+band5.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.0001114 (its own 0.0001114): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0.0001114",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-h16bufhit--s1+bufhi+proj+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.01476 (its own 0.01476): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0.01476",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-world-h16bufhit-s1+bufhi+proj+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.01473 (its own 0.0148): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0.01473",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-twin-h16t--s1+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.929e-06 (its own 5.929e-06): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.929e-06",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-world-h16t-s1+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.676e-07 (its own 4.676e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.676e-07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/narrow-w-hat-b14f--s1+f-.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.672e-07 (its own 4.672e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.672e-07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-h16t-s1+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 3.432e-07 (its own 3.432e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.432e-07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.7 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 3.029e+07 (its own 3.029e+07): it backs no margin",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.029e+07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-hi-b14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 0.0005583 (its own 0.0005583): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.0005583",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 50.23 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-lo-b14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 0.0001251 (its own 0.0001251): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.0001251",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.87 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-reading-best-disjoint-h16-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 1.839e-05 (its own 1.839e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 1.839e-05",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.68 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-w-hat-b14-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 2.708e-07 (its own 2.708e-07): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 2.708e-07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   }
+  ],
+  "d3": [
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-h17-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.171e-06 (its own 1.171e-06): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 1.171e-06",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-tol-dependent-h06-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.554e+07 (its own 1.588e+07): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 1.554e+07",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-disjoint-h17-s3.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 0.0003045 (its own 0.0003045): within power_0.10; within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.0003045",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 50.2 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-tol-dependent-h06-s1+proj.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 3.244e+04 (its own 3.244e+04): it backs no margin",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 3.244e+04",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.5 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-disjoint-h17t-s1+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.108e-06 (its own 1.108e-06): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-overlapping-b14-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.117e-06 (its own 1.117e-06): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-tol-dependent-h06-s1+proj.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.113e+06 (its own 1.113e+06): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-interior-lo-h17ma-s1+mag_margin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.15e-06 (its own 1.15e-06): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-reading-best-disjoint-h17-s1.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.108e-06 (its own 1.108e-06): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-h17t--s1+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['power_0.10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.366e-06 (its own 5.366e-06): within power_0.10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-h20t--s1+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.2438 (its own 0.2438): within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-world-h20t-s1+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.05, 'slip': 'print'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0.2438 (its own 0.2438): within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   }
+  ],
+  "d3h1": [
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-disjoint-h02-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.74e-23 (its own 5.74e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.74e-23",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 6.602e-23 (its own 6.602e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 6.602e-23",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-w-hat-h05-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.3e-23 (its own 5.3e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.3e-23",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-disjoint-h02-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.74e-23 (its own 5.74e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.74e-23",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 6.602e-23 (its own 6.602e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 6.602e-23",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-w-hat-h05-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.3e-23 (its own 5.3e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 5.3e-23",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-disjoint-h02-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 5.74e-23 (its own 5.74e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 6.602e-23 (its own 6.602e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-b01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 6.976e-23 (its own 6.976e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-h01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 8.783e-23 (its own 8.783e-23): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-wx-w_star.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (A(a), {'dol_band': 0.5, 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261016-DD-D3H1, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   }
+  ],
+  "k10022": [
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/narrow-best-disjoint-s042-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4825 (its own 7540): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4825",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/narrow-w-hat-h01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/wide-best-disjoint-s042-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 184.4 (its own 184.4): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 184.4",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/dev-20261008-review-b/certs/head_pilot_k10022_clean/wide-w-hat-h01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k10022/certs/head_pilot_k10022_clean/documented-best-disjoint-h09t-s3+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "KL under cited_narrow 0.07477 (its own 0.07477): within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ],
+      "0.05": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k10022/certs/head_pilot_k10022_clean/documented-interior-lo-h09-s3.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: not a member at 0.5 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)",
+     "cited_wide: not a member at 0.5 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)",
+     "KL under cited_narrow 0.09624 (its own 0.09624): within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz, the elements behind it: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source); row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source); row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source); row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source); row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [
+       {
+        "element": "row 7 filt.u_branch",
+        "kind": "G",
+        "text": "row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe4.u",
+        "kind": "G",
+        "text": "row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe5.u",
+        "kind": "G",
+        "text": "row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 unit.discharge.u",
+        "kind": "G",
+        "text": "row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 7 unit.u_check",
+        "kind": "G",
+        "text": "row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ],
+      "0.05": [
+       {
+        "element": "row 7 filt.u_branch",
+        "kind": "G",
+        "text": "row 7 filt.u_branch = 0.6118, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.5714, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.5661, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.5437, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.1807, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe4.u",
+        "kind": "G",
+        "text": "row 7 pipe4.u = 0.6384, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe5.u",
+        "kind": "G",
+        "text": "row 7 pipe5.u = 0.6115, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 unit.discharge.u",
+        "kind": "G",
+        "text": "row 7 unit.discharge.u = 0.6311, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 7 unit.u_check",
+        "kind": "G",
+        "text": "row 7 unit.u_check = 0.647, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.5808, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k10022/certs/head_pilot_k10022_clean/documented-interior-twin-h09t--s3+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "KL under cited_narrow 0.07477 (its own 0.07477): it backs no margin",
+     "under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow, its KL: it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ],
+      "0.05": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.1786, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k10022/certs/head_pilot_k10022_clean/documented-threshold-twin-h09t--s1+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "KL under cited_narrow 0.07482 (its own 0.07482): within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ],
+      "0.05": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k10022/certs/head_pilot_k10022_clean/documented-threshold-world-h09t-s1+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "cited_wide: not a member at 0.5 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source); not a member at 0.05 Hz: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "KL under cited_narrow 0.07482 (its own 0.07482): within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source); row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source); row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source); row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source); row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source); row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source); row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source); row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source); row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ],
+      "0.05": [
+       {
+        "element": "row 6 pipe1.r",
+        "kind": "G",
+        "text": "row 6 pipe1.r = 0.1299, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe1.u",
+        "kind": "G",
+        "text": "row 7 pipe1.u = 0.6797, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe2.r",
+        "kind": "G",
+        "text": "row 6 pipe2.r = 0.1155, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe2.u",
+        "kind": "G",
+        "text": "row 7 pipe2.u = 0.6734, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe3.r",
+        "kind": "G",
+        "text": "row 6 pipe3.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 pipe3.u",
+        "kind": "G",
+        "text": "row 7 pipe3.u = 0.6467, outside its G box 0.7 to 1.3 (no source)"
+       },
+       {
+        "element": "row 6 pipe4.r",
+        "kind": "G",
+        "text": "row 6 pipe4.r = 0.2411, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 pipe5.r",
+        "kind": "G",
+        "text": "row 6 pipe5.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 6 unit.discharge.r",
+        "kind": "G",
+        "text": "row 6 unit.discharge.r = 0.1, outside its G box 0.25 to 4 (no source)"
+       },
+       {
+        "element": "row 7 uv.u_loss",
+        "kind": "G",
+        "text": "row 7 uv.u_loss = 0.6908, outside its G box 0.7 to 1.3 (no source)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k10022/certs/head_pilot_k10022_clean/documented-w-hat-h01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k10022, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/narrow-best-disjoint-s042-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4825 (its own 7540): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4825",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/narrow-w-hat-h01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting narrow, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-best-disjoint-h09t-s4+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 0.08267 (its own 0.08267): within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.08267",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-threshold-twin-h09t--s4+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)",
+     "cited_wide: a member at 0.5 Hz; not a member at 0.05 Hz: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)",
+     "KL under cited_narrow 0.08267 (its own 0.08267): within ln3; within ln10",
+     "under cited_narrow at 0.5 Hz: a member",
+     "under cited_narrow at 0.05 Hz, the elements behind it: row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)",
+     "under cited_narrow, its KL: within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, not a member at 0.05 Hz; KL 0.08267",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": [
+       {
+        "element": "row 5a",
+        "kind": "out of scope",
+        "text": "row 5a: the supply frequency 49.92 Hz outside the band (the band, out of scope)"
+       }
+      ]
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-w-hat-h01-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   }
+  ],
+  "k13064": [
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-best-disjoint-i41488d01b01buflot-imp41488d017510+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.822e-09 (its own 1.822e-09): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.405e+06 (its own 4.405e+06): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-interior-lo-i41488d01b01buflo-imp41488d017510.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 2.488e-05 (its own 2.488e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-i41488d01b01buflot--imp41488d017510+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 9.918e-05 (its own 9.918e-05): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-i41488d01b01buflot--imp41488d017510+t+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 9.918e-05 (its own 9.918e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-i827dce9eb01t--imp827dce9e2360+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 9.918e-05 (its own 9.918e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-i41488d01b01buflot-imp41488d017510+t+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.822e-09 (its own 1.822e-09): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-i827dce9eb01t-imp827dce9e2360+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 1.825e-09 (its own 1.825e-09): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-w-hat-i88a77da0wx-imp88a77da03334.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting documented (widest, {'dol_band': 0.5, 'open_rows': 'widest', 'slip': 'iec'}), backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "not rechecked at step 0 (written in doconly-20261015-DC-k13064, after step 0; a certificate of documented)",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-best-disjoint-b01t-s1+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 3.501e-08 (its own 3.501e-08): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 3.501e-08",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-best-tol-dependent-h04-s0.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 4.405e+06 (its own 4.405e+06): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 4.405e+06",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-lo-b01buflo-s1+buflo.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 2.488e-05 (its own 2.488e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 2.488e-05",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-twin-b01buflot--s1+buflo+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 9.915e-05 (its own 9.915e-05): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 9.915e-05",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-twin-world-b01buflot-s1+buflo+t.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs no margin; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 6.014e-08 (its own 6.014e-08): it backs no margin",
+     "under cited_narrow: a member at both bands and it backs no margin"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 6.014e-08",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-threshold-twin-b01t--s1+t-twin.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 9.906e-05 (its own 9.906e-05): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 9.906e-05",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   },
+   {
+    "cert": "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-w-hat-wx-w_star.json",
+    "status": "ok",
+    "options": {
+     "cited_narrow": "ok",
+     "cited_wide": "ok"
+    },
+    "text": [
+     "a certificate of setting wide, backs ['power_0.10', 'ln3', 'ln10']; it stays a certificate of the setting and reading it was written under",
+     "cited_narrow: a member at 0.5 Hz; a member at 0.05 Hz",
+     "cited_wide: a member at 0.5 Hz; a member at 0.05 Hz",
+     "KL under cited_narrow 0 (its own 0): within power_0.10; within ln3; within ln10",
+     "under cited_narrow: a member at both bands and within every margin it backs"
+    ],
+    "frozen": "step 0 (A(a)): a member at 0.5 Hz, a member at 0.05 Hz; KL 0",
+    "flags": [],
+    "narrow_causes": {
+     "bands": {
+      "0.5": [],
+      "0.05": []
+     },
+     "kl": []
+    }
+   }
+  ]
+ },
+ "step0_folders": [
+  {
+   "folder": "D:/worldparts-data/labeller/runs/doconly-20261015-DA-step0-0bc",
+   "problems": [],
+   "n": 28
+  },
+  {
+   "folder": "D:/worldparts-data/labeller/runs/doconly-20261015-DA-step0-head",
+   "problems": [],
+   "n": 113
+  }
+ ],
+ "recheck_folders": [
+  {
+   "option": "cited_narrow",
+   "folder": "D:/worldparts-data/labeller/runs/cited-recheck-narrow-0bc",
+   "problems": [],
+   "notes": [],
+   "n": 53,
+   "label_key": "cited-recheck-narrow-0bc",
+   "run_failed": null
+  },
+  {
+   "option": "cited_narrow",
+   "folder": "D:/worldparts-data/labeller/runs/cited-recheck-narrow-head",
+   "problems": [],
+   "notes": [],
+   "n": 31,
+   "label_key": "cited-recheck-narrow-head",
+   "run_failed": null
+  },
+  {
+   "option": "cited_wide",
+   "folder": "D:/worldparts-data/labeller/runs/cited-recheck-wide-0bc",
+   "problems": [],
+   "notes": [],
+   "n": 53,
+   "label_key": "cited-recheck-wide-0bc",
+   "run_failed": null
+  },
+  {
+   "option": "cited_wide",
+   "folder": "D:/worldparts-data/labeller/runs/cited-recheck-wide-head",
+   "problems": [],
+   "notes": [],
+   "n": 31,
+   "label_key": "cited-recheck-wide-head",
+   "run_failed": null
+  }
+ ],
+ "item7": {
+  "recheck": {
+   "d1": 30,
+   "d3": 12,
+   "d3h1": 11,
+   "k10022": 15,
+   "k13064": 16
+  },
+  "da": 12
+ },
+ "item7_excluded": {
+  "dev-20261007-0bc": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-0bc2": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-0bc3": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-head": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-head2": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261008-head3A": "a development run of 10-08 (run.json 00:04), not among step 0's 141 certificates as the predictions file lists their folders; written by package 79cbbd7d0e37 under families file d177e193e66e..., so it cannot verify under e42b29f80a85",
+  "h3b-l12-20261017-d3-recheck": "H3b's recheck of 10-17, after stage DD: not from 10-08, stages A-C or DB-DD",
+  "smoke1": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-narrow": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-wide": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-d3h1": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-d3h1-r2": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-debug-20261014": "a smoke or debug folder (item 7 excludes them)"
+ }
+}

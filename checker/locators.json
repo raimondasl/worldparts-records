@@ -1,0 +1,795 @@
+{
+ "schema": "worldparts-locators/1",
+ "about": "'locators': each key is a path exactly as certificates hold it; each value is the same file or folder, relative to the data root, with the letter case it has on disk. 'twin_of': each key is the SHA-256 of a certificate; 'recorded' is its twin_of name and 'on_disk' the name of that file in the certificate's folder. verify_certs.py requires each value to exist with exactly this case.",
+ "rules": [
+  [
+   "d:/worldparts-data",
+   ""
+  ],
+  [
+   "c:/users/raimo/world-model/opsbench-labeller",
+   "census/src-6613304"
+  ]
+ ],
+ "counts": {
+  "certificates": 638,
+  "distinct_paths": 248,
+  "resolved": 248,
+  "unresolved": 0,
+  "case_differs": 75,
+  "distinct_paths_read_by_verify": 236,
+  "case_differs_read_by_verify": 63,
+  "by_field": {
+   "imported_from.file": {
+    "distinct": 7,
+    "case_differs": 7
+   },
+   "trade_of.file": {
+    "distinct": 5,
+    "case_differs": 5
+   },
+   "w_star.bundle_dir": {
+    "distinct": 116,
+    "case_differs": 31
+   },
+   "w_star.locator.path": {
+    "distinct": 116,
+    "case_differs": 32
+   },
+   "w_star.source_root": {
+    "distinct": 4,
+    "case_differs": 0
+   }
+  },
+  "twin_of": {
+   "certificates": 98,
+   "resolved": 98,
+   "unresolved": 0,
+   "case_differs": 1
+  }
+ },
+ "locators": {
+  "c:/users/raimo/world-model/opsbench-labeller": "census/src-6613304",
+  "d:/worldparts-data/avmin/calib/draws/k13064.pkl": "avmin/calib/draws/k13064.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01424.head/r1": "avmin/reported/e3-draws-s1-rep/k01424.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01424.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k01424.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01430.head/r1": "avmin/reported/e3-draws-s1-rep/k01430.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01430.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k01430.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01515.head/r1": "avmin/reported/e3-draws-s1-rep/k01515.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01515.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k01515.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01587.head/r1": "avmin/reported/e3-draws-s1-rep/k01587.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01587.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k01587.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01784.head/r1": "avmin/reported/e3-draws-s1-rep/k01784.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k01784.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k01784.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02038.head/r1": "avmin/reported/e3-draws-s1-rep/k02038.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02038.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02038.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02040.head/r1": "avmin/reported/e3-draws-s1-rep/k02040.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02040.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02040.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02086.head/r1": "avmin/reported/e3-draws-s1-rep/k02086.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02086.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02086.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02098.head/r1": "avmin/reported/e3-draws-s1-rep/k02098.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02098.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02098.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02118.head/r1": "avmin/reported/e3-draws-s1-rep/k02118.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02118.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02118.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02456.head/r1": "avmin/reported/e3-draws-s1-rep/k02456.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02456.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02456.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02678.head/r1": "avmin/reported/e3-draws-s1-rep/k02678.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02678.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02678.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02686.head/r1": "avmin/reported/e3-draws-s1-rep/k02686.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02686.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02686.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02944.head/r1": "avmin/reported/e3-draws-s1-rep/k02944.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1-rep/k02944.head/task.pkl": "avmin/reported/e3-draws-s1-rep/k02944.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01054.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01054.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01054.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01054.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01054.head/r1": "avmin/reported/e3-draws-s1/k01054.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01054.head/task.pkl": "avmin/reported/e3-draws-s1/k01054.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01072.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01072.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01072.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01072.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01072.head/r1": "avmin/reported/e3-draws-s1/k01072.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01072.head/task.pkl": "avmin/reported/e3-draws-s1/k01072.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01126.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01126.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01126.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01126.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01126.head/r1": "avmin/reported/e3-draws-s1/k01126.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01126.head/task.pkl": "avmin/reported/e3-draws-s1/k01126.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01152.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01152.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01152.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01152.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01152.head/r1": "avmin/reported/e3-draws-s1/k01152.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01152.head/task.pkl": "avmin/reported/e3-draws-s1/k01152.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01182.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01182.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01182.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01182.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01182.head/r1": "avmin/reported/e3-draws-s1/k01182.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01182.head/task.pkl": "avmin/reported/e3-draws-s1/k01182.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01306.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01306.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01306.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01306.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01306.head/r1": "avmin/reported/e3-draws-s1/k01306.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01306.head/task.pkl": "avmin/reported/e3-draws-s1/k01306.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01702.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01702.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01702.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01702.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01702.head/r1": "avmin/reported/e3-draws-s1/k01702.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01702.head/task.pkl": "avmin/reported/e3-draws-s1/k01702.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01854.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01854.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01854.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01854.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01854.head/r1": "avmin/reported/e3-draws-s1/k01854.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01854.head/task.pkl": "avmin/reported/e3-draws-s1/k01854.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01891.0bc65c2/r1": "avmin/reported/e3-draws-s1/k01891.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01891.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k01891.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01891.head/r1": "avmin/reported/e3-draws-s1/k01891.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k01891.head/task.pkl": "avmin/reported/e3-draws-s1/k01891.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02027.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02027.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02027.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02027.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02027.head/r1": "avmin/reported/e3-draws-s1/k02027.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02027.head/task.pkl": "avmin/reported/e3-draws-s1/k02027.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02147.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02147.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02147.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02147.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02147.head/r1": "avmin/reported/e3-draws-s1/k02147.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02147.head/task.pkl": "avmin/reported/e3-draws-s1/k02147.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02155.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02155.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02155.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02155.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02155.head/r1": "avmin/reported/e3-draws-s1/k02155.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02155.head/task.pkl": "avmin/reported/e3-draws-s1/k02155.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02163.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02163.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02163.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02163.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02163.head/r1": "avmin/reported/e3-draws-s1/k02163.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02163.head/task.pkl": "avmin/reported/e3-draws-s1/k02163.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02448.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02448.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02448.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02448.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02448.head/r1": "avmin/reported/e3-draws-s1/k02448.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02448.head/task.pkl": "avmin/reported/e3-draws-s1/k02448.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02474.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02474.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02474.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02474.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02474.head/r1": "avmin/reported/e3-draws-s1/k02474.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02474.head/task.pkl": "avmin/reported/e3-draws-s1/k02474.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02512.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02512.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02512.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02512.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02512.head/r1": "avmin/reported/e3-draws-s1/k02512.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02512.head/task.pkl": "avmin/reported/e3-draws-s1/k02512.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02542.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02542.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02542.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02542.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02542.head/r1": "avmin/reported/e3-draws-s1/k02542.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02542.head/task.pkl": "avmin/reported/e3-draws-s1/k02542.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02683.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02683.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02683.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02683.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02683.head/r1": "avmin/reported/e3-draws-s1/k02683.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02683.head/task.pkl": "avmin/reported/e3-draws-s1/k02683.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02760.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02760.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02760.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02760.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02760.head/r1": "avmin/reported/e3-draws-s1/k02760.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02760.head/task.pkl": "avmin/reported/e3-draws-s1/k02760.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02824.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02824.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02824.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02824.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02824.head/r1": "avmin/reported/e3-draws-s1/k02824.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02824.head/task.pkl": "avmin/reported/e3-draws-s1/k02824.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02896.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02896.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02896.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02896.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02896.head/r1": "avmin/reported/e3-draws-s1/k02896.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02896.head/task.pkl": "avmin/reported/e3-draws-s1/k02896.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02976.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02976.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02976.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02976.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02976.head/r1": "avmin/reported/e3-draws-s1/k02976.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02976.head/task.pkl": "avmin/reported/e3-draws-s1/k02976.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02982.0bc65c2/r1": "avmin/reported/e3-draws-s1/k02982.0bc65c2/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02982.0bc65c2/task.pkl": "avmin/reported/e3-draws-s1/k02982.0bc65c2/task.pkl",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02982.head/r1": "avmin/reported/e3-draws-s1/k02982.head/r1",
+  "d:/worldparts-data/avmin/reported/e3-draws-s1/k02982.head/task.pkl": "avmin/reported/e3-draws-s1/k02982.head/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03066/task.pkl": "avmin/reported/e4-draws-s1/k03066/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03115/task.pkl": "avmin/reported/e4-draws-s1/k03115/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03123/task.pkl": "avmin/reported/e4-draws-s1/k03123/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03176/task.pkl": "avmin/reported/e4-draws-s1/k03176/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03248/task.pkl": "avmin/reported/e4-draws-s1/k03248/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03307/task.pkl": "avmin/reported/e4-draws-s1/k03307/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03326/task.pkl": "avmin/reported/e4-draws-s1/k03326/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03382/task.pkl": "avmin/reported/e4-draws-s1/k03382/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03387/task.pkl": "avmin/reported/e4-draws-s1/k03387/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03418/task.pkl": "avmin/reported/e4-draws-s1/k03418/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03475/task.pkl": "avmin/reported/e4-draws-s1/k03475/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03558/task.pkl": "avmin/reported/e4-draws-s1/k03558/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03576/task.pkl": "avmin/reported/e4-draws-s1/k03576/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03696/task.pkl": "avmin/reported/e4-draws-s1/k03696/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03728/task.pkl": "avmin/reported/e4-draws-s1/k03728/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03742/task.pkl": "avmin/reported/e4-draws-s1/k03742/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03795/task.pkl": "avmin/reported/e4-draws-s1/k03795/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03931/task.pkl": "avmin/reported/e4-draws-s1/k03931/task.pkl",
+  "d:/worldparts-data/avmin/reported/e4-draws-s1/k03966/task.pkl": "avmin/reported/e4-draws-s1/k03966/task.pkl",
+  "d:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000/r1": "census/controls-final/0bc65c2/dev/ops-f3-002/a000/r1",
+  "d:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000/task.pkl": "census/controls-final/0bc65c2/dev/ops-f3-002/a000/task.pkl",
+  "d:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a003/r1": "census/controls-final/0bc65c2/dev/ops-f3-002/a003/r1",
+  "d:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a003/task.pkl": "census/controls-final/0bc65c2/dev/ops-f3-002/a003/task.pkl",
+  "d:/worldparts-data/census/src-0bc65c2": "census/src-0bc65c2",
+  "d:/worldparts-data/census/src-6613304": "census/src-6613304",
+  "d:/worldparts-data/census/src-d877b26": "census/src-d877b26",
+  "d:/worldparts-data/h1/witness/d3/data/task_a60.pkl": "h1/witness/D3/data/task_a60.pkl",
+  "d:/worldparts-data/labeller/bundles/0bc65c2_dev_ops-f3-002_a007/r1": "labeller/bundles/0bc65c2_dev_ops-f3-002_a007/r1",
+  "d:/worldparts-data/labeller/bundles/0bc65c2_dev_ops-f3-002_a060-h1/r1": "labeller/bundles/0bc65c2_dev_ops-f3-002_a060-h1/r1",
+  "d:/worldparts-data/labeller/bundles/head_avmin-calib_k13064/r1": "labeller/bundles/head_avmin-calib_k13064/r1",
+  "d:/worldparts-data/labeller/bundles/head_pilot_k10022_clean/r1": "labeller/bundles/head_pilot_k10022_clean/r1",
+  "d:/worldparts-data/labeller/bundles/head_pilot_k10042_m1_2/r1": "labeller/bundles/head_pilot_k10042_M1_2/r1",
+  "d:/worldparts-data/labeller/fixtures/ops-f3-002-7/task.pkl": "labeller/fixtures/ops-f3-002-7/task.pkl",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03066/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03066/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03115/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03115/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03123/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03123/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03176/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03176/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03248/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03248/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03307/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03307/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03326/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03326/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03382/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03382/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03387/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03387/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03418/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03418/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03475/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03475/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03558/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03558/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03576/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03576/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03696/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03696/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03728/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03728/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03742/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03742/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03795/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03795/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03931/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03931/r1",
+  "d:/worldparts-data/labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03966/r1": "labeller/reported/e4-lab-s1/bundles/6613304_reported_e4-draws-s1_k03966/r1",
+  "d:/worldparts-data/labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-h19-s5.json": "labeller/runs/dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-H19-s5.json",
+  "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-h16tband4-s1+t+band4.json": "labeller/runs/doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-H16Tband4-s1+T+band4.json",
+  "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-h19bufhi-s4+bufhi.json": "labeller/runs/doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-H19bufhi-s4+bufhi.json",
+  "d:/worldparts-data/labeller/runs/doconly-20261015-dc-k13064/certs/head_avmin-calib_k13064/documented-best-disjoint-i41488d01b01buflot-imp41488d017510+t.json": "labeller/runs/doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json",
+  "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3/certs/0bc65c2_dev_ops-f3-002_a003/documented-interior-lo-h17ma-s1+mag_margin.json": "labeller/runs/doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-interior-lo-H17ma-s1+mag_margin.json",
+  "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-wx-w_star.json": "labeller/runs/doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-Wx-w_star.json",
+  "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-hi-b14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json": "labeller/runs/submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+  "d:/worldparts-data/labeller/runs/submin-20261014-a/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-lo-b14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json": "labeller/runs/submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-lo-B14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json",
+  "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-best-disjoint-h09t-s4+t.json": "labeller/runs/submin-20261014-B/certs/head_pilot_k10022_clean/wide-best-disjoint-H09T-s4+T.json",
+  "d:/worldparts-data/labeller/runs/submin-20261014-b/certs/head_pilot_k10022_clean/wide-threshold-twin-h09t--s4+t-twin.json": "labeller/runs/submin-20261014-B/certs/head_pilot_k10022_clean/wide-threshold-twin-H09T--s4+T-twin.json",
+  "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-interior-lo-b01buflo-s1+buflo.json": "labeller/runs/submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-lo-B01buflo-s1+buflo.json",
+  "d:/worldparts-data/labeller/runs/submin-20261014-c/certs/head_avmin-calib_k13064/wide-w-hat-wx-w_star.json": "labeller/runs/submin-20261014-C/certs/head_avmin-calib_k13064/wide-w-hat-Wx-w_star.json",
+  "d:/worldparts-data/mutation/pilot-m1m1b-20261007/draws/k10022/clean.pkl": "mutation/pilot-m1m1b-20261007/draws/k10022/clean.pkl",
+  "d:/worldparts-data/mutation/pilot-m1m1b-20261007/draws/k10042/m1_2.pkl": "mutation/pilot-m1m1b-20261007/draws/k10042/M1_2.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/r1": "mutation/reported/e2-m1-1hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/task.pkl": "mutation/reported/e2-m1-1hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/r1": "mutation/reported/e2-m1-1hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/task.pkl": "mutation/reported/e2-m1-1hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/r1": "mutation/reported/e2-m1-1hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/task.pkl": "mutation/reported/e2-m1-1hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/r1": "mutation/reported/e2-m1-1hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/task.pkl": "mutation/reported/e2-m1-1hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/r1": "mutation/reported/e2-m1-1hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/task.pkl": "mutation/reported/e2-m1-1hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/r1": "mutation/reported/e2-m1-1hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-1hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/task.pkl": "mutation/reported/e2-m1-1hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04018/draw/f3_g-ind/k4018/a000/clean/r1": "mutation/reported/e2-m1-2hz-s1/k04018/draw/F3_G-ind/k4018/a000/clean/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04018/draw/f3_g-ind/k4018/a000/clean/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04018/draw/F3_G-ind/k4018/a000/clean/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/r1": "mutation/reported/e2-m1-2hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04178/draw/f3_g-ind/k4178/a000/clean/r1": "mutation/reported/e2-m1-2hz-s1/k04178/draw/F3_G-ind/k4178/a000/clean/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04178/draw/f3_g-ind/k4178/a000/clean/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04178/draw/F3_G-ind/k4178/a000/clean/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/r1": "mutation/reported/e2-m1-2hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04650/draw/f3_g-ind/k4650/a000/clean/r1": "mutation/reported/e2-m1-2hz-s1/k04650/draw/F3_G-ind/k4650/a000/clean/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04650/draw/f3_g-ind/k4650/a000/clean/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04650/draw/F3_G-ind/k4650/a000/clean/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/r1": "mutation/reported/e2-m1-2hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04874/draw/f3_g-ind/k4874/a001/clean/r1": "mutation/reported/e2-m1-2hz-s1/k04874/draw/F3_G-ind/k4874/a001/clean/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04874/draw/f3_g-ind/k4874/a001/clean/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04874/draw/F3_G-ind/k4874/a001/clean/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/r1": "mutation/reported/e2-m1-2hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04910/draw/f3_g-ind/k4910/a000/clean/r1": "mutation/reported/e2-m1-2hz-s1/k04910/draw/F3_G-ind/k4910/a000/clean/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04910/draw/f3_g-ind/k4910/a000/clean/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04910/draw/F3_G-ind/k4910/a000/clean/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/r1": "mutation/reported/e2-m1-2hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04918/draw/f3_g-ind/k4918/a000/clean/r1": "mutation/reported/e2-m1-2hz-s1/k04918/draw/F3_G-ind/k4918/a000/clean/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04918/draw/f3_g-ind/k4918/a000/clean/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04918/draw/F3_G-ind/k4918/a000/clean/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/r1": "mutation/reported/e2-m1-2hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1-2hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/task.pkl": "mutation/reported/e2-m1-2hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/r1": "mutation/reported/e2-m1b-1hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/task.pkl": "mutation/reported/e2-m1b-1hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/r1": "mutation/reported/e2-m1b-1hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/task.pkl": "mutation/reported/e2-m1b-1hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/r1": "mutation/reported/e2-m1b-1hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/task.pkl": "mutation/reported/e2-m1b-1hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/r1": "mutation/reported/e2-m1b-1hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/task.pkl": "mutation/reported/e2-m1b-1hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/r1": "mutation/reported/e2-m1b-1hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/task.pkl": "mutation/reported/e2-m1b-1hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/r1": "mutation/reported/e2-m1b-1hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-1hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/task.pkl": "mutation/reported/e2-m1b-1hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/r1": "mutation/reported/e2-m1b-2hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04018/draw/f3_g-ind/k4018/a000/mut/task.pkl": "mutation/reported/e2-m1b-2hz-s1/k04018/draw/F3_G-ind/k4018/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/r1": "mutation/reported/e2-m1b-2hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04178/draw/f3_g-ind/k4178/a000/mut/task.pkl": "mutation/reported/e2-m1b-2hz-s1/k04178/draw/F3_G-ind/k4178/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/r1": "mutation/reported/e2-m1b-2hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04650/draw/f3_g-ind/k4650/a000/mut/task.pkl": "mutation/reported/e2-m1b-2hz-s1/k04650/draw/F3_G-ind/k4650/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/r1": "mutation/reported/e2-m1b-2hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04874/draw/f3_g-ind/k4874/a001/mut/task.pkl": "mutation/reported/e2-m1b-2hz-s1/k04874/draw/F3_G-ind/k4874/a001/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/r1": "mutation/reported/e2-m1b-2hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04910/draw/f3_g-ind/k4910/a000/mut/task.pkl": "mutation/reported/e2-m1b-2hz-s1/k04910/draw/F3_G-ind/k4910/a000/mut/task.pkl",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/r1": "mutation/reported/e2-m1b-2hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/r1",
+  "d:/worldparts-data/mutation/reported/e2-m1b-2hz-s1/k04918/draw/f3_g-ind/k4918/a000/mut/task.pkl": "mutation/reported/e2-m1b-2hz-s1/k04918/draw/F3_G-ind/k4918/a000/mut/task.pkl"
+ },
+ "unresolved": {},
+ "twin_of": {
+  "05c3ab06a25115777b9a347f8ea58d4e5aa09d0fd32a9b2115467f741d36fb6c": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02982/certs/6613304_reported_e3-draws-s1_k02982.head/documented-threshold-twin-H09T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H09T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H09T-s1+T.json"
+  },
+  "06c13b0e833ce37a32a14aad3cb568c031107f919a589bbdf3b561119f8074a5": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03123/certs/6613304_reported_e4-draws-s1_k03123/documented-threshold-twin-S170T--s0+T-twin.json",
+   "recorded": "documented-best-disjoint-S170T-s0+T.json",
+   "on_disk": "documented-best-disjoint-S170T-s0+T.json"
+  },
+  "078167efc37d910099abe4b49ff318003975ec7f709713aa65f9a2a49f32f829": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04874/certs/6613304_k4874_a001_mut/documented-interior-twin-H16maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H16maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H16maT-s1+mag_margin+T.json"
+  },
+  "0cfc1647093a966350d55bf0bdadba2867babd746bfb57372e2bcb970971f4a9": {
+   "certificate": "data/labeller/runs/cited-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-I7dba3ee6H20T--imp7dba3ee69053+T-twin.json",
+   "recorded": "documented-threshold-world-I7dba3ee6H20T-imp7dba3ee69053+T.json",
+   "on_disk": "documented-threshold-world-I7dba3ee6H20T-imp7dba3ee69053+T.json"
+  },
+  "0d6443deac9944e5850e99d4e515a886f791a5fdc15fae7dd3e0156f3d886ed0": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01152/certs/0bc65c2_reported_e3-draws-s1_k01152.0bc65c2/documented-threshold-twin-H33T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H33T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H33T-s1+T.json"
+  },
+  "10a3d1f1dce4f43128cb8532d1711684b4d9a317dc9a25cea779e6da3b45692c": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04178/certs/6613304_k4178_a000_mut/documented-threshold-twin-H17T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H17T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H17T-s1+T.json"
+  },
+  "15f7603e00aafceda5358fd556b6a1c7bcf0b3937ba75eb60029cb9cb9582a8c": {
+   "certificate": "data/labeller/reported/e2-lab-m1b-2hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-interior-twin-H03bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json"
+  },
+  "180e0140c4686cc6a07a148746aceb4862922a110889d1efd01807b898443d6c": {
+   "certificate": "data/labeller/runs/doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-H17T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H17T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H17T-s1+T.json"
+  },
+  "19135c0532f170e6f5817ea7a2b0b29beb5056ccdd73fdf3406432a61c1ddade": {
+   "certificate": "data/labeller/reported/e2-lab-m1-1hz-s1/k04018/certs/6613304_k4018_a000_mut/documented-threshold-twin-H22T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H22T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H22T-s1+T.json"
+  },
+  "1bcff9a86acbde3d41172b5bbe102c3c7833a6a155bfb7728327a93c1f9f17a9": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02982/certs/0bc65c2_reported_e3-draws-s1_k02982.0bc65c2/documented-interior-twin-H03maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json"
+  },
+  "1d83c9c57fe18b05a8076438b9188ff600f9d482f43e917ab264fffe6f50244d": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02982/certs/6613304_reported_e3-draws-s1_k02982.head/documented-interior-twin-H09bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H09bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H09bufhiT-s1+bufhi+T.json"
+  },
+  "222f56610cb9c56a5fcf3ae0f0f22ed78cbecfa95c3bc5c5c34abc8d0be7d163": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02678/certs/6613304_reported_e3-draws-s1-rep_k02678.head/documented-threshold-twin-H09T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H09T-s1+T.json",
+   "on_disk": "documented-threshold-world-H09T-s1+T.json"
+  },
+  "2388e67c02dbb02a78073804c28a4706a3afe3209fe39fccbc8df8fcd8b3fab6": {
+   "certificate": "data/labeller/reported/e2-lab-m1b-1hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-threshold-twin-H06T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H06T-s1+T.json",
+   "on_disk": "documented-threshold-world-H06T-s1+T.json"
+  },
+  "238e9e5468a08f82496431a62bdbf5d83b9ff957ef6b600f110077408ea82b35": {
+   "certificate": "data/labeller/runs/doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-interior-twin-H09T--s3+T-twin.json",
+   "recorded": "documented-best-disjoint-H09T-s3+T.json",
+   "on_disk": "documented-best-disjoint-H09T-s3+T.json"
+  },
+  "24058c2e7c87e681c06855b47905f3d58b76efe6ef9a402388b762075ce98138": {
+   "certificate": "data/labeller/runs/cited-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-I8587a624H17T--imp8587a6247217+T-twin.json",
+   "recorded": "documented-best-disjoint-I8587a624H17T-imp8587a6247217+T.json",
+   "on_disk": "documented-best-disjoint-I8587a624H17T-imp8587a6247217+T.json"
+  },
+  "24ddbb7fbdaf219e08db380660704606ca95e2b056a16aa2ed8e6bba2e64266a": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04018/certs/6613304_k4018_a000_mut/documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json"
+  },
+  "24f148978e7bbae5adde2fed33722d02463d628a26bc782ba1f43d26b233e901": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04918/certs/6613304_k4918_a000_mut/documented-interior-twin-H03maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json"
+  },
+  "26b4344b1de764bbc1adb1171ea8de32303f6f35bac0a4e824cfad1c087fcb3f": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02512/certs/6613304_reported_e3-draws-s1_k02512.head/documented-interior-twin-S373bufhiT--s0+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-S373bufhiT-s0+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-S373bufhiT-s0+bufhi+T.json"
+  },
+  "2c0c3716979342e288135eb0235e5c997e88d8a1c89d70db8328a807054b096d": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04874/certs/6613304_k4874_a001_mut/documented-threshold-twin-H16T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H16T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H16T-s1+T.json"
+  },
+  "2f55f2eff6aa9ac5dcdc6d9de88f338c144907ed529b2bbf35d484d9473d7be4": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-interior-twin-H03bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json"
+  },
+  "3c757dc2c84753434393aca6316e213650868dafa17ef2ef2a570177590cf74f": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03558/certs/6613304_reported_e4-draws-s1_k03558/documented-interior-twin-H09T--s3+T-twin.json",
+   "recorded": "documented-interior-twin-world-H09T-s3+T.json",
+   "on_disk": "documented-interior-twin-world-H09T-s3+T.json"
+  },
+  "4079b624f9301a4ce5abd0aa32c8d633350a0e26025671ce6cbdd8ac7d04ab7e": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02944/certs/6613304_reported_e3-draws-s1-rep_k02944.head/documented-threshold-twin-S414bufhiT--s0+bufhi+T+T-twin.json",
+   "recorded": "documented-threshold-world-S414bufhiT-s0+bufhi+T+T.json",
+   "on_disk": "documented-threshold-world-S414bufhiT-s0+bufhi+T+T.json"
+  },
+  "4461942feab465abfd39e133d3fb3ff781a17dfaf01848060cb5402b3b223e02": {
+   "certificate": "data/labeller/runs/submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-H16bufhiT--s1+bufhi+proj+T-twin.json",
+   "recorded": "narrow-interior-twin-world-H16bufhiT-s1+bufhi+proj+T.json",
+   "on_disk": "narrow-interior-twin-world-H16bufhiT-s1+bufhi+proj+T.json"
+  },
+  "48a42c24fde07bee988879b5cef61b9310e91970c73e7a853c2560cb71a5b5c0": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02448/certs/0bc65c2_reported_e3-draws-s1_k02448.0bc65c2/documented-threshold-twin-H23T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H23T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H23T-s1+T.json"
+  },
+  "4a5c787346a8ca05a4a947ee873e4135ba1c25cf83be54e7dbcaaad26a38f8b1": {
+   "certificate": "data/labeller/reported/e2-lab-clean-s1/k04178/certs/6613304_k4178_a000_clean/documented-threshold-twin-H23T--s3+T-twin.json",
+   "recorded": "documented-threshold-world-H23T-s3+T.json",
+   "on_disk": "documented-threshold-world-H23T-s3+T.json"
+  },
+  "4e485e9b3ead60d128c1cf19688be03f8c7246a812f362af6f9a14221323a4e7": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k01702/certs/6613304_reported_e3-draws-s1_k01702.head/documented-threshold-twin-H09T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H09T-s1+T.json",
+   "on_disk": "documented-threshold-world-H09T-s1+T.json"
+  },
+  "51b980d9fcf7b9243c0927748ad72861129c5e65fbc355f7987e17b711d4e409": {
+   "certificate": "data/labeller/runs/submin-20261014-C/certs/head_avmin-calib_k13064/wide-threshold-twin-B01T--s1+T-twin.json",
+   "recorded": "wide-best-disjoint-B01T-s1+T.json",
+   "on_disk": "wide-best-disjoint-B01T-s1+T.json"
+  },
+  "53a9cd61ea1a85886dd256ae19095cbaa3c6170bd198663d26caae94afcad1cc": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02944/certs/6613304_reported_e3-draws-s1-rep_k02944.head/documented-interior-twin-S414bufhiT--s0+bufhi+T-twin.json",
+   "recorded": "documented-best-disjoint-S414bufhiT-s0+bufhi+T.json",
+   "on_disk": "documented-best-disjoint-S414bufhiT-s0+bufhi+T.json"
+  },
+  "552bb81693790f26b5bd38a1e5bcb12b624e3af16cf03acf7a63b07299be3f5c": {
+   "certificate": "data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I9207328aI41488d01B01bufloT--imp9207328a7f31+T-twin.json",
+   "recorded": "documented-threshold-world-I9207328aI41488d01B01bufloT-imp9207328a7f31+T.json",
+   "on_disk": "documented-threshold-world-I9207328aI41488d01B01bufloT-imp9207328a7f31+T.json"
+  },
+  "5ad56cf8a49c656d7f9dc9b0b322a82c7b747d67a700182b5e84fcaeba7aa353": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01054/certs/0bc65c2_reported_e3-draws-s1_k01054.0bc65c2/documented-interior-twin-H03bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json"
+  },
+  "5b1855c4fb4db5731495dab8154f4850e0b2fdb17b5e0198beb87500aeee2670": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02456/certs/6613304_reported_e3-draws-s1-rep_k02456.head/documented-threshold-twin-S337T--s0+T-twin.json",
+   "recorded": "documented-threshold-world-S337T-s0+T.json",
+   "on_disk": "documented-threshold-world-S337T-s0+T.json"
+  },
+  "5d3b52ade3904ff09840aac5d644af4a9071de7cb02a9542064c3b11dc712555": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k01126/certs/6613304_reported_e3-draws-s1_k01126.head/documented-interior-twin-S128bufhiT--s0+bufhi+T-twin.json",
+   "recorded": "documented-best-disjoint-S128bufhiT-s0+bufhi+T.json",
+   "on_disk": "documented-best-disjoint-S128bufhiT-s0+bufhi+T.json"
+  },
+  "5f1cdb016c8ce965d09d3445ab46704e816e1d691473b577a5c13a7c1ea63274": {
+   "certificate": "data/labeller/reported/e2-lab-m1b-1hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-interior-twin-H06bufloT--s1+buflo+T-twin.json",
+   "recorded": "documented-best-disjoint-H06bufloT-s1+buflo+T.json",
+   "on_disk": "documented-best-disjoint-H06bufloT-s1+buflo+T.json"
+  },
+  "626c8f8abb1004d33da26a2f54d5c4019f9b9959d1170db89369b84551e2bde5": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01306/certs/0bc65c2_reported_e3-draws-s1_k01306.0bc65c2/documented-threshold-twin-H16T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H16T-s1+T.json",
+   "on_disk": "documented-threshold-world-H16T-s1+T.json"
+  },
+  "62c339d6a90a2bffe44aed30bb8556b43efad0f664578e01452bec973054f2e0": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04650/certs/6613304_k4650_a000_mut/documented-best-overlapping-H16T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H16T-s1+T.json",
+   "on_disk": "documented-threshold-world-H16T-s1+T.json"
+  },
+  "630c81d87391f66d52d3092761617cc927eaf25d28e9ad4cdb395da44adb3826": {
+   "certificate": "data/labeller/reported/e2-lab-m1-1hz-s1/k04018/certs/6613304_k4018_a000_mut/documented-interior-twin-H22maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H22maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H22maT-s1+mag_margin+T.json"
+  },
+  "6492d2d83cbfbd0d59aef91aa38f24f388aeca329b56d63dc5c6c0eabd0a865b": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01126/certs/0bc65c2_reported_e3-draws-s1_k01126.0bc65c2/documented-interior-twin-H03bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json"
+  },
+  "6745bc8830d791df1f71783f5171c7cdde73c374783a9e7382e4a9fed766fb8c": {
+   "certificate": "data/labeller/runs/cited-D1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H19bufhiT--s4+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json"
+  },
+  "6da7429b75b47591ca7577a955d420f120034698e05ee4f10d18fd829dbe1828": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04178/certs/6613304_k4178_a000_mut/documented-interior-twin-H17maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H17maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H17maT-s1+mag_margin+T.json"
+  },
+  "7249ba7d42c0b15d053e5a736182c20892aadd09259ac8de37c49682eab36968": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02163/certs/0bc65c2_reported_e3-draws-s1_k02163.0bc65c2/documented-threshold-twin-S433T--s0+T-twin.json",
+   "recorded": "documented-best-disjoint-S433T-s0+T.json",
+   "on_disk": "documented-best-disjoint-S433T-s0+T.json"
+  },
+  "753d7ea601e38283b1bcaebb0ecff6b4c11dd6124c5fb564ef6cfc23fbd7a76c": {
+   "certificate": "data/labeller/runs/doconly-20261015-DA-step0-head/certs/head_pilot_k10022_clean/trade-cc8726ed1a0d-wide-threshold-twin-H09T--s4+T-twin.json",
+   "recorded": "trade-87f32c8c1ed3-wide-best-disjoint-h09t-s4+t.json",
+   "on_disk": "trade-87f32c8c1ed3-wide-best-disjoint-H09T-s4+T.json"
+  },
+  "773c0cd52c77a10475d5d5a9fd57926ebc135738446882d88401d17408192a56": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02678/certs/6613304_reported_e3-draws-s1-rep_k02678.head/documented-interior-twin-H09mageT--s1+mag_margin+generator_policy+T-twin.json",
+   "recorded": "documented-best-disjoint-H09mageT-s1+mag_margin+generator_policy+T.json",
+   "on_disk": "documented-best-disjoint-H09mageT-s1+mag_margin+generator_policy+T.json"
+  },
+  "79d15d98fc6b5d68686045cd0d565f5d2748a1bd8c6e3f7226d6c20f7a65cedc": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01854/certs/0bc65c2_reported_e3-draws-s1_k01854.0bc65c2/documented-interior-twin-H03bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H03bufhiT-s1+bufhi+T.json"
+  },
+  "7a1d940bef0aa244c52c89f5f821626f94268eb9ae3d4b2c0ba2bb0c828bd1d2": {
+   "certificate": "data/labeller/reported/e2-lab-m1-1hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-interior-twin-H06bufloT--s1+buflo+T-twin.json",
+   "recorded": "documented-best-disjoint-H06bufloT-s1+buflo+T.json",
+   "on_disk": "documented-best-disjoint-H06bufloT-s1+buflo+T.json"
+  },
+  "7cae86e5022a23822094be4fcf5cd272d586ec741a584c2db6b6c157ec412d2d": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k01152/certs/6613304_reported_e3-draws-s1_k01152.head/documented-threshold-twin-H33T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H33T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H33T-s1+T.json"
+  },
+  "7ed957d91131d2af95f8b4bcc463b6705f9a760e432bda0b79a647784195977c": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02982/certs/0bc65c2_reported_e3-draws-s1_k02982.0bc65c2/documented-interior-twin-H06mabufloT--s5+mag_margin+buflo+T-twin.json",
+   "recorded": "documented-interior-twin-world-H06mabufloT-s5+mag_margin+buflo+T.json",
+   "on_disk": "documented-interior-twin-world-H06mabufloT-s5+mag_margin+buflo+T.json"
+  },
+  "83348fe7a4c54ff6b94865d25e1b378fdc78376ebd323d4594be9bd3316fab24": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03696/certs/6613304_reported_e4-draws-s1_k03696/documented-interior-twin-H19maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H19maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H19maT-s1+mag_margin+T.json"
+  },
+  "8417f18ade3d21e1e96aafa38b091dbef71a23341c3fc4215e0918cb5ab66492": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03696/certs/6613304_reported_e4-draws-s1_k03696/documented-threshold-twin-H19maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-best-disjoint-H19maT-s1+mag_margin+T.json",
+   "on_disk": "documented-best-disjoint-H19maT-s1+mag_margin+T.json"
+  },
+  "88be201b076ec98ebd72b510d8629f9dfbeb6df5c774de580006b1dc142644ae": {
+   "certificate": "data/labeller/reported/e2-lab-m1-1hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-threshold-twin-H06T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H06T-s1+T.json",
+   "on_disk": "documented-threshold-world-H06T-s1+T.json"
+  },
+  "894739b8556a5182a4eb80e0ba4d81a5683ef8340bb292c6e901213838464d98": {
+   "certificate": "data/labeller/runs/doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H19bufhiT--s4+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json"
+  },
+  "8c9b38b79969ee2b4ab1ff1645af01e49f92204b738c600ebd91ec4187f1d706": {
+   "certificate": "data/labeller/runs/submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-twin-H16T--s1+T-twin.json",
+   "recorded": "narrow-threshold-world-H16T-s1+T.json",
+   "on_disk": "narrow-threshold-world-H16T-s1+T.json"
+  },
+  "8d6473a23b6c3f8570a7d225e26e51742c39dcce3d46bc489a8d7cdae6abe7f3": {
+   "certificate": "data/labeller/runs/doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I41488d01B01bufloT--imp41488d017510+T+T-twin.json",
+   "recorded": "documented-threshold-world-I41488d01B01bufloT-imp41488d017510+T+T.json",
+   "on_disk": "documented-threshold-world-I41488d01B01bufloT-imp41488d017510+T+T.json"
+  },
+  "8dfccc5c2639a5806e327f726f4f65227e2af31b2b77e34b09f78bcb4898560a": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03248/certs/6613304_reported_e4-draws-s1_k03248/documented-threshold-twin-H18T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H18T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H18T-s1+T.json"
+  },
+  "8e126e3a40d315f468d0c2d6ab6037dcd9b5ffca8ddfd00dc7a85764cf97b184": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k01702/certs/6613304_reported_e3-draws-s1_k01702.head/documented-interior-twin-H09T--s5+T-twin.json",
+   "recorded": "documented-best-disjoint-H09T-s5+T.json",
+   "on_disk": "documented-best-disjoint-H09T-s5+T.json"
+  },
+  "90bac83e7d44381a0bd47e4568fb9370a98cd8b634618cf86741fa1b7a6ae378": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02147/certs/0bc65c2_reported_e3-draws-s1_k02147.0bc65c2/documented-threshold-twin-S236T--s0+T-twin.json",
+   "recorded": "documented-best-disjoint-S236T-s0+T.json",
+   "on_disk": "documented-best-disjoint-S236T-s0+T.json"
+  },
+  "93b03c4e885fbab127f2c2ce8ad52402ebfff2a41b5c708af98af3f602e22d6c": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02118/certs/6613304_reported_e3-draws-s1-rep_k02118.head/documented-interior-twin-H09bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-best-disjoint-H09bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-best-disjoint-H09bufhiT-s1+bufhi+T.json"
+  },
+  "93fffc613429df3a609625e45018ae415327534f707e0281c5241456c1e34796": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02456/certs/6613304_reported_e3-draws-s1-rep_k02456.head/documented-interior-twin-S337bufloT--s0+buflo+T-twin.json",
+   "recorded": "documented-best-disjoint-S337bufloT-s0+buflo+T.json",
+   "on_disk": "documented-best-disjoint-S337bufloT-s0+buflo+T.json"
+  },
+  "95d82fd53abd446648f02a388e859aadcc2f65ed5695c26195ef326626349973": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03558/certs/6613304_reported_e4-draws-s1_k03558/documented-threshold-twin-H09T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H09T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H09T-s1+T.json"
+  },
+  "9847d1d4613c722743b58b3d264c89e63588057f5d5d3d0cd3efee998a46e6c9": {
+   "certificate": "data/labeller/runs/submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-twin-B01bufloT--s1+buflo+T-twin.json",
+   "recorded": "wide-interior-twin-world-B01bufloT-s1+buflo+T.json",
+   "on_disk": "wide-interior-twin-world-B01bufloT-s1+buflo+T.json"
+  },
+  "9b4f498c9a48d3243afb2fa902161d67f775abd392dbed29c32a099191809607": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02474/certs/0bc65c2_reported_e3-draws-s1_k02474.0bc65c2/documented-interior-twin-H15bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H15bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H15bufhiT-s1+bufhi+T.json"
+  },
+  "9c7fffad672e911d4404c5b6eabac945ca6c0877094aed0892ddf48987f3b16b": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02448/certs/6613304_reported_e3-draws-s1_k02448.head/documented-threshold-twin-H23T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H23T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H23T-s1+T.json"
+  },
+  "9dfd410d4496bad815577259a3b90b7a46974cf3316f97779c3fc6e0f2f2a073": {
+   "certificate": "data/labeller/runs/cited-D1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json"
+  },
+  "a4895c2dfee60ce93fddcf978740fb6c422d10ed965d4973d20f5261708f9583": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01152/certs/0bc65c2_reported_e3-draws-s1_k01152.0bc65c2/documented-interior-twin-H33bufloT--s1+buflo+T-twin.json",
+   "recorded": "documented-interior-twin-world-H33bufloT-s1+buflo+T.json",
+   "on_disk": "documented-interior-twin-world-H33bufloT-s1+buflo+T.json"
+  },
+  "a570cb96ad11f8cbc48dce95661603034b1e84ca95d2c690f55f3845e67f28a2": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02147/certs/6613304_reported_e3-draws-s1_k02147.head/documented-threshold-twin-S236T--s0+T-twin.json",
+   "recorded": "documented-best-disjoint-S236T-s0+T.json",
+   "on_disk": "documented-best-disjoint-S236T-s0+T.json"
+  },
+  "a7638781c86e4f38bd5873b76abd593ad21fd872d9e3ce590bcd4f815d16d605": {
+   "certificate": "data/labeller/reported/e2-lab-m1b-2hz-s1/k04910/certs/6613304_k4910_a000_mut/documented-interior-twin-H06T--s3+T+proj-twin.json",
+   "recorded": "documented-interior-twin-world-H06T-s3+T+proj.json",
+   "on_disk": "documented-interior-twin-world-H06T-s3+T+proj.json"
+  },
+  "a8a614bab38a53a8655ade4a2a4b573e96d6388a7e6ebc2934e28e194fe8e6cc": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03418/certs/6613304_reported_e4-draws-s1_k03418/documented-best-tol-dependent-B01T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-B01T-s1+T.json",
+   "on_disk": "documented-best-disjoint-B01T-s1+T.json"
+  },
+  "aa9bd779ecd17af8ed36da402cda76da001145f56722b125a20bfb34241f8d7e": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02686/certs/6613304_reported_e3-draws-s1-rep_k02686.head/documented-threshold-twin-H09T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H09T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H09T-s1+T.json"
+  },
+  "abb4df41e096406ad099682f90e56f431e1220096394855adb9c26d2c7684447": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02163/certs/6613304_reported_e3-draws-s1_k02163.head/documented-threshold-twin-S433T--s0+T-twin.json",
+   "recorded": "documented-threshold-world-S433T-s0+T.json",
+   "on_disk": "documented-threshold-world-S433T-s0+T.json"
+  },
+  "ac777e6a09c3aee8224cbc5ae6444cf23cec0b253f1ea0ec718efcba001debdd": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03123/certs/6613304_reported_e4-draws-s1_k03123/documented-interior-twin-S170bufloT--s0+buflo+T-twin.json",
+   "recorded": "documented-interior-twin-world-S170bufloT-s0+buflo+T.json",
+   "on_disk": "documented-interior-twin-world-S170bufloT-s0+buflo+T.json"
+  },
+  "ae4d2c31ad4843faf56a8fba2ca1682575bee5fa79df5e9f9068190d0252493d": {
+   "certificate": "data/labeller/runs/doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-threshold-twin-H09T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H09T-s1+T.json",
+   "on_disk": "documented-threshold-world-H09T-s1+T.json"
+  },
+  "af768c0741fedb12a30cc7c52ae5ae516aab73c7f16342cd8e65629198de895a": {
+   "certificate": "data/labeller/runs/cited-D1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-Ifebd7815H19bufhiT--impfebd7815702c+T-twin.json",
+   "recorded": "documented-interior-twin-world-Ifebd7815H19bufhiT-impfebd7815702c+T.json",
+   "on_disk": "documented-interior-twin-world-Ifebd7815H19bufhiT-impfebd7815702c+T.json"
+  },
+  "b46d3f034a578215e025745a6b8a08dedea86cc5f10b1e9d60ecda069a09a65f": {
+   "certificate": "data/labeller/runs/cited-k10022/certs/head_pilot_k10022_clean/documented-threshold-twin-I87f32c8cH09T--imp87f32c8c1ed3+T-twin.json",
+   "recorded": "documented-best-disjoint-I87f32c8cH09T-imp87f32c8c1ed3+T.json",
+   "on_disk": "documented-best-disjoint-I87f32c8cH09T-imp87f32c8c1ed3+T.json"
+  },
+  "b5848e9b11f5cda77efe4d45938ead5c3a1cc2716d1acc8da6856c49681daea8": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01702/certs/0bc65c2_reported_e3-draws-s1_k01702.0bc65c2/documented-interior-twin-H03bufloT--s1+buflo+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03bufloT-s1+buflo+T.json",
+   "on_disk": "documented-interior-twin-world-H03bufloT-s1+buflo+T.json"
+  },
+  "bf9f3295361e1e757e5c91742fdc1c4a8dd8ee862a87eb35032a5d61da51d48c": {
+   "certificate": "data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-I41488d01B01bufloT--imp41488d017510+T-twin.json",
+   "recorded": "documented-interior-twin-world-I41488d01B01bufloT-imp41488d017510+T.json",
+   "on_disk": "documented-interior-twin-world-I41488d01B01bufloT-imp41488d017510+T.json"
+  },
+  "c5d9d6b853d6be7a97e21e998347b901de0e408b769a879fd51dff909c55b445": {
+   "certificate": "data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-B01T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-B01T-s1+T.json",
+   "on_disk": "documented-threshold-world-B01T-s1+T.json"
+  },
+  "c7404d0d2fe4b86c69bc44fc322703c7429acdb4f0f24bfdd233e1166ebd005b": {
+   "certificate": "data/labeller/reported/e4-lab-s1/k03966/certs/6613304_reported_e4-draws-s1_k03966/documented-interior-twin-S128bufhiT--s0+bufhi+T-twin.json",
+   "recorded": "documented-best-disjoint-S128bufhiT-s0+bufhi+T.json",
+   "on_disk": "documented-best-disjoint-S128bufhiT-s0+bufhi+T.json"
+  },
+  "c80c78d06065d9601c026913281d8fe1a73fc380535caeba9061d9c8e2cd2f38": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04650/certs/6613304_k4650_a000_mut/documented-interior-twin-H16maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H16maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H16maT-s1+mag_margin+T.json"
+  },
+  "cbfc20afa1bc98510abb4c3af08a1c4c69873eb5b72191ccad62ad28faacebb4": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01702/certs/0bc65c2_reported_e3-draws-s1_k01702.0bc65c2/documented-threshold-twin-H06T--s4+T-twin.json",
+   "recorded": "documented-threshold-world-H06T-s4+T.json",
+   "on_disk": "documented-threshold-world-H06T-s4+T.json"
+  },
+  "cc8726ed1a0d637b3bde15f00e93c3529e24f1506e993f6351a83801d20ea6c5": {
+   "certificate": "data/labeller/runs/submin-20261014-B/certs/head_pilot_k10022_clean/wide-threshold-twin-H09T--s4+T-twin.json",
+   "recorded": "wide-best-disjoint-H09T-s4+T.json",
+   "on_disk": "wide-best-disjoint-H09T-s4+T.json"
+  },
+  "d0c531be4df3762844883075f93d49b1763b62ce52922b63657399687e8e946f": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02163/certs/6613304_reported_e3-draws-s1_k02163.head/documented-interior-twin-S433bufloT--s0+buflo+T-twin.json",
+   "recorded": "documented-best-disjoint-S433bufloT-s0+buflo+T.json",
+   "on_disk": "documented-best-disjoint-S433bufloT-s0+buflo+T.json"
+  },
+  "d2e0d90db294c999d4e26fda6d52dcaa2aac8b7fe9831197ba06ec9b978e6dc3": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02944/certs/6613304_reported_e3-draws-s1-rep_k02944.head/documented-threshold-twin-S413T--s0+T-twin.json",
+   "recorded": "documented-threshold-world-S413T-s0+T.json",
+   "on_disk": "documented-threshold-world-S413T-s0+T.json"
+  },
+  "d71dfb77ca2968abfd634ac5a337a6dc753f9320132238902efed26474d96df0": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02542/certs/0bc65c2_reported_e3-draws-s1_k02542.0bc65c2/documented-threshold-twin-H03T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H03T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H03T-s1+T.json"
+  },
+  "d8261180af97c740df7de108c840701bb2186f8c5f90bffa730cff75546b568d": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02982/certs/0bc65c2_reported_e3-draws-s1_k02982.0bc65c2/documented-threshold-twin-H06maT--s5+mag_margin+T-twin.json",
+   "recorded": "documented-threshold-world-H06maT-s5+mag_margin+T.json",
+   "on_disk": "documented-threshold-world-H06maT-s5+mag_margin+T.json"
+  },
+  "d8f39bab870f2a1a860a1b03849a6a886087ba25f4db55119d3821e0c89bae54": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04018/certs/6613304_k4018_a000_mut/documented-interior-twin-H19mabufhiT--s1+mag_margin+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H19mabufhiT-s1+mag_margin+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H19mabufhiT-s1+mag_margin+bufhi+T.json"
+  },
+  "de394796f35b58ecce16752710bba0df2bffac1e4b3fa19173611a73269f0395": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01182/certs/0bc65c2_reported_e3-draws-s1_k01182.0bc65c2/documented-interior-twin-H03maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json"
+  },
+  "e173da3e808923ecb1384930f5b9c56df76ff3a6b0338049c850ab3181869224": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k01152/certs/6613304_reported_e3-draws-s1_k01152.head/documented-interior-twin-H33bufloT--s1+buflo+T-twin.json",
+   "recorded": "documented-interior-twin-world-H33bufloT-s1+buflo+T.json",
+   "on_disk": "documented-interior-twin-world-H33bufloT-s1+buflo+T.json"
+  },
+  "e54204aa44e5cd6afc3deb1acb5f719bfdd0243126bc7bc4e02d835d481a1f12": {
+   "certificate": "data/labeller/runs/doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-I41488d01B01bufloT--imp41488d017510+T-twin.json",
+   "recorded": "documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json",
+   "on_disk": "documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json"
+  },
+  "eace341c2943aab90584a628332779245c769edd40086452fcc3d01468a89bed": {
+   "certificate": "data/labeller/runs/doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-H20T--s1+T-twin.json",
+   "recorded": "documented-threshold-world-H20T-s1+T.json",
+   "on_disk": "documented-threshold-world-H20T-s1+T.json"
+  },
+  "ee627067323acdc2f437a8b1424a7a6d2e46bc4a3a1a761c3b1e40d560a75ba3": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02982/certs/0bc65c2_reported_e3-draws-s1_k02982.0bc65c2/documented-threshold-twin-H03T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H03T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H03T-s1+T.json"
+  },
+  "f0aa8c503b369e9f847dbf07c3bfdcf52bf6a61c958194a64421b305fe978db7": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02512/certs/0bc65c2_reported_e3-draws-s1_k02512.0bc65c2/documented-interior-twin-S373bufhiT--s0+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-S373bufhiT-s0+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-S373bufhiT-s0+bufhi+T.json"
+  },
+  "f303c0c86b2403c49c05b8e2576248e1e71bd0503a48ae656f596aceb33cb0d8": {
+   "certificate": "data/labeller/runs/doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json",
+   "recorded": "documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json",
+   "on_disk": "documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json"
+  },
+  "f57214790758221f60b7f356a1c086528a2f3a19e0bc2ce6170ff62c6f6fd096": {
+   "certificate": "data/labeller/reported/e2-lab-m1-2hz-s1/k04918/certs/6613304_k4918_a000_mut/documented-threshold-twin-H03T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H03T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H03T-s1+T.json"
+  },
+  "f86a5aca3a4a8d918b932f34b58cb8e78fdf9c0cfd6de579fdb404519b11e834": {
+   "certificate": "data/labeller/runs/cited-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-B01bufloT--s1+buflo+T-twin.json",
+   "recorded": "documented-interior-twin-world-B01bufloT-s1+buflo+T.json",
+   "on_disk": "documented-interior-twin-world-B01bufloT-s1+buflo+T.json"
+  },
+  "f8df9fbb104051356f83160f57a0aa1d482f5be4000a4b4d5be686fcd74c9fb9": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01306/certs/0bc65c2_reported_e3-draws-s1_k01306.0bc65c2/documented-interior-twin-H16maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H16maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H16maT-s1+mag_margin+T.json"
+  },
+  "fae054abfe72926fcb710494ebac3f7468fd687fd00c4e38a5b3a31068b73547": {
+   "certificate": "data/labeller/reported/e3y-head-s1/k02542/certs/6613304_reported_e3-draws-s1_k02542.head/documented-threshold-twin-S128T--s0+T-twin.json",
+   "recorded": "documented-best-disjoint-S128T-s0+T.json",
+   "on_disk": "documented-best-disjoint-S128T-s0+T.json"
+  },
+  "fc88047931107063ce48a561bcf64ff2fbeca057fb9b3cb16ff10fd4a2b801f6": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k02542/certs/0bc65c2_reported_e3-draws-s1_k02542.0bc65c2/documented-interior-twin-H03maT--s1+mag_margin+T-twin.json",
+   "recorded": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json",
+   "on_disk": "documented-interior-twin-world-H03maT-s1+mag_margin+T.json"
+  },
+  "fdddd9c6cc6c16fb46de3751c5fadc316356ae3ca2e8e6946aa5d56a887d24b9": {
+   "certificate": "data/labeller/reported/e3y-0bc65c2-s1/k01182/certs/0bc65c2_reported_e3-draws-s1_k01182.0bc65c2/documented-threshold-twin-H03T--s1+T-twin.json",
+   "recorded": "documented-best-disjoint-H03T-s1+T.json",
+   "on_disk": "documented-best-disjoint-H03T-s1+T.json"
+  },
+  "fef4be37cdfe70f7711845cda12197597b7d429934247984196dcb8b255f456f": {
+   "certificate": "data/labeller/runs/doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I827dce9eB01T--imp827dce9e2360+T-twin.json",
+   "recorded": "documented-threshold-world-I827dce9eB01T-imp827dce9e2360+T.json",
+   "on_disk": "documented-threshold-world-I827dce9eB01T-imp827dce9e2360+T.json"
+  }
+ },
+ "twin_of_unresolved": {}
+}

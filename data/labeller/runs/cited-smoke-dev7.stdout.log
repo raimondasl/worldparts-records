@@ -1,0 +1,15 @@
+2026-11-10 01:55:17 draw 0bc65c2/dev/ops-f3-002/a007: F3/G-ind train stratum single; faults [('clogged_filter', 'F1', 2.027)]
+2026-11-10 01:55:17 == setting documented (budget 5.0 CPU-min; sub-minimum on)
+2026-11-10 01:55:26   s0 H02 clogged_filter@F1                                  [robust] KL_fit 6.249e+06 (13 ev, 8.0 s)
+2026-11-10 01:55:39   s0 H03 clogged_filter@F1                                  [robust] KL_fit 5.877e+06 (18 ev, 12.5 s)
+2026-11-10 01:55:53   s0 H04 clogged_filter@F1                                  [tol_dependent] KL_fit 2.596e+05 (19 ev, 13.6 s)
+2026-11-10 01:56:08   s0 H05 clogged_filter@F1                                  [tol_dependent] KL_fit 2.552e+05 (19 ev, 14.3 s)
+2026-11-10 01:56:15   s0 H06 clogged_filter@F1                                  [no] KL_fit 2.58e-10 (10 ev, 7.5 s)
+2026-11-10 01:57:57   s0 H17 clogged_filter@F1+worn_pump@TP1                    [robust] KL_fit 3.09e+05 (25 ev, 101.4 s)
+2026-11-10 01:57:57   stage 0 budget reached before H18
+2026-11-10 01:57:57   stage 0 budget reached in the sensor-fault hypotheses
+2026-11-10 02:01:53   s0 B13 clogged_filter@F1+worn_pump@TP1:sub                [no] KL_fit 2.518e-07 (60 ev, 233.0 s)
+2026-11-10 02:01:53   stage 1 order: ['H05:clogged_filter@F1', 'H04:clogged_filter@F1', 'H17:clogged_filter@F1+worn_pump@TP1', 'B13:clogged_filter@F1+worn_pump@TP1:sub']
+2026-11-10 02:01:53   budget reached in stage 1
+2026-11-10 02:02:12 == documented: class {'power_0.10': 'absorbed', 'ln3': 'absorbed', 'ln10': 'absorbed'} (V_int {'power_0.10': 'absorbed', 'ln3': 'absorbed', 'ln10': 'absorbed'}); 404.3 CPU-s
+2026-11-10 02:02:19 record written: D:/worldparts-data/labeller/runs/cited-smoke-dev7\records.jsonl ({'cpu_s': 412.5, 'wall_s': 423.3})

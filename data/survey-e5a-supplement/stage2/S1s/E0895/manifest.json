@@ -1,0 +1,46 @@
+{
+ "group": "E0895",
+ "started": "2026-10-09T19:45:57+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2412.07012",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2412.07012",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\paper-2412.07012.html"
+ },
+ "arxiv_all": [
+  "2412.07012"
+ ],
+ "repo_candidates": [
+  "JieyuZ2/ProVision",
+  "haotian-liu/LLaVA",
+  "TIGER-AI-Lab/Mantis"
+ ],
+ "repos": [
+  {
+   "repo": "JieyuZ2/ProVision",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\repo-JieyuZ2__ProVision-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\repo-JieyuZ2__ProVision-page.html",
+   "page_final_url": "https://github.com/JieyuZ2/ProVision"
+  },
+  {
+   "repo": "haotian-liu/LLaVA",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\repo-haotian-liu__LLaVA-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\repo-haotian-liu__LLaVA-page.html",
+   "page_final_url": "https://github.com/haotian-liu/LLaVA"
+  },
+  {
+   "repo": "TIGER-AI-Lab/Mantis",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\repo-TIGER-AI-Lab__Mantis-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0895\\repo-TIGER-AI-Lab__Mantis-page.html",
+   "page_final_url": "https://github.com/TIGER-AI-Lab/Mantis"
+  }
+ ],
+ "finished": "2026-10-09T19:46:06+00:00"
+}

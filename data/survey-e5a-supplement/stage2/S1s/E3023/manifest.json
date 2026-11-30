@@ -1,0 +1,28 @@
+{
+ "group": "E3023",
+ "started": "2026-10-09T20:01:53+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2608.01904",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2608.01904",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3023\\paper-2608.01904.html"
+ },
+ "arxiv_all": [
+  "2608.01904"
+ ],
+ "repo_candidates": [
+  "lazzy1225/CoEvoKG"
+ ],
+ "repos": [
+  {
+   "repo": "lazzy1225/CoEvoKG",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3023\\repo-lazzy1225__CoEvoKG-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3023\\repo-lazzy1225__CoEvoKG-page.html",
+   "page_final_url": "https://github.com/lazzy1225/CoEvoKG"
+  }
+ ],
+ "finished": "2026-10-09T20:01:56+00:00"
+}

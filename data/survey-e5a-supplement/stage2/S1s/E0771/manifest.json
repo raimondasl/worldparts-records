@@ -1,0 +1,28 @@
+{
+ "group": "E0771",
+ "started": "2026-10-09T19:45:33+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2410.11805",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2410.11805",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0771\\paper-2410.11805.html"
+ },
+ "arxiv_all": [
+  "2410.11805"
+ ],
+ "repo_candidates": [
+  "hhan1018/NesTools"
+ ],
+ "repos": [
+  {
+   "repo": "hhan1018/NesTools",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0771\\repo-hhan1018__NesTools-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0771\\repo-hhan1018__NesTools-page.html",
+   "page_final_url": "https://github.com/hhan1018/NesTools"
+  }
+ ],
+ "finished": "2026-10-09T19:45:36+00:00"
+}

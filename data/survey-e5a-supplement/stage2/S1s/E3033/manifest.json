@@ -1,0 +1,28 @@
+{
+ "group": "E3033",
+ "started": "2026-10-09T20:01:56+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2608.05466",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2608.05466",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3033\\paper-2608.05466.html"
+ },
+ "arxiv_all": [
+  "2608.05466"
+ ],
+ "repo_candidates": [
+  "abundant-ai/swe-marathon"
+ ],
+ "repos": [
+  {
+   "repo": "abundant-ai/swe-marathon",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3033\\repo-abundant-ai__swe-marathon-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3033\\repo-abundant-ai__swe-marathon-page.html",
+   "page_final_url": "https://github.com/abundant-ai/swe-marathon"
+  }
+ ],
+ "finished": "2026-10-09T20:02:00+00:00"
+}

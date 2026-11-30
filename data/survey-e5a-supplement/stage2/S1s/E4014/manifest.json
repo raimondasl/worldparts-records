@@ -1,0 +1,26 @@
+{
+ "group": "E4014",
+ "started": "2026-10-09T20:05:59+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "microsoft/promptbench"
+ ],
+ "repos": [
+  {
+   "repo": "microsoft/promptbench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\microsoft__promptbench.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4014\\repo-microsoft__promptbench-page.html",
+   "page_final_url": "https://github.com/microsoftarchive/promptbench"
+  }
+ ],
+ "readme_arxiv": "2312.07910",
+ "paper": {
+  "arxiv": "2312.07910",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2312.07910",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4014\\paper-2312.07910.html"
+ },
+ "finished": "2026-10-09T20:06:02+00:00"
+}

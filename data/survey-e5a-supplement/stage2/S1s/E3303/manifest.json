@@ -1,0 +1,19 @@
+{
+ "group": "E3303",
+ "started": "2026-10-09T20:04:23+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "amazon-science/temporal-reasoning-dataset"
+ ],
+ "repos": [
+  {
+   "repo": "amazon-science/temporal-reasoning-dataset",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\amazon-science__temporal-reasoning-dataset.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3303\\repo-amazon-science__temporal-reasoning-dataset-page.html",
+   "page_final_url": "https://github.com/amazon-science/temporal-reasoning-dataset"
+  }
+ ],
+ "finished": "2026-10-09T20:04:26+00:00"
+}

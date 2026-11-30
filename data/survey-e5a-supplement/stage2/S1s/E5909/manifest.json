@@ -1,0 +1,37 @@
+{
+ "group": "E5909",
+ "started": "2026-10-09T20:28:38+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2412.13670",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2412.13670",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5909\\paper-2412.13670.html"
+ },
+ "arxiv_all": [
+  "2412.13670"
+ ],
+ "repo_candidates": [
+  "bobxwu/AntiLeakBench",
+  "neelguha/simple-wikidata-db"
+ ],
+ "repos": [
+  {
+   "repo": "bobxwu/AntiLeakBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5909\\repo-bobxwu__AntiLeakBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5909\\repo-bobxwu__AntiLeakBench-page.html",
+   "page_final_url": "https://github.com/bobxwu/AntiLeakBench"
+  },
+  {
+   "repo": "neelguha/simple-wikidata-db",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5909\\repo-neelguha__simple-wikidata-db-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5909\\repo-neelguha__simple-wikidata-db-page.html",
+   "page_final_url": "https://github.com/neelguha/simple-wikidata-db"
+  }
+ ],
+ "finished": "2026-10-09T20:28:41+00:00"
+}

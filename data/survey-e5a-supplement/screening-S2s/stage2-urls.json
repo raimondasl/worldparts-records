@@ -1,0 +1,1037 @@
+{
+ "E0001": [],
+ "E0015": [],
+ "E0020": [
+  "https://github.com/text-machine-lab/extending_psycholinguistic_dataset"
+ ],
+ "E0035": [],
+ "E0074": [
+  "https://arxiv.org/pdf/2305.16504.pdf",
+  "https://github.com/sambanova/toolbench"
+ ],
+ "E0088": [],
+ "E0105": [],
+ "E0109": [
+  "https://arxiv.org/pdf/2307.13854.pdf",
+  "https://webarena.dev/"
+ ],
+ "E0110": [],
+ "E0130": [],
+ "E0155": [],
+ "E0166": [],
+ "E0181": [
+  "https://arxiv.org/abs/2310.15147",
+  "https://github.com/lfy79001/S3Eval",
+  "https://github.com/lfy79001/s3eval",
+  "https://img.shields.io/badge/Preventative-blue",
+  "https://img.shields.io/badge/Tool-purple"
+ ],
+ "E0185": [],
+ "E0204": [],
+ "E0232": [],
+ "E0235": [],
+ "E0239": [],
+ "E0244": [],
+ "E0245": [
+  "https://github.com/Mysterchan/HalluHunter"
+ ],
+ "E0272": [],
+ "E0288": [],
+ "E0289": [],
+ "E0292": [
+  "https://github.com/Eleanor-H/MUSTARD"
+ ],
+ "E0317": [],
+ "E0320": [
+  "https://github.com/yizhongw/llm-temporal-alignment"
+ ],
+ "E0324": [
+  "https://snap-research.github.io/locomo/"
+ ],
+ "E0328": [
+  "https://github.com/cyzhh/MMOS"
+ ],
+ "E0333": [],
+ "E0337": [],
+ "E0356": [],
+ "E0362": [],
+ "E0400": [],
+ "E0428": [
+  "https://github.com/Inshsang/3DBench"
+ ],
+ "E0446": [],
+ "E0451": [],
+ "E0466": [],
+ "E0474": [],
+ "E0492": [
+  "https://github.com/agiresearch/ContextHub"
+ ],
+ "E0505": [],
+ "E0513": [],
+ "E0521": [
+  "https://github.com/MikeGu721/StrucText-Eval"
+ ],
+ "E0524": [],
+ "E0525": [
+  "https://github.com/bowen-upenn/llm_token_bias"
+ ],
+ "E0535": [],
+ "E0539": [
+  "https://github.com/tsinghua-fib-lab/CityBench"
+ ],
+ "E0541": [
+  "https://github.com/BashivanLab/iWISDM"
+ ],
+ "E0557": [],
+ "E0559": [],
+ "E0565": [
+  "https://huggingface.co/datasets/yq27/Face4RAG"
+ ],
+ "E0567": [
+  "https://github.com/allenai/discoverybench"
+ ],
+ "E0577": [],
+ "E0581": [
+  "https://github.com/zwq2018/Multi-modal-Self-instruct",
+  "https://huggingface.co/datasets/zwq2018/Multi-modal-Self-instruct",
+  "https://multi-modal-self-instruct.github.io/"
+ ],
+ "E0616": [
+  "https://sg-3d.github.io/"
+ ],
+ "E0655": [],
+ "E0666": [
+  "https://github.com/prabaey/SimSUM"
+ ],
+ "E0668": [
+  "https://github.com/microsoft/ProcessTBench"
+ ],
+ "E0677": [],
+ "E0713": [
+  "https://github.com/nuster1128/MemSim"
+ ],
+ "E0727": [],
+ "E0745": [
+  "https://github.com/rose-stl-lab/anomllm"
+ ],
+ "E0759": [],
+ "E0768": [],
+ "E0771": [],
+ "E0791": [],
+ "E0795": [],
+ "E0870": [
+  "https://github.com/UbiquitousLearning/DroidCall"
+ ],
+ "E0895": [
+  "https://github.com/JieyuZ2/ProVision",
+  "https://huggingface.co/datasets/Salesforce/ProVision-10M"
+ ],
+ "E0906": [],
+ "E0909": [],
+ "E0920": [],
+ "E0925": [],
+ "E0927": [
+  "https://github.com/probe2/multi-hop/"
+ ],
+ "E0933": [],
+ "E0934": [],
+ "E0961": [],
+ "E0967": [],
+ "E0999": [],
+ "E1011": [],
+ "E1019": [
+  "https://github.com/opendatalab/ProverGen"
+ ],
+ "E1045": [
+  "https://github.com/HKUST-KnowComp/LogiDynamics"
+ ],
+ "E1054": [],
+ "E1058": [
+  "https://mover-dsl.github.io"
+ ],
+ "E1060": [],
+ "E1062": [
+  "https://github.com/j-bagel/treecut-math"
+ ],
+ "E1077": [],
+ "E1084": [],
+ "E1093": [
+  "https://github.com/lin-rany/codeIF"
+ ],
+ "E1101": [],
+ "E1105": [
+  "https://doi.org/10.1145/3733719"
+ ],
+ "E1111": [],
+ "E1116": [
+  "https://arxiv.org/abs/2503.02951",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white",
+  "https://kodcode-ai.github.io/"
+ ],
+ "E1121": [],
+ "E1126": [],
+ "E1145": [
+  "https://github.com/EmbodiedCity/Open3D-VQA.code"
+ ],
+ "E1158": [],
+ "E1175": [],
+ "E1193": [],
+ "E1195": [
+  "https://github.com/zhu-zhu-ding/CodeIF-Bench"
+ ],
+ "E1198": [
+  "https://logosroboticsgroup.github.io/SPAR/"
+ ],
+ "E1199": [],
+ "E1205": [],
+ "E1211": [],
+ "E1214": [],
+ "E1222": [],
+ "E1244": [
+  "https://chicagohai.github.io/HypoBench/"
+ ],
+ "E1249": [
+  "https://huggingface.co/spaces/MCILAB/LLM_Alignment_Evaluation"
+ ],
+ "E1268": [
+  "https://github.com/InternScience/TrustGeoGen"
+ ],
+ "E1272": [],
+ "E1285": [],
+ "E1290": [
+  "https://github.com/lishangyu-hkust/OSVBench"
+ ],
+ "E1294": [
+  "https://swesmith.com"
+ ],
+ "E1309": [],
+ "E1326": [
+  "https://github.com/Junjie-Ye/MulDimIF"
+ ],
+ "E1327": [],
+ "E1336": [],
+ "E1347": [],
+ "E1350": [],
+ "E1368": [],
+ "E1369": [],
+ "E1388": [
+  "http://mebench.github.io/"
+ ],
+ "E1393": [
+  "https://datatecnica.github.io/biomedbench-suite/biomedsql",
+  "https://github.com/NIH-CARD/biomedsql",
+  "https://huggingface.co/datasets/NIH-CARD/BiomedSQL"
+ ],
+ "E1417": [],
+ "E1420": [],
+ "E1440": [],
+ "E1443": [],
+ "E1466": [],
+ "E1470": [],
+ "E1475": [],
+ "E1478": [
+  "https://github.com/OpenCausaLab/StructuralGeneration"
+ ],
+ "E1483": [],
+ "E1487": [
+  "https://omni-bench.github.io/"
+ ],
+ "E1515": [
+  "https://github.com/jeremyxianx/Assisted-DS"
+ ],
+ "E1516": [
+  "https://github.com/sunblaze-ucb/AgentSynth"
+ ],
+ "E1520": [],
+ "E1528": [],
+ "E1553": [
+  "https://github.com/SYSUSELab/MultiCodeIF"
+ ],
+ "E1558": [],
+ "E1561": [],
+ "E1566": [],
+ "E1597": [],
+ "E1598": [
+  "https://davidhalladay.github.io/chartscope_demo"
+ ],
+ "E1602": [],
+ "E1603": [],
+ "E1630": [],
+ "E1653": [],
+ "E1656": [],
+ "E1660": [
+  "https://github.com/WangYipu2002/VisualTrans"
+ ],
+ "E1662": [],
+ "E1663": [
+  "https://github.com/ccho4702/B4DL"
+ ],
+ "E1664": [
+  "https://github.com/cyzcz/Tase"
+ ],
+ "E1684": [
+  "https://autocodebench.github.io/"
+ ],
+ "E1685": [
+  "https://arxiv.org/abs/2508.09124"
+ ],
+ "E1690": [],
+ "E1695": [],
+ "E1696": [],
+ "E1714": [],
+ "E1716": [],
+ "E1739": [],
+ "E1745": [
+  "https://github.com/UKPLab/acl2026-misviz"
+ ],
+ "E1746": [],
+ "E1748": [
+  "https://github.com/VectorSpaceLab/InfoSeek"
+ ],
+ "E1753": [
+  "https://github.com/USC-Melady/TSAIA",
+  "https://huggingface.co/datasets/Melady/TSAIA"
+ ],
+ "E1767": [],
+ "E1773": [
+  "https://github.com/sileod/reasoning_core",
+  "https://hf.co/datasets/reasoning-core/rc1"
+ ],
+ "E1800": [
+  "https://kfq20.github.io/Aegis-Website/"
+ ],
+ "E1811": [],
+ "E1812": [
+  "https://github.com/StigLidu/CodeGym"
+ ],
+ "E1823": [],
+ "E1825": [],
+ "E1828": [],
+ "E1829": [],
+ "E1834": [],
+ "E1840": [],
+ "E1851": [
+  "https://lavi-lab.github.io/NeMoBench"
+ ],
+ "E1855": [],
+ "E1886": [
+  "https://github.com/Rose-STL-Lab/Zephyrus"
+ ],
+ "E1892": [],
+ "E1900": [],
+ "E1902": [],
+ "E1916": [],
+ "E1920": [],
+ "E1921": [
+  "https://github.com/ddlBoJack/Omni-Captioner"
+ ],
+ "E1924": [
+  "https://github.com/jeffrobot/A11yn"
+ ],
+ "E1929": [],
+ "E1951": [],
+ "E1967": [],
+ "E1974": [
+  "https://outshift-open.github.io/ASTRA"
+ ],
+ "E1977": [],
+ "E1982": [],
+ "E1990": [],
+ "E1993": [
+  "https://ellisbrown.github.io/sims-v"
+ ],
+ "E2006": [
+  "https://cellarc.mireklzicar.com"
+ ],
+ "E2036": [],
+ "E2045": [
+  "https://bop-ask.github.io/"
+ ],
+ "E2065": [
+  "https://microsoft.github.io/appselectbench/"
+ ],
+ "E2067": [],
+ "E2095": [],
+ "E2100": [],
+ "E2104": [],
+ "E2131": [
+  "https://github.com/redwoodresearch/basharena_public"
+ ],
+ "E2140": [
+  "https://github.com/q1xiangchen/OpenView"
+ ],
+ "E2145": [],
+ "E2153": [],
+ "E2158": [],
+ "E2159": [],
+ "E2170": [
+  "https://github.com/shenye7436/EvolMem"
+ ],
+ "E2190": [],
+ "E2199": [
+  "https://github.com/anurag-198/MIMIC"
+ ],
+ "E2200": [],
+ "E2205": [],
+ "E2243": [
+  "https://github.com/maferrag/AgentDrive"
+ ],
+ "E2249": [],
+ "E2259": [
+  "https://github.com/Cardinal-Operations/OPTEngine"
+ ],
+ "E2260": [],
+ "E2265": [
+  "https://github.com/LianjiaTech/astra"
+ ],
+ "E2280": [],
+ "E2303": [
+  "https://github.com/ucsb-mlsec/terminal-bench-env"
+ ],
+ "E2313": [
+  "https://github.com/Snowflake-Labs/agent-world-model"
+ ],
+ "E2329": [],
+ "E2333": [],
+ "E2339": [],
+ "E2344": [
+  "https://github.com/yiqingxyq/Hybrid-Gym"
+ ],
+ "E2358": [
+  "https://github.com/would1920/GeoCode"
+ ],
+ "E2367": [
+  "https://huggingface.co/collections/nvidia/nemotron-terminal"
+ ],
+ "E2373": [
+  "https://github.com/Longin-Yu/GeoPerceive"
+ ],
+ "E2379": [
+  "https://github.com/jwyjohn/acl26-silo-bench"
+ ],
+ "E2405": [
+  "https://github.com/FairyFali/GraphSkill"
+ ],
+ "E2417": [],
+ "E2418": [],
+ "E2435": [],
+ "E2443": [
+  "https://mingyang1010.github.io/NeSy-Route/"
+ ],
+ "E2453": [],
+ "E2459": [],
+ "E2484": [],
+ "E2499": [],
+ "E2502": [],
+ "E2506": [],
+ "E2523": [],
+ "E2529": [],
+ "E2553": [],
+ "E2558": [],
+ "E2571": [],
+ "E2573": [],
+ "E2588": [],
+ "E2589": [],
+ "E2596": [],
+ "E2620": [
+  "https://github.com/ieeta-pt/BioGraphletQA",
+  "https://zenodo.org/records/17381119"
+ ],
+ "E2635": [],
+ "E2636": [],
+ "E2641": [
+  "https://github.com/bigbird231/llm-exact-computation-dataset"
+ ],
+ "E2656": [],
+ "E2661": [
+  "https://billyzhang24kobe.github.io/mist-smarthome/"
+ ],
+ "E2669": [],
+ "E2674": [],
+ "E2688": [],
+ "E2726": [],
+ "E2732": [],
+ "E2757": [],
+ "E2759": [],
+ "E2768": [],
+ "E2769": [],
+ "E2784": [],
+ "E2787": [],
+ "E2794": [
+  "https://anonymous.4open.science/r/BanglaHalluEval-EB77"
+ ],
+ "E2800": [],
+ "E2809": [
+  "https://github.com/ZenoTsT/SLU-2K"
+ ],
+ "E2813": [],
+ "E2823": [
+  "https://stream3d-vlm.github.io/"
+ ],
+ "E2826": [],
+ "E2844": [],
+ "E2845": [],
+ "E2849": [],
+ "E2858": [],
+ "E2865": [],
+ "E2879": [],
+ "E2880": [],
+ "E2881": [],
+ "E2893": [
+  "https://github.com/hamishivi/tmax"
+ ],
+ "E2900": [],
+ "E2906": [],
+ "E2907": [],
+ "E2908": [],
+ "E2918": [],
+ "E2920": [],
+ "E2925": [],
+ "E2932": [],
+ "E2935": [
+  "https://huggingface.co/datasets/zihan-audio/AEGBench"
+ ],
+ "E2936": [],
+ "E2945": [],
+ "E2948": [],
+ "E2951": [],
+ "E2955": [],
+ "E2958": [],
+ "E2962": [],
+ "E2965": [],
+ "E2967": [],
+ "E2984": [],
+ "E2985": [
+  "https://github.com/wkinglin/HalluScope"
+ ],
+ "E2993": [],
+ "E2995": [],
+ "E2997": [
+  "https://github.com/salinaria/ERUnderstand"
+ ],
+ "E3011": [],
+ "E3016": [],
+ "E3019": [],
+ "E3023": [
+  "https://github.com/lazzy1225/CoEvoKG"
+ ],
+ "E3024": [],
+ "E3033": [],
+ "E3040": [
+  "https://xavierjiezou.github.io/ARGUS/"
+ ],
+ "E3042": [
+  "https://github.com/rd20karim/concept-probing"
+ ],
+ "E3043": [],
+ "E3049": [],
+ "E3051": [],
+ "E3063": [
+  "https://github.com/20171130/Euclid-Omni"
+ ],
+ "E3074": [],
+ "E3084": [],
+ "E3085": [],
+ "E3092": [],
+ "E3105": [],
+ "E3108": [],
+ "E3122": [],
+ "E3124": [],
+ "E3137": [],
+ "E3138": [],
+ "E3145": [],
+ "E3151": [
+  "https://github.com/continker/metrollm-bench"
+ ],
+ "E3168": [
+  "https://github.com/zjy1298/MIMIC"
+ ],
+ "E3182": [],
+ "E3184": [],
+ "E3195": [],
+ "E3196": [],
+ "E3204": [
+  "https://github.com/lichenx1/SciWalker"
+ ],
+ "E3208": [],
+ "E3210": [
+  "https://github.com/PKUTHM/EyeVQA"
+ ],
+ "E3213": [],
+ "E3217": [],
+ "E3221": [
+  "https://github.com/open-compass/PowerBench"
+ ],
+ "E3222": [
+  "https://github.com/connglli/Codoku"
+ ],
+ "E3226": [
+  "https://github.com/ControlNet/JRDB-AVR"
+ ],
+ "E3233": [
+  "https://github.com/yingjiayu12/Exemplar2VQA"
+ ],
+ "E3234": [],
+ "E3240": [],
+ "E3244": [
+  "https://github.com/renrua52/ArchitectureIQ"
+ ],
+ "E3253": [
+  "https://github.com/31zuk1/transparency_sim",
+  "https://github.com/31zuk1/transparency_sim:"
+ ],
+ "E3269": [
+  "https://github.com/Ads97/DealBench",
+  "https://github.com/Ads97/DealBench:"
+ ],
+ "E3281": [
+  "https://github.com/ai-wes/LM-AGENT-GYM",
+  "https://github.com/ai-wes/LM-AGENT-GYM:"
+ ],
+ "E3286": [
+  "https://github.com/AISafetyHub/agent-tool-selection-bias",
+  "https://github.com/AISafetyHub/agent-tool-selection-bias:"
+ ],
+ "E3303": [
+  "https://aclanthology.org/2026.iwsds-1.19.pdf",
+  "https://github.com/amazon-science/temporal-reasoning-dataset",
+  "https://github.com/amazon-science/temporal-reasoning-dataset:"
+ ],
+ "E3325": [
+  "https://github.com/ArjunNargolwala04/afterquery-rlvr",
+  "https://github.com/ArjunNargolwala04/afterquery-rlvr:"
+ ],
+ "E3328": [
+  "https://github.com/aryannzzz/ml-audit-env",
+  "https://github.com/aryannzzz/ml-audit-env:"
+ ],
+ "E3334": [
+  "https://github.com/association-industrial-ai/drt-loom",
+  "https://github.com/association-industrial-ai/drt-loom:"
+ ],
+ "E3336": [
+  "https://github.com/Auenchanters/Three-Musketeers-FINALS",
+  "https://github.com/Auenchanters/Three-Musketeers-FINALS:"
+ ],
+ "E3372": [
+  "https://github.com/BytedTsinghua-SIA/Enigmata",
+  "https://github.com/BytedTsinghua-SIA/Enigmata:",
+  "https://seed-enigmata.github.io"
+ ],
+ "E3376": [
+  "https://github.com/camel-ai/loong",
+  "https://github.com/camel-ai/loong:"
+ ],
+ "E3388": [
+  "https://github.com/chrishayuk/chuk-math",
+  "https://github.com/chrishayuk/chuk-math:"
+ ],
+ "E3419": [
+  "https://github.com/Dbochman/incident-generator",
+  "https://github.com/Dbochman/incident-generator:"
+ ],
+ "E3420": [
+  "https://github.com/DCritHitFireIV/llm-posttrain",
+  "https://github.com/DCritHitFireIV/llm-posttrain:"
+ ],
+ "E3444": [
+  "https://github.com/eliot-gtn/syllogym",
+  "https://github.com/eliot-gtn/syllogym:",
+  "https://huggingface.co/spaces/farffadet/syllogym-env"
+ ],
+ "E3466": [
+  "https://github.com/fairydreaming/farel-bench",
+  "https://github.com/fairydreaming/farel-bench:"
+ ],
+ "E3505": [
+  "https://github.com/google-deepmind/unpuzzles_and_simple_reasoning",
+  "https://github.com/google-deepmind/unpuzzles_and_simple_reasoning:"
+ ],
+ "E3515": [
+  "https://github.com/hallerite/SERE",
+  "https://github.com/hallerite/SERE:"
+ ],
+ "E3522": [
+  "https://github.com/Hari2620/dtc_log_intelligence",
+  "https://github.com/Hari2620/dtc_log_intelligence:"
+ ],
+ "E3558": [
+  "https://github.com/ijamil1/Prime_Intellect_Environments",
+  "https://github.com/ijamil1/Prime_Intellect_Environments:"
+ ],
+ "E3606": [
+  "https://github.com/jywang001/CritPT-RL",
+  "https://github.com/jywang001/CritPT-RL:"
+ ],
+ "E3621": [
+  "https://github.com/kishoreqwerty/agent-eval-harness",
+  "https://github.com/kishoreqwerty/agent-eval-harness:"
+ ],
+ "E3651": [
+  "https://github.com/lucaspecina/synthetic-research-envs",
+  "https://github.com/lucaspecina/synthetic-research-envs:"
+ ],
+ "E3672": [
+  "https://github.com/mayankgowda/CircuChain",
+  "https://github.com/mayankgowda/CircuChain:"
+ ],
+ "E3683": [
+  "https://github.com/MiniMax-AI/SynLogic",
+  "https://github.com/MiniMax-AI/SynLogic:"
+ ],
+ "E3693": [
+  "https://github.com/Moritz727/Turtle-Bench",
+  "https://github.com/Moritz727/Turtle-Bench:"
+ ],
+ "E3698": [
+  "https://github.com/mungg/OneRuler",
+  "https://github.com/mungg/OneRuler:"
+ ],
+ "E3717": [
+  "https://github.com/niujingbei0911-debug/causal-traitor",
+  "https://github.com/niujingbei0911-debug/causal-traitor:"
+ ],
+ "E3732": [
+  "https://github.com/open-thought/reasoning-gym",
+  "https://github.com/open-thought/reasoning-gym:"
+ ],
+ "E3752": [
+  "https://github.com/pietroscik/recursive-tom",
+  "https://github.com/pietroscik/recursive-tom:"
+ ],
+ "E3777": [
+  "https://github.com/PursuitYP/SIE_ICLR",
+  "https://github.com/PursuitYP/SIE_ICLR:"
+ ],
+ "E3801": [
+  "https://arxiv.org/abs/2601.05808",
+  "https://github.com/RUC-NLPIR/EnvScaler",
+  "https://github.com/RUC-NLPIR/EnvScaler:"
+ ],
+ "E3809": [
+  "https://arxiv.org/abs/2505.16483",
+  "https://github.com/S1s-Z/CANOE",
+  "https://github.com/S1s-Z/CANOE:"
+ ],
+ "E3878": [
+  "https://github.com/sunblaze-ucb/omega",
+  "https://github.com/sunblaze-ucb/omega:"
+ ],
+ "E3913": [
+  "https://github.com/Tongyi-Zhiwen/CorpusQA",
+  "https://github.com/Tongyi-Zhiwen/CorpusQA:"
+ ],
+ "E3930": [
+  "https://github.com/vahit19/longhaul-bench",
+  "https://github.com/vahit19/longhaul-bench:"
+ ],
+ "E3953": [
+  "https://github.com/welu2027/CIPHER",
+  "https://github.com/welu2027/CIPHER:",
+  "https://www.kaggle.com/benchmarks/wenhaolu49/cipher"
+ ],
+ "E3960": [
+  "https://github.com/wqwqazwsxedc/r-gym",
+  "https://github.com/wqwqazwsxedc/r-gym:"
+ ],
+ "E4014": [
+  "https://github.com/microsoft/promptbench",
+  "https://github.com/microsoft/promptbench:"
+ ],
+ "E4033": [
+  "https://arxiv.org/abs/2305.19555"
+ ],
+ "E4038": [
+  "https://arxiv.org/abs/2305.15269"
+ ],
+ "E4039": [
+  "https://arxiv.org/abs/2305.03353",
+  "https://github.com/sileod/llm-theory-of-mind",
+  "https://huggingface.co/datasets/sileod/mindgames"
+ ],
+ "E4040": [
+  "https://arxiv.org/abs/2307.02477?utm_source=tldrai"
+ ],
+ "E4041": [
+  "https://arxiv.org/abs/2306.09841",
+  "https://arxiv.org/pdf/2306.09841.pdf",
+  "https://github.com/DeepReasoning/NeuLR",
+  "https://github.com/deepreasoning/neulr"
+ ],
+ "E4094": [
+  "https://arxiv.org/abs/2306.11698",
+  "https://decodingtrust.github.io/",
+  "https://huggingface.co/datasets/AI-Secure/DecodingTrust",
+  "https://openreview.net/pdf?id=kaHpo8OZw2"
+ ],
+ "E4095": [
+  "https://arxiv.org/abs/2305.10355",
+  "https://github.com/RUCAIBox/POPE"
+ ],
+ "E4101": [
+  "https://arxiv.org/abs/2306.07075"
+ ],
+ "E4109": [
+  "https://arxiv.org/abs/2304.02015",
+  "https://github.com/GanjinZero/math401-llm"
+ ],
+ "E4142": [
+  "https://huggingface.co/datasets/trace-ai-labs/pact",
+  "https://trace-ai-labs.github.io/pact/",
+  "https://www.alphaxiv.org/pdf/2609.pact-enterprise-ai-compliance-testing"
+ ],
+ "E4181": [
+  "https://arxiv.org/abs/2307.16125",
+  "https://github.com/AILab-CVC/SEED-Bench",
+  "https://github.com/ailab-cvc/seed-bench"
+ ],
+ "E4186": [
+  "https://github.com/sambanova/toolbench",
+  "https://github.com/sambanova/toolbench:"
+ ],
+ "E4205": [
+  "https://arxiv.org/abs/2401.03065",
+  "https://arxiv.org/pdf/2401.03065.pdf",
+  "https://github.com/Dai-shen/LAiW",
+  "https://github.com/thunlp/DebugBench",
+  "https://github.com/thunlp/debugbench",
+  "https://opencompass.org.cn"
+ ],
+ "E4206": [
+  "https://github.com/google-research/google-research",
+  "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+  "https://github.com/google-research/google-research/tree/master/mbpp",
+  "https://github.com/google-research/google-research/tree/master/ul2",
+  "https://github.com/google-research/google-research:",
+  "https://github.com/princeton-nlp/LLMBar",
+  "https://www.yitay.net/blog/flan-ul2-20b"
+ ],
+ "E4225": [
+  "https://github.com/RUCAIBox/BAMBOO",
+  "https://github.com/rucaibox/bamboo",
+  "https://github.com/rucaibox/bamboo:"
+ ],
+ "E4235": [
+  "https://github.com/Zayne-sprague/MuSR",
+  "https://github.com/zayne-sprague/musr",
+  "https://github.com/zayne-sprague/musr:"
+ ],
+ "E4302": [
+  "https://github.com/Angelina-Wang/difference_awareness",
+  "https://github.com/angelina-wang/difference_awareness",
+  "https://github.com/angelina-wang/difference_awareness:"
+ ],
+ "E4394": [
+  "https://github.com/thunlp/DebugBench",
+  "https://github.com/thunlp/debugbench",
+  "https://github.com/thunlp/debugbench:"
+ ],
+ "E4395": [
+  "https://github.com/UniModal4Reasoning/ChartVLM",
+  "https://github.com/unimodal4reasoning/chartvlm",
+  "https://github.com/unimodal4reasoning/chartvlm:"
+ ],
+ "E4398": [
+  "https://github.com/OpenBMB/InfiniteBench",
+  "https://github.com/openbmb/infinitebench",
+  "https://github.com/openbmb/infinitebench:"
+ ],
+ "E4406": [
+  "https://github.com/isen-zhang/ACLUE",
+  "https://github.com/isen-zhang/aclue",
+  "https://github.com/isen-zhang/aclue:"
+ ],
+ "E4434": [
+  "https://chuanyangjin.com/mmtom-qa-leaderboard"
+ ],
+ "E4443": [
+  "https://huggingface.co/spaces/AILab-CVC/SEED-Bench_Leaderboard"
+ ],
+ "E4669": [
+  "https://arxiv.org/abs/2312.14890",
+  "https://arxiv.org/pdf/2312.14890v2.pdf",
+  "https://github.com/casmlab/NPHardEval",
+  "https://github.com/casmlab/nphardeval",
+  "https://img.shields.io/badge/Dataset-orange",
+  "https://img.shields.io/badge/Preventative-blue",
+  "https://img.shields.io/badge/Tool-purple"
+ ],
+ "E4673": [
+  "https://arxiv.org/pdf/2309.01431.pdf"
+ ],
+ "E4688": [
+  "https://arxiv.org/abs/2308.03688",
+  "https://github.com/THUDM/AgentBench",
+  "https://github.com/thudm/agentbench"
+ ],
+ "E4698": [
+  "https://arxiv.org/abs/2410.07869",
+  "https://github.com/zjunlp/WorfBench",
+  "https://github.com/zjunlp/worfbench"
+ ],
+ "E4708": [
+  "https://arxiv.org/pdf/2406.19314",
+  "https://livebench.ai/"
+ ],
+ "E4714": [
+  "https://arxiv.org/abs/2505.20139",
+  "https://github.com/TIGER-AI-Lab/StructEval",
+  "https://github.com/tiger-ai-lab/structeval"
+ ],
+ "E4720": [
+  "https://arxiv.org/pdf/2309.15129.pdf"
+ ],
+ "E4725": [
+  "https://dl.acm.org/doi/pdf/10.1145/3616855.3635752?trk=public_post_comment-text"
+ ],
+ "E4870": [
+  "https://arxiv.org/abs/2509.06024",
+  "https://github.com/Henryhe09/DRER",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white"
+ ],
+ "E4945": [
+  "https://arxiv.org/abs/2505.12717",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white"
+ ],
+ "E4968": [
+  "https://arxiv.org/abs/2505.21318",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white"
+ ],
+ "E4990": [
+  "https://arxiv.org/abs/2506.14965",
+  "https://github.com/LLM360/Reasoning360",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white"
+ ],
+ "E4994": [
+  "https://arxiv.org/abs/2506.15211",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white"
+ ],
+ "E5038": [
+  "https://arxiv.org/pdf/2509.09677",
+  "https://github.com/long-horizon-execution/measuring-execution",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white",
+  "https://img.shields.io/github/stars/long-horizon-execution/measuring-execution?style=for-the-badge&logo=github&label=GitHub&color=black"
+ ],
+ "E5112": [
+  "https://arxiv.org/abs/2506.04308",
+  "https://github.com/Zhoues/RoboRefer",
+  "https://github.com/zhoues/roborefer",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white",
+  "https://img.shields.io/github/stars/Zhoues/RoboRefer?style=for-the-badge&logo=github&label=GitHub&color=black",
+  "https://zhoues.github.io/RoboRefer/"
+ ],
+ "E5163": [
+  "https://arxiv.org/pdf/2506.19846",
+  "https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white"
+ ],
+ "E5198": [
+  "http://www.lavicleva.com/c2leva/",
+  "https://arxiv.org/abs/2412.04947",
+  "https://github.com/LaVi-Lab/C2LEVA",
+  "https://img.shields.io/badge/Dataset-orange",
+  "https://img.shields.io/badge/Preventative-blue"
+ ],
+ "E5220": [
+  "https://arxiv.org/abs/2312.12343",
+  "https://github.com/liyucheng09/LatestEval",
+  "https://github.com/liyucheng09/latesteval",
+  "https://img.shields.io/badge/Dataset-orange",
+  "https://img.shields.io/badge/Preventative-blue",
+  "https://img.shields.io/badge/Tool-purple"
+ ],
+ "E5267": [
+  "https://arxiv.org/abs/2402.19450",
+  "https://github.com/consequentai/fneval",
+  "https://github.com/consequentai/fneval/",
+  "https://img.shields.io/badge/Preventative-blue"
+ ],
+ "E5269": [
+  "https://aclanthology.org/2024.findings-emnlp.946/",
+  "https://github.com/qbetterk/VarBench",
+  "https://github.com/qbetterk/varbench",
+  "https://github.com/qbetterk/varbench:",
+  "https://img.shields.io/badge/Preventative-blue"
+ ],
+ "E5277": [
+  "https://arxiv.org/abs/2411.00836",
+  "https://dynamath.github.io/",
+  "https://img.shields.io/badge/Multimodality-yellow",
+  "https://img.shields.io/badge/Preventative-blue"
+ ],
+ "E5301": [
+  "https://arxiv.org/abs/2511.08598",
+  "https://img.shields.io/badge/Preventative-blue"
+ ],
+ "E5320": [],
+ "E5338": [],
+ "E5350": [],
+ "E5381": [],
+ "E5388": [],
+ "E5396": [],
+ "E5414": [
+  "https://fover-prm.github.io/",
+  "https://github.com/psunlpgroup/FoVer"
+ ],
+ "E5426": [],
+ "E5433": [],
+ "E5446": [],
+ "E5478": [],
+ "E5485": [],
+ "E5496": [],
+ "E5510": [],
+ "E5512": [],
+ "E5522": [],
+ "E5527": [
+  "https://github.com/"
+ ],
+ "E5530": [
+  "https://jayzou3773.github.io/cloudanobench-agent/"
+ ],
+ "E5537": [],
+ "E5546": [],
+ "E5555": [],
+ "E5564": [],
+ "E5566": [
+  "https://github.com/Jovanqing/AutoBM"
+ ],
+ "E5609": [],
+ "E5640": [],
+ "E5645": [],
+ "E5661": [],
+ "E5669": [],
+ "E5670": [],
+ "E5673": [],
+ "E5679": [
+  "https://github.com/antgroup/Finova"
+ ],
+ "E5702": [],
+ "E5705": [],
+ "E5718": [],
+ "E5740": [],
+ "E5750": [],
+ "E5777": [],
+ "E5780": [],
+ "E5790": [
+  "https://github.com/MajoRoth/hack-verifiable-environments/",
+  "https://majoroth.github.io/hack-verifiable-environments/"
+ ],
+ "E5804": [],
+ "E5809": [],
+ "E5814": [],
+ "E5875": [],
+ "E5899": [],
+ "E5909": [
+  "https://github.com/bobxwu/AntiLeakBench"
+ ],
+ "E5914": [],
+ "E5922": [
+  "https://github.com/abouzamm/naqd"
+ ],
+ "E5926": [],
+ "E5963": [],
+ "E5984": [],
+ "E5996": [],
+ "E5997": [
+  "https://github.com/SharkSpicy-NLP/RuleWeaver"
+ ]
+}

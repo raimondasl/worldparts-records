@@ -1,0 +1,47 @@
+{
+ "group": "E5112",
+ "started": "2026-10-09T20:08:57+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.04308",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.04308",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\paper-2506.04308.html"
+ },
+ "arxiv_all": [
+  "2506.04308"
+ ],
+ "repo_candidates": [
+  "zhoues/roborefer",
+  "apple/ml-cubifyanything",
+  "Zhangwenyao1/Open6DOR_V2_Execution",
+  "deepglint/FAST_LIO_LOCALIZATION_HUMANOID"
+ ],
+ "repos": [
+  {
+   "repo": "zhoues/roborefer",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\repo-zhoues__roborefer-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\repo-zhoues__roborefer-page.html",
+   "page_final_url": "https://github.com/zhoues/roborefer"
+  },
+  {
+   "repo": "apple/ml-cubifyanything",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\repo-apple__ml-cubifyanything-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\repo-apple__ml-cubifyanything-page.html",
+   "page_final_url": "https://github.com/apple-aiml-research/ml-cubifyanything"
+  },
+  {
+   "repo": "Zhangwenyao1/Open6DOR_V2_Execution",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\repo-Zhangwenyao1__Open6DOR_V2_Execution-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5112\\repo-Zhangwenyao1__Open6DOR_V2_Execution-page.html",
+   "page_final_url": "https://github.com/Zhangwenyao1/Open6DOR_V2_Execution"
+  }
+ ],
+ "finished": "2026-10-09T20:09:06+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "group": "E0328",
+ "started": "2026-10-09T19:42:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2403.00799",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2403.00799",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0328\\paper-2403.00799.html"
+ },
+ "arxiv_all": [
+  "2403.00799"
+ ],
+ "repo_candidates": [
+  "cyzhh/MMOS"
+ ],
+ "repos": [
+  {
+   "repo": "cyzhh/MMOS",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0328\\repo-cyzhh__MMOS-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0328\\repo-cyzhh__MMOS-page.html",
+   "page_final_url": "https://github.com/cyzhh/MMOS"
+  }
+ ],
+ "finished": "2026-10-09T19:43:02+00:00"
+}

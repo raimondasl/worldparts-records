@@ -1,0 +1,37 @@
+{
+ "group": "E1840",
+ "started": "2026-10-09T19:53:24+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2509.23330",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2509.23330",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1840\\paper-2509.23330.html"
+ },
+ "arxiv_all": [
+  "2509.23330"
+ ],
+ "repo_candidates": [
+  "PursuitYP/SIE_ICLR",
+  "Alibaba-NLP/DeepResearch"
+ ],
+ "repos": [
+  {
+   "repo": "PursuitYP/SIE_ICLR",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\pursuityp__sie_iclr.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1840\\repo-PursuitYP__SIE_ICLR-page.html",
+   "page_final_url": "https://github.com/PursuitYP/SIE_ICLR"
+  },
+  {
+   "repo": "Alibaba-NLP/DeepResearch",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1840\\repo-Alibaba-NLP__DeepResearch-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1840\\repo-Alibaba-NLP__DeepResearch-page.html",
+   "page_final_url": "https://github.com/Alibaba-NLP/DeepResearch"
+  }
+ ],
+ "finished": "2026-10-09T19:53:30+00:00"
+}

@@ -1,0 +1,73 @@
+{
+ "stage1_check": {
+  "n": 560,
+  "agree": 544,
+  "percent_agreement": 97.1,
+  "kappa": 0.828,
+  "table": {
+   "exclude|exclude": 501,
+   "exclude|pass": 16,
+   "pass|pass": 43
+  },
+  "categories": "include or unsure (pass) against exclude",
+  "checked_groups": 560,
+  "S2s_pass_S1s_exclude_sent_to_stage2": [
+   "E0559",
+   "E0961",
+   "E1111",
+   "E1126",
+   "E1222",
+   "E1249",
+   "E1566",
+   "E1660",
+   "E2170",
+   "E2417",
+   "E3960",
+   "E4443",
+   "E4673",
+   "E4698",
+   "E5640",
+   "E5673"
+  ]
+ },
+ "stage2": {
+  "n": 463,
+  "agree": 394,
+  "percent_agreement": 85.1,
+  "kappa": 0.693,
+  "table": {
+   "eligible|eligible": 156,
+   "eligible|excluded": 41,
+   "excluded|eligible": 28,
+   "excluded|excluded": 238
+  },
+  "categories": "eligible against excluded",
+  "groups_assessed_by_both": 463
+ },
+ "stage2_exclusion_code_when_both_excluded": {
+  "n": 238,
+  "same_code": 157
+ },
+ "stage2_benchmark_id_when_both_eligible": {
+  "n": 156,
+  "same_id_after_case_normalisation": 153
+ },
+ "groups_assessed_by_S2s_only": [
+  "E0559",
+  "E0961",
+  "E1111",
+  "E1126",
+  "E1222",
+  "E1249",
+  "E1566",
+  "E1660",
+  "E2170",
+  "E2417",
+  "E3960",
+  "E4443",
+  "E4673",
+  "E4698",
+  "E5640",
+  "E5673"
+ ]
+}

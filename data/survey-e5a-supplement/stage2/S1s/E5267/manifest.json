@@ -1,0 +1,28 @@
+{
+ "group": "E5267",
+ "started": "2026-10-09T20:09:34+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2402.19450",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2402.19450",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5267\\paper-2402.19450.html"
+ },
+ "arxiv_all": [
+  "2402.19450"
+ ],
+ "repo_candidates": [
+  "consequentai/fneval"
+ ],
+ "repos": [
+  {
+   "repo": "consequentai/fneval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5267\\repo-consequentai__fneval-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E5267\\repo-consequentai__fneval-page.html",
+   "page_final_url": "https://github.com/consequentai/fneval"
+  }
+ ],
+ "finished": "2026-10-09T20:09:37+00:00"
+}

@@ -1,0 +1,60 @@
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [true], "k": 1038, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 1050, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 1054, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false], "k": 1064, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, false], "k": 1072, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [true], "k": 1102, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [false], "k": 1126, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 1152, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 1176, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 1182, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 1306, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false, false], "k": 1312, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 1354, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 1430, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 1446, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 1491, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, true], "k": 1515, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true], "k": 1587, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [true], "k": 1598, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [true], "k": 1638, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [true], "k": 1662, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, false, true], "k": 1688, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [false], "k": 1702, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, false], "k": 1728, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 1786, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 1802, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false, false], "k": 1843, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 1846, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 1854, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false, false], "k": 1864, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [true], "k": 1874, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, true], "k": 1891, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, true], "k": 2027, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 2035, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 2038, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, false], "k": 2147, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, true], "k": 2155, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, false, true], "k": 2163, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 2170, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 2296, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 2314, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 2328, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, true, false], "k": 2427, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false], "k": 2448, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [false], "k": 2474, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 2512, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [false], "k": 2542, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 2650, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false], "k": 2664, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true], "k": 2667, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false], "k": 2683, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [true], "k": 2718, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, true], "k": 2760, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false, true, false], "k": 2824, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "fixed", "drive": [false], "k": 2838, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "vfd_flow", "drive": [true], "k": 2886, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false, true], "k": 2896, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [false], "k": 2904, "status": "ok"}
+{"archetype": "station", "attempt": 0, "cell": "F3/G-ind", "control": null, "drive": [true, false], "k": 2976, "status": "ok"}
+{"archetype": "train", "attempt": 0, "cell": "F3/G-ind", "control": "valve_flow", "drive": [false], "k": 2982, "status": "ok"}

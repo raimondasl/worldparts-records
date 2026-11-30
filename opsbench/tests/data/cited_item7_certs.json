@@ -1,0 +1,626 @@
+{
+ "schema": "cited-item7-certs/1",
+ "note": "Addendum 9 item 7 on the five draws: each draw's recheck set (every certificate of the draw from 10-08, stages A-C and DB-DD; smoke and debug folders excluded) and its import list (the certificates its frozen stage offered, then every certificate that stage wrote for the draw; each part sorted by path). Paths are relative to runs. Stage DA's 12 certificates on these draws are listed apart, with a 13th on a draw outside item 7; they verify only under DA's package. The hand-built D1 certificate is in no list. Every other run folder that holds certificates of these draws is in 'excluded', with its reason. Written from the folders and the stages' run.json; no box applied.",
+ "runs": "D:/worldparts-data/labeller/runs",
+ "step0_folders": [
+  "dev-20261008-review",
+  "dev-20261008-review-B",
+  "submin-20261014-A",
+  "submin-20261014-B",
+  "submin-20261014-C"
+ ],
+ "draws": {
+  "D1": {
+   "folder": "0bc65c2_dev_ops-f3-002_a000",
+   "source_root": "D:/worldparts-data/census/src-0bc65c2",
+   "pickle": "D:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a000/task.pkl",
+   "pickle_sha256": "7e0e1555fbfcfcd576bbb347b557e60f77765b28f75d4692a172513b5b332223",
+   "stage": "DB",
+   "stage_runs": [
+    "doconly-20261015-DB",
+    "doconly-20261015-DC-D1"
+   ],
+   "import_run": "doconly-20261015-DB",
+   "recheck": [
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-H16-s1.json",
+     "sha256": "b4cd00ef639fdeed0bbf43b7e8cd5b285c0ed4f058383fc004f1bf16e6fa510e"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-H04-s0.json",
+     "sha256": "728e09736b46c6b252dcf6abe462e8f2a035a99d5c61519ceff10e04079a1541"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-H19-s5.json",
+     "sha256": "0670c135ea17d21f7a1bdb66b630bbdaaa2858e95e1f71b3609c88999eb75a24"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-H04-s0.json",
+     "sha256": "60f4febac24aa8a66dbe9c0a36b37032976f1c766183aa602df4bc84bf8aa0f2"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-H16Tband4-s1+T+band4.json",
+     "sha256": "ae9e80c2845757fd1b49bc19a1fc4a6d1a00acf03803ab78b670d4347a6c1a87"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-overlapping-B14-s1.json",
+     "sha256": "273d62519891d279af33af68ceab79a7bf80d97ac29b2d8a832102f6f3a17f20"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-tol-dependent-H04-s0.json",
+     "sha256": "959ff9ba8d0dd21c4f15296cecc864ff1d08651b34587b35604f5ac83e88c332"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-H19bufhi-s4+bufhi.json",
+     "sha256": "febd7815702cb4366005e1bd25f89590568c86bdd2a850507a7c4cfbb1a2d8ff"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-lo-H16Tband5-s1+T+band4+band4.25+band4.5+band4.75+band5.json",
+     "sha256": "a5c2f29ddf26fe556036e315e804a254879f4ffffef642675593b11b9a6ed5f9"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json",
+     "sha256": "f303c0c86b2403c49c05b8e2576248e1e71bd0503a48ae656f596aceb33cb0d8"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H19bufhiT--s4+bufhi+T-twin.json",
+     "sha256": "894739b8556a5182a4eb80e0ba4d81a5683ef8340bb292c6e901213838464d98"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json",
+     "sha256": "510826d6b874a4c5b93e5adae87d973bc4dea41190fd9a3629ad338660cf6085"
+    },
+    {
+     "path": "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json",
+     "sha256": "ea2ae8b86b10c68cd44cf626cc1f40063cdfb1b2e1971595b28919522d5c71b6"
+    },
+    {
+     "path": "doconly-20261015-DC-D1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-B14band5.5-s4+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5.json",
+     "sha256": "ecf7c2dae540127de2ecb8b66bca64bcdc1f39c2522ee0c8fa50e49c47b361ef"
+    },
+    {
+     "path": "doconly-20261015-DC-D1/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-tol-dependent-H04-s0.json",
+     "sha256": "134140986740a6dcb70a687dab24f313ebb26e6e4925314472797b07e3b6f146"
+    },
+    {
+     "path": "doconly-20261015-DC-D1/certs/0bc65c2_dev_ops-f3-002_a000/documented-w-hat-B14band3.5-s4+band3.25+band3.5.json",
+     "sha256": "dcc8ca33d54544b11a2c2536c89b3a11906be81c71d2f9ffad816eda595434f5"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-H16-s1.json",
+     "sha256": "6fbb120dd11e150e69fac346fffd2bf254d9af0671b03e203e8f2cd1c223fb41"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-H04-s0.json",
+     "sha256": "ccebb492d5d89beaa422ae54bf8b15ec79cffe84e0fc1e10ec090697a74d905f"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-lo-B14F-band5-s1+F-+band4+band4.25+band4.5+band4.75+band5.json",
+     "sha256": "860cd0fc64bd7120c3df1d308df5f6c1f31e2c2ec92fc475d926a5518b48be51"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-H16bufhiT--s1+bufhi+proj+T-twin.json",
+     "sha256": "4461942feab465abfd39e133d3fb3ff781a17dfaf01848060cb5402b3b223e02"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-world-H16bufhiT-s1+bufhi+proj+T.json",
+     "sha256": "873e6b9b3220a7f669e5ef70acdaeb5826faee57a0d568a3ea3d7b55ea76836e"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-twin-H16T--s1+T-twin.json",
+     "sha256": "8c9b38b79969ee2b4ab1ff1645af01e49f92204b738c600ebd91ec4187f1d706"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-world-H16T-s1+T.json",
+     "sha256": "b7a82c23ed5321477e7266c07176c3e06d2e9930238b30e79b36287565cd456e"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-w-hat-B14F--s1+F-.json",
+     "sha256": "2fbdcfcb32d3fd82a4b1b035cd72947a4e1ef8a73c97f41ab4585306d6047093"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-disjoint-H16T-s1+T.json",
+     "sha256": "ec50a098f3496b900b4f33bfbdb7930fb146cac38f4a6d32cc8d0ff55b40d6a8"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-best-tol-dependent-H04-s0.json",
+     "sha256": "a9025629f55f94ec644d451f606ecb1187198f0d2c9ef6f9eb72d43899826b05"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+     "sha256": "a6abf6d5bbd6dbb919d5c8afcc61e4582fe4d9217b96d4b541a9cf569853a073"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-interior-lo-B14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json",
+     "sha256": "5b505afce9ff47c03ed302c34bc7c837ab2282449b19191f53bc8a9868bb759f"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-reading-best-disjoint-H16-s1.json",
+     "sha256": "4a4ab82c8eea574b6df2f4c8bd59b78c50fa9df7f73a301b67c9abf7088d488d"
+    },
+    {
+     "path": "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/wide-w-hat-B14-s1.json",
+     "sha256": "dadbc6d0ae751326a9fd167e715f96b4f82ef923fc46ecbcfbc4b6ac41c9ecce"
+    }
+   ],
+   "imports": [
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-H16-s1.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-H04-s0.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-disjoint-H16-s1.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-best-tol-dependent-H04-s0.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-lo-B14F-band5-s1+F-+band4+band4.25+band4.5+band4.75+band5.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-H16bufhiT--s1+bufhi+proj+T-twin.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-interior-twin-world-H16bufhiT-s1+bufhi+proj+T.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-twin-H16T--s1+T-twin.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-threshold-world-H16T-s1+T.json",
+    "submin-20261014-A/certs/0bc65c2_dev_ops-f3-002_a000/narrow-w-hat-B14F--s1+F-.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-disjoint-H16Tband4-s1+T+band4.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-overlapping-B14-s1.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-best-tol-dependent-H04-s0.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-H19bufhi-s4+bufhi.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-lo-H16Tband5-s1+T+band4+band4.25+band4.5+band4.75+band5.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H16bufhiT--s1+bufhi+T-twin.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-H19bufhiT--s4+bufhi+T-twin.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-H16bufhiT-s1+bufhi+T.json",
+    "doconly-20261015-DB/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-twin-world-H19bufhiT-s4+bufhi+T.json"
+   ]
+  },
+  "D3": {
+   "folder": "0bc65c2_dev_ops-f3-002_a003",
+   "source_root": "D:/worldparts-data/census/src-0bc65c2",
+   "pickle": "D:/worldparts-data/census/controls-final/0bc65c2/dev/ops-f3-002/a003/task.pkl",
+   "pickle_sha256": "ea79412d274cb3175209e4a3d859dc49bbfbbf4d570d452c26d462db5a40eb53",
+   "stage": "DD",
+   "stage_runs": [
+    "doconly-20261016-DD-D3"
+   ],
+   "import_run": "doconly-20261016-DD-D3",
+   "recheck": [
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-H17-s1.json",
+     "sha256": "4b5752aaa18f41f17503fd39611a6d81efe502a24fca3c4e22dae117195b8a00"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-tol-dependent-H06-s0.json",
+     "sha256": "09efd6b3a1afd0a0e316e28400a34374ee943aa8df8e49931fbcb6edea9b9274"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-disjoint-H17-s3.json",
+     "sha256": "658ab78b0af7156214779189a31ccc6deb4833ebff88e1691790c9895b943dcb"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-tol-dependent-H06-s1+proj.json",
+     "sha256": "9e2e656166295353e7cee654a120529427f5edce475519a10ca8f2a04e37617b"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-disjoint-H17T-s1+T.json",
+     "sha256": "8587a624721744c0bcf93c0a09f82c156cdb29aa70352e72f617117ea72e85ce"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-overlapping-B14-s1.json",
+     "sha256": "9e3f90f6452842c4d4dd7bb12909708555437018a539308f872114dbb98642a3"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-tol-dependent-H06-s1+proj.json",
+     "sha256": "6d44895be0049d7685d0f50732056980a19744dff3e6ec722454f5d3ec15406c"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-interior-lo-H17ma-s1+mag_margin.json",
+     "sha256": "a54e00de5555d8adeea2879d15e67a37a49c1dfefa08d5be514bb7f5d644c21b"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-reading-best-disjoint-H17-s1.json",
+     "sha256": "e03d477489947d7f75f51b4545d3f32b23038675c4e89f8b7c6da0920347179a"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-H17T--s1+T-twin.json",
+     "sha256": "180e0140c4686cc6a07a148746aceb4862922a110889d1efd01807b898443d6c"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-H20T--s1+T-twin.json",
+     "sha256": "eace341c2943aab90584a628332779245c769edd40086452fcc3d01468a89bed"
+    },
+    {
+     "path": "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-world-H20T-s1+T.json",
+     "sha256": "7dba3ee6905318c1223e4021d3b95476f17fc949f03b1c56ae8a5b5ae71b7874"
+    }
+   ],
+   "imports": [
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-disjoint-H17-s1.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/narrow-best-tol-dependent-H06-s0.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-disjoint-H17-s3.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a003/wide-best-tol-dependent-H06-s1+proj.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-disjoint-H17T-s1+T.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-overlapping-B14-s1.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-best-tol-dependent-H06-s1+proj.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-interior-lo-H17ma-s1+mag_margin.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-reading-best-disjoint-H17-s1.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-H17T--s1+T-twin.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-twin-H20T--s1+T-twin.json",
+    "doconly-20261016-DD-D3/certs/0bc65c2_dev_ops-f3-002_a003/documented-threshold-world-H20T-s1+T.json"
+   ]
+  },
+  "D3-H1": {
+   "folder": "0bc65c2_dev_ops-f3-002_a060-h1",
+   "source_root": "D:/worldparts-data/census/src-0bc65c2",
+   "pickle": "D:/worldparts-data/h1/witness/D3/data/task_a60.pkl",
+   "pickle_sha256": "fed74f46fcb436b22afeb43ae250b5abfa1f3042d265ad214466edd2ef51bfc5",
+   "stage": "DD",
+   "stage_runs": [
+    "doconly-20261016-DD-D3H1"
+   ],
+   "import_run": "doconly-20261016-DD-D3H1",
+   "recheck": [
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-disjoint-H02-s0.json",
+     "sha256": "5dc363b78a4a87679e1d3936959324ce68c377ccc8af5eedc2076c91d455733c"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-tol-dependent-H04-s0.json",
+     "sha256": "7907d1e27f3a9f0994a64b79f5737b959f04f98a7cd2b0bfa368b68405bd46fd"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-w-hat-H05-s0.json",
+     "sha256": "f4616373fd7573a0a53ed110961247a257c9947c49b154b8fb6db470b1a794a1"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-disjoint-H02-s0.json",
+     "sha256": "86fb59d659df3107e7327ae14e3bdb62fea5629d58bfabf413193497f1b30578"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-tol-dependent-H04-s0.json",
+     "sha256": "39d6604f7718e16c224c75c938da501f964df40b95cb550687eb6b9405ea8ad0"
+    },
+    {
+     "path": "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-w-hat-H05-s0.json",
+     "sha256": "ea0390d047ed7b23abd5c8249d7aa97d36d46dfcd63a6e64f47cb8cbbe428e9b"
+    },
+    {
+     "path": "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-disjoint-H02-s0.json",
+     "sha256": "b57a46bb9e774eda97a6e8ad233041a341e42fbc0db2823b40e49297ef36189c"
+    },
+    {
+     "path": "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-tol-dependent-H04-s0.json",
+     "sha256": "6292df566d9f8c2bcd28ec0f5feb4ad3dc355b8f683a78ac25d06c55c1092771"
+    },
+    {
+     "path": "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-B01-s0.json",
+     "sha256": "5d93f56ab6816d7c43adce2437a002c5d74e1504118001eb033dabb32beb7f57"
+    },
+    {
+     "path": "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-H01-s0.json",
+     "sha256": "d072ce9e402b474b4c86dea27e6e5071ce1e3c894173a95ca29a0c590e324978"
+    },
+    {
+     "path": "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-Wx-w_star.json",
+     "sha256": "cef96a2c8487c72107b9e7ebd03277b8a4632696ba406e2441e6568699de3ae0"
+    }
+   ],
+   "imports": [
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-disjoint-H02-s0.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-best-tol-dependent-H04-s0.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/narrow-w-hat-H05-s0.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-disjoint-H02-s0.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-best-tol-dependent-H04-s0.json",
+    "dev-20261008-review/certs/0bc65c2_dev_ops-f3-002_a060-h1/wide-w-hat-H05-s0.json",
+    "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-disjoint-H02-s0.json",
+    "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-best-tol-dependent-H04-s0.json",
+    "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-B01-s0.json",
+    "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-reading-best-disjoint-H01-s0.json",
+    "doconly-20261016-DD-D3H1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-Wx-w_star.json"
+   ]
+  },
+  "k10022-clean": {
+   "folder": "head_pilot_k10022_clean",
+   "source_root": "D:/worldparts-data/census/src-d877b26",
+   "pickle": "D:/worldparts-data/mutation/pilot-m1m1b-20261007/draws/k10022/clean.pkl",
+   "pickle_sha256": "33a4546e68473ac2fc20f552f018ed72b6889fb5b1c2852b7c1534b01c92b13b",
+   "stage": "DC",
+   "stage_runs": [
+    "doconly-20261015-DC-k10022"
+   ],
+   "import_run": "doconly-20261015-DC-k10022",
+   "recheck": [
+    {
+     "path": "dev-20261008-review-B/certs/head_pilot_k10022_clean/narrow-best-disjoint-S042-s0.json",
+     "sha256": "4297f42bf1994f373ae95f8796bd2678525b7fd0956a7b1bc8621fcb892331ec"
+    },
+    {
+     "path": "dev-20261008-review-B/certs/head_pilot_k10022_clean/narrow-w-hat-H01-s0.json",
+     "sha256": "78d84f6e0f4ccdcf26b02a5e5638523fc14a5ae8d26dc46404199b44c2a407d6"
+    },
+    {
+     "path": "dev-20261008-review-B/certs/head_pilot_k10022_clean/wide-best-disjoint-S042-s0.json",
+     "sha256": "9b6d87f5f433dbb431a66d30d627ba845d78a44bbd7a3620574227309437750d"
+    },
+    {
+     "path": "dev-20261008-review-B/certs/head_pilot_k10022_clean/wide-w-hat-H01-s0.json",
+     "sha256": "e5a37c9f9576454eb45c9657f7a622f72fe39ae175af2a44c467bb3a0824714c"
+    },
+    {
+     "path": "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-best-disjoint-H09T-s3+T.json",
+     "sha256": "5c8006356e64de1e962b0234549200b8866ea65d680b43d635c5e738595d2449"
+    },
+    {
+     "path": "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-interior-lo-H09-s3.json",
+     "sha256": "79fa6cc2143b4f136d2647b97825537f0a559abed6a009d337f832f3acc4f4ae"
+    },
+    {
+     "path": "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-interior-twin-H09T--s3+T-twin.json",
+     "sha256": "238e9e5468a08f82496431a62bdbf5d83b9ff957ef6b600f110077408ea82b35"
+    },
+    {
+     "path": "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-threshold-twin-H09T--s1+T-twin.json",
+     "sha256": "ae4d2c31ad4843faf56a8fba2ca1682575bee5fa79df5e9f9068190d0252493d"
+    },
+    {
+     "path": "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-threshold-world-H09T-s1+T.json",
+     "sha256": "110e07ca98865801a826e2e11599032210df36406aca9e5f169d0f96174823b5"
+    },
+    {
+     "path": "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-w-hat-H01-s0.json",
+     "sha256": "1c391eb88a0796d5cdcba3c880b88e2118ed39705800d43e0c0a6ceef5b7c0a9"
+    },
+    {
+     "path": "submin-20261014-B/certs/head_pilot_k10022_clean/narrow-best-disjoint-S042-s0.json",
+     "sha256": "78ba5e57e096a17c2ba87a173e73b7ececfb50fcfb8b3d0f0f2354a0dfd0d3ff"
+    },
+    {
+     "path": "submin-20261014-B/certs/head_pilot_k10022_clean/narrow-w-hat-H01-s0.json",
+     "sha256": "266ea8f607b7ebce854b6dd82cbf02dca617687a1b1f467ec8e41c1278583adb"
+    },
+    {
+     "path": "submin-20261014-B/certs/head_pilot_k10022_clean/wide-best-disjoint-H09T-s4+T.json",
+     "sha256": "87f32c8c1ed388befd792a7843f6c38d8560f77a480263057bace9ea005c6eb9"
+    },
+    {
+     "path": "submin-20261014-B/certs/head_pilot_k10022_clean/wide-threshold-twin-H09T--s4+T-twin.json",
+     "sha256": "cc8726ed1a0d637b3bde15f00e93c3529e24f1506e993f6351a83801d20ea6c5"
+    },
+    {
+     "path": "submin-20261014-B/certs/head_pilot_k10022_clean/wide-w-hat-H01-s0.json",
+     "sha256": "79621262a5a587a9488674b58b989d632f679684281212b4059cf1d4f2d9d447"
+    }
+   ],
+   "imports": [
+    "dev-20261008-review-B/certs/head_pilot_k10022_clean/narrow-best-disjoint-S042-s0.json",
+    "dev-20261008-review-B/certs/head_pilot_k10022_clean/narrow-w-hat-H01-s0.json",
+    "dev-20261008-review-B/certs/head_pilot_k10022_clean/wide-best-disjoint-S042-s0.json",
+    "dev-20261008-review-B/certs/head_pilot_k10022_clean/wide-w-hat-H01-s0.json",
+    "submin-20261014-B/certs/head_pilot_k10022_clean/narrow-best-disjoint-S042-s0.json",
+    "submin-20261014-B/certs/head_pilot_k10022_clean/narrow-w-hat-H01-s0.json",
+    "submin-20261014-B/certs/head_pilot_k10022_clean/wide-best-disjoint-H09T-s4+T.json",
+    "submin-20261014-B/certs/head_pilot_k10022_clean/wide-threshold-twin-H09T--s4+T-twin.json",
+    "submin-20261014-B/certs/head_pilot_k10022_clean/wide-w-hat-H01-s0.json",
+    "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-best-disjoint-H09T-s3+T.json",
+    "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-interior-lo-H09-s3.json",
+    "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-interior-twin-H09T--s3+T-twin.json",
+    "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-threshold-twin-H09T--s1+T-twin.json",
+    "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-threshold-world-H09T-s1+T.json",
+    "doconly-20261015-DC-k10022/certs/head_pilot_k10022_clean/documented-w-hat-H01-s0.json"
+   ]
+  },
+  "k13064": {
+   "folder": "head_avmin-calib_k13064",
+   "source_root": "D:/worldparts-data/census/src-d877b26",
+   "pickle": "D:/worldparts-data/avmin/calib/draws/k13064.pkl",
+   "pickle_sha256": "9d0a74f1562b659abe4414d14eebd878dc8179e0972391704eed70e66853db91",
+   "stage": "DC",
+   "stage_runs": [
+    "doconly-20261015-DC-k13064"
+   ],
+   "import_run": "doconly-20261015-DC-k13064",
+   "recheck": [
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json",
+     "sha256": "9207328a7f31de5485db30ca7f10b5bc314564f44ff7e97aa6bbccea3df8a79a"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-best-tol-dependent-H04-s0.json",
+     "sha256": "85d5da85b995e0aa5443482e599d391b28bb89c94484555fb36331cedf8bba40"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-interior-lo-I41488d01B01buflo-imp41488d017510.json",
+     "sha256": "a779143aa4203c1f568f19237b75fa139ebe0b137c472a91309be9c5a2d13728"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-I41488d01B01bufloT--imp41488d017510+T-twin.json",
+     "sha256": "e54204aa44e5cd6afc3deb1acb5f719bfdd0243126bc7bc4e02d835d481a1f12"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I41488d01B01bufloT--imp41488d017510+T+T-twin.json",
+     "sha256": "8d6473a23b6c3f8570a7d225e26e51742c39dcce3d46bc489a8d7cdae6abe7f3"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I827dce9eB01T--imp827dce9e2360+T-twin.json",
+     "sha256": "fef4be37cdfe70f7711845cda12197597b7d429934247984196dcb8b255f456f"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-I41488d01B01bufloT-imp41488d017510+T+T.json",
+     "sha256": "25d8b4f844e415250a7e4a91ac35571f489f5cf8e58c97813c1ab00b48b96aec"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-I827dce9eB01T-imp827dce9e2360+T.json",
+     "sha256": "6de9677d419248eadf04ee8a03fde49d395a1e437a1a3971d2fb053eadbf49da"
+    },
+    {
+     "path": "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-w-hat-I88a77da0Wx-imp88a77da03334.json",
+     "sha256": "51024b6f6789dcb34bc73e99c7e95851306bf65f7b3e2df7e73493e975dfd668"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-best-disjoint-B01T-s1+T.json",
+     "sha256": "827dce9e2360346c02714cae5ebf2c90c7013eae304c4af34f23ce632a907bfe"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-best-tol-dependent-H04-s0.json",
+     "sha256": "aee398cd6f8ed84281278b604d6cb1f068200d3ac0fab449f95d467229525dfc"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-lo-B01buflo-s1+buflo.json",
+     "sha256": "41488d0175106aae3c79939c9000c24c9d933ba17088ef59d31d5d67649c20fc"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-twin-B01bufloT--s1+buflo+T-twin.json",
+     "sha256": "9847d1d4613c722743b58b3d264c89e63588057f5d5d3d0cd3efee998a46e6c9"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-twin-world-B01bufloT-s1+buflo+T.json",
+     "sha256": "12bc02b3089de12d9376617ffd5471d448944c9636153952ac06068be0b70ec0"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-threshold-twin-B01T--s1+T-twin.json",
+     "sha256": "51b980d9fcf7b9243c0927748ad72861129c5e65fbc355f7987e17b711d4e409"
+    },
+    {
+     "path": "submin-20261014-C/certs/head_avmin-calib_k13064/wide-w-hat-Wx-w_star.json",
+     "sha256": "88a77da03334ea47f557e52d5dae6e0c8345a6afe1b9b1e588b992dba0cbd9cf"
+    }
+   ],
+   "imports": [
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-best-disjoint-B01T-s1+T.json",
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-best-tol-dependent-H04-s0.json",
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-lo-B01buflo-s1+buflo.json",
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-twin-B01bufloT--s1+buflo+T-twin.json",
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-interior-twin-world-B01bufloT-s1+buflo+T.json",
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-threshold-twin-B01T--s1+T-twin.json",
+    "submin-20261014-C/certs/head_avmin-calib_k13064/wide-w-hat-Wx-w_star.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-best-tol-dependent-H04-s0.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-interior-lo-I41488d01B01buflo-imp41488d017510.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-interior-twin-I41488d01B01bufloT--imp41488d017510+T-twin.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I41488d01B01bufloT--imp41488d017510+T+T-twin.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-twin-I827dce9eB01T--imp827dce9e2360+T-twin.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-I41488d01B01bufloT-imp41488d017510+T+T.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-threshold-world-I827dce9eB01T-imp827dce9e2360+T.json",
+    "doconly-20261015-DC-k13064/certs/head_avmin-calib_k13064/documented-w-hat-I88a77da0Wx-imp88a77da03334.json"
+   ]
+  }
+ },
+ "da": {
+  "package": "D:/worldparts-data/labeller/pkg/16d354a4f326",
+  "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+  "note": "12 on item 7's draws (not rechecked: --recheck stops at their failed own verification), and one on k10042 M1_2, a draw outside item 7",
+  "certs": [
+   {
+    "path": "DA-t02/certs/0bc65c2_dev_ops-f3-002_a000/trade-a6abf6d5bbd6-wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+    "sha256": "f7e7bb3d55f631f3fdabc69cb89442b179a012e0265af7d817fe59e4014b6f23",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "DA-tk8/certs/0bc65c2_dev_ops-f3-002_a000/trade-a6abf6d5bbd6-wide-interior-hi-B14band6.75-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5+band5.25+band5.5+band5.75+band6+band6.25+band6.5+band6.75.json",
+    "sha256": "3d9130e47771d0e7a2a87cc2f238aa385d12cd3731ccf3fdbbb975a243e7a4cc",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-band-print-0/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-Ca6abf6d5B14band6.75bref0print-certa6abf6d5bbd6+bref0print.json",
+    "sha256": "20de156938a24bc69cd6a2e4f92f9026691551b02b2976d718d6b5955aa044b2",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-band-print-0.05/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-Ca6abf6d5B14band6.75bref0.05print-certa6abf6d5bbd6+bref0.05print.json",
+    "sha256": "12dc3ad746acb9e97de7d01a52b7632785a00a6f636fd285d4e75b1692238197",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-band-print-0.1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-Ca6abf6d5B14band6.75bref0.1print-certa6abf6d5bbd6+bref0.1print.json",
+    "sha256": "720b59cd8c50f603f9c99ee1a83e9e79b80e36aea2e8ca1b98c043b909cfa265",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-band-print-0.2/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-Ca6abf6d5B14band6.75bref0.2print-certa6abf6d5bbd6+bref0.2print.json",
+    "sha256": "d71be208ce02d9ea8fc52adcb0a3b66bad955c79e57759f8d13398af2ef36ca7",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-band-iec-0.05/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-Ca6abf6d5B14band6.75bref0.05iec-certa6abf6d5bbd6+bref0.05iec.json",
+    "sha256": "410a0586c2e8a3bb78a7ed46475b55d3e270315fe3bc26279d10027740369d4a",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-band-iec-0.1/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-Ca6abf6d5B14band6.75bref0.1iec-certa6abf6d5bbd6+bref0.1iec.json",
+    "sha256": "1a1681dfbee7cf50ecd4bb3e31baf3f6c222e4d7cbd04d2ee979e775ef901f7c",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-step0-0bc/certs/0bc65c2_dev_ops-f3-002_a000/trade-0670c135ea17-wide-best-disjoint-H19-s5.json",
+    "sha256": "ad7d1d2db867f6d300c9aab61fe3e369f1f2a1b1dd654fe3cd6b5453aae41413",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-step0-0bc/certs/0bc65c2_dev_ops-f3-002_a000/trade-5b505afce9ff-wide-interior-lo-B14band5-s1+band3+band3.25+band3.5+band3.75+band4+band4.25+band4.5+band4.75+band5.json",
+    "sha256": "150d5a2bea6f3b75de6747aee674cbbee574d88d4a981ed3014f2438e6d1aae0",
+    "draw": "D1",
+    "source_root": "d:/worldparts-data/census/src-0bc65c2",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-step0-head/certs/head_pilot_k10022_clean/trade-87f32c8c1ed3-wide-best-disjoint-H09T-s4+T.json",
+    "sha256": "403dc6cf3bd39026b66c528a9791baaf19d310ff98a6904ca899e2fc35058254",
+    "draw": "k10022-clean",
+    "source_root": "d:/worldparts-data/census/src-d877b26",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-step0-head/certs/head_pilot_k10022_clean/trade-cc8726ed1a0d-wide-threshold-twin-H09T--s4+T-twin.json",
+    "sha256": "753d7ea601e38283b1bcaebb0ecff6b4c11dd6124c5fb564ef6cfc23fbd7a76c",
+    "draw": "k10022-clean",
+    "source_root": "d:/worldparts-data/census/src-d877b26",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   },
+   {
+    "path": "doconly-20261015-DA-tradefail-head/certs/head_pilot_k10042_M1_2/documented-interior-hi-Cd314e6f6H16bufhibref0.05iec-certd314e6f61d2e+bref0.05iec.json",
+    "sha256": "145314194917f16a9395913e3536f9b7b4f73728e9d433c02591423d960210f3",
+    "draw": null,
+    "source_root": "d:/worldparts-data/census/src-d877b26",
+    "documented_sha256": "b46587ee4b76c86e0d2b0e8fcffd2890a1eae849151bcff4eda36af4f7c1bdf2",
+    "labeller_sha256": "16d354a4f326549a15e995072fa217ac08ce355050a2bb1a3d19734dc9fd50c7"
+   }
+  ]
+ },
+ "excluded": {
+  "dev-20261007-0bc": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-0bc2": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-0bc3": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-head": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261007-head2": "a development run of 10-07, before step 0: not among step 0's 141 certificates",
+  "dev-20261008-head3A": "a development run of 10-08 (run.json 00:04), not among step 0's 141 certificates as the predictions file lists their folders; written by package 79cbbd7d0e37 under families file d177e193e66e..., so it cannot verify under e42b29f80a85",
+  "h3b-l12-20261017-d3-recheck": "H3b's recheck of 10-17, after stage DD: not from 10-08, stages A-C or DB-DD",
+  "smoke1": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-narrow": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-wide": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-d3h1": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-20261014-d3h1-r2": "a smoke or debug folder (item 7 excludes them)",
+  "submin-smoke-debug-20261014": "a smoke or debug folder (item 7 excludes them)"
+ },
+ "handcert": "doconly-20261015-DB-handcert-2026-11-08/handcert/HANDBUILT-interior-hi-H16bufhi.json"
+}

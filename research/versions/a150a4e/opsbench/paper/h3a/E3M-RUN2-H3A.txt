@@ -1,0 +1,17 @@
+cd $H
+PYTHONDONTWRITEBYTECODE=1 $RPY -B -P $E3M/research/e3_manifest.py \
+    --subsample SUBSAMPLE-H3A.json --subsample-sha256 ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549 \
+    --scope SCOPE-H3A-REPL-b02.jsonl --scope-sha256 59c7bea9a583538f0d30b59250c6f77eb049e958d34ef521468c895cc26dc382 \
+    --replacements REPLACEMENTS-E3.json --replacements-sha256 320626e6d364fc8207f372395fa16b23432244fcec1b21ab44378196c4bc89a7 \
+    --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-sub-c01 \
+    --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j0-c01 \
+    --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j2-c01 \
+    --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j3-c01 \
+    --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j6-c01 \
+    --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-rep-c01 \
+    --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-sub-c01 \
+    --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j0-c01 \
+    --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j2-c01 \
+    --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j3-c01 \
+    --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j6-c01 \
+    --run e3-draws-s1-rep

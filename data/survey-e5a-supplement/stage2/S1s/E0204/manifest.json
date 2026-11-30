@@ -1,0 +1,28 @@
+{
+ "group": "E0204",
+ "started": "2026-10-09T19:41:56+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2311.07237",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2311.07237",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0204\\paper-2311.07237.html"
+ },
+ "arxiv_all": [
+  "2311.07237"
+ ],
+ "repo_candidates": [
+  "INK-USC/LINK"
+ ],
+ "repos": [
+  {
+   "repo": "INK-USC/LINK",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0204\\repo-INK-USC__LINK-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0204\\repo-INK-USC__LINK-page.html",
+   "page_final_url": "https://github.com/INK-USC/LINK"
+  }
+ ],
+ "finished": "2026-10-09T19:42:00+00:00"
+}

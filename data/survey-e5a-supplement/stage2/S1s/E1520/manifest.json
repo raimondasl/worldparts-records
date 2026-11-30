@@ -1,0 +1,28 @@
+{
+ "group": "E1520",
+ "started": "2026-10-09T19:50:49+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2506.15455",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2506.15455",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1520\\paper-2506.15455.html"
+ },
+ "arxiv_all": [
+  "2506.15455"
+ ],
+ "repo_candidates": [
+  "deepseek-ai/DeepSeek-R1"
+ ],
+ "repos": [
+  {
+   "repo": "deepseek-ai/DeepSeek-R1",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1520\\repo-deepseek-ai__DeepSeek-R1-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1520\\repo-deepseek-ai__DeepSeek-R1-page.html",
+   "page_final_url": "https://github.com/deepseek-ai/DeepSeek-R1"
+  }
+ ],
+ "finished": "2026-10-09T19:50:52+00:00"
+}

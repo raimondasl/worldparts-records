@@ -1,0 +1,105 @@
+2026-11-10 12:05:44 draw head/avmin-calib/k13064: F3/G-ind station stratum single; faults [('wrong_impeller_or_trim', 'P1', 5.388)]
+2026-11-10 12:05:44 == setting documented (budget 15.0 CPU-min; sub-minimum on)
+2026-11-10 12:05:49   s0 H02 wrong_impeller_or_trim@P1                          [robust] KL_fit 6.049e+06 (24 ev, 3.9 s)
+2026-11-10 12:05:52   s0 H03 wrong_impeller_or_trim@P1                          [tol_dependent] KL_fit 2.755e+06 (21 ev, 3.1 s)
+2026-11-10 12:05:55   s0 H04 wrong_impeller_or_trim@P1                          [tol_dependent] KL_fit 7.327e+05 (23 ev, 3.2 s)
+2026-11-10 12:05:57   s0 H05 wrong_impeller_or_trim@P1                          [no] KL_fit 6.8e-07 (15 ev, 2.1 s)
+2026-11-10 12:06:31   s0 H22 wrong_impeller_or_trim@P1+worn_pump@P1             [robust] KL_fit 1.17e+05 (34 ev, 33.8 s)
+2026-11-10 12:06:59   s0 H23 wrong_impeller_or_trim@P1+worn_pump@P2             [robust] KL_fit 2.065e+04 (28 ev, 27.0 s)
+2026-11-10 12:07:02   s0 H24 wrong_impeller_or_trim@P1+pump_running_slow@P1     [robust] KL_fit 1.191e+06 (21 ev, 2.9 s)
+2026-11-10 12:07:06   s0 H25 wrong_impeller_or_trim@P1+blocked_suction_strainer@P1 [robust] KL_fit 1.064e+04 (33 ev, 4.7 s)
+2026-11-10 12:07:11   s0 H26 wrong_impeller_or_trim@P1+blocked_suction_strainer@P2 [robust] KL_fit 2786 (30 ev, 4.3 s)
+2026-11-10 12:07:15   s0 H27 wrong_impeller_or_trim@P1+low_suction_level        [robust] KL_fit 9.649e+05 (27 ev, 4.0 s)
+2026-11-10 12:07:18   s0 H28 wrong_impeller_or_trim@P1+air_entrainment@P1       [robust] KL_fit 5.261e+05 (24 ev, 3.4 s)
+2026-11-10 12:07:21   s0 H29 wrong_impeller_or_trim@P1+air_entrainment@P2       [robust] KL_fit 1.316e+05 (21 ev, 2.9 s)
+2026-11-10 12:07:26   s0 H30 wrong_impeller_or_trim@P1+throttled_valve          [robust] KL_fit 3.615e+05 (30 ev, 4.5 s)
+2026-11-10 12:07:34   s0 H31 wrong_impeller_or_trim@P1+check_valve_passing@P2   [robust] KL_fit 7648 (31 ev, 8.0 s)
+2026-11-10 12:07:38   s0 H32 wrong_impeller_or_trim@P1+pipe_scaling             [robust] KL_fit 1.309e+05 (27 ev, 3.8 s)
+2026-11-10 12:07:46   s0 H33 wrong_impeller_or_trim@P1+leak                     [robust] KL_fit 5787 (36 ev, 8.8 s)
+2026-11-10 12:07:47   s0 H01 none                                               [robust] KL_fit 5.464e+06 (1 ev, 0.1 s)
+2026-11-10 12:07:56   s0 H06 worn_pump@P1                                       [robust] KL_fit 1.892e+06 (9 ev, 9.1 s)
+2026-11-10 12:08:22   s0 H07 worn_pump@P2                                       [robust] KL_fit 5.444e+06 (27 ev, 26.3 s)
+2026-11-10 12:08:24   s0 H08 pump_running_slow@P1                               [robust] KL_fit 1.706e+06 (10 ev, 1.5 s)
+2026-11-10 12:08:28   s0 H09 wrong_impeller_or_trim@P2                          [robust] KL_fit 8.022e+06 (24 ev, 4.0 s)
+2026-11-10 12:08:31   s0 H10 wrong_impeller_or_trim@P2                          [tol_dependent] KL_fit 5.467e+06 (21 ev, 3.0 s)
+2026-11-10 12:08:34   s0 H11 wrong_impeller_or_trim@P2                          [tol_dependent] KL_fit 6.659e+06 (23 ev, 3.2 s)
+2026-11-10 12:08:37   s0 H12 wrong_impeller_or_trim@P2                          [no] KL_fit 5.831e+06 (24 ev, 3.4 s)
+2026-11-10 12:08:38   s0 H13 blocked_suction_strainer@P1                        [robust] KL_fit 1.431e+06 (9 ev, 1.2 s)
+2026-11-10 12:08:42   s0 H14 blocked_suction_strainer@P2                        [robust] KL_fit 5.466e+06 (23 ev, 3.3 s)
+2026-11-10 12:08:43   s0 H15 low_suction_level                                  [robust] KL_fit 2.152e+06 (10 ev, 1.5 s)
+2026-11-10 12:08:45   s0 H16 air_entrainment@P1                                 [robust] KL_fit 9.698e+04 (9 ev, 1.2 s)
+2026-11-10 12:08:48   s0 H17 air_entrainment@P2                                 [robust] KL_fit 5.687e+06 (23 ev, 3.3 s)
+2026-11-10 12:08:50   s0 H18 throttled_valve                                    [robust] KL_fit 3.355e+06 (12 ev, 1.8 s)
+2026-11-10 12:08:52   s0 H19 check_valve_passing@P2                             [robust] KL_fit 2.307e+06 (9 ev, 2.7 s)
+2026-11-10 12:08:54   s0 H20 pipe_scaling                                       [robust] KL_fit 3.424e+06 (10 ev, 1.4 s)
+2026-11-10 12:08:56   s0 H21 leak                                               [robust] KL_fit 5.002e+06 (8 ev, 2.2 s)
+2026-11-10 12:10:01   s0 B16 wrong_impeller_or_trim@P1+worn_pump@P1:sub         [no] KL_fit 4.638e-07 (60 ev, 60.3 s)
+2026-11-10 12:10:59   s0 B18 wrong_impeller_or_trim@P1+worn_pump@P2:sub         [no] KL_fit 1.981e-08 (60 ev, 57.6 s)
+2026-11-10 12:11:02   s0 B20 wrong_impeller_or_trim@P1+pump_running_slow@P1:sub [no] KL_fit 5.234e-18 (24 ev, 3.1 s)
+2026-11-10 12:11:10   s0 B22 wrong_impeller_or_trim@P1+blocked_suction_strainer@P1:sub [no] KL_fit 3.851e-08 (60 ev, 8.3 s)
+2026-11-10 12:11:19   s0 B24 wrong_impeller_or_trim@P1+blocked_suction_strainer@P2:sub [no] KL_fit 2.772e-09 (60 ev, 8.2 s)
+2026-11-10 12:11:19   stage 1 order: ['H26:wrong_impeller_or_trim@P1+blocked_suction_strainer@P2', 'H33:wrong_impeller_or_trim@P1+leak', 'B01:wrong_impeller_or_trim@P1:sub', 'H31:wrong_impeller_or_trim@P1+check_valve_passing@P2', 'H25:wrong_impeller_or_trim@P1+blocked_suction_strainer@P1', 'H23:wrong_impeller_or_trim@P1+worn_pump@P2', 'H22:wrong_impeller_or_trim@P1+worn_pump@P1', 'B20:wrong_impeller_or_trim@P1+pump_running_slow@P1:sub', 'B24:wrong_impeller_or_trim@P1+blocked_suction_strainer@P2:sub', 'B18:wrong_impeller_or_trim@P1+worn_pump@P2:sub', 'B22:wrong_impeller_or_trim@P1+blocked_suction_strainer@P1:sub']
+2026-11-10 12:11:50   s1 H26 wrong_impeller_or_trim@P1+blocked_suction_strainer@P2 [robust] s1: KL 6896 (fit 1185; 210 ev, 31 s)
+2026-11-10 12:12:29   s1 H26 wrong_impeller_or_trim@P1+blocked_suction_strainer@P2 [robust] s2: KL 6895 (fit 1185; 267 ev, 39 s)
+2026-11-10 12:13:16   s1 H26 wrong_impeller_or_trim@P1+blocked_suction_strainer@P2 [robust] s3: KL 6819 (fit 1172; 324 ev, 46 s)
+2026-11-10 12:14:34   s1 H33 wrong_impeller_or_trim@P1+leak           [robust] s1: KL 2.29e+04 (fit 3788; 300 ev, 77 s)
+2026-11-10 12:15:49   s1 H33 wrong_impeller_or_trim@P1+leak           [robust] s2: KL 2.297e+04 (fit 3798; 300 ev, 74 s)
+2026-11-10 12:17:22   s1 H33 wrong_impeller_or_trim@P1+leak           [robust] s3: KL 2.291e+04 (fit 3789; 360 ev, 93 s)
+2026-11-10 12:18:16   s1 B01 wrong_impeller_or_trim@P1:sub            [robust] s1: KL 1.662e-07 (fit 2.86e-08; 362 ev, 53 s)
+2026-11-10 12:19:36   s1 H31 wrong_impeller_or_trim@P1+check_valve_passing@P2 [robust] s1: KL 275.7 (fit 46.18; 324 ev, 79 s) NOT A MEMBER ['P1.monotone']
+2026-11-10 12:19:36   H31 s1+proj (projected onto W_D): KL 275.7
+2026-11-10 12:21:08   s1 H31 wrong_impeller_or_trim@P1+check_valve_passing@P2 [robust] s2: KL 285.7 (fit 47.91; 362 ev, 90 s) NOT A MEMBER ['P1.monotone']
+2026-11-10 12:21:08   H31 s2+proj (projected onto W_D): KL 285.7
+2026-11-10 12:21:08   budget reached in stage 1
+2026-11-10 12:21:09   import wide-best-disjoint-B01T-s1+T.json (827dce9e2360): wrong_impeller_or_trim@P1 KL 3.501e-08
+2026-11-10 12:21:09   import wide-best-tol-dependent-H04-s0.json (aee398cd6f8e): wrong_impeller_or_trim@P1 KL 4.405e+06
+2026-11-10 12:21:09   import wide-interior-lo-B01buflo-s1+buflo.json (41488d017510): wrong_impeller_or_trim@P1 KL 2.488e-05
+2026-11-10 12:21:09   import wide-interior-twin-B01bufloT--s1+buflo+T-twin.json (9847d1d4613c): wrong_impeller_or_trim@P1 KL 9.915e-05
+2026-11-10 12:21:10   import wide-interior-twin-world-B01bufloT-s1+buflo+T.json (12bc02b3089d): wrong_impeller_or_trim@P1 KL 6.014e-08
+2026-11-10 12:21:10   import wide-threshold-twin-B01T--s1+T-twin.json (51b980d9fcf7): wrong_impeller_or_trim@P1 KL 9.906e-05
+2026-11-10 12:21:10   import wide-w-hat-Wx-w_star.json (88a77da03334): wrong_impeller_or_trim@P1 KL 0
+2026-11-10 12:21:10   import documented-best-disjoint-I41488d01B01bufloT-imp41488d017510+T.json (9207328a7f31): wrong_impeller_or_trim@P1 KL 1.822e-09
+2026-11-10 12:21:10   import documented-best-tol-dependent-H04-s0.json (85d5da85b995): wrong_impeller_or_trim@P1 KL 4.405e+06
+2026-11-10 12:21:11   import documented-interior-lo-I41488d01B01buflo-imp41488d017510.json (a779143aa420): wrong_impeller_or_trim@P1 KL 2.488e-05
+2026-11-10 12:21:11   import documented-interior-twin-I41488d01B01bufloT--imp41488d017510+T-twin.json (e54204aa44e5): wrong_impeller_or_trim@P1 KL 9.918e-05
+2026-11-10 12:21:11   import documented-threshold-twin-I41488d01B01bufloT--imp41488d017510+T+T-twin.json (8d6473a23b6c): wrong_impeller_or_trim@P1 KL 9.918e-05
+2026-11-10 12:21:11   import documented-threshold-twin-I827dce9eB01T--imp827dce9e2360+T-twin.json (fef4be37cdfe): wrong_impeller_or_trim@P1 KL 9.918e-05
+2026-11-10 12:21:12   import documented-threshold-world-I41488d01B01bufloT-imp41488d017510+T+T.json (25d8b4f844e4): wrong_impeller_or_trim@P1 KL 1.822e-09
+2026-11-10 12:21:12   import documented-threshold-world-I827dce9eB01T-imp827dce9e2360+T.json (6de9677d4192): wrong_impeller_or_trim@P1 KL 1.825e-09
+2026-11-10 12:21:12   import documented-w-hat-I88a77da0Wx-imp88a77da03334.json (51024b6f6789): wrong_impeller_or_trim@P1 KL 0
+2026-11-10 12:22:29   refit generator_policy wrong_impeller_or_trim@P1+check_valve_passing@P2 bounds [(5.0, 12.0), (4.0, 14.0)]: KL 771.2 (229 ev, 60 s)
+2026-11-10 12:22:30   H31ge s1+proj+generator_policy+proj (projected onto W_D): KL 773.7
+2026-11-10 12:23:03   refit generator_policy wrong_impeller_or_trim@P1+blocked_suction_strainer@P2 bounds [(5.0, 12.0), (0.45, 2.0)]: KL 1.644e+04 (229 ev, 34 s)
+2026-11-10 12:23:04   H26ge s3+generator_policy+proj (projected onto W_D): KL 1.644e+04
+2026-11-10 12:23:22   step T wrong_impeller_or_trim@P1:sub from I9207328aI41488d01B01bufloT/imp9207328a7f31: KL 1.822e-09 (125 ev, 17 s)
+2026-11-10 12:23:22   twin of wrong_impeller_or_trim@P1:sub (imp9207328a7f31+T): K_T 1.822e-09, K_twin 9.918e-05
+2026-11-10 12:23:56   step bufhi wrong_impeller_or_trim@P1:sub from I9207328aI41488d01B01bufloT/imp9207328a7f31: KL 7.228e+04 (236 ev, 33 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:23:56   I9207328aI41488d01B01bufloTbufhi imp9207328a7f31+bufhi+proj (projected onto W_D): KL 1.493e+05
+2026-11-10 12:24:30   step bufhi* wrong_impeller_or_trim@P1:sub from I9207328aI41488d01B01bufloT/imp9207328a7f31: KL 9.751e+04 (236 ev, 33 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:24:31   I9207328aI41488d01B01bufloTbufhi* imp9207328a7f31+bufhi*+proj (projected onto W_D): KL 2.341e+05
+2026-11-10 12:25:05   step bufhi wrong_impeller_or_trim@P1:sub from I25d8b4f8I41488d01B01bufloT/imp25d8b4f844e4: KL 7.228e+04 (236 ev, 34 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:25:05   I25d8b4f8I41488d01B01bufloTbufhi imp25d8b4f844e4+bufhi+proj (projected onto W_D): KL 1.493e+05
+2026-11-10 12:25:39   step bufhi* wrong_impeller_or_trim@P1:sub from I25d8b4f8I41488d01B01bufloT/imp25d8b4f844e4: KL 9.751e+04 (236 ev, 33 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:25:39   I25d8b4f8I41488d01B01bufloTbufhi* imp25d8b4f844e4+bufhi*+proj (projected onto W_D): KL 2.341e+05
+2026-11-10 12:26:13   step bufhi wrong_impeller_or_trim@P1:sub from I6de9677dI827dce9eB01T/imp6de9677d4192: KL 7.228e+04 (236 ev, 34 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:26:14   I6de9677dI827dce9eB01Tbufhi imp6de9677d4192+bufhi+proj (projected onto W_D): KL 1.493e+05
+2026-11-10 12:26:48   step bufhi* wrong_impeller_or_trim@P1:sub from I6de9677dI827dce9eB01T/imp6de9677d4192: KL 9.751e+04 (236 ev, 34 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:26:48   I6de9677dI827dce9eB01Tbufhi* imp6de9677d4192+bufhi*+proj (projected onto W_D): KL 2.341e+05
+2026-11-10 12:27:22   step bufhi wrong_impeller_or_trim@P1:sub from I827dce9eB01T/imp827dce9e2360: KL 7.228e+04 (236 ev, 34 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:27:23   I827dce9eB01Tbufhi imp827dce9e2360+bufhi+proj (projected onto W_D): KL 1.493e+05
+2026-11-10 12:27:56   step bufhi* wrong_impeller_or_trim@P1:sub from I827dce9eB01T/imp827dce9e2360: KL 9.751e+04 (236 ev, 34 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:27:57   I827dce9eB01Tbufhi* imp827dce9e2360+bufhi*+proj (projected onto W_D): KL 2.341e+05
+2026-11-10 12:28:50   step T wrong_impeller_or_trim@P1:sub from I41488d01B01buflo/imp41488d017510: KL 5.505e-08 (362 ev, 53 s)
+2026-11-10 12:28:50   twin of wrong_impeller_or_trim@P1:sub (imp41488d017510+T): K_T 5.505e-08, K_twin 9.914e-05
+2026-11-10 12:29:46   step T wrong_impeller_or_trim@P1:sub from B01/s1: KL 1.95e-09 (380 ev, 55 s)
+2026-11-10 12:29:47   twin of wrong_impeller_or_trim@P1:sub (s1+T): K_T 1.95e-09, K_twin 9.918e-05
+2026-11-10 12:30:23   step bufhi wrong_impeller_or_trim@P1:sub from B01/s1: KL 5.507e+04 (254 ev, 36 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:30:23   B01bufhi s1+bufhi+proj (projected onto W_D): KL 1.334e+05
+2026-11-10 12:30:57   step bufhi* wrong_impeller_or_trim@P1:sub from B01/s1: KL 9.751e+04 (236 ev, 33 s) NOT A MEMBER ['P1.iso9906_2B', 'P1.monotone']
+2026-11-10 12:30:57   B01bufhi* s1+bufhi*+proj (projected onto W_D): KL 2.341e+05
+2026-11-10 12:31:45   step buflo wrong_impeller_or_trim@P1:sub from B01/s1: KL 2.39e-05 (326 ev, 47 s)
+2026-11-10 12:32:39   step T wrong_impeller_or_trim@P1:sub from B01buflo/s1+buflo: KL 7.006e-08 (362 ev, 53 s)
+2026-11-10 12:32:39   twin of wrong_impeller_or_trim@P1:sub (s1+buflo+T): K_T 7.006e-08, K_twin 9.919e-05
+2026-11-10 12:33:18   s1 H25 wrong_impeller_or_trim@P1+blocked_suction_strainer@P1 [robust] s1: KL 1.304e+04 (fit 2193; 267 ev, 39 s)
+2026-11-10 12:33:22 == documented: class {'power_0.10': 'non_identifiable', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'} (V_int {'power_0.10': 'non_identifiable', 'ln3': 'non_identifiable', 'ln10': 'non_identifiable'}); 1644.8 CPU-s
+2026-11-10 12:33:29 record written: D:/worldparts-data/labeller/runs/cited-k13064\records.jsonl ({'cpu_s': 1651.1, 'wall_s': 1664.3})

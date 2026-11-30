@@ -1,0 +1,41 @@
+{
+ "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db-handcert-2026-11-08/handcert/handbuilt-interior-hi-h16bufhi.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.00642363694083216,
+ "flip": {
+  "hi": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{
+ "cert": "d:/worldparts-data/labeller/runs/doconly-20261015-db/certs/0bc65c2_dev_ops-f3-002_a000/documented-interior-hi-h19bufhi-s4+bufhi.json",
+ "ok": true,
+ "diffs": {},
+ "source_root_override": {
+  "certificate": "d:/worldparts-data/census/src-0bc65c2",
+  "used": "d:/worldparts-data/census/src-0bc65c2",
+  "pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b"
+ },
+ "source_pin_set": "0bc65c2",
+ "member": true,
+ "kl": 0.004117809443376492,
+ "flip": {
+  "hi": {
+   "interior": true,
+   "N": [],
+   "N_star": []
+  }
+ }
+}
+{"verified": 2, "failed": 0}

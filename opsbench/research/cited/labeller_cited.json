@@ -1,0 +1,20 @@
+{
+ "schema": "labeller-cited/1",
+ "note": "The cited reading's boxes: addendum 9 item 6 as addendum 14 limits it. Row 8's leak exponent beta under each cited option, and nothing else. Every other element takes its box from labeller_documented.json (A(a)). Hashed into every cited record and certificate; --verify refuses a changed file.",
+ "mapping_note": {
+  "file": "opsbench/pilots/CITED-ROWS-2026-11-09.md",
+  "commit": "fcc6faebc3e722d8e857ada4ca987cbdef62b940",
+  "sha256": "702e25cda6f824752663e127e768d9ef6e2e3a557b0b5eee76b89004cb61bdd6",
+  "boxes_file": "opsbench/pilots/doconly/cited-rows-2026-11-09/cited_boxes.json",
+  "boxes_sha256": "42c5c5d7f3ed95daa0836348f5cd38c2a6f5fe4a43918f914f70d48f3bf65840"
+ },
+ "options": {
+  "cited_narrow": {"leak_beta": [0.5, 2.5]},
+  "cited_wide": {"leak_beta": [0.5, 2.79]}
+ },
+ "row_8": {
+  "basis": "C",
+  "sources": "S18 as the design reads it (0.5-2.79) and L8 (0.50-2.50); cited_narrow is their intersection, cited_wide their hull (addendum 9 item 4)",
+  "bounded_by": "row 8: the lower edge 0.5 equals the generator's (G) in both cited boxes and stays G (addendum 9 item 4); the leak location at plant.inp's LEAK junction (J)"
+ }
+}

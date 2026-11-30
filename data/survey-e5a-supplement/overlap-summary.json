@@ -1,0 +1,61 @@
+{
+ "main_records_read": 2473,
+ "main_stage2_rows_read": 365,
+ "main_benchmark_ids_read": 379,
+ "main_ids_without_key (url: ids)": [
+  "url:https://www.microsoft.com/en-us/research/?p=1166856",
+  "url:https://www.microsoft.com/en-us/research/publication/ai-scientist-via-synthetic-task-scaling/"
+ ],
+ "groups_total": 5999,
+ "groups_overlap": 399,
+ "groups_left_for_stage1": 5600,
+ "overlap_groups_by_matching_keys": {
+  "arxiv+doi+title": 107,
+  "arxiv+title": 119,
+  "arxiv": 56,
+  "arxiv+doi": 1,
+  "doi+title": 15,
+  "repo": 100,
+  "title": 1
+ },
+ "overlap_groups_by_arm": {
+  "list+query": 11,
+  "query": 336,
+  "query+web": 1,
+  "list": 49,
+  "list+web": 2
+ },
+ "overlap_groups_by_source": {
+  "arxiv+list+semanticscholar": 8,
+  "arxiv+semanticscholar": 150,
+  "arxiv": 60,
+  "arxiv+list": 3,
+  "arxiv+semanticscholar+web": 1,
+  "github": 100,
+  "list": 49,
+  "list+web": 2,
+  "semanticscholar": 26
+ },
+ "left_groups_by_arm": {
+  "query": 4291,
+  "list+query": 28,
+  "query+web": 5,
+  "list": 1251,
+  "web": 25
+ },
+ "left_groups_by_source": {
+  "arxiv": 2218,
+  "arxiv+semanticscholar": 777,
+  "arxiv+list": 13,
+  "arxiv+list+semanticscholar": 13,
+  "arxiv+web": 4,
+  "github": 666,
+  "list": 1251,
+  "list+semanticscholar": 2,
+  "semanticscholar": 630,
+  "semanticscholar+web": 1,
+  "web": 25
+ },
+ "overlap_rows": 1564,
+ "stop_rule_6000": "not triggered"
+}

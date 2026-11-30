@@ -1,0 +1,24 @@
+E0616 sg-3d/sg3d: tree 200, 174 paths
+  README README.md: 6386 bytes
+E1058 jama1017/MoVer: tree 200, 175 paths
+  README README.md: 13463 bytes
+E1116 KodCode-AI/kodcode: tree 200, 10638 paths
+  README README.md: 4795 bytes
+E1198 fudan-zvg/spar: tree 200, 270 paths
+  README readme.md: 21378 bytes
+E1211 harsh1399/TransientTables: tree 200, 875 paths
+  README README.md: 6117 bytes
+E1294 SWE-bench/SWE-smith: tree 200, 429 paths
+  README README.md: 5217 bytes
+E1684 Tencent-Hunyuan/AutoCodeBenchmark: tree 200, 91 paths
+  README README.md: 8570 bytes
+E1834 Veri-Code/ReForm: tree 200, 1678 paths
+  README README.md: 7844 bytes
+E2045 vineet2104/bopask: tree 200, 89 paths
+E2065 microsoft/appselectbench: tree 404, 0 paths
+E2823 hanxunyu/Stream3D-VLM: tree 200, 869 paths
+  README README.md: 8072 bytes
+E1244 ChicagoHAI/HypoBench-code: tree 200, 1530 paths
+  README README.md: 16 bytes
+E1244 ChicagoHAI/HypoBench-datasets: tree 200, 1398 paths
+  README README.md: 152 bytes

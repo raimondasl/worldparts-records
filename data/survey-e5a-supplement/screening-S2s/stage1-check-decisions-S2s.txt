@@ -1,0 +1,560 @@
+E0003|exclude|X-model|method for Japanese sentence embeddings; its STS benchmark is for embedding models and human-labelled
+E0009|exclude|X-type|method study of meta prompt tuning
+E0011|exclude|X-type|evaluation study of ChatGPT on existing tasks
+E0019|exclude|X-type|planning method for RL policies
+E0040|exclude|X-type|IMU training-data synthesis method
+E0057|exclude|X-type|fine-tuning framework
+E0071|exclude|X-type|study of synthetic-data faithfulness for classifiers
+E0088|include||new task with formally specified generative process for its datasets (BLM); rule-based instances, multiple choice
+E0095|exclude|X-type|training-data generation study for classifiers
+E0098|exclude|X-type|perspective paper
+E0102|exclude|X-type|review
+E0107|exclude|X-type|robotics method
+E0110|unsure||benchmark of generated tables with labels fixed by generation spec; target methods include LLM-based ones
+E0111|exclude|X-type|data fusion method
+E0120|exclude|X-type|prompting method
+E0128|exclude|X-type|VLM training method
+E0148|exclude|X-type|synthetic-data fine-tuning study
+E0155|unsure||dataset built by question generation from a knowledge graph with automatic metrics; generation and gold need checking
+E0163|exclude|X-type|information extraction method
+E0170|exclude|X-type|3D modelling framework
+E0194|exclude|X-type|NMT benchmarking study on existing data
+E0196|exclude|X-type|distillation method
+E0199|exclude|X-type|prompting method
+E0208|exclude|X-type|uncertainty method
+E0218|exclude|X-type|vision dataset annotation framework
+E0238|exclude|X-type|traffic-control agent method
+E0267|exclude|X-type|instruction selection method
+E0283|exclude|X-type|VLM training method
+E0294|exclude|X-type|case studies of LLMs in energy modelling
+E0295|exclude|X-type|instruction-tuning dataset of solutions to existing problems; not an evaluation or RLVR task release
+E0305|exclude|X-gold|LLM examiner asks questions and judges; no program gold
+E0314|exclude|X-model|functional tests for hate-speech classifiers
+E0346|exclude|X-type|EMS assistant system
+E0347|exclude|X-type|robot mapping method
+E0349|exclude|X-type|time-series forecasting model
+E0361|exclude|X-type|environment-generation method for small RL agents
+E0362|include||synthetic QA datasets generated from perturbed Wikidata relations; labels by construction
+E0368|exclude|X-type|synthetic-data study for classifiers
+E0376|exclude|X-type|synthetic-data analysis
+E0384|exclude|X-type|training method
+E0394|exclude|X-type|alignment method
+E0397|exclude|X-type|embodied agent distillation method
+E0422|exclude|X-type|encoder training method
+E0427|exclude|X-type|framework for assessing synthetic data quality
+E0428|unsure||3D benchmark for MLLMs with automatically constructed QA pairs; how gold is made needs checking
+E0431|exclude|X-type|instruction-following training study
+E0432|exclude|X-type|optimisation method
+E0447|exclude|X-type|debiasing method
+E0450|exclude|X-type|QA data-generation method
+E0453|exclude|X-type|retrieval system
+E0462|exclude|X-gen|formal statements translated from existing competition problems; training data
+E0471|exclude|X-type|tool-use framework
+E0475|exclude|X-type|LoRA transfer method
+E0478|exclude|X-type|ABSA method
+E0487|exclude|X-type|decoding method
+E0492|include||instantiated propositional deductive and abductive logic datasets with difficulty levels; code and data released
+E0498|exclude|X-type|embedding model
+E0559|unsure||synthetic numerical key-value retrieval tasks used for fine-tuning; generated with gold by construction; check I1
+E0571|exclude|X-type|survey
+E0588|exclude|X-gold|LLM suggestions rated by human annotators
+E0597|exclude|X-type|training-data synthesis for existing math problems
+E0603|exclude|X-type|pathology VLM training method
+E0604|exclude|X-model|retrieval benchmark for retrieval systems; questions expert-examined or edited
+E0619|exclude|X-type|code-search augmentation method
+E0625|exclude|X-gen|clinical QA pairs written by humans and an LLM and verified by people
+E0648|exclude|X-type|function-calling SFT data pipeline; dialogs written by models
+E0650|exclude|X-type|training method
+E0652|exclude|X-type|long-context instruction data synthesis for SFT
+E0687|exclude|X-type|video model
+E0695|exclude|X-type|prompt-technique selection method
+E0706|exclude|X-gold|synthesised open prompts scored without a program gold
+E0715|exclude|X-type|evaluation study on existing tweets
+E0716|exclude|X-type|robot system
+E0728|exclude|X-type|training-data method for embodied LLMs
+E0732|exclude|X-type|distillation method
+E0752|exclude|X-type|evaluation framework for generated robot tasks
+E0763|exclude|X-type|EDA system
+E0765|exclude|X-type|report
+E0767|exclude|X-type|calibration method
+E0790|exclude|X-gen|meta-dataset of existing biomedical datasets
+E0803|exclude|X-type|clinical data synthesis method
+E0840|exclude|X-type|literature review generation method
+E0842|exclude|X-gen|bioacoustics model; its benchmark is assembled from existing labelled datasets
+E0868|exclude|X-type|3D reconstruction method
+E0869|exclude|X-type|study of RAG dataset generation
+E0872|exclude|X-type|image generation model
+E0890|exclude|X-type|KV cache method
+E0892|exclude|X-type|data synthesis method for fine-tuning
+E0900|exclude|X-type|trajectory synthesis for GUI agent training
+E0947|exclude|X-gold|benchmark graded by a VLM judge on free-form answers
+E0961|unsure||dataset of bug-injected screenshots of canvas apps for VLM bug detection; labels fixed by injection; check code and I1
+E0982|exclude|X-type|chat dataset and post-training study
+E1008|exclude|X-type|instruction generation method
+E1009|exclude|X-type|safety data generation method
+E1010|exclude|X-type|image compositing model
+E1016|exclude|X-type|study of false positives on existing benchmarks
+E1020|exclude|X-type|legal data generation and model
+E1021|exclude|X-type|amortised inference study, not language models
+E1030|exclude|X-type|theory of task generalisation
+E1031|exclude|X-type|reasoning model
+E1032|exclude|X-type|theory paper
+E1050|exclude|X-type|study of LLM idiosyncrasies
+E1076|exclude|X-type|compression method
+E1094|exclude|X-type|QA pipeline study
+E1104|exclude|X-type|language model release
+E1111|unsure||text-to-SQL synthesis framework over synthetic databases with executable SQL gold; training data; check I1 and gold
+E1122|exclude|X-type|NER data generation method
+E1126|unsure||domain LLMs plus a new codebase benchmark (srsRANBench); how its items and answers are made needs checking
+E1127|exclude|X-type|fairness method
+E1142|exclude|X-type|theorem-proving method
+E1166|exclude|X-type|tabular data synthesis
+E1167|exclude|X-type|empirical study of in-context learning
+E1191|exclude|X-type|survey
+E1217|exclude|X-type|RL method
+E1218|exclude|X-type|preference-data method
+E1222|unsure||LLM-driven generation of RTL and netlist graph data with an evaluation suite; check whether tasks and gold are generated
+E1223|exclude|X-type|attribution data synthesis method
+E1230|exclude|X-gold|curated notebooks and LLM-judge evaluation
+E1231|exclude|X-type|small language model study
+E1239|exclude|X-type|verifier model
+E1246|exclude|X-type|CoT data generation for SFT
+E1249|unsure||Persian alignment benchmark with a synthetically generated split; grading not stated in abstract
+E1272|include||multi-hop questions generated over a literature-derived chemistry knowledge graph; LLM benchmark
+E1280|exclude|X-type|guardrail classifier method
+E1293|exclude|X-type|agent training method
+E1297|exclude|X-type|self-training method
+E1299|exclude|X-type|empirical study
+E1301|exclude|X-type|visualisation tool
+E1304|exclude|X-type|medical generative model
+E1306|exclude|X-type|GPU cluster simulator
+E1315|exclude|X-type|backdoor attack
+E1327|unsure||PDDL problem generator producing domain-problem-plan tuples with automatic plan validity; method paper; check release
+E1348|exclude|X-interactive|RL environment of visual games
+E1350|unsure||synthetic programming tasks from job postings with input-output tests; check how tasks and tests are made
+E1351|exclude|X-type|instruction-following SFT data method
+E1355|exclude|X-type|driving VLM framework
+E1375|exclude|X-type|agent safety training-data method
+E1376|exclude|X-type|sensor sequence synthesis
+E1378|exclude|X-type|language model
+E1382|exclude|X-type|text-to-database method
+E1384|exclude|X-type|prompt optimisation method
+E1393|include||template-generated question/SQL/answer triples over a fixed biomedical database; execution gold; code public
+E1400|exclude|X-type|pretraining study
+E1423|exclude|X-type|robot VLA model and demonstrations
+E1429|exclude|X-type|embedding analysis
+E1461|exclude|X-type|RL analysis framework
+E1484|exclude|X-type|data selection method
+E1485|exclude|X-type|VLA RL method
+E1493|exclude|X-interactive|simulated robot manipulation suite
+E1509|exclude|X-gen|tasks built from real mined vulnerabilities (rule h)
+E1514|exclude|X-type|driving scene generation
+E1516|unsure||LLM-synthesised computer-use tasks with difficulty levels; check environment (I4) and grading (I3)
+E1531|exclude|X-type|comparison of tabular data libraries
+E1533|exclude|X-interactive|robot manipulation simulator and data generator
+E1537|exclude|X-type|safety training dataset
+E1559|exclude|X-type|reward design method
+E1562|exclude|X-type|training method
+E1566|unsure||answerability dataset pipeline for video LLMs; labels may be fixed by construction; check I1-I3
+E1578|exclude|X-type|3D environment generation for pretraining
+E1598|unsure||chart LVLM with a new benchmark (ChartDQA) from a chart synthesis pipeline; check gold and release
+E1609|exclude|X-type|domain VQA tool with synthetic training data
+E1614|exclude|X-type|synthetic review study
+E1616|exclude|X-type|backdoor attack
+E1639|exclude|X-type|text-to-image training dataset
+E1653|unsure||synthesised artefacts of graded quality to benchmark LLM judges; ordering fixed by construction; code may be internal
+E1660|unsure||visual transformation QA built by a pipeline with model-annotated metadata and templated questions; check gold source
+E1667|exclude|X-type|coding assistant
+E1700|exclude|X-type|chart self-improvement method with synthetic training data
+E1701|exclude|X-type|agentic dialogue data generation
+E1727|exclude|X-type|training-data pipeline for conversational timing
+E1744|exclude|X-type|comparative VLM study with a fine-tuning dataset
+E1769|exclude|X-type|multi-agent analysis system
+E1782|exclude|X-type|method for comparing text-to-image models
+E1789|exclude|X-type|patient simulation framework
+E1797|exclude|X-type|methodology study
+E1819|exclude|X-type|position paper
+E1822|exclude|X-type|3D scene synthesis agent
+E1826|exclude|X-type|instruction-tuning dataset
+E1832|exclude|X-type|theory of interpretability
+E1849|exclude|X-type|PRM data method
+E1850|exclude|X-gen|curated harmful prompts with model outputs for judging metrics
+E1851|include||video QA pairs generated automatically by montage construction (needle in a montage); answers by construction
+E1873|exclude|X-type|spam detection method with synthetic review datasets for detectors
+E1885|exclude|X-gold|agriculture VLM suite whose benchmark is LLM-judged
+E1887|exclude|X-type|reasoning-data synthesis for SFT
+E1894|exclude|X-type|question generation study
+E1908|exclude|X-type|survey
+E1923|exclude|X-interactive|conversational data analysis with simulated user interaction
+E1932|exclude|X-type|RL sampling method
+E1946|exclude|X-interactive|embodied QA requiring exploration of 3D scenes
+E1953|exclude|X-type|ICL theory
+E1965|exclude|X-type|therapy conversation corpus
+E1971|exclude|X-type|anomaly detection method
+E1981|exclude|X-type|feedback alignment method
+E2005|exclude|X-type|scenario generation framework
+E2011|exclude|X-type|review
+E2015|exclude|X-type|survey
+E2018|exclude|X-type|problem-generator training method
+E2025|exclude|X-type|scenario query algorithm
+E2026|exclude|X-type|bias study
+E2058|exclude|X-interactive|generated RL environments with transitions and rewards
+E2079|exclude|X-type|hallucination mitigation method
+E2086|exclude|X-gold|LLM-written instruction datasets with human validation
+E2087|exclude|X-interactive|agent company environment with simulated colleagues
+E2099|exclude|X-type|simplification training method
+E2100|unsure||REC benchmark with an automated referring-expression generation pipeline; IoU grading; check gold source and code
+E2107|exclude|X-type|framework proposal
+E2116|exclude|X-gold|benchmark evaluated with GPT-4o on generated open-world answers
+E2158|include||geometry benchmark whose tasks are generated and formally verified by a generator (TrustGeoGen)
+E2161|exclude|X-type|visual generator
+E2167|exclude|X-type|benchmarking study on existing clinical tasks
+E2170|unsure||synthesised multi-session dialogues with controllable complexity; grading by sample-specific guidelines needs checking
+E2186|exclude|X-type|multi-agent framework
+E2191|exclude|X-gold|LM-generated QA from curated documents with human validation
+E2200|unsure||automatically generated code-oriented test cases for emoticon confusion; check how confusion is graded
+E2207|exclude|X-type|difficulty estimation study
+E2226|exclude|X-type|scam detection framework from real cases
+E2232|exclude|X-type|tool-agent training method
+E2243|include||LLM-generated driving scenarios with simulation rollouts and rule-based labels; MCQ benchmark; code released
+E2259|include||optimisation-modelling benchmark with controllable complexity over canonical problem generators
+E2261|exclude|X-interactive|RL environment for incident-response agents
+E2265|unsure||synthesises code-executable rule-verifiable environments for RL from QA traces; released; check I4 and I3
+E2277|exclude|X-type|video reasoning model
+E2300|exclude|X-type|speech model
+E2301|exclude|X-type|theory of long-horizon reasoning
+E2309|exclude|X-type|link prediction method
+E2331|exclude|X-interactive|tool environments needing interaction, including chess play
+E2345|exclude|X-type|evaluation metric
+E2346|exclude|X-type|knowledge graph construction
+E2356|exclude|X-type|hallucination detection method
+E2359|exclude|X-type|reasoning method
+E2361|exclude|X-type|adversarial attack
+E2367|unsure||synthetic terminal-task generation pipeline with an open dataset; check gold and release of generator
+E2392|exclude|X-type|event extraction method
+E2417|unsure||agentic task synthesis reverse-derived from executed real tools; check whether tools are live (I4) and gold
+E2418|unsure||constraint-based program synthesis of execution-reasoning tasks with difficulty levels and verifiable rewards; check release
+E2424|exclude|X-type|kernel optimisation framework
+E2447|exclude|X-type|provenance graph framework
+E2455|exclude|X-type|reasoning architecture
+E2458|exclude|X-type|pipeline-generation agent
+E2465|exclude|X-type|embedding adaptation study
+E2529|unsure||automatically synthesised atomic-skill datasets used for RL; method paper; check release and gold
+E2531|exclude|X-type|synthetic data optimisation method
+E2536|exclude|X-gen|stress testing with existing AIR-BENCH prompts
+E2541|exclude|X-type|bias evaluation on existing tasks
+E2572|exclude|X-interactive|negotiation environment against opponents
+E2574|exclude|X-type|tabular data synthesis
+E2591|exclude|X-type|PEFT method
+E2600|exclude|X-type|world-model training data method
+E2625|exclude|X-type|clinical synthetic text evaluation
+E2675|exclude|X-type|federated synthetic tables
+E2681|exclude|X-type|streaming video adaptation
+E2689|exclude|X-type|agentic RL method
+E2693|exclude|X-type|misalignment study
+E2697|exclude|X-type|screening framework
+E2703|exclude|X-type|energy accounting
+E2717|exclude|X-type|study of chess-trained models
+E2732|unsure||constraint-driven synthesis of planning problems with difficulty control and verification checklists; check grading
+E2758|exclude|X-type|medical VLM method
+E2765|exclude|X-type|model diffing method
+E2799|exclude|X-type|risk control method
+E2802|exclude|X-type|data synthesis tool for agents
+E2804|exclude|X-gen|cases from real inpatient admissions, queried through counterpart agents
+E2816|exclude|X-type|selection model
+E2840|exclude|X-type|workflow optimisation
+E2850|exclude|X-type|text-to-Cypher training-data method
+E2852|exclude|X-interactive|LLM user simulator updates emotional state each turn
+E2853|exclude|X-type|embodied reasoning model
+E2859|exclude|X-type|validation framework
+E2865|unsure||controllable MAPF-FrozenLake generator used as a benchmark; check whether tasks are static and graded by program
+E2869|exclude|X-type|annotation tool
+E2890|exclude|X-type|taxonomy construction
+E2891|exclude|X-type|synthetic survey study
+E2896|exclude|X-type|pipeline construction method
+E2916|exclude|X-type|agent self-improvement
+E2920|unsure||MCQs derived from validated PHREEQC simulator scenarios; check how items are made and whether running the simulator fails I4
+E2922|exclude|X-type|interpretability study
+E2964|exclude|X-gen|scenarios collected from regulations
+E2978|exclude|X-interactive|black-box search with simulator feedback
+E2986|exclude|X-type|research-pipeline framework
+E2997|unsure||ER-diagram benchmark mixing collected and synthetically generated diagrams with machine-readable gold; generation code public; check split
+E2999|exclude|X-type|RAG system
+E3010|exclude|X-type|protocol synthesis framework
+E3011|unsure||compiled scientific-discovery environments with hidden evidence graphs and verifiers; check generation (I2) and I4
+E3017|exclude|X-type|overview report
+E3034|exclude|X-type|blockchain agent framework
+E3038|exclude|X-type|quantisation study
+E3041|exclude|X-gen|environment asking models to write questions; no generated task instances with program gold
+E3051|unsure||synthesised shopping tasks over a simulated catalogue; grading mixes deterministic checks and LLM judges (rule d)
+E3056|exclude|X-type|multi-agent RL study
+E3059|exclude|X-type|fine-tuning study
+E3096|exclude|X-type|auditor training
+E3108|include||QA over documents sampled from a synthetic temporal knowledge base of generated firms
+E3110|exclude|X-type|financial QA fine-tuning pipeline
+E3124|include||fictional simulated event worlds for knowledge-insertion evaluation; gold from the simulation
+E3131|exclude|X-type|model router
+E3140|exclude|X-model|LLM-written PDDL instance generators for classical planning
+E3158|exclude|X-type|wearable agent architecture
+E3167|exclude|X-type|tabular diffusion
+E3169|exclude|X-type|steering study
+E3172|exclude|X-type|cybersecurity models
+E3202|exclude|X-type|agent harness
+E3208|unsure||manipulated-video benchmark for MLLMs with labels and masks fixed by generation; check gold and code
+E3219|exclude|X-type|molecular model
+E3220|exclude|X-type|interpretability method
+E3223|exclude|X-type|extraction agent method
+E3241|exclude|X-type|agent harness method
+E3250|exclude|X-type|sandboxed dev environment tool
+E3253|unsure||deterministic synthetic corpus generator with ground-truth key and deterministic scoring for LLM observers; companion code; check I1 and I4
+E3294|exclude|X-type|interpretability code
+E3308|exclude|X-type|exploratory experiments repository
+E3317|exclude|X-type|RAG application
+E3320|exclude|X-type|skills collection
+E3340|exclude|X-type|model availability CLI
+E3358|exclude|X-type|RL method code
+E3359|exclude|X-type|curated list
+E3372|include||puzzle task suite with per-task generators and rule-based verifiers plus an eval benchmark (Enigmata)
+E3377|exclude|X-type|e-commerce platform
+E3381|exclude|X-type|curated list
+E3383|exclude|X-type|tutoring agents with a fine-tuning dialogue dataset
+E3384|exclude|X-type|news monitor
+E3389|exclude|X-type|competition solutions
+E3408|exclude|X-gen|translated factual associations from existing knowledge bases
+E3409|exclude|X-interactive|drone navigation simulator
+E3411|exclude|X-type|filmmaking software
+E3417|exclude|X-type|chess-playing demo
+E3420|unsure||programmatically generated word problems from template families with a programmatic verifier, used for RL; check generator release
+E3442|exclude|X-type|refusal-removal toolkit
+E3490|exclude|X-type|curated list
+E3495|exclude|X-type|code-to-app agent
+E3496|exclude|X-type|curated list
+E3517|exclude|X-type|chatbot
+E3529|exclude|X-type|reading list
+E3542|exclude|X-type|survey repository
+E3554|exclude|X-type|app development toolkit
+E3565|exclude|X-type|tutorial materials
+E3568|exclude|X-type|paper collection
+E3586|exclude|X-gen|evaluation over real clinical trials
+E3592|exclude|X-type|curated list
+E3597|exclude|X-type|paper list
+E3607|exclude|X-type|resource list
+E3610|exclude|X-type|invoicing app
+E3651|unsure||synthetic research environment generator with SCM ground truth and automatic scoring; check whether agents interact (I4) and release
+E3660|exclude|X-type|decentralised compute platform
+E3661|exclude|X-type|RAG crawler
+E3663|exclude|X-type|thesis essay
+E3664|exclude|X-type|learning app
+E3707|exclude|X-type|paper feed
+E3718|exclude|X-type|resource list
+E3739|exclude|X-type|curated list
+E3759|exclude|X-type|KGQA method
+E3763|exclude|X-type|API testing tool
+E3795|exclude|X-type|reversing toolkit
+E3797|exclude|X-type|data analysis agent
+E3810|exclude|X-type|job application tool
+E3813|exclude|X-type|paper companion for construction monitoring
+E3816|exclude|X-type|model-task coevolution method
+E3819|exclude|X-type|chatbot
+E3841|exclude|X-type|narrative generator demo
+E3848|exclude|X-type|research pipeline
+E3849|exclude|X-type|hallucination detection app
+E3865|exclude|X-type|flashcard app
+E3874|exclude|X-type|cover letter app
+E3885|exclude|X-gold|LLM-synthesised test questions graded by tiered LLM judges
+E3898|exclude|X-type|Bayesian optimisation method
+E3915|exclude|X-type|study app
+E3928|exclude|X-type|synthetic workspace data for analytics, not LLM tasks
+E3933|exclude|X-type|hackathon pipeline
+E3935|exclude|X-type|paper list
+E3960|unsure||repository reproducing Reasoning Gym procedural generators; looks like a third-party copy; stage 2 to settle type or duplicate
+E3983|exclude|X-type|curated list
+E3986|exclude|X-type|survey list
+E4007|exclude|X-type|video agent
+E4011|exclude|X-type|paper feed
+E4017|exclude|X-type|survey
+E4021|exclude|X-type|forecasting study
+E4038|include||OOD deductive reasoning tests with programmatically generated proofs (PrOntoQA-OOD)
+E4045|exclude|X-type|reasoning framework
+E4047|exclude|X-gen|perturbed versions of existing logical reasoning datasets
+E4048|exclude|X-date|NeSy 2022 paper
+E4049|exclude|X-type|ChatGPT study
+E4052|exclude|X-type|ChatGPT study
+E4073|exclude|X-date|2021 survey
+E4113|exclude|X-gen|existing curated problems with augmented tests (EvalPlus)
+E4126|exclude|X-gen|curated misinformation benchmark built from knowledge sources with human checks
+E4129|exclude|X-type|feasibility study
+E4136|exclude|X-date|2022 paper
+E4151|exclude|X-type|user study
+E4175|exclude|X-type|leaderboard
+E4189|exclude|X-gen|repurposes existing datasets with simulated language feedback (MINT)
+E4199|exclude|X-gen|human-labelled evaluator benchmark
+E4209|exclude|X-type|news line about added tools
+E4210|exclude|X-type|evaluation platform
+E4227|exclude|X-gen|human-labelled evaluator benchmark
+E4233|exclude|X-gold|LLM-judge evaluation (AlpacaEval)
+E4242|exclude|X-date|PlanBench first version 2022
+E4246|exclude|X-date|2021 dataset
+E4252|exclude|X-date|2019 benchmark
+E4266|exclude|X-date|2017 dataset
+E4300|exclude|X-date|2021 benchmark
+E4302|unsure||bias benchmark suite of 8 datasets; some may be template instantiations with data-derived labels; check I2 and I3
+E4314|exclude|X-gen|100 written malicious instructions
+E4321|exclude|X-gold|LLM-written harmful questions judged by a model
+E4327|exclude|X-date|2022 human preference data
+E4331|exclude|X-date|2020 benchmark
+E4338|exclude|X-type|leaderboard finder
+E4359|exclude|X-type|evaluation platform
+E4383|exclude|X-date|2020 benchmark of existing datasets
+E4387|exclude|X-type|RAG evaluation framework
+E4397|exclude|X-type|evaluation platform
+E4403|exclude|X-type|GPU speed benchmark
+E4411|exclude|X-type|leaderboard
+E4421|exclude|X-type|evaluation framework and leaderboard
+E4422|exclude|X-type|leaderboard
+E4435|exclude|X-type|evaluation platform
+E4436|exclude|X-gen|curated olympiad problems (leaderboard link)
+E4439|exclude|X-date|2019 dataset
+E4443|unsure||SEED-Bench leaderboard link; MCQs made by a model pipeline from image annotations with human checks; check gold source
+E4448|exclude|X-date|2022 human-annotated dataset
+E4480|exclude|X-date|2021 model
+E4486|exclude|X-date|2022 model
+E4494|exclude|X-date|2021 model
+E4498|exclude|X-date|2022 model
+E4499|exclude|X-type|model kit
+E4518|exclude|X-type|training guide
+E4527|exclude|X-type|model
+E4533|exclude|X-type|model
+E4540|exclude|X-type|model
+E4554|exclude|X-type|model
+E4558|exclude|X-type|model
+E4559|exclude|X-type|model
+E4564|exclude|X-type|model
+E4567|exclude|X-type|model
+E4583|exclude|X-type|model
+E4597|exclude|X-type|training library
+E4602|exclude|X-type|library
+E4603|exclude|X-type|framework
+E4606|exclude|X-type|framework
+E4624|exclude|X-type|LLMOps tool
+E4627|exclude|X-type|LLM framework
+E4664|exclude|X-type|survey
+E4666|exclude|X-type|prompt optimisation tool
+E4673|unsure||RAG benchmark built by an LLM pipeline from news with noise injection; some splits (negative rejection) have labels fixed by construction; check gold
+E4675|exclude|X-model|video generation model evaluation
+E4686|exclude|X-type|agent method
+E4687|exclude|X-type|reflection method
+E4690|exclude|X-type|survey
+E4698|unsure||workflow generation benchmark with generated graph workflows and graph-matching evaluation; check gold source
+E4702|exclude|X-gen|VimGolf challenges collected from the community in a gym
+E4703|exclude|X-type|recommender user simulation framework
+E4706|exclude|X-type|evaluation study on existing datasets
+E4717|exclude|X-gold|human evaluation framework
+E4731|exclude|X-type|survey news
+E4736|exclude|X-type|RL framework
+E4739|exclude|X-type|model
+E4741|exclude|X-type|model
+E4769|exclude|X-type|rubric reward method
+E4793|exclude|X-type|reasoning model
+E4838|exclude|X-type|RL theory method
+E4847|exclude|X-type|test-time RL method
+E4862|exclude|X-type|unsupervised RL method
+E4870|include||releases Logictree, a dynamically constructed deductive reasoning dataset used as benchmark and RL data; code and data public
+E4879|exclude|X-type|VLM RL method in simulators
+E4890|exclude|X-type|RL algorithm
+E4913|exclude|X-type|fine-tuning method
+E4937|exclude|X-type|RL training study
+E4968|unsure||chemical reasoning benchmark with modular molecule operations; tasks may be constructed by program with tool-checked gold; check I2-I3
+E4973|exclude|X-type|training dataset of collected problems
+E4982|exclude|X-type|information-seeking data synthesis for training
+E4983|exclude|X-type|search RL method
+E4988|exclude|X-type|retrieval RL method
+E4992|exclude|X-type|distilled training dataset
+E5011|exclude|X-model|procedural cooperation environments for RL agents
+E5019|exclude|X-type|RL library
+E5031|exclude|X-type|VLM RL model
+E5044|exclude|X-type|SWE RL method
+E5047|exclude|X-type|search RL method
+E5075|exclude|X-type|GUI agent RL method
+E5076|exclude|X-type|GUI grounding RL study
+E5079|exclude|X-type|GUI agent model
+E5084|exclude|X-type|driving VLM RL
+E5089|exclude|X-type|text-to-SQL RL method
+E5112|unsure||spatial referring VLM with a large automatically built QA dataset and a benchmark (RefSpatial-Bench); check generation and gold
+E5115|exclude|X-type|video RFT method
+E5126|exclude|X-type|spatial MLLM
+E5169|exclude|X-type|medical MLLM
+E5184|exclude|X-type|DRG coding RL on clinical notes
+E5201|exclude|X-date|2020 paper
+E5211|exclude|X-type|contamination analysis
+E5213|exclude|X-type|contamination test method
+E5224|exclude|X-type|contamination analysis
+E5225|exclude|X-type|contamination analysis
+E5231|exclude|X-type|contamination detection method with benchmarks for detectors
+E5243|exclude|X-type|pretraining data detection method
+E5245|exclude|X-type|membership inference method
+E5251|exclude|X-type|membership inference method
+E5255|exclude|X-gen|hand-written code problems released to study leakage
+E5271|exclude|X-type|pretraining data detection
+E5274|exclude|X-type|membership inference method and benchmark for attacks
+E5281|exclude|X-type|contamination measure
+E5291|exclude|X-type|n-gram search engine
+E5299|exclude|X-type|RL contamination detection
+E5326|exclude|X-type|RTL verification method
+E5339|exclude|X-type|vulnerability reasoning fine-tuning
+E5345|exclude|X-type|tool poisoning defence
+E5348|exclude|X-type|SVA data synthesis for training
+E5357|exclude|X-type|SysML generation pipeline
+E5373|exclude|X-gen|test synthesis for existing competition problems
+E5383|exclude|X-type|domain modelling LLM
+E5400|exclude|X-type|fake news detection method
+E5458|exclude|X-type|organisational behaviour essay
+E5489|exclude|X-type|meta-learning framework
+E5495|exclude|X-type|program synthesis with proofs
+E5513|exclude|X-type|visualisation of SELinux trees
+E5522|unsure||mental-navigation benchmark from egocentric videos with plans verified in a simulator; check generation, I4 and code
+E5526|exclude|X-type|knowledge graph construction system
+E5541|exclude|X-type|interleaved reasoning model and training data
+E5552|exclude|X-type|RL data augmentation
+E5563|exclude|X-type|agentic RAG RL method
+E5567|exclude|X-type|dental LLM comparison
+E5584|exclude|X-type|smart-home dataset generation for activity prediction models
+E5593|exclude|X-type|dataset verification tool
+E5601|exclude|X-type|review
+E5604|exclude|X-type|framework for synthetic data utility
+E5610|exclude|X-type|node classification method
+E5616|exclude|X-type|analytics dashboard
+E5639|exclude|X-type|synthetic data direction study
+E5640|unsure||automatically generated counterfactual image-caption pairs for testing multimodal models; labels fixed by generation; check I1 and code
+E5645|unsure||generated functional web environments with verifiable task evaluators for GUI agent training; check I4 and release
+E5673|unsure||generated agentic environments from solved mechanisms with inherited scoring (VHD-Play); stateful tools may fail I4; written-out variant mentioned
+E5676|exclude|X-type|sentiment analysis method
+E5680|exclude|X-type|3D articulation generation
+E5711|exclude|X-type|dialogue agent
+E5720|exclude|X-gen|QA benchmark ported from WebQuestions with SPARQL annotations
+E5722|exclude|X-type|synthetic text framework
+E5733|exclude|X-type|contrastive data generator for sentence embeddings
+E5737|exclude|X-type|healthcare data generation
+E5745|exclude|X-type|protocol fuzzer
+E5760|exclude|X-type|compound AI system
+E5770|exclude|X-type|3D asset generation framework
+E5771|exclude|X-type|ontology multi-agent system
+E5772|exclude|X-type|collostruction database
+E5781|exclude|X-type|comparative code-generation study
+E5782|exclude|X-type|robot navigation system
+E5788|exclude|X-type|review
+E5799|exclude|X-type|power-system agent
+E5821|exclude|X-type|privacy text-to-SQL method
+E5826|exclude|X-type|drilling monitoring platform
+E5830|exclude|X-type|healthcare simulation study
+E5833|exclude|X-type|taxonomy learning
+E5868|exclude|X-type|training strategy generation
+E5888|exclude|X-type|review
+E5910|exclude|X-type|accelerator compiler
+E5929|exclude|X-type|content generation app
+E5934|exclude|X-type|fault injection testing
+E5947|exclude|X-type|consumer preference framework
+E5960|exclude|X-type|grid stability ML study
+E5978|exclude|X-type|fork of an evaluation harness
+E5989|exclude|X-interactive|social tasks in multi-agent sandbox simulation
+E5994|exclude|X-type|patent document without a released artefact

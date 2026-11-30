@@ -1,0 +1,37 @@
+{
+ "group": "E1553",
+ "started": "2026-10-09T19:50:59+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2507.00699",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2507.00699",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1553\\paper-2507.00699.html"
+ },
+ "arxiv_all": [
+  "2507.00699"
+ ],
+ "repo_candidates": [
+  "SYSUSELab/MultiCodeIF",
+  "yoeo/guesslang"
+ ],
+ "repos": [
+  {
+   "repo": "SYSUSELab/MultiCodeIF",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1553\\repo-SYSUSELab__MultiCodeIF-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1553\\repo-SYSUSELab__MultiCodeIF-page.html",
+   "page_final_url": "https://github.com/SYSUSELab/MultiCodeIF"
+  },
+  {
+   "repo": "yoeo/guesslang",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1553\\repo-yoeo__guesslang-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1553\\repo-yoeo__guesslang-page.html",
+   "page_final_url": "https://github.com/yoeo/guesslang"
+  }
+ ],
+ "finished": "2026-10-09T19:51:05+00:00"
+}

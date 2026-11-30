@@ -1,0 +1,164 @@
+{
+  "item-01": {
+    "label": "C:ops-f1-004",
+    "task": "ops-f1-004",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 36
+  },
+  "item-02": {
+    "label": "D2",
+    "task": "ops-f4-001",
+    "role": "defect-candidate",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "886ce78",
+    "files_checked_against_manifest": 36
+  },
+  "item-03": {
+    "label": "C:ops-f3-001",
+    "task": "ops-f3-001",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 33
+  },
+  "item-04": {
+    "label": "C:ops-f1-002",
+    "task": "ops-f1-002",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": false,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 36
+  },
+  "item-05": {
+    "label": "C:ops-f2-001",
+    "task": "ops-f2-001",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": false,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 27
+  },
+  "item-06": {
+    "label": "C:ops-f4-002",
+    "task": "ops-f4-002",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": false,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 33
+  },
+  "item-07": {
+    "label": "C:ops-f3-004",
+    "task": "ops-f3-004",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": false,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 36
+  },
+  "item-08": {
+    "label": "C:ops-f2-002",
+    "task": "ops-f2-002",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 27
+  },
+  "item-09": {
+    "label": "T1",
+    "task": "ops-f3-002",
+    "role": "clean-twin-of-D1",
+    "version": "72068c7",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 39
+  },
+  "item-10": {
+    "label": "D3",
+    "task": "ops-f3-002",
+    "role": "defect-candidate",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": null,
+    "files_checked_against_manifest": 0
+  },
+  "item-11": {
+    "label": "C:ops-f3-003",
+    "task": "ops-f3-003",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": false,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 33
+  },
+  "item-12": {
+    "label": "C:ops-f4-003",
+    "task": "ops-f4-003",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 33
+  },
+  "item-13": {
+    "label": "C:ops-f1-001",
+    "task": "ops-f1-001",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": false,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 36
+  },
+  "item-14": {
+    "label": "T2",
+    "task": "ops-f4-001",
+    "role": "clean-twin-of-D2",
+    "version": "72068c7",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 36
+  },
+  "item-15": {
+    "label": "C:ops-f3-006",
+    "task": "ops-f3-006",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 27
+  },
+  "item-16": {
+    "label": "C:ops-f1-003",
+    "task": "ops-f1-003",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 36
+  },
+  "item-17": {
+    "label": "C:ops-f2-003",
+    "task": "ops-f2-003",
+    "role": "clean",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "eb736f8",
+    "files_checked_against_manifest": 27
+  },
+  "item-18": {
+    "label": "D1",
+    "task": "ops-f3-002",
+    "role": "defect-candidate",
+    "version": "0bc65c2",
+    "contest12": true,
+    "manifest": "886ce78",
+    "files_checked_against_manifest": 39
+  }
+}

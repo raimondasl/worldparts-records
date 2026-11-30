@@ -1,0 +1,28 @@
+{
+ "group": "E0759",
+ "started": "2026-10-09T19:45:21+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2410.09542",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2410.09542",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0759\\paper-2410.09542.html"
+ },
+ "arxiv_all": [
+  "2410.09542"
+ ],
+ "repo_candidates": [
+  "BugMakerzzz/mirage"
+ ],
+ "repos": [
+  {
+   "repo": "BugMakerzzz/mirage",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0759\\repo-BugMakerzzz__mirage-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0759\\repo-BugMakerzzz__mirage-page.html",
+   "page_final_url": "https://github.com/BugMakerzzz/mirage"
+  }
+ ],
+ "finished": "2026-10-09T19:45:25+00:00"
+}

@@ -1,0 +1,481 @@
+{
+ "schema": "labeller-cert/1",
+ "w_star": {
+  "locator": {
+   "kind": "pickle",
+   "path": "d:/worldparts-data/h1/witness/d3/data/task_a60.pkl",
+   "sha256": "fed74f46fcb436b22afeb43ae250b5abfa1f3042d265ad214466edd2ef51bfc5"
+  },
+  "sha256": "fed74f46fcb436b22afeb43ae250b5abfa1f3042d265ad214466edd2ef51bfc5",
+  "source_root": "d:/worldparts-data/census/src-0bc65c2",
+  "version": "0bc65c2",
+  "draw_id": "0bc65c2/dev/ops-f3-002/a060-h1",
+  "bundle_dir": "d:/worldparts-data/labeller/bundles/0bc65c2_dev_ops-f3-002_a060-h1/r1",
+  "historian_sha256": "1c5b8f3e7045b23b6ce76be5164a5abfc1935cdffc3e47b6048ae12ed9d06479",
+  "bundle_sha256": {
+   "data/historian.csv": "1c5b8f3e7045b23b6ce76be5164a5abfc1935cdffc3e47b6048ae12ed9d06479",
+   "events.csv": "3fb271f008c3d0117add058f9bad732090c7f7db88438703043735588f732524",
+   "plant.inp": "64e6775aaf2651c6097f1b7fd0cf5872480fef534edc3fd5e9c3179691469e03",
+   "plant.md": "1ddc949bdb0abf1afe98d5f83c323ecf3d72254865c8477e5f12eea21d20ec62",
+   "tables/filters.csv": "64096660ca867905722604e163c49fcfde9d56840111d678322fa4517f69cffc",
+   "tables/instruments.csv": "f06707777f7462177b2c46a26336992ee4665685a1f01ef89697b0f91999857a",
+   "tables/pipes.csv": "4697fc9b520f1c949289f7f8e26707a2a97849d4c3c22499c790d4596ba275b3",
+   "tables/pump_curve_TP1.csv": "2e48f214913432646e927c6df2e551727dac80978f20a6d4bd03c7acd8d15fd8",
+   "tables/pump_sets.csv": "a3a51f8556708dc2496042aea0811d0c5ebacbf1cfbb005e8a846eb52e466bc3",
+   "tables/uv_reactor.csv": "afa697f3290cfc1990af213401920d66ea2b47646147d9ab925e3087bdac4853",
+   "tables/valve_kv.csv": "01730dab9bb8e4f18d7b2c8725440de0dec77bc0f434731be078bc796e8403b4",
+   "task.json": "76d3527de02fd150e310864e6edd0682be7895ed6bd06021ac14b5901a7253b7",
+   "task.md": "f917c09983f4c2df3bbc13e509a10914d3fc0264960e209082c4c956a3069a27"
+  }
+ },
+ "setting": "documented",
+ "world_delta": {
+  "faults": [
+   [
+    "throttled_valve",
+    null,
+    31.008,
+    null
+   ]
+  ],
+  "asbuilt": {
+   "TP1": {
+    "f_q": 1.0137096168784687,
+    "f_h": 0.995390394848735,
+    "s_h": 0.02162942137550599,
+    "f_l": 0.9132549611892924,
+    "s_l": -0.041730356249737824
+   }
+  },
+  "f_dol": null,
+  "leaves": {
+   "unit.suction.r": 0.5572505105235116,
+   "unit.suction.u": 0.9461712630513395,
+   "unit.u_strainer": 1.0589935101380854,
+   "unit.discharge.r": 1.7088110220805455,
+   "unit.discharge.u": 1.0074357093930646,
+   "unit.u_check": 1.0096080810765988,
+   "pipe1.r": 1.178391172727669,
+   "pipe1.u": 1.0859771200225496,
+   "pipe2.r": 1.3899377432524282,
+   "pipe2.u": 0.9142710590030968,
+   "pipe3.r": 0.7731177723572996,
+   "pipe3.u": 0.904343216889505,
+   "pipe4.r": 1.483679247574941,
+   "pipe4.u": 0.9883266692575542,
+   "pipe5.r": 1.1300151110368666,
+   "pipe5.u": 0.914184797059115,
+   "uv.u_loss": 0.9268614422184529,
+   "filt.u_branch": 1.0201757728289782
+  },
+  "sensor": null
+ },
+ "sensor_fault": null,
+ "search": {
+  "hypothesis_id": "Icef96a2cW*",
+  "hypothesis": "throttled_valve",
+  "stage": 0,
+  "start": "impcef96a2c8487",
+  "method": "stage-0 magnitude fit",
+  "fit_stride": 6,
+  "nfev": 1,
+  "cpu_s": 0.0,
+  "space": [],
+  "x": []
+ },
+ "membership": {
+  "asbuilt": {
+   "TP1": {
+    "in_box": true,
+    "iso9906_2B": true,
+    "monotone": true,
+    "in_generator_prior": true,
+    "iso9906_2B_both": true,
+    "iso_bars": {
+     "vertical": 0.045912703191980826,
+     "horizontal": 0.04651499445509355,
+     "efficiency": 0.07284800657476263,
+     "either": 0.04651499445509355,
+     "both": 0.045912703191980826
+    },
+    "positive_head": true,
+    "iso_bars_printed": {
+     "vertical": 0.045064785156862755,
+     "horizontal": 0.04570980835724497,
+     "efficiency": 0.07286045917021636,
+     "either": 0.04570980835724497,
+     "both": 0.045064785156862755
+    },
+    "iso9906_2B_claim": true
+   }
+  },
+  "hidden_in_box": true,
+  "hidden_in_generator_prior": true,
+  "f_dol": null,
+  "f_dol_in_band": true,
+  "magnitudes_in_vocabulary": true,
+  "in_generator_mag_prior": true,
+  "pair_rule": "any_distinct",
+  "ok": true,
+  "failed": [],
+  "slip": {},
+  "slip_in_box": true,
+  "slip_reading": "iec",
+  "iso_both_bars": {
+   "TP1": true
+  },
+  "iso_claim": {
+   "TP1": true
+  },
+  "magnitudes_in_ticket_range": true,
+  "pair_rule_ok": true,
+  "sensor_in_box": true,
+  "w_d": "sub_minimum"
+ },
+ "metric": {
+  "kl": 0.0,
+  "kl_pilot": 0.0,
+  "kl_unprofiled": 0.0,
+  "kl_symmetric": 0.0,
+  "kl_3real": 0.0,
+  "power": 0.05,
+  "kl_strict": 0.0,
+  "exact_hard_rows": 0,
+  "n_intervals": 2880,
+  "top_tags": [
+   [
+    "FT-001",
+    0.0
+   ],
+   [
+    "PDT-001",
+    0.0
+   ],
+   [
+    "TT-001",
+    0.0
+   ],
+   [
+    "AT-001",
+    0.0
+   ]
+  ],
+  "exact_tags": {
+   "SC-101": {
+    "max_abs_diff": 0.0,
+    "res": 0.01,
+    "hard_rows": 0,
+    "kl": 0.0
+   }
+  }
+ },
+ "profiled_bias": {
+  "FT-001": {
+   "bias0": -0.0
+  },
+  "PDT-001": {
+   "bias0": -0.0
+  },
+  "TT-001": {
+   "bias0": -0.0
+  },
+  "AT-001": {
+   "bias0": 0.0,
+   "drift": 0.0
+  },
+  "LT-001": {
+   "bias0": -0.0
+  },
+  "LT-002": {
+   "bias0": -0.0
+  },
+  "PT-101": {
+   "bias0": -0.0
+  },
+  "PT-102": {
+   "bias0": -0.0
+  },
+  "JT-101": {
+   "bias0": -0.0
+  },
+  "ST-101": {
+   "bias0": -0.0
+  },
+  "AIT-201": {
+   "bias0": 0.0,
+   "drift": 0.0
+  },
+  "AT-202": {
+   "bias0": -0.0
+  },
+  "FT-002": {
+   "bias0": -0.0
+  }
+ },
+ "gold_star": {
+  "label": "identified",
+  "faults": [
+   "throttled_valve"
+  ],
+  "magnitudes": {
+   "throttled_valve": [
+    31.008,
+    5.0,
+    14.0
+   ]
+  },
+  "targets": {
+   "throttled_valve": null
+  }
+ },
+ "gold_prime": {
+  "label": "identified",
+  "faults": [
+   "throttled_valve"
+  ],
+  "magnitudes": {
+   "throttled_valve": [
+    31.008,
+    5.0,
+    14.0
+   ]
+  },
+  "targets": {
+   "throttled_valve": null
+  }
+ },
+ "grades": {
+  "lo": {
+   "gold_star_in_w_prime": [
+    true,
+    "pass"
+   ],
+   "gold_prime_in_w_star": [
+    true,
+    "pass"
+   ],
+   "bridge": {
+    "answer": {
+     "verdict": "identified",
+     "faults": [
+      "throttled_valve"
+     ],
+     "magnitudes": {
+      "throttled_valve": 31.008
+     }
+    },
+    "in_w_star": [
+     true,
+     "pass"
+    ],
+    "in_w_prime": [
+     true,
+     "pass"
+    ]
+   },
+   "analytic_disjoint": false,
+   "grader_disjoint": false
+  },
+  "hi": {
+   "gold_star_in_w_prime": [
+    true,
+    "pass"
+   ],
+   "gold_prime_in_w_star": [
+    true,
+    "pass"
+   ],
+   "bridge": {
+    "answer": {
+     "verdict": "identified",
+     "faults": [
+      "throttled_valve"
+     ],
+     "magnitudes": {
+      "throttled_valve": 31.008
+     }
+    },
+    "in_w_star": [
+     true,
+     "pass"
+    ],
+    "in_w_prime": [
+     true,
+     "pass"
+    ]
+   },
+   "analytic_disjoint": false,
+   "grader_disjoint": false
+  },
+  "robust": false,
+  "tol_dependent": false,
+  "consistent": true
+ },
+ "documents": {
+  "identical": [
+   "events.csv",
+   "plant.inp",
+   "plant.md",
+   "tables/filters.csv",
+   "tables/instruments.csv",
+   "tables/pipes.csv",
+   "tables/pump_curve_TP1.csv",
+   "tables/pump_sets.csv",
+   "tables/uv_reactor.csv",
+   "tables/valve_kv.csv",
+   "task.json",
+   "task.md"
+  ],
+  "differing": []
+ },
+ "hashes": {
+  "families_sha256": "5c0666fce37fc3319cf0cdc89812047fed94f8c5f4c087fb85b0238202ee0839",
+  "labeller_sha256": "9dedfe61b2bbf4534c9d1288d76480abb6d535027950933f41b791dfa1e1368a",
+  "allowlist_sha256": "8b000e4881318b82587d7a4a702e2a3d24d45999d7812c519d73ddf0b08663e6",
+  "source_pin_set": "0bc65c2",
+  "source_pins_digest": "7cc51a1d28e3073c756f31c7fe16ea0f27433831ea38c3f5a98e14428000e50b",
+  "source_pins": {
+   "generators/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "generators/__main__.py": "ff5e21aaf6b7ff0372626c9e7490058b63b548ec6a0435a47b6fede6dd69adfd",
+   "generators/accept.py": "6c889b239f52c24703e12cfe3f75c5bfe7d112781ed25ee764a5716fda803097",
+   "generators/bundle.py": "4b444dc41893b432d613c8a7f59c161eaaddb92833eb8ca3bf853d8193c64f7b",
+   "generators/cells.py": "78bc5a230dfe8b4a62400f758e9e4633e3319c41768d7fa8861b212a340df87c",
+   "generators/common.py": "02c07d21207470894f512720691b44d92d3b1279287223a927155557444101e3",
+   "generators/devset.py": "88c9189566c8a54fe8de0d7834053240c9efe609b4598330fe337ec3aea5e1e6",
+   "generators/draws.py": "b2057045c0129c66d2cabd9c8673c01b4071bbd9cf7a8add629a2140599bb229",
+   "generators/epaforms.py": "7dbae6c3557ff0db4dc347f8a3162fd97352fe7646a4340bf5b82946e4423f72",
+   "generators/f1.py": "650850133a90d2e3d527e006b4c187649211ea2553894280efb8a2a5b1ee6bba",
+   "generators/f4.py": "40bcc6316d164ccd3b8fb24362ef5fd47aa487a971a3ae4dc4ebe9cc6120c45f",
+   "generators/filtration.py": "cc5dac2c7a081cf15397b33b40d0f8bef8eb8e68a924f7596ac3e30a41f16cc8",
+   "generators/freeze.py": "e5092c263d6e0a5f685218092532f5a5a3d6fa7953f41f6f08306120b9045cd8",
+   "generators/gepa.py": "c936997a9022750c449b483ee517b8dc9d4db7376a43654722b693164cafd282",
+   "generators/options.py": "87a28d644d55530d70071e7855fc6830a6e4098b31f5f173d5d07145e94e8797",
+   "generators/plantdoc.py": "d5eef5ca77294c29ea055c672718ae214c3d85522056f5b8897ac0f75f6a0f4f",
+   "generators/profiling.py": "6a0f8e37d08618d2752f93a8dc8ff7a76a304c435db49f15353f16ac82f6b94d",
+   "generators/quantize.py": "38000297db8672e50b0e9085a454742ceb705f1696ec19cb31eb36545c9e6c4d",
+   "generators/regen.py": "b1c98b32f52bde29ba768cabd949b34007b558c2389f9e5241697aaff293d0a0",
+   "generators/reports.py": "6ef77447c14df9824ae9a6c1935e0d50d6a41a421d0a0f7634469b44c17d528b",
+   "generators/scheduler.py": "482af19fb33e738c5e9b110058d0ae33314c3bbe56bd79b03aabc0debf4f688f",
+   "generators/screen.py": "2f065208cec22e6b71c9401a1fc39b74766973453b9bd0fe37cea45b1d6e3262",
+   "generators/station.py": "8ea537f4ca7806d115a9ce5876ea0e0f2dfab4830633f95f8f4ceeaeee3579f3",
+   "generators/status.py": "f8050bf70dbcf7462046a3e13c5f65099d4fd4b3f64edb3f87b63be6ced88c2f",
+   "generators/ticket.py": "273d062b1e0253db5f48594aea2959e0993a7d99e8b0d655fed7ae61494058a7",
+   "generators/train.py": "3c207ae481a907eedfda10f4787433e3b02ea5efbed0f75a66afd5d431362d17",
+   "generators/truthfile.py": "705a2c7a4abab9e4f14cd08b853d29998a2e25dc167feb45a26b5f0431f5117b",
+   "opsim/__init__.py": "cbdd282065235e5e0e8d7f68b0102fe39f189857ffc8ecd7c9b4a6b36d92cd87",
+   "opsim/core.py": "610bc941082eef81c42d02a23646171c69e0b96e8175e70542ed129340b39576",
+   "opsim/design.py": "ea9f4874e82d1d74d93df422a2fe691c8c5ebeaf12d9a6d62d504301f40501d3",
+   "opsim/epanet.py": "e69664f5befff6de453dabf570c46a946791bb8d28cfda17d07b3118cc125648",
+   "opsim/faults.py": "48490ed13b4e375d9fed4d4f51779c49cd57c4912a89e594cd37d5bde4f8ab2f",
+   "opsim/filtration.py": "b2f5eeae459522855183b46c5cff845b83d20bc40a744d733e4ff540b89e3475",
+   "opsim/historian.py": "4a64fb7dd79d36b86ca47f56ab06760610ffc47fd48ec823f7b4df26364c44c1",
+   "opsim/hydraulics.py": "551a1b899bac08f1e7fb06aade0d9519cfa4bc5862a2317d40755cb5f7a01709",
+   "opsim/levels.py": "a44ee1c86a263de3da21997948de29a1c9bda5e0401d3f5c7de1d6ff2a367a59",
+   "opsim/pump.py": "e119ccf2630025e4f016869976b6f120f5abf5499b45433f6d0b01f0e514082f",
+   "opsim/pumpunit.py": "5940e835fb1318b1857c4ff806cac31378751448040bd723eb865c92018b1656",
+   "opsim/relax.py": "12ed465fc0d619dc154b74799f31ec108d45d127eb87ce29df264f21415ecd4c",
+   "opsim/roots.py": "ef99c2a94f54af2c8375c80cc6587c0e704a782280a9a019a2ddb0f6d2b9434f",
+   "opsim/sensors.py": "3e4c05769c92955f1a110598b3d8f28f4780f042debf788155188106b3acdb30",
+   "opsim/station.py": "7abc499115037849b6d60384060e4fbac1a67e25b005a516216190f0a0dc10ac",
+   "opsim/train.py": "93b17ecaaaad1c929d0c18aa2b3bb69f0f167ac70f53dccfbc3ed4f961c239cf",
+   "opsim/treatment.py": "92d69190bd9a325ecbed10b2040d3010c5cd45445ead38bc46cdcdc8d15cbde4",
+   "opsim/water.py": "35eec3a13a264b26a03241c6c7b19e38f37f01aeeeab3020c3ac53b96f68bbfa",
+   "validation/__init__.py": "8146490f7ff3469de926e4e5bf35828b553cdc52befbbea816408c7e8532667d",
+   "validation/bins.py": "5360fc9fc9053f1f20fd9ee067b678ff887b3508634b2197f910dbe9179a916b",
+   "validation/clean.py": "a65cfb1e33eca9238df7dc4a4891307ebca58ed7e5b3b2087894f5d8ac3fb90a",
+   "validation/diagnosis.py": "e79d94010a036c6bb3480c4a56280b8c553dce1aa8d4726cf263e0228b2460ce",
+   "validation/doc.py": "0d74d340b0ba17a7538941e9bb53788faf7771ab329f4274c95fb75a203a7d24",
+   "validation/engine.py": "13b09c9726b54619f231d290f415095b916d1e1a7cf6ab41a2ce1b065c08d3af",
+   "validation/f4.py": "8086e727a094c1f3590faa74d8d20b3aa901fd3fc8fab94d961967247bcdbe76",
+   "validation/fixtures.py": "0a081fce6ae7426dc052636af3129f609a478c9c955af63f6be2e43e62cf277f",
+   "validation/grade.py": "bccdb98c12c9cc4ff0a802f15ba9b297b1933b9c1d5d3a767adc98f13205cea1",
+   "validation/keys.py": "8afc53fb436b11f83efb17a80c9221ab5f1621ce36eca2cf2c4995594d323839",
+   "validation/keys_f2.py": "a985c3eb8cf879ce4d610c93f9dde4a4f44850352052b821b8f48f92f479d61b",
+   "validation/models/__init__.py": "1b8d08c7fd4c405d6ac12b50c826b1db8627a5f34d7fd82ed3cb337d56c77897",
+   "validation/models/base.py": "ea3d0ce55e3b707004a0cc054d9831b430bc0013399ebb057f19e96ca6b28df0",
+   "validation/models/epanet.py": "2e007bdc24b6f8408d582c0939a009392f6db9946de8a04d00a35f12d59481b8",
+   "validation/models/filtration.py": "185a6087af7e400ae976a10f3348edfcdf83bbe36030acb45306fd017308c28a",
+   "validation/models/gepa.py": "8b7a2c39e55282cae5358f866b260ebce72b8d8b374eb10fa11a8edf039b8233",
+   "validation/models/netstation.py": "a6d9e3f12d6ba52c5063fd33f62a0a1f86b1586b6756093304506f040599a5e4",
+   "validation/models/refstation.py": "547184f5e8e4c6ea7f082d663f2492825d47c075e96bf465c57b8cfbc114fa66",
+   "validation/models/station.py": "c8bc09617f93863446846345b509257c8c6085a41d594ef856f3329b28bacae8",
+   "validation/models/train.py": "97a06b50554413917dce709ba4556831f494f75a0d1f65e678697732bea27a7c",
+   "validation/pipeline.py": "bff0fb8ab3332ea10eb78791f04d1095826e79ae9c941aa8c78a3ca60b968201",
+   "validation/realise.py": "3ed4d5dac01a3650453db16e10b518e8e15ccea4e29b5346ec7827e6e4b0fe38",
+   "validation/sequential.py": "dd8ca337c00a6a8f4d426909d5f44dc9a69be87acb9e19c1a627f8f0c5abe885",
+   "validation/seqval.py": "a835d9460dde0622a6a4dc351cb716be7ec58fea9e4223969532c211f9d68725",
+   "validation/spec.py": "f13ff403cabbc3e1976582e865065e79e2e39e339cf21f4203115b2d9bdc81d8",
+   "validation/trivial.py": "dec37044ccfbc64371984da1d79a0a9cb81a5b7e3fadd7dff2353a519a2c244d",
+   "validation/validate.py": "a935b82827cb17608861b8b13c41c2eb7b5870a66394025927d592f8bf83767f",
+   "validation/validate_f1.py": "f1769f18573db6d3b14097974eb077962373f9f80e1d4761867fc0134b8f71bc",
+   "validation/validate_f2.py": "436c3a603c25c2b18ccf426defb9f1559be1cf451eac357eab3eef729240b1bf"
+  },
+  "documented_sha256": "16c2f49f6ec0419ac41737c9fa1f7c773469f5016f937db8c111db5aa0896bab",
+  "cited_sha256": "ee9ced11242564a58606a24e293fe05f7ed600150082a3c3a18c02bcd58bb034"
+ },
+ "rerun": "python -P research/cited/labeller.py --verify <this file> (PYTHONPATH=d:/worldparts-data/census/src-0bc65c2)",
+ "role": "w-hat",
+ "roles": [
+  "w-hat"
+ ],
+ "documented": {
+  "on": true,
+  "overrides": {
+   "dol_band": 0.5,
+   "open_rows": "cited_wide",
+   "slip": "iec"
+  },
+  "band_role": "absence",
+  "slip_reading": "iec",
+  "open_rows": "cited_wide",
+  "cited": {
+   "option": "cited_wide",
+   "mapping_note_commit": "fcc6faebc3e722d8e857ada4ca987cbdef62b940"
+  }
+ },
+ "band_role": "absence",
+ "iso_both_bars": {
+  "TP1": true
+ },
+ "iso_claim": {
+  "TP1": true
+ },
+ "slip_leaves": {},
+ "imported_from": {
+  "file": "d:/worldparts-data/labeller/runs/doconly-20261016-dd-d3h1/certs/0bc65c2_dev_ops-f3-002_a060-h1/documented-w-hat-wx-w_star.json",
+  "sha256": "cef96a2c8487c72107b9e7ebd03277b8a4632696ba406e2441e6568699de3ae0"
+ },
+ "backs": [
+  "power_0.10",
+  "ln3",
+  "ln10"
+ ],
+ "w_d": "sub_minimum",
+ "submin_sha256": "1337f3465a80bce42a755108fefa6beae26ca89c45b391769dfd3efa9f7aa1f3",
+ "sides": [
+  [
+   "throttled_valve",
+   "counted"
+  ]
+ ],
+ "n_sub": 0,
+ "source": "w_star",
+ "forced": false,
+ "hyp_faults": [
+  [
+   "throttled_valve",
+   null
+  ]
+ ],
+ "mag_bounds": [
+  [
+   31.008,
+   31.008
+  ]
+ ],
+ "sensor_bounds": null,
+ "sensor_bounds_kind": null,
+ "backs_labels": [],
+ "backs_family_labels": [],
+ "backs_readings": {}
+}

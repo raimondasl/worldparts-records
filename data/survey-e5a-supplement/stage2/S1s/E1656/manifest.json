@@ -1,0 +1,37 @@
+{
+ "group": "E1656",
+ "started": "2026-10-09T19:51:32+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2508.03117",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2508.03117",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1656\\paper-2508.03117.html"
+ },
+ "arxiv_all": [
+  "2508.03117"
+ ],
+ "repo_candidates": [
+  "project-numina/aimo-progress-prize",
+  "huggingface/trl"
+ ],
+ "repos": [
+  {
+   "repo": "project-numina/aimo-progress-prize",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\project-numina__aimo-progress-prize.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1656\\repo-project-numina__aimo-progress-prize-page.html",
+   "page_final_url": "https://github.com/project-numina/aimo-progress-prize"
+  },
+  {
+   "repo": "huggingface/trl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\huggingface__trl.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1656\\repo-huggingface__trl-page.html",
+   "page_final_url": "https://github.com/huggingface/trl"
+  }
+ ],
+ "finished": "2026-10-09T19:51:40+00:00"
+}

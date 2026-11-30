@@ -1,0 +1,28 @@
+{
+ "group": "E2732",
+ "started": "2026-10-09T19:59:01+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2605.20873",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2605.20873",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2732\\paper-2605.20873.html"
+ },
+ "arxiv_all": [
+  "2605.20873"
+ ],
+ "repo_candidates": [
+  "Tencent-Hunyuan/PlanningBench"
+ ],
+ "repos": [
+  {
+   "repo": "Tencent-Hunyuan/PlanningBench",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2732\\repo-Tencent-Hunyuan__PlanningBench-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2732\\repo-Tencent-Hunyuan__PlanningBench-page.html",
+   "page_final_url": "https://github.com/Tencent-Hunyuan/PlanningBench"
+  }
+ ],
+ "finished": "2026-10-09T19:59:03+00:00"
+}

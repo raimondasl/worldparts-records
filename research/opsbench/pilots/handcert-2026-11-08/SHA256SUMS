@@ -1,0 +1,4 @@
+259cb50ea29450c33b214fc4dae6b0b6891fb314780bd9d966faa9cb772fa17f  build_handcert.py
+835d01f03f71a17fc64c57175460ef752a639cebad12c99ea9eb8c9fe7c0c020  handcert/HANDBUILT-interior-hi-H16bufhi.json
+6958b7f8e99c1228ca7de3cce5921cfaca5778653f940fda42fceefabf1134d3  verify-out.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  verify-err.txt

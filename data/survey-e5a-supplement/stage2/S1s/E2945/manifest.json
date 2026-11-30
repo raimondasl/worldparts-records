@@ -1,0 +1,28 @@
+{
+ "group": "E2945",
+ "started": "2026-10-09T20:00:45+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2607.07391",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2607.07391",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2945\\paper-2607.07391.html"
+ },
+ "arxiv_all": [
+  "2607.07391"
+ ],
+ "repo_candidates": [
+  "cedar-lau/mira-math"
+ ],
+ "repos": [
+  {
+   "repo": "cedar-lau/mira-math",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2945\\repo-cedar-lau__mira-math-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2945\\repo-cedar-lau__mira-math-page.html",
+   "page_final_url": "https://github.com/cedar-lau/mira-math"
+  }
+ ],
+ "finished": "2026-10-09T20:00:49+00:00"
+}

@@ -1,0 +1,46 @@
+{
+ "group": "E1019",
+ "started": "2026-10-09T19:47:18+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2502.06563",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2502.06563",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\paper-2502.06563.html"
+ },
+ "arxiv_all": [
+  "2502.06563"
+ ],
+ "repo_candidates": [
+  "opendatalab/ProverGen",
+  "aruljohn/popular-baby-names",
+  "fregante/pet-names"
+ ],
+ "repos": [
+  {
+   "repo": "opendatalab/ProverGen",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\repo-opendatalab__ProverGen-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\repo-opendatalab__ProverGen-page.html",
+   "page_final_url": "https://github.com/opendatalab/ProverGen"
+  },
+  {
+   "repo": "aruljohn/popular-baby-names",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\repo-aruljohn__popular-baby-names-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\repo-aruljohn__popular-baby-names-page.html",
+   "page_final_url": "https://github.com/aruljohn/popular-baby-names"
+  },
+  {
+   "repo": "fregante/pet-names",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\repo-fregante__pet-names-readme.md",
+   "readme_source": "raw HEAD readme.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1019\\repo-fregante__pet-names-page.html",
+   "page_final_url": "https://github.com/fregante/pet-names"
+  }
+ ],
+ "finished": "2026-10-09T19:47:31+00:00"
+}

@@ -1,0 +1,37 @@
+{
+ "group": "E1558",
+ "started": "2026-10-09T19:51:05+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2507.02253",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2507.02253",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1558\\paper-2507.02253.html"
+ },
+ "arxiv_all": [
+  "2507.02253"
+ ],
+ "repo_candidates": [
+  "IBM/nl2flow",
+  "IBM/nl2flow-runner"
+ ],
+ "repos": [
+  {
+   "repo": "IBM/nl2flow",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1558\\repo-IBM__nl2flow-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1558\\repo-IBM__nl2flow-page.html",
+   "page_final_url": "https://github.com/IBM/nl2flow"
+  },
+  {
+   "repo": "IBM/nl2flow-runner",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1558\\repo-IBM__nl2flow-runner-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E1558\\repo-IBM__nl2flow-runner-page.html",
+   "page_final_url": "https://github.com/IBM/nl2flow-runner"
+  }
+ ],
+ "finished": "2026-10-09T19:51:11+00:00"
+}

@@ -1,0 +1,25 @@
+dedup_group,benchmark_id,key,key_value,key_from,matched_main_item,main_status,J_verdict,J_reason,benchmark_main_decision,this_round_eligible
+E1060,arxiv:2405.00648,arxiv,2405.00648,benchmark id,main record s2:492e526ca2416a734f286da0efcfeda4672ea77f (D1775),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E1060,arxiv:2405.00648,arxiv,2405.00648,benchmark id,main benchmark id arxiv:2405.00648,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E3372,arxiv:2505.19914,arxiv,2505.19914,benchmark id,main record arxiv:2505.19914 (D0227),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3372,arxiv:2505.19914,arxiv,2505.19914,benchmark id,main record s2:d6123d6d213436d8258b4a8f8b7fb90120006239 (D0227),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3372,arxiv:2505.19914,arxiv,2505.19914,benchmark id,main benchmark id arxiv:2505.19914,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E3376,arxiv:2509.03059,arxiv,2509.03059,benchmark id,main record arxiv:2509.03059 (D0389),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3376,arxiv:2509.03059,arxiv,2509.03059,benchmark id,main benchmark id arxiv:2509.03059,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E3505,arxiv:2507.07313,arxiv,2507.07313,benchmark id,main record arxiv:2507.07313 (D0305),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3505,arxiv:2507.07313,arxiv,2507.07313,benchmark id,main record s2:8da0e2211f5a54c3c6feff0061268ce1914f2b11 (D0305),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3505,arxiv:2507.07313,arxiv,2507.07313,benchmark id,main benchmark id arxiv:2507.07313,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E3683,arxiv:2505.19641,arxiv,2505.19641,benchmark id,main record arxiv:2505.19641 (D0226),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3683,arxiv:2505.19641,arxiv,2505.19641,benchmark id,main record s2:c4b20ea0556444a870e94ad58076ced9e21d57de (D0226),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3683,arxiv:2505.19641,arxiv,2505.19641,benchmark id,main benchmark id arxiv:2505.19641,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E3732,arxiv:2505.24760,arxiv,2505.24760,benchmark id,main benchmark id arxiv:2505.24760,"main stage 2, not eligible (id in S1_benchmark_id)",overlap,arxiv key of the benchmark id,main excluded at stage 2,yes
+E3878,arxiv:2506.18880,arxiv,2506.18880,benchmark id,main record arxiv:2506.18880 (D0284),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3878,arxiv:2506.18880,arxiv,2506.18880,benchmark id,main record s2:295e2586a549790c96c5dfe99886a723bc315a09 (D0284),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E3878,arxiv:2506.18880,arxiv,2506.18880,benchmark id,main benchmark id arxiv:2506.18880,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E4014,arxiv:2309.17167,arxiv,2309.17167,benchmark id,main record arxiv:2309.17167 (D0011),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E4014,arxiv:2309.17167,arxiv,2309.17167,benchmark id,main record s2:1d7f414983eb847c4618489baa44e99b01162f98 (D0011),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E4014,arxiv:2309.17167,arxiv,2309.17167,benchmark id,main benchmark id arxiv:2309.17167,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E5984,arxiv:2502.14678,arxiv,2502.14678,benchmark id,main record arxiv:2502.14678 (D0131),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E5984,arxiv:2502.14678,arxiv,2502.14678,benchmark id,main record s2:64ff89105e3d7bf33942697a49ea36b13274dcaa (D0131),main stage 2,overlap,arxiv key of the benchmark id,main eligible,yes
+E5984,arxiv:2502.14678,arxiv,2502.14678,benchmark id,main benchmark id arxiv:2502.14678,main eligible,overlap,arxiv key of the benchmark id,main eligible,yes
+E5984,arxiv:2502.14678,repo,github.com/mcgill-nlp/chase,stage-2 evidence,main record gh:mcgill-nlp/chase (D1451),main stage 1 (record excluded),overlap,"Same benchmark: the main record is CHASE's own repository (McGill-NLP/CHASE), and this group is a web page for the CHASE paper, arXiv:2502.14678. Rule (k) would give the main record the same id. Main excluded the record at stage 1.",main eligible,yes

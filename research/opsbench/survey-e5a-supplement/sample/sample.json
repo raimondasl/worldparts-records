@@ -1,0 +1,610 @@
+{
+  "what": "E5(a) supplement, step 5: the coded sample, its task families and its pins (ADDENDUM.md section 9). Coders C and D code only the family given here.",
+  "sampling_date": "2026-10-09",
+  "sampling_step_model": "claude-opus-5-5",
+  "addendum_commit": "d62507b5aa9cc81476449cb514430455545a538b",
+  "sha256": "4d5cd2463e6f5eb9266bab108c9dee1e20c9b0fae5998aa7543392df580cdcdc",
+  "n_eligible_new": 192,
+  "rule": "more than 10 new eligible benchmarks, so a seeded random sample of 10 (ADDENDUM.md section 9)",
+  "sampling_run": {
+    "script": "sample/sample.py",
+    "stdout": "sample/sample-run-stdout.json",
+    "stdout_sha256": "dd4fae06482074920f4c011e71a953324240e121367dc9a10476b40ef3fd96dc",
+    "utc": "2026-10-09T23:23:31Z",
+    "python": "3.12.13 (main, Jun 11 2026, 04:05:29) [MSC v.1944 64 bit (AMD64)]",
+    "runs": 1
+  },
+  "family_draws": {
+    "lists": "sample/family-lists.json",
+    "lists_sha256": "c8d9a212c2c9483cfaaf9e42f6a31ef0ff1bd15796412c8493d93fac925cc81f",
+    "script": "sample/draw_families.py",
+    "stdout": "sample/draw-families-stdout.json",
+    "stdout_sha256": "1a58f2abadecb747fa9b27229f2a7bdcdbe1769e279b9862ef089fd965dfea2a",
+    "utc": "2026-10-09T23:39:48Z",
+    "runs": 1
+  },
+  "sample": [
+    {
+      "position": 1,
+      "benchmark_id": "arxiv:2505.24701",
+      "name": "Multi-Domain ABSA Conversation Dataset",
+      "paper_title": "Multi-Domain ABSA Conversation Dataset Generation via LLMs for Real-World Evaluation and Model Comparison",
+      "family": "Synthetic multi-domain ABSA conversations (topic and sentiment labels)",
+      "family_drawn": false,
+      "family_draw": "none: one family kept",
+      "families_kept": [
+        "Synthetic multi-domain ABSA conversations (topic and sentiment labels)"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper: arXiv 2505.24701v1 (PDF; no HTML version), section 3.1 and Table 1 (statistics per domain)",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2505.24701v1",
+          "url": "https://arxiv.org/abs/2505.24701v1",
+          "date": "2025-05-30",
+          "note": "latest and only arXiv version; also in NLCAI 2025 (CS & IT vol. 15 no. 10) per the arXiv comment; arXiv has no HTML for it, read the PDF"
+        },
+        "code": {
+          "repo": "https://github.com/meetraval19/synthetic-conversation-data-generation-for-ABSA",
+          "ref": "main",
+          "commit": "945d6549e0b5956d448ad1077d67c9447a31bfd8",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:51 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "in the repository at the code pin: TechConv/, HealthcareConv/, FinConv/, LegalConv/ (Conversation_Data and *_Final_Data.csv)"
+        }
+      }
+    },
+    {
+      "position": 2,
+      "benchmark_id": "arxiv:2310.16049",
+      "name": "MuSR",
+      "paper_title": "MuSR: Testing the Limits of Chain-of-thought with Multistep Soft Reasoning",
+      "family": "Object Placements",
+      "family_drawn": true,
+      "family_draw": "random.Random(f\"{sha}:arxiv:2310.16049\").choice(sorted(families_kept))",
+      "families_kept": [
+        "Murder Mystery",
+        "Object Placements",
+        "Team Allocations"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper: arXiv 2310.16049v2, Table 2 (dataset statistics per domain) and section 4 (MuSR Domains)",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2310.16049v2",
+          "url": "https://arxiv.org/abs/2310.16049v2",
+          "date": "2024-03-23",
+          "note": "latest arXiv version; ICLR 2024 (journal_ref)"
+        },
+        "code": {
+          "repo": "https://github.com/Zayne-Sprague/MuSR",
+          "ref": "main",
+          "commit": "b1f4d4168a9cfc6760e8b74d728e4516023dfaa5",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:04 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "in the repository at the code pin: datasets/object_placements.json"
+        }
+      }
+    },
+    {
+      "position": 3,
+      "benchmark_id": "arxiv:2402.19450",
+      "name": "Functional MATH() (fneval)",
+      "paper_title": "Functional Benchmarks for Robust Evaluation of Reasoning Performance, and the Reasoning Gap",
+      "family": "MATH() functional snapshots",
+      "family_drawn": false,
+      "family_draw": "none: one family kept",
+      "families_kept": [
+        "MATH() functional snapshots"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper: arXiv 2402.19450v1, sections 4 (Approach) and 5.1 (Functionalizing MATH to MATH()); the paper has no task table, and MATH() is the only functional benchmark released",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2402.19450v1",
+          "url": "https://arxiv.org/abs/2402.19450v1",
+          "date": "2024-02-29",
+          "note": "latest and only arXiv version"
+        },
+        "code": {
+          "repo": "https://github.com/consequentai/fneval",
+          "ref": "tag Mar-01-2024",
+          "commit": "7159686f87d836ba18b76eb33badbafa7c5b6153",
+          "how": "release tag that matches the paper: the GitHub release 'Reasoning Gap, March 01, 2024' links arXiv 2402.19450; used instead of HEAD",
+          "head_on_sampling_date": "a89e561466dac1d0a376aaad9d84fa366a9f8e93 (main, 4 commits after the tag: model-evaluation additions; snapshot archives unchanged)"
+        },
+        "data": {
+          "where": "in the repository at the code pin: Oct-2023.tar.gz, Nov-2023.tar.gz, Dec-2023.tar.gz snapshot archives"
+        }
+      }
+    },
+    {
+      "position": 4,
+      "benchmark_id": "arxiv:2406.13945",
+      "name": "CityBench",
+      "paper_title": "CityBench: Evaluating the Capabilities of Large Language Models for Urban Tasks",
+      "family": "Image Geolocalization",
+      "family_drawn": true,
+      "family_draw": "random.Random(f\"{sha}:arxiv:2406.13945\").choice(sorted(families_kept))",
+      "families_kept": [
+        "GeoQA for City Elements",
+        "Geospatial Prediction",
+        "Image Geolocalization",
+        "Infrastructure Inference"
+      ],
+      "families_removed_before_draw": [
+        {
+          "family": "Mobility Prediction",
+          "criterion": "I2",
+          "code": "X-gen"
+        },
+        {
+          "family": "Urban Exploration",
+          "criterion": "I4",
+          "code": "X-interactive"
+        },
+        {
+          "family": "Outdoor Navigation",
+          "criterion": "I4",
+          "code": "X-interactive"
+        },
+        {
+          "family": "Traffic Signal Control",
+          "criterion": "I4",
+          "code": "X-interactive"
+        }
+      ],
+      "family_list_source": "paper: arXiv 2406.13945v3, Table 6 (Appendix A: 'Detailed information of 8 evaluation tasks in CityBench')",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2406.13945v3",
+          "url": "https://arxiv.org/abs/2406.13945v3",
+          "date": "2025-05-31",
+          "note": "latest arXiv version; KDD 2025 D&B Track (arXiv comment)"
+        },
+        "code": {
+          "repo": "https://github.com/tsinghua-fib-lab/CityBench",
+          "ref": "main",
+          "commit": "37f3b0bc63fcfb259ee366cb43f098f3da5f6ad1",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:11 UTC)",
+          "tags": "v1.0 (7039b8c1157f4b75b56ef5136458181352467cd2, 2024-12-24, empty release notes) follows paper v2 (2024-12-23), not the pinned v3, so it is not used"
+        },
+        "data": {
+          "where": "Hugging Face dataset Tianhui-Liu/CityBench-CityData",
+          "revision": "7adae813953241a40afe60fd6d8bea6c619c79dd",
+          "url": "https://huggingface.co/datasets/Tianhui-Liu/CityBench-CityData/tree/7adae813953241a40afe60fd6d8bea6c619c79dd",
+          "last_modified": "2025-06-05",
+          "gated": false
+        }
+      }
+    },
+    {
+      "position": 5,
+      "benchmark_id": "arxiv:2609.37918",
+      "name": "SYNCR",
+      "paper_title": "SYNCR: Diagnosing and Learning Cross-Video Reasoning from Simulation",
+      "family": "Object Re-identification",
+      "family_drawn": true,
+      "family_draw": "random.Random(f\"{sha}:arxiv:2609.37918\").choice(sorted(families_kept))",
+      "families_kept": [
+        "Kinematic Comparison",
+        "Multi-Angle Synchronization",
+        "Numerical Comparison",
+        "Object Counting",
+        "Object Re-identification",
+        "Route Planning",
+        "Sequential Ordering",
+        "Spatial Measurement"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper: arXiv 2609.37918v1, Table 4 (dataset statistics: Category, Task, Simulation Engine) and section 2.1",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2609.37918v1",
+          "url": "https://arxiv.org/abs/2609.37918v1",
+          "date": "2026-09-29",
+          "note": "latest and only arXiv version"
+        },
+        "code": {
+          "repo": "https://github.com/CrossVideoReasoning/SYNCR",
+          "ref": "main",
+          "commit": "b055fcd90b5eddc2bb68d63e11a938aa11a28816",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:14 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "Hugging Face dataset CrossVideoReasoning/SYNCR",
+          "revision": "e842ea1c7679a39f14c8a9b55b4ce0deeca648f6",
+          "url": "https://huggingface.co/datasets/CrossVideoReasoning/SYNCR/tree/e842ea1c7679a39f14c8a9b55b4ce0deeca648f6",
+          "last_modified": "2026-09-25",
+          "gated": false
+        }
+      }
+    },
+    {
+      "position": 6,
+      "benchmark_id": "arxiv:2409.20163",
+      "name": "MemSim (MemDaily)",
+      "paper_title": "MemSim: A Bayesian Simulator for Evaluating Memory of LLM-based Personal Assistants",
+      "family": "Post-processing",
+      "family_drawn": true,
+      "family_draw": "random.Random(f\"{sha}:arxiv:2409.20163\").choice(sorted(families_kept))",
+      "families_kept": [
+        "Aggregative",
+        "Comparative",
+        "Conditional",
+        "Noisy",
+        "Post-processing",
+        "Simple"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper: arXiv 2409.20163v1, Table 2 (Summary of the MemDaily dataset: six sub-datasets) with section 3.4; QA construction per type in section 3.3 and Table 1",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2409.20163v1",
+          "url": "https://arxiv.org/abs/2409.20163v1",
+          "date": "2024-09-30",
+          "note": "latest and only arXiv version"
+        },
+        "code": {
+          "repo": "https://github.com/nuster1128/MemSim",
+          "ref": "master",
+          "commit": "db9d5d552d6cb1d859f692eb7e6c0fd6d61d3815",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:18 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "in the repository at the code pin: data_generation/final_dataset/ (messages_and_QAs/05_post_processing_*.json and memdaily.json); the README's Google Drive copy has no revision and is not pinned"
+        }
+      }
+    },
+    {
+      "position": 7,
+      "benchmark_id": "doi:10.1609/aaai.v40i37.40358",
+      "name": "FinMathBench",
+      "paper_title": "FinMathBench: A Formula-Driven Benchmark for Evaluating LLMs' Math Reasoning Capabilities in Finance",
+      "family": "Formula-driven financial math questions (N1-N4 formula combinations)",
+      "family_drawn": false,
+      "family_draw": "none: one family kept",
+      "families_kept": [
+        "Formula-driven financial math questions (N1-N4 formula combinations)"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper not readable by script: ojs.aaai.org closed every scripted connection (LOG.md, seven tries 2026-10-09T23:32:14Z to 23:35:46Z, then stopped), and Semantic Scholar lists no arXiv version; list taken from the repository registry instead",
+      "pins": {
+        "paper": {
+          "version": "published version, AAAI-26 (Proceedings of the AAAI Conference on Artificial Intelligence, vol. 40 no. 37)",
+          "url": "https://doi.org/10.1609/aaai.v40i37.40358",
+          "date": "2026-03-14 (publication date per Semantic Scholar)",
+          "note": "no arXiv version found (Semantic Scholar externalIds); ojs.aaai.org closed scripted connections on 2026-10-09, so the sampler could not read it; coders try the DOI with a normal public fetch (no bot-check bypass) and otherwise work from the repository README and code"
+        },
+        "code": {
+          "repo": "https://github.com/ant-research/FinMathBench",
+          "ref": "main",
+          "commit": "66b7ee3452363293297f0e06522f88dcac90c0e7",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:21 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "in the repository at the code pin: Data-Generator/src/main/resources/paper_samples/question_n1.xlsx to question_n4.xlsx"
+        }
+      }
+    },
+    {
+      "position": 8,
+      "benchmark_id": "arxiv:2305.10355",
+      "name": "POPE",
+      "paper_title": "Evaluating Object Hallucination in Large Vision-Language Models",
+      "family": "POPE with ground-truth annotations (random, popular and adversarial negative sampling)",
+      "family_drawn": false,
+      "family_draw": "none: one family kept",
+      "families_kept": [
+        "POPE with ground-truth annotations (random, popular and adversarial negative sampling)"
+      ],
+      "families_removed_before_draw": [
+        {
+          "family": "SEEM-based POPE (objects from automatic segmentation)",
+          "criterion": "I3",
+          "code": "X-gold"
+        }
+      ],
+      "family_list_source": "paper: arXiv 2305.10355v3, section 5.1 (Overview of POPE) with Table 3 (annotation-based POPE) and Table 5 / Table 11 (SEEM-based POPE)",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2305.10355v3",
+          "url": "https://arxiv.org/abs/2305.10355v3",
+          "date": "2023-10-26",
+          "note": "latest arXiv version; EMNLP 2023 (arXiv comment)"
+        },
+        "code": {
+          "repo": "https://github.com/RUCAIBox/POPE",
+          "ref": "main",
+          "commit": "08d957b917e5a378a2f99d35b6293c536a66298b",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:25 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "in the repository at the code pin: output/coco/ (annotation-based POPE files)"
+        }
+      }
+    },
+    {
+      "position": 9,
+      "benchmark_id": "arxiv:2506.05746",
+      "name": "TempTabQA-C",
+      "paper_title": "LLM-Symbolic Integration for Robust Temporal Tabular Reasoning",
+      "family": "Template questions over the infobox database with SQL-computed answers (original and counterfactual, all table sizes and difficulties)",
+      "family_drawn": false,
+      "family_draw": "none: one family kept",
+      "families_kept": [
+        "Template questions over the infobox database with SQL-computed answers (original and counterfactual, all table sizes and difficulties)"
+      ],
+      "families_removed_before_draw": [],
+      "family_list_source": "paper: arXiv 2506.05746v1, section 2 (2.1 creation pipeline, 2.2 composition and splits) and Table 1 (splits)",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2506.05746v1",
+          "url": "https://arxiv.org/abs/2506.05746v1",
+          "date": "2025-06-06",
+          "note": "latest and only arXiv version; ACL Findings 2025 (arXiv comment)"
+        },
+        "code": {
+          "repo": "https://github.com/CoRAL-ASU/TEMPTABQA-C",
+          "ref": "main",
+          "commit": "4e9ced976b289622a5f88f093529983b475ab8b4",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:54 UTC); repository linked as 'Code + Data' from the paper's project page coral-lab-asu.github.io/llm_symbolic",
+          "tags": "none"
+        },
+        "data": {
+          "where": "in the repository at the code pin: Full_Dataset/, Test_Dataset_with_Splits/, Dataset_Creation/"
+        }
+      }
+    },
+    {
+      "position": 10,
+      "benchmark_id": "arxiv:2605.19341",
+      "name": "HalluWorld",
+      "paper_title": "HalluWorld: A Controlled Benchmark for Hallucination via Reference World Models",
+      "family": "HalluWorld-Chess",
+      "family_drawn": false,
+      "family_draw": "none: one family kept",
+      "families_kept": [
+        "HalluWorld-Chess"
+      ],
+      "families_removed_before_draw": [
+        {
+          "family": "HalluWorld-Grid",
+          "criterion": "I2",
+          "code": "X-gen"
+        },
+        {
+          "family": "HalluWorld-Terminal",
+          "criterion": "I2",
+          "code": "X-gen"
+        }
+      ],
+      "family_list_source": "paper: arXiv 2605.19341v1, Table 1 ('Instantiation ... across the three HalluWorld families') and sections 3.1-3.3",
+      "pins": {
+        "paper": {
+          "version": "arXiv 2605.19341v1",
+          "url": "https://arxiv.org/abs/2605.19341v1",
+          "date": "2026-05-19",
+          "note": "latest and only arXiv version"
+        },
+        "code": {
+          "repo": "https://github.com/DegenAI-Labs/HalluWorld",
+          "ref": "main",
+          "commit": "97067122c82f135b6f7526729a849c5ca031e2da",
+          "how": "default-branch HEAD on the sampling date (git ls-remote, 2026-10-09 23:26:28 UTC)",
+          "tags": "none"
+        },
+        "data": {
+          "where": "Hugging Face dataset DegenAI-Labs/HalluWorld",
+          "revision": "e57a46e1981a4e030c662d5e27f337fde7be3022",
+          "url": "https://huggingface.co/datasets/DegenAI-Labs/HalluWorld/tree/e57a46e1981a4e030c662d5e27f337fde7be3022",
+          "last_modified": "2026-09-28",
+          "gated": "auto",
+          "note": "gated: not opened (main PROTOCOL.md section 2, item 9); work from the repository and the paper"
+        }
+      }
+    }
+  ],
+  "reserve": [
+    "arxiv:2609.05576",
+    "arxiv:2602.07274",
+    "arxiv:2307.09998",
+    "arxiv:2412.13670",
+    "arxiv:2602.22703",
+    "arxiv:2503.01996",
+    "arxiv:2510.13914",
+    "arxiv:2510.27544",
+    "gh:vahit19/longhaul-bench",
+    "arxiv:2505.20321",
+    "arxiv:2604.02709",
+    "arxiv:2410.11076",
+    "arxiv:2505.21318",
+    "arxiv:2609.10016",
+    "arxiv:2607.10891",
+    "arxiv:2512.12216",
+    "arxiv:2502.05252",
+    "arxiv:2602.07083",
+    "gh:niujingbei0911-debug/causal-traitor",
+    "arxiv:2509.21016",
+    "arxiv:2504.01879",
+    "arxiv:2606.23321",
+    "arxiv:2504.11524",
+    "arxiv:2303.16445",
+    "arxiv:2403.12145",
+    "arxiv:2511.07908",
+    "arxiv:2503.02951",
+    "arxiv:2608.05466",
+    "arxiv:2506.07664",
+    "arxiv:2606.27959",
+    "arxiv:2505.20122",
+    "arxiv:2603.18256",
+    "arxiv:2609.34661",
+    "arxiv:2601.07812",
+    "arxiv:2511.14023",
+    "arxiv:2401.08743",
+    "arxiv:2311.07911",
+    "gh:ijamil1/prime_intellect_environments",
+    "arxiv:2512.15688",
+    "arxiv:2509.09677",
+    "arxiv:2508.05468",
+    "arxiv:2512.23365",
+    "arxiv:2606.01286",
+    "arxiv:2404.14678",
+    "arxiv:2309.13345",
+    "arxiv:2410.09542",
+    "gh:mayankgowda/circuchain",
+    "arxiv:2605.26176",
+    "arxiv:2607.10400",
+    "arxiv:2412.16516",
+    "arxiv:2407.05434",
+    "arxiv:2312.14890",
+    "arxiv:2605.09636",
+    "arxiv:2503.22388",
+    "arxiv:2310.17110",
+    "arxiv:2606.12373",
+    "arxiv:2509.00375",
+    "arxiv:2510.08540",
+    "gh:fairydreaming/farel-bench",
+    "gh:welu2027/cipher",
+    "arxiv:2509.22228",
+    "arxiv:2507.00699",
+    "arxiv:2509.06809",
+    "arxiv:2603.14486",
+    "arxiv:2401.00761",
+    "arxiv:2510.22371",
+    "arxiv:2606.27828",
+    "arxiv:2310.15147",
+    "arxiv:2509.14295",
+    "arxiv:2601.06666",
+    "gh:chrishayuk/chuk-math",
+    "arxiv:2606.20227",
+    "arxiv:2607.08093",
+    "arxiv:2402.12185",
+    "arxiv:2503.16260",
+    "gh:hari2620/dtc_log_intelligence",
+    "arxiv:2606.17682",
+    "arxiv:2406.02787",
+    "arxiv:2410.05440",
+    "arxiv:2506.08249",
+    "arxiv:2307.02477",
+    "arxiv:2601.19924",
+    "arxiv:2504.14757",
+    "arxiv:2608.27182",
+    "arxiv:2502.13372",
+    "arxiv:2512.07186",
+    "arxiv:2606.06891",
+    "arxiv:2403.00799",
+    "arxiv:2503.11094",
+    "arxiv:2401.03065",
+    "arxiv:2405.15064",
+    "arxiv:2402.13718",
+    "gh:lucaspecina/synthetic-research-envs",
+    "arxiv:2403.03514",
+    "arxiv:2503.22976",
+    "arxiv:2305.00061",
+    "gh:amazon-science/temporal-reasoning-dataset",
+    "arxiv:2608.01904",
+    "gh:pietroscik/recursive-tom",
+    "arxiv:2306.11698",
+    "arxiv:2605.31483",
+    "arxiv:2503.00845",
+    "arxiv:2405.07436",
+    "arxiv:2401.00290",
+    "arxiv:2604.18936",
+    "arxiv:2609.30054",
+    "arxiv:2504.21798",
+    "gh:dcrithitfireiv/llm-posttrain",
+    "arxiv:2507.13966",
+    "arxiv:2505.24838",
+    "arxiv:2406.14343",
+    "arxiv:2406.11050",
+    "arxiv:2603.16307",
+    "arxiv:2609.39714",
+    "arxiv:2510.04017",
+    "arxiv:2502.12275",
+    "arxiv:2509.20823",
+    "arxiv:2609.27717",
+    "arxiv:2507.02694",
+    "arxiv:2509.23061",
+    "arxiv:2604.12176",
+    "arxiv:2604.19567",
+    "arxiv:2605.30087",
+    "arxiv:2508.09101",
+    "arxiv:2603.01045",
+    "arxiv:2604.01988",
+    "arxiv:2608.27391",
+    "arxiv:2501.11790",
+    "arxiv:2305.03353",
+    "arxiv:2603.06620",
+    "arxiv:2605.17278",
+    "arxiv:2506.14965",
+    "arxiv:2402.08957",
+    "arxiv:2508.09124",
+    "arxiv:2605.29559",
+    "arxiv:2506.02921",
+    "arxiv:2502.13442",
+    "arxiv:2510.05972",
+    "arxiv:2501.09236",
+    "arxiv:2504.16414",
+    "arxiv:2608.07437",
+    "arxiv:2606.01046",
+    "arxiv:2601.04126",
+    "arxiv:2406.06462",
+    "arxiv:2608.30980",
+    "arxiv:2406.17681",
+    "arxiv:2407.07053",
+    "arxiv:2506.13992",
+    "arxiv:2305.13062",
+    "arxiv:2406.19314",
+    "arxiv:2411.00836",
+    "arxiv:2605.03227",
+    "arxiv:2505.16483",
+    "gh:tongyi-zhiwen/corpusqa",
+    "arxiv:2604.01455",
+    "arxiv:2506.08933",
+    "arxiv:2609.27517",
+    "arxiv:2606.07314",
+    "gh:moritz727/turtle-bench",
+    "arxiv:2502.01926",
+    "arxiv:2508.20583",
+    "arxiv:2507.02253",
+    "arxiv:2407.01725",
+    "arxiv:2508.21675",
+    "arxiv:2601.05808",
+    "arxiv:2502.06563",
+    "arxiv:2511.16857",
+    "arxiv:2402.16029",
+    "arxiv:2410.14752",
+    "arxiv:2410.13502",
+    "arxiv:2406.10621",
+    "arxiv:2605.06334",
+    "arxiv:2505.08492",
+    "arxiv:2503.13992",
+    "gh:jywang001/critpt-rl",
+    "arxiv:2603.11226",
+    "arxiv:2412.08972",
+    "arxiv:2510.25694",
+    "arxiv:2509.01822",
+    "gh:association-industrial-ai/drt-loom",
+    "arxiv:2401.04621",
+    "arxiv:2512.24119"
+  ],
+  "first_reserve": "arxiv:2609.05576",
+  "replacements": [],
+  "sampling_evidence": {
+    "fetch_log": "D:/worldparts-data/survey-e5a-supplement/sampling/LOG.md",
+    "fetch_log_sha256": "05a5b43c97cb7a5ed5d786ba65b8c48baddf7a094c0cf083711f416079eeaae7",
+    "raw_folder": "D:/worldparts-data/survey-e5a-supplement/sampling/raw/",
+    "fetcher": "D:/worldparts-data/survey-e5a-supplement/sampling/fetch.py",
+    "fetcher_sha256": "4f4f705d6ca360f24f8e70357e037213263a88abd3bdf8f1f10530f28b737943",
+    "access": "public pages and APIs only; default urllib and git User-Agents; no credentials, tokens or identity headers; same-host calls at least 3.2 s apart"
+  }
+}

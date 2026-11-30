@@ -1,0 +1,63 @@
+H3a run operator: exact lines for H3a amendment 2 (draft at research commit 6261120), companion to OPERATOR-COMMENTS-AMEND2-20261022.txt. Written 2026-10-22T19:33:37Z.
+
+NOTE FOR THE OWNER. The amendment's command lines must name closed folders and H3a job names, so this file does too. It is meant for the owner to put into the amendment. Any read of it by the owner's session or an H3b agent will show in the 7.6.3 transcript scan, as closed-folder and job-name hits. The comments file names none of these.
+
+A. Item 1.3: the ten census run folders (B1)
+
+These are the --out values in JOBS-H3A.json (SHA-256 8f7181658e030cc01ec520ee88ba7664469b828dfc0009771b73e2904100f2ea) of every census X job with --cells F3/G-ind whose --k holds a subsample k. Each of the 23 subsample k is in exactly one of them at each version.
+- At each version: the sub job holds 16 k; j0-c01 holds 1, j2-c01 2, j3-c01 1 and j6-c01 3.
+- Run from $H (C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a), so that the two list files resolve.
+- The interpreter gets its own name (RPY), so the brief's PY is left alone.
+
+  RPY=D:/worldparts-data/mutation/venv-branch/Scripts/python.exe
+  PYTHONDONTWRITEBYTECODE=1 $RPY -B -P <opsbench checkout>/research/e3_manifest.py \
+      --subsample SUBSAMPLE-H3A.json --subsample-sha256 ed0d702a6a46b9b8cf04dcfbf719337a31e9784ad82e0417651151dcbdd68549 \
+      --scope SCOPE-H3A.jsonl --scope-sha256 8a0daa75b06114ac0b92361312239112c64ffcdaf92144703856ddbb47e2e826 \
+      --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-sub-c01 \
+      --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j0-c01 \
+      --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j2-c01 \
+      --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j3-c01 \
+      --census-run head=D:/worldparts-data/census/sealed-h3a/x/6613304/x-6613304-F3_G-ind-j6-c01 \
+      --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-sub-c01 \
+      --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j0-c01 \
+      --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j2-c01 \
+      --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j3-c01 \
+      --census-run 0bc65c2=D:/worldparts-data/census/sealed-h3a/x/0bc65c2/x-0bc65c2-F3_G-ind-j6-c01 \
+      --run e3-draws-s1
+
+  Fallback run names, used only on the owner's word after a refusal in the write phase (S9): e3-draws-s1b, and for 1.7, e3-draws-s1-rep-b.
+
+B. Item 2.5: the scope batches (B2, B3)
+
+The jobs files are deterministic. Built by the operator on 2026-10-22 into scratch, from $H with the brief's PY and the committed KLISTS-H3A.json:
+  SCOPE-JOBS-00.json  fffef2f426f84c79ef5311f2b645bfec34706dff618b9fd755a413fa726c1ac8  (equal to the committed file)
+  SCOPE-JOBS-01.json  c0a892f62a3e05a0119dfacc54fb873b0796b014af5961202ef1279af84bc92c
+  SCOPE-JOBS-02.json  7fc66271282c2b0c1393b3e0085d67825d6b67de6fb390f21d2e7ef6a5582d3a
+Batch I covers the k at 0-based positions 60I to 60I+59 of the E3-sub order (record 6.5.3). The amendment can fix the two SHA-256 values above and name the two files as admitted by brief rule 7.
+
+Steps, in Bash, starting with the brief's variables (H, PY = llm-srbench-env python -I, W, SCR):
+  $PY build_jobs.py scope --klists KLISTS-H3A.json --batch <I> --out SCOPE-JOBS-<II>.json
+  sha256sum SCOPE-JOBS-<II>.json        # must equal the value above; log, commit and push before it runs
+Start it with brief step 12's PowerShell block, with SCOPE-JOBS-<II>.json in place of SCOPE-JOBS-00.json. Keep its runner folder (D:/worldparts-data/census/h3a-scope/runner), --work D:/worldparts-data/census/h3a-work and console D:/worldparts-data/census/h3a-scope/runner/console.txt, with the checks of brief step 16.2. Then:
+  $PY seal.py counts D:/worldparts-data/census/h3a-scope --jobs SCOPE-JOBS-<II>.json 2>/dev/null     # until 'other: 1 finished, 0 failed, 0 not finished' and 'runner alive: no'
+  $PY klists.py scope-extract --out SCOPE-H3A-REPL.jsonl D:/worldparts-data/census/h3a-scope/batch-00-pairing.jsonl D:/worldparts-data/census/h3a-scope/batch-01-pairing.jsonl [... batch-<II>-pairing.jsonl] 2>/dev/null
+  sha256sum SCOPE-H3A-REPL.jsonl        # log, commit and push; check that its batch-00 lines equal SCOPE-H3A.jsonl
+
+C. Item 2.8: starting the replacement jobs (B4), in the form of brief step 23.3
+
+Only after brief steps 23.1-23.2 are done and logged. First the checks of brief step 16.2, with JOBS-H3A-REPL.json, KLISTS-H3A.json and SUBSAMPLE-EXT.json in the sha256sum line (each equal to its logged value). Then (PowerShell):
+  $cmd = @'
+  $env:PYTHONPATH = "C:/Users/raimo/world-model/_work/opsbench-h3a"
+  Set-Location $env:PYTHONPATH
+  & D:/worldparts-data/mutation/venv-branch/Scripts/python.exe -P research/courtesy_run.py C:/Users/raimo/world-model/_work/h3a-run/opsbench/paper/h3a/JOBS-H3A-REPL.json D:/worldparts-data/census/h3a-repl/runner --workers 3 --active-workers 1 --work D:/worldparts-data/census/h3a-work *>> D:/worldparts-data/census/h3a-repl/runner/console.txt
+  '@
+  New-Item -ItemType Directory -Force D:/worldparts-data/census/h3a-repl/runner, D:/worldparts-data/census/h3a-work | Out-Null
+  $enc = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($cmd))
+  Start-Process powershell.exe -ArgumentList '-NoProfile', '-NonInteractive', '-EncodedCommand', $enc -WindowStyle Hidden | Out-Null
+  "replacement runner started"
+Check it as in brief step 16.4, with:
+  $PY seal.py counts D:/worldparts-data/census/h3a-repl --jobs JOBS-H3A-REPL.json 2>/dev/null
+A failed job is retried and classified as in brief step 19, with this root and jobs file. The counts are reported as post-H3b runs. The jobs' outputs go into the sealed folder (2.7); only the runner's own files go into h3a-repl/runner.
+
+The dry run (S3), before the commit, with both folders in scratch:
+  (PowerShell) $env:PYTHONPATH = "C:/Users/raimo/world-model/_work/opsbench-h3a"; Set-Location $env:PYTHONPATH; & D:/worldparts-data/mutation/venv-branch/Scripts/python.exe -P research/courtesy_run.py <$H>/JOBS-H3A-REPL.json <SCR>/repl-dry/runner --workers 3 --active-workers 1 --work <SCR>/repl-dry/work --dry-run

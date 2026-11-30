@@ -1,0 +1,58 @@
+H3a run operator: check of the addendum of Sat Oct 24 to H3a amendment 2 (item 2.9), research branch claude/h3a-amend2-addendum, commit 07450a4, opsbench/paper/AMENDMENTS-H3A.md (SHA-256 c6c82cd73f36732f02d3ca879f6afaa8d660cd415066747a12f1fb2eb9db6621, 88,385 bytes). Diff checked: git -C C:/Users/raimo/world-model/_work/h3a-run diff 2ff4dc1 07450a4 -- opsbench/paper/AMENDMENTS-H3A.md. Written 2026-10-24T20:02:41Z.
+
+Checked against the H3a record, the brief, amendment 2 as merged (2ff4dc1), the H3a list files and the run operator's own files of 2.5 and 2.7. One independent read-only agent of the operator's session also checked the rules side. H3a side only: the kept types and the type column of the walk's tables are H3b content and were not checked (brief rule 4). This file names no closed folder, no H3a job name and no census k.
+
+VERDICT: CLEAN FOR THE MERGE, with readings g1-g4 for the owner to record
+- No blocker.
+- seal.py scan --mode embargo on 07450a4: 0 hits. The addendum has no closed-folder name and no job name.
+- Three points (g1-g3) need a reading of the operator's, not a text change. The owner records g1-g4 in the addendum's last paragraph, in the commit that is merged, as with f1-f5. Then the text checked here does not change, and no new check is needed.
+
+VERIFIED
+- Append only. AMENDMENTS-H3A.md at 2ff4dc1 (SHA-256 c3c832d5..., 69,394 bytes) is an exact byte prefix of the file at 07450a4. The diff removes no line and adds 259. The branch changes only this file. The record, the brief and the three H3a scripts are unchanged.
+- The printed bytes of REPLACEMENTS-E3.json (627 bytes, 320626e6...) and SUBSAMPLE-EXT.json (952 bytes, 5db18cf2...) equal the files committed by the operator in d5da2ea.
+- Every operator value is as in the operator's files and run log:
+  - the SHA-256 of JOBS-H3A-REPL.json, the placeholder copy, the command file, build_repl.py, SCOPE-H3A-REPL-b01.jsonl and -b02.jsonl;
+  - the commits d5da2ea, e972dac, bbdbcf9 and cf649a3;
+  - 30 jobs, census X: yes (10 k);
+  - no further tokens and no -b files;
+  - the hand-over note's SHA-256 67ead778... and time. The note's own header gives "Written 2026-10-24T17:22:27Z", taken just before it was written, so it is the file's own time, not only the run log's;
+  - the CPU table, all six rows.
+- The walk tables, H3a side:
+  - The subsample table: 23 rows, whose positions and k are those of SUBSAMPLE-H3A.json in the E3-sub order, the last at position 25. The 14 rows marked dropped, in order, are exactly REPLACEMENTS-E3.json's "replaces".
+  - The walk table: positions 26-90, contiguous, with k as in the E3-sub order, statuses as in SCOPE-H3A-REPL-b02.jsonl, and "unsupported" exactly where klists.py's supported() is false (21 rows), each with its control as in the scope file. The 14 taken (k, replaces) pairs equal REPLACEMENTS-E3.json in order.
+  - The stated counts (14 taken, 21 unsupported, 30 type not kept, 0 no clean draw) hold. The kept/not-kept split itself rests on the type column, which is not checked.
+- Each sentence that f6-f12 quotes ("In place of ...", and f9's "After ...") occurs exactly once in amendment 2 as merged, so each change has one place.
+- Admitting build_repl.py's --amendment argument is within an addendum's reach. The program opens no closed folder and runs on no census k, and it was committed (d5da2ea) before it ran.
+
+READINGS FOR THE OWNER TO RECORD (no text change)
+
+g1. f9, how a stopped full gate starts again. The brief has no rule written for a stopped full gate. Step 23.3 covers only its first start, and step 20 says "exactly as in step 16", whose block starts the sealed runner. The operator reads it this way:
+- A full gate stopped for the replacement runner is stopped as brief step 20 says: Stop-Process by the pid logged at its start, on the owner's word (brief rule 6).
+- It starts again as brief step 20 says, with step 23.3's block in place of step 16's, on the owner's word:
+  - first brief step 16.1, and the checks of step 16.2 with JOBS-H3A-FULL.json in the sha256sum line;
+  - then step 23.3's block;
+  - then step 16.4 with 23.3's counts line ($PY seal.py counts D:/worldparts-data/census/h3a-full --jobs JOBS-H3A-FULL.json --after-h3b 2>/dev/null), logging the new pid.
+- Until the owner gives the word, step 20's own restart on "runner alive: no" does not apply to it.
+- Citation for f9's "as the brief says": brief step 20, with step 23.3's block (record 9.5).
+
+g2. The merge check for this addendum. Amendment 2's "The merge" covered amendment 2 only, yet 2.8 makes "the addendum is merged" a condition of the replacement runner's start, and 1.7 runs on the addendum's SHA-256 values. So, right after the merge and before the first run that uses the addendum's values, the operator runs, logs, and requires:
+    git -C C:/Users/raimo/world-model/_work/h3a-run fetch origin
+    git -C C:/Users/raimo/world-model/_work/h3a-run show <merge>:opsbench/paper/AMENDMENTS-H3A.md | sha256sum
+    git -C C:/Users/raimo/world-model/_work/h3a-run diff 07450a4 <merge> -- opsbench/paper/AMENDMENTS-H3A.md
+- <checked> is 07450a4. The diff must show one change, the bracketed [OPERATOR: ...] text of the addendum's last paragraph replaced by the owner's record, and nothing else; amendment 2's bytes stay unchanged. An empty diff or any other difference is a stop-and-ask.
+- The SHA-256 of empty input (e3b0c442...) means <merge> was not found: stop.
+
+g3. f6, "every file named here". The operator reads "here" as the files this rule names: the list of item 4, this file with its addendum, and the companion file of 2026-10-22. It does not cover any other file that AMENDMENTS-H3A.md names. Hits from reads of the closed files that amendment 2 names (in 1.2, 1.4, 2.5 and 2.8) are never set aside by this rule. Those are exactly what the 7.6.3 scan exists to catch.
+
+g4. The command file of 1.7. The operator runs its line from $H after the per-call lines: the brief's line, plus RPY=... and E3M=... (amendment 2, "Variables"). It first checks the file's SHA-256 against the addendum's value (27c39afa...65a4), then runs ". ./E3M-RUN2-H3A.txt" in the same shell, so that $H, $RPY and $E3M resolve as printed. A re-run of build_repl.py, which is not expected, takes AMENDMENTS-H3A.md at 2ff4dc1, the bytes its check names (c3c832d5...), not the file as merged with this addendum.
+
+MINOR (optional; any text change after this check needs a new check)
+- m1. Item 4's set-aside list, f6 included, does not name the operator's hand-over notes (SCOPE-SHA256-20261023.txt, OPERATOR-REPL-HANDOVER-20261024.txt). They name no closed folder, job or k, so hits are unlikely.
+- m2. The header lists only 2.9's values and f6-f12. The admission of --amendment sits in the 2.9 values list, not as a dated change to 2.7's printed line.
+- m3. f9 in place:
+  - its sentences stand before "Both runners take the lock ...", so "as this item says" points ahead;
+  - "(the fourth check, f9)" is a source tag inside the rule;
+  - "the operator stops and asks" rests on brief step 16.4.
+  If touched, move the sentences after "... into a console nobody reads." and write "(brief step 16.4)".
+- m4. f10, "Batches 1 and 2 are scoped before the walk (Sat Oct 24)": they were scoped on Fri 2026-10-23, 04:45Z-04:52Z (run log). Clearer: "were scoped on Fri Oct 23, before the walk of Sat Oct 24".
+- m5. f8 and f7 cover the -b cases only partly: f8 leaves open the new scope root and the counts line, and f7's examples leave out build_repl.py. Both are moot after this merge: the -b rule covers faults found before the addendum is merged, and there are no -b files.

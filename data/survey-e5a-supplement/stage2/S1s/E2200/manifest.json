@@ -1,0 +1,46 @@
+{
+ "group": "E2200",
+ "started": "2026-10-09T19:55:43+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2601.07885",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2601.07885",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\paper-2601.07885.html"
+ },
+ "arxiv_all": [
+  "2601.07885"
+ ],
+ "repo_candidates": [
+  "lenijwp/EmoticonConfusion",
+  "ekohrt/emoticon_kaomoji_dataset",
+  "langchain-ai/langchain"
+ ],
+ "repos": [
+  {
+   "repo": "lenijwp/EmoticonConfusion",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\repo-lenijwp__EmoticonConfusion-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\repo-lenijwp__EmoticonConfusion-page.html",
+   "page_final_url": "https://github.com/lenijwp/EmoticonConfusion"
+  },
+  {
+   "repo": "ekohrt/emoticon_kaomoji_dataset",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\repo-ekohrt__emoticon_kaomoji_dataset-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\repo-ekohrt__emoticon_kaomoji_dataset-page.html",
+   "page_final_url": "https://github.com/ekohrt/emoticon_kaomoji_dataset"
+  },
+  {
+   "repo": "langchain-ai/langchain",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\repo-langchain-ai__langchain-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2200\\repo-langchain-ai__langchain-page.html",
+   "page_final_url": "https://github.com/langchain-ai/langchain"
+  }
+ ],
+ "finished": "2026-10-09T19:55:52+00:00"
+}

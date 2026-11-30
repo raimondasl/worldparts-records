@@ -1,0 +1,2 @@
+dedup_group,matched_main_item,J_verdict,J_reason
+E5984,main record gh:mcgill-nlp/chase (D1451),overlap,"Same benchmark: the main record is CHASE's own repository (McGill-NLP/CHASE), and this group is a web page for the CHASE paper, arXiv:2502.14678. Rule (k) would give the main record the same id. Main excluded the record at stage 1."

@@ -1,0 +1,28 @@
+{
+ "group": "E0035",
+ "started": "2026-10-09T19:41:12+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2305.00061",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2305.00061",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0035\\paper-2305.00061.html"
+ },
+ "arxiv_all": [
+  "2305.00061"
+ ],
+ "repo_candidates": [
+  "zhengzhongliang/ExplainableVerbalReasonerPlus"
+ ],
+ "repos": [
+  {
+   "repo": "zhengzhongliang/ExplainableVerbalReasonerPlus",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0035\\repo-zhengzhongliang__ExplainableVerbalReasonerPlus-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E0035\\repo-zhengzhongliang__ExplainableVerbalReasonerPlus-page.html",
+   "page_final_url": "https://github.com/zhengzhongliang/ExplainableVerbalReasonerPlus"
+  }
+ ],
+ "finished": "2026-10-09T19:41:15+00:00"
+}

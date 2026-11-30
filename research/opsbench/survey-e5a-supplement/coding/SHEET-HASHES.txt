@@ -1,0 +1,5 @@
+# SHA-256 of the committed coding sheets (added by J3 at step 7; ADDENDUM section 10 asked for this file in the joint commit, see DEVIATIONS.md)
+b881c9ff51eb2e64040947e5ef43d2eb6c0833e39a5d3ca07ca50f1d9412a231  coding/A3/coding-A3.json  (commit 1a8983e)
+4eb33f55cbf1efe522bad4654865905575dc56788448a38bbf47f9a04c4e3db9  coding/A3/coding-A3.md  (commit 1a8983e)
+d0684ce725d43055f3941f1d5477c8ad6fb350ae54689650792163af9b753508  coding/B3/coding-B3.json  (commit 2c7ffd6)
+176912d4c9edb9cd441e138350b525909910aa415bb80c201db6091ae59ffde8  coding/B3/coding-B3.md  (commit 2c7ffd6)

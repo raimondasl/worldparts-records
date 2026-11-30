@@ -1,0 +1,26 @@
+{
+ "group": "E4225",
+ "started": "2026-10-09T20:07:27+00:00",
+ "anonymous_links": [],
+ "repo_candidates": [
+  "rucaibox/bamboo"
+ ],
+ "repos": [
+  {
+   "repo": "rucaibox/bamboo",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\readmes\\rucaibox__bamboo.md",
+   "readme_source": "step-2 lookup",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4225\\repo-rucaibox__bamboo-page.html",
+   "page_final_url": "https://github.com/rucaibox/bamboo"
+  }
+ ],
+ "readme_arxiv": "2309.13345",
+ "paper": {
+  "arxiv": "2309.13345",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2309.13345",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4225\\paper-2309.13345.html"
+ },
+ "finished": "2026-10-09T20:07:30+00:00"
+}

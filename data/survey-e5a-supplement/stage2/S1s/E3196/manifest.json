@@ -1,0 +1,46 @@
+{
+ "group": "E3196",
+ "started": "2026-10-09T20:03:18+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2609.27717",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2609.27717",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\paper-2609.27717.html"
+ },
+ "arxiv_all": [
+  "2609.27717"
+ ],
+ "repo_candidates": [
+  "ECNU-ICALK/SkillGym",
+  "harbor-framework/harbor",
+  "opensandbox-group/OpenSandbox"
+ ],
+ "repos": [
+  {
+   "repo": "ECNU-ICALK/SkillGym",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\repo-ECNU-ICALK__SkillGym-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\repo-ECNU-ICALK__SkillGym-page.html",
+   "page_final_url": "https://github.com/ECNU-ICALK/SkillGym"
+  },
+  {
+   "repo": "harbor-framework/harbor",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\repo-harbor-framework__harbor-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\repo-harbor-framework__harbor-page.html",
+   "page_final_url": "https://github.com/harbor-framework/harbor"
+  },
+  {
+   "repo": "opensandbox-group/OpenSandbox",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\repo-opensandbox-group__OpenSandbox-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E3196\\repo-opensandbox-group__OpenSandbox-page.html",
+   "page_final_url": "https://github.com/opensandbox-group/OpenSandbox"
+  }
+ ],
+ "finished": "2026-10-09T20:03:26+00:00"
+}

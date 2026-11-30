@@ -1,0 +1,437 @@
+{
+ "schema": "release-scripts/2",
+ "written": "2026-11-28",
+ "adapted": "This is a copy of the folder's list, adapted for the release. Local paths are replaced by release paths or outside sources (PATHS.md, section 7). The script list and every SHA-256 are unchanged. The scripts themselves are byte for byte.",
+ "purpose": "These are the scripts behind every count or per-question fact that the paper prints as made after the results. The paper marks each such fact with a phrase. The phrases are 'counted after the results', 'we compared ... after the results', 'we counted after the results' and 'we matched it after the results'. None of these facts is in the frozen outputs of the study.",
+ "where": "Copies, byte for byte, of the scripts as they ran on 28 November 2026 in a scratch folder. Paths in 'scripts' are relative to this folder.",
+ "how_to_run": "These are plain Python 3.12 scripts, run with python -I -B -X utf8. The PowerShell scripts cross/run.ps1 and cross-verify/go.ps1 ran each script at IDLE priority, on one thread. The scripts cross/s03_engine.py, s04_rules.py and s06_cl_und.py import the CLadder engine inputs/cladder-checks/checker/exact.py. They run with the benchmark's Python environment (opsbench/uv.lock). Every script reads its inputs and writes only beside itself. The Corr2Cause scripts (c2c/, c2c-verify/, c2c-plus/) need only plain Python 3.12. The scripts c2c/s02_join.py and c2c-verify/v3_generator.py load the frozen control_corr2cause.py and the examination's gen.py unchanged, and s02 also loads readings.py. The script c2c-verify/v2_frozen.py loads the control only.",
+ "paths_to_adapt": "The scripts name the local paths they ran with. These are the inputs below, two Python interpreters, and the scratch folder they wrote beside (cross/run.ps1, cross-verify/go.ps1, cross-verify/v03_main.py and v06_more.py). PATHS.md, section 7, at the root of the release, maps each to a release path or to an outside source. The script c2c/s02_join.py names our private research repository's folder opsbench/external/cladder/, which is research/opsbench/external/cladder/ in the release. The script c2c-plus/p02_examples.py takes all its paths as arguments, and F9's how_run names them. The scripts of related2/ and scripts/ also take their inputs as arguments, and each gives its usage in its first lines.",
+ "third_party_input": "label_readings.csv is the CLadder audit's per-question file, release v1.0 of https://github.com/MYGEORGI/cladder-audit (results under CC BY 4.0). The release does not hold it; get it from that release. The scripts read it as data only, with python -I, from outside its folder.",
+ "inputs": [
+  {
+   "release_path": null,
+   "source": "label_readings.csv of release v1.0 of https://github.com/MYGEORGI/cladder-audit",
+   "what": "the CLadder audit's per-question verdicts, release v1.0 (data of others, CC BY 4.0; read only)",
+   "sha256": "874f533aa83a478a37c45c81bb46752d9f65b68bcbf4c8e6a8c48327467fb2ee",
+   "git_blob": "b3b32a7222595ea0ac897a5d44d7c15965eae813",
+   "sha256_2026_11_28": "874f533aa83a478a37c45c81bb46752d9f65b68bcbf4c8e6a8c48327467fb2ee"
+  },
+  {
+   "release_path": null,
+   "source": "full_v1.5_default.csv of the Hugging Face dataset causal-nlp/CLadder at revision 18d684e444ed07cc57ae0f3a91ee983a79b8119a",
+   "what": "CLadder's main data file, v1.5 (data of others)",
+   "sha256": "d9f74e43dcd7a3a98eae35d5ec462b434162d3625402a9f595163c7d2a030676",
+   "sha256_2026_11_28": "d9f74e43dcd7a3a98eae35d5ec462b434162d3625402a9f595163c7d2a030676"
+  },
+  {
+   "release_path": "data/external/cladder-work/dev/items.jsonl",
+   "what": "our main-file run of 2026-10-08, one record per question (10,112)",
+   "sha256": "269f0f8b8fa4b6e49a1ee67e3db1dfde89945a4e8a0a5b7a8452226bb0e7089e",
+   "sha256_2026_11_28": "269f0f8b8fa4b6e49a1ee67e3db1dfde89945a4e8a0a5b7a8452226bb0e7089e"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/after-results-2026-11-28/inputs/cladder-checks/lists/kind1_wrong_keys.csv",
+   "what": "our 38 main-file key errors read exactly",
+   "sha256": "868c93da5523fc1fb75091fe7c9aafc7e6948bf5ad30c28152bcb41911b67135",
+   "sha256_2026_11_28": "868c93da5523fc1fb75091fe7c9aafc7e6948bf5ad30c28152bcb41911b67135"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/after-results-2026-11-28/inputs/cladder-checks/lists/kind2_missing_information.csv",
+   "what": "our 66 main-file questions with a pair (printed direction)",
+   "sha256": "81e18b998ef1b94664283ba347d30404d70618ff03d7c5d87c56516b1f4f737b",
+   "sha256_2026_11_28": "81e18b998ef1b94664283ba347d30404d70618ff03d7c5d87c56516b1f4f737b"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/after-results-2026-11-28/inputs/cladder-checks/lists/kind3_rounding.csv",
+   "what": "our 340 main-file rounding cases (printed direction)",
+   "sha256": "562f1227f31a9cad47d4af58ab0617c6084d0ccbf0da8b3e0bfa57e1a708d646",
+   "sha256_2026_11_28": "562f1227f31a9cad47d4af58ab0617c6084d0ccbf0da8b3e0bfa57e1a708d646"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/after-results-2026-11-28/inputs/dev-predictions.json",
+   "what": "the 109 main-file questions without a recovered direction",
+   "sha256": "a932023f1a2824ebeecd93b510dd8c6678f86d2afe2e8c0bec3a68c196b825de",
+   "sha256_2026_11_28": "a932023f1a2824ebeecd93b510dd8c6678f86d2afe2e8c0bec3a68c196b825de"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/after-results-2026-11-28/inputs/cladder-checks/lists/source/summary.json",
+   "what": "summary of the three lists (read by cross/common.py and cross-verify/v03_main.py)",
+   "sha256_2026_11_28": "ea3528bd9a1eb0b50887c6d1d6010e45a6dd6b376930d03d9e895ec7e7d4f9cc"
+  },
+  {
+   "release_path": null,
+   "source": "data/cladder-v1-meta-models.json of https://github.com/causalNLP/cladder at commit 3d2d1169b4b939a09048a6a75956c8972a93cc38",
+   "what": "CLadder's released tables (data of others; read by cross-verify/v03_main.py)",
+   "sha256_2026_11_28": "f288ed9046a1ef5e39c0dbf6b971b8a3a485887130b7831dc5da4fe2af5d64b5"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/after-results-2026-11-28/inputs/cladder-checks/checker/exact.py",
+   "what": "the CLadder engine imported by cross/s03_engine.py, s04_rules.py and s06_cl_und.py",
+   "sha256_2026_11_28": "73ce84550513e07e549fc89c560144792fa4960437e120d18a5a7587daef5908"
+  },
+  {
+   "release_path": null,
+   "source": "test.csv at revision da5891dc308e60e1d53a17e3a5f4de7762b1a9b7 of https://huggingface.co/datasets/zluke/corr2cause-corrected",
+   "what": "the corrected Corr2Cause test file (data of others; no dataset card and no licence stated; read only, as data); also read by c2c-plus/p02_examples.py (F9)",
+   "sha256": "3ab9ad0b12c7e78b5c1807f0d3ed1db56126fe6f54794a697d3a30bc774f17a0",
+   "git_blob": "644c6c45221dba7a214971fe1832095bd17de8d9",
+   "sha256_2026_11_28": "3ab9ad0b12c7e78b5c1807f0d3ed1db56126fe6f54794a697d3a30bc774f17a0"
+  },
+  {
+   "release_path": null,
+   "source": "test.csv at revision 42ba12c769e11ff6427c9f52d7db58e3f9bf3e53 of the Hugging Face dataset causal-nlp/corr2cause",
+   "what": "Corr2Cause's test split as pinned for the study: test.csv at revision 42ba12c769e11ff6427c9f52d7db58e3f9bf3e53 of the Hugging Face dataset causal-nlp/corr2cause (equal to the pin in SHA256SUMS); also read by c2c-plus/p02_examples.py (F9)",
+   "sha256": "c7bc74205a19627a9c185258d04317a42b5ed9088dce9f98cbdb76f6ce9520be",
+   "git_blob": "ab3dfd0328c03de0c94741a5a0dcb0607c550e80",
+   "sha256_2026_11_28": "c7bc74205a19627a9c185258d04317a42b5ed9088dce9f98cbdb76f6ce9520be"
+  },
+  {
+   "release_path": null,
+   "source": "dev.csv at revision 42ba12c769e11ff6427c9f52d7db58e3f9bf3e53 of the Hugging Face dataset causal-nlp/corr2cause",
+   "what": "Corr2Cause's development split at the same revision (read only by c2c-verify/v3_generator.py, for a development count that the paper does not print)",
+   "sha256": "eff2a5c6bae98d7e5002fcc54ae192d330d50c157aa03cc3c08514b9eaa15936",
+   "git_blob": "4ce8bd5d9319c9eed2d79394c56980a935974d53",
+   "sha256_2026_11_28": "eff2a5c6bae98d7e5002fcc54ae192d330d50c157aa03cc3c08514b9eaa15936"
+  },
+  {
+   "release_path": "data/external/cladder-work/confirm/controls/corr2cause/items.jsonl",
+   "what": "the confirmatory run's frozen Corr2Cause output, one record per test question (1,162); read by c2c-verify/v2_frozen.py and v3_generator.py; also read by c2c-plus/p02_examples.py (F9)",
+   "sha256": "5b8f1fb763a1760e93ba761823a9fd3cbfb3e7f1ea506d699745fd6b3c5c035b",
+   "sha256_2026_11_28": "5b8f1fb763a1760e93ba761823a9fd3cbfb3e7f1ea506d699745fd6b3c5c035b"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/control_corr2cause.py",
+   "what": "the frozen Corr2Cause control (its git blob id is in FREEZE-HASHES.txt); loaded unchanged by c2c/s02_join.py, c2c-verify/v2_frozen.py and v3_generator.py",
+   "sha256": "b8f869197102e3ed45e7bc9c68cbde74e8b9439cfad06d5d95074df904fad2d6",
+   "git_blob": "f2d1d13efa9d104081eb091ad16e870aa029682b",
+   "sha256_2026_11_28": "b8f869197102e3ed45e7bc9c68cbde74e8b9439cfad06d5d95074df904fad2d6"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/corr2cause-examination-2026-11-08/gen.py",
+   "what": "the Corr2Cause examination's rebuild of the authors' label code; loaded unchanged by c2c/s02_join.py and c2c-verify/v3_generator.py",
+   "sha256": "47df374795cbb78e8ba608ba762cfbd83d54806ae2b29d87c08bce6f699832a4",
+   "git_blob": "80f43d941b97fb96dfa45d77a36b1b72e2371cb5",
+   "sha256_2026_11_28": "47df374795cbb78e8ba608ba762cfbd83d54806ae2b29d87c08bce6f699832a4"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/corr2cause-examination-2026-11-08/readings.py",
+   "what": "the examination's alternative readings of the relations (same folder); loaded by c2c/s02_join.py",
+   "sha256": "354f52446a90956cf1f8215d3758d7254907d8533a862d6306498b91e5557680",
+   "git_blob": "b069857ba9b71b545d86347726e92431e8b66bd8",
+   "sha256_2026_11_28": "354f52446a90956cf1f8215d3758d7254907d8533a862d6306498b91e5557680"
+  },
+  {
+   "release_path": "research/opsbench/external/cladder/corr2cause-examination-2026-11-08/mismatches.json",
+   "what": "the examination's list of our disagreements with the published labels, on test (33) and development, with their groups (same folder); read by c2c/s02_join.py, c2c-verify/v2_frozen.py, v3_generator.py and c2c-plus/p02_examples.py (F9)",
+   "sha256": "be327310716a503a24a80e8c12ec08777c32290df248f0b08835a613445e480e",
+   "git_blob": "cf339d291883579d94c14d7b4da39c4150809673",
+   "sha256_2026_11_28": "be327310716a503a24a80e8c12ec08777c32290df248f0b08835a613445e480e"
+  },
+  {
+   "release_path": null,
+   "source": "the Hugging Face API's file listing of zluke/corr2cause-corrected at revision da5891dc308e60e1d53a17e3a5f4de7762b1a9b7",
+   "what": "Hugging Face API file listing of zluke/corr2cause-corrected at revision da5891dc (saved 2026-11-28); read by c2c-verify/v1_files.py to compare git blob ids",
+   "sha256": "18dd56596c582e7dcd814650df4c9e89a167246a9c3b6db3d7b9186cb249924c",
+   "sha256_2026_11_28": "18dd56596c582e7dcd814650df4c9e89a167246a9c3b6db3d7b9186cb249924c"
+  },
+  {
+   "release_path": null,
+   "source": "the Hugging Face API's file listing of causal-nlp/corr2cause at revision 42ba12c769e11ff6427c9f52d7db58e3f9bf3e53",
+   "what": "Hugging Face API file listing of causal-nlp/corr2cause at revision 42ba12c7 (saved 2026-11-28); read by c2c-verify/v1_files.py",
+   "sha256": "280b671f506ee4d97a725c0d2624b3e0aa0b1a790ae559f5bb2bc3bbc7932f3d",
+   "sha256_2026_11_28": "280b671f506ee4d97a725c0d2624b3e0aa0b1a790ae559f5bb2bc3bbc7932f3d"
+  },
+  {
+   "release_path": null,
+   "source": "the PDF of https://openreview.net/forum?id=jshRSqyyEV",
+   "what": "the Corr2Cause++ paper, 11 pages, as downloaded from its forum page on 2026-11-28 (a work of others; read only, as data, through pdftotext)",
+   "sha256": "791eb35ed118e2ac1a7d58836f4d0965d68a521fb42e034ab1d0854329eeda2d",
+   "sha256_2026_11_28": "791eb35ed118e2ac1a7d58836f4d0965d68a521fb42e034ab1d0854329eeda2d"
+  },
+  {
+   "release_path": null,
+   "source": "the text of that PDF, as pdftotext 4.00 writes it with -enc UTF-8 -raw",
+   "what": "the Corr2Cause++ paper's text, written by pdftotext 4.00 with -enc UTF-8 -raw (saved 2026-11-28); read by c2c-plus/p02_examples.py, which takes the two examples of its Figure 3 from it",
+   "sha256": "388ed12d14efb9b758d41d77fc9511bcd5d6ee821981cde616c060878dfce1f9",
+   "sha256_2026_11_28": "388ed12d14efb9b758d41d77fc9511bcd5d6ee821981cde616c060878dfce1f9"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F1",
+   "paper": "Appendix C.6",
+   "text": "The audit's per-question file marks 29 main-file questions on the effect on the treated as open, when the printed numbers are read as exact. We counted them after the results: they are the 29 of Table C.3, question by question.",
+   "computed_by": [
+    "cross/common.py",
+    "cross/s02_cross.py"
+   ],
+   "recounted_by": [
+    "cross-verify/v03_main.py"
+   ],
+   "verdict": "confirmed (cross-verify.json a, first claim)"
+  },
+  {
+   "id": "F2",
+   "paper": "Appendix C.7",
+   "text": "We counted after the results how the audit rates the 33 go-between questions among the 62 of C.5. Reading the printed numbers as rounded, it finds the answer fixed in 30 of them, and opposite to the key in 4 of the 30.",
+   "computed_by": [
+    "cross/common.py",
+    "cross/s02_cross.py",
+    "cross/s05_groups.py",
+    "cross/s07_report.py"
+   ],
+   "recounted_by": [
+    "cross-verify/v03_main.py"
+   ],
+   "verdict": "confirmed (cross-verify.json f and sentences.alternative_C.7)"
+  },
+  {
+   "id": "F3",
+   "paper": "Appendix C.10, key errors",
+   "text": "We compared the 26 with our lists after the results. Those 9 are exactly the 9 of our 38 main-file key errors whose key is impossible.",
+   "computed_by": [
+    "cross/common.py",
+    "cross/s02_cross.py"
+   ],
+   "recounted_by": [
+    "cross-verify/v03_main.py"
+   ],
+   "verdict": "confirmed (cross-verify.json b, first claim; sentences.2_C.10)"
+  },
+  {
+   "id": "F4",
+   "paper": "Appendix C.10, key errors",
+   "text": "Of the other 17, 9 are direct or indirect effects on the arrowhead graph, where the audit uses the shortcut of C.7. With CLadder's 0.005 rule applied to the audit's own ranges, 12 of the 17 would not be contradictions. They are the other 8, whose key \"no\" comes from that rule, and 4 of the 9. Of the 5 left, our exact computation finds the key wrong in 2.",
+   "computed_by": [
+    "cross/common.py",
+    "cross/s02_cross.py",
+    "cross/s03_engine.py",
+    "cross/s04_rules.py",
+    "cross/s06_cl_und.py"
+   ],
+   "recounted_by": [
+    "cross-verify/v03_main.py"
+   ],
+   "verdict": "confirmed (cross-verify.json c and d; the verifier's proposed replacement for sentence 3)"
+  },
+  {
+   "id": "F5",
+   "paper": "Appendix C.10, rounding",
+   "text": "We compared them after the results. The audit leaves the answer open within rounding on 256 of our 274 main-file rounding cases. It leaves 3 of the other 18 open for another reason: each prints a chance of 0 %, by which the audit's formula would divide. The other 15 reach both answers only through the 0.005 rule.",
+   "computed_by": [
+    "cross/common.py",
+    "cross/s02_cross.py",
+    "cross/s04_rules.py"
+   ],
+   "recounted_by": [
+    "cross-verify/v03_main.py",
+    "cross-verify/v06_more.py"
+   ],
+   "verdict": "confirmed (cross-verify.json e; sentences.4_C.10)"
+  },
+  {
+   "id": "F6",
+   "paper": "Appendix C.5",
+   "text": "Counted after the results, none of the 69 has a pair or a key error in our main-file run.",
+   "computed_by": [
+    "related2/scripts/ett_text_check2.py"
+   ],
+   "recounted_by": [
+    "related2/verify-scripts/degen_vs_lists.py"
+   ],
+   "inputs": "full_v1.5_default.csv and the three lists (kind1 0 of 38, kind2 0 of 66; kind3 3 of 340)",
+   "verdict": "confirmed (related-verify.json, cladder-inspect)"
+  },
+  {
+   "id": "F7",
+   "paper": "Appendix C.3 and C.10 (rounding, last paragraph)",
+   "text": "C.3: We matched its example to this question after the results (UniCo's example of an incorrect key is main-file question 23996). C.10: The study that checked 50 questions by hand gives main-file question 27383 as its example of a question that does not state enough. We matched it after the results: it is one of these 340.",
+   "computed_by": [
+    "related2/scripts/find_unico_examples.py",
+    "related2/scripts/find_unico_examples2.py",
+    "scripts/match_unico.py"
+   ],
+   "recounted_by": [
+    "related2/verify-scripts/match_unico_v.py"
+   ],
+   "inputs": "full_v1.5_default.csv, kind1 and kind3, and UniCo's Appendix D as read",
+   "verdict": "confirmed (related-verify.json, UniCo)"
+  },
+  {
+   "id": "F8",
+   "paper": "Appendix C.9",
+   "text": "The author of the report that traces the 18 labels to a bug also publishes corrected data. Counted after the results, its test file changes only 18 labels: the 17 wrong lookups above, and one where the wrong lookup had hidden a broader relation.",
+   "computed_by": [
+    "c2c/s01_compare.py",
+    "c2c/s05_bytes.py",
+    "c2c/s02_join.py"
+   ],
+   "recounted_by": [
+    "c2c-verify/v1_files.py",
+    "c2c-verify/v2_frozen.py",
+    "c2c-verify/v3_generator.py"
+   ],
+   "inputs": "For s02: the corrected and the pinned original test.csv, the frozen control, and the examination's gen.py, readings.py and mismatches.json. For the re-count only: the frozen items.jsonl, dev.csv and the two Hugging Face file listings",
+   "how_run": "python -I -B -X utf8 c2c/s01_compare.py ORIGINAL_TEST CORRECTED_TEST OUT_JSON; c2c/s05_bytes.py ORIGINAL_TEST CORRECTED_TEST; c2c/s02_join.py ORIGINAL_TEST CORRECTED_TEST OUT_JSON; the re-count scripts give their arguments in their first lines. Re-run from these copies on 2026-11-28: s01 and s02 wrote byte-identical JSON, and s05 the same three lines.",
+   "first_sentence": "rests on the public records, not on a script: the account that uploaded the corrected data opened the Hugging Face discussion cited as zluke2026fix, which links it",
+   "verdict": "confirmed (c2c-verify.json: relabelled, overlap, row_869, all 32 numbers re-derived; the wording is the verifier's pair A)"
+  },
+  {
+   "id": "F9",
+   "paper": "Appendix C.9",
+   "text": "A corrected and extended version, Corr2Cause++, reports that about 3.8 % of Corr2Cause's test labels are wrong. Counted after the results, its two examples of wrong labels are among our 33 disagreements: one wrong lookup, and one broader relation whose label the corrected data keeps.",
+   "computed_by": [
+    "c2c-plus/p02_examples.py"
+   ],
+   "recounted_by": [],
+   "inputs": "the text of the Corr2Cause++ PDF, the pinned original and the corrected test.csv, the frozen items.jsonl and the examination's mismatches.json",
+   "how_run": "pdftotext -enc UTF-8 -raw PLUS_PDF PLUS_RAW_TXT; python -I -B -X utf8 c2c-plus/p02_examples.py PLUS_RAW_TXT ORIGINAL_TEST CORRECTED_TEST FROZEN_ITEMS MISMATCHES OUT_JSON. Re-run from this copy on 2026-11-28: the same JSON and the same printed lines, byte for byte.",
+   "first_sentence": "rests on the paper, not on a script: its Section 3 says that approximately 3.8% of test instances are labelled incorrectly, and gives no count",
+   "result": "Figure 3's two examples equal test rows 285 and 810 (0-based, file order), text for text, and their printed indices are those rows. Row 285 reads 'A is a cause for D, but not a direct one', published 1 and printed as expected 0. It is in our group of broader relations, 'but not a direct one' with a direct arrow. The corrected data keeps its label 1, and the frozen reading gives 0. Row 810 reads 'B directly causes D', published 0 and expected 1. It is one of our 17 wrong lookups, and the corrected data and the frozen reading give 1. The six forced edges printed for row 285 are the edges of the only graph the frozen run found. Those printed for row 810 are in the frozen run's stored example graph.",
+   "verdict": "match exact (lookups by text equality and by row in the frozen output and the examination's list); not re-counted by a separate script"
+  }
+ ],
+ "scripts": [
+  {
+   "path": "cross/common.py",
+   "sha256": "de80694ecd71987a8d7c9c63ac8fa3fccbeacf7afe578b7b0a7b823980b8efe8",
+   "bytes": 2570
+  },
+  {
+   "path": "cross/s01_map.py",
+   "sha256": "ee552f86a789b15a12a85d6cd5940fae42d68d2a7591750d6c177d4c4b595584",
+   "bytes": 3646,
+   "note": "input hashes and the id mapping every other step relies on"
+  },
+  {
+   "path": "cross/s02_cross.py",
+   "sha256": "74dc3ad45ad30b472b0e3b126cbde17c8db6b23710cd0eb17c45be5a78caa66e",
+   "bytes": 20684
+  },
+  {
+   "path": "cross/s03_engine.py",
+   "sha256": "d0aeb13e50216f2601ebcc38d2d97ae6722421a10cfe6d28c8042a3f615da775",
+   "bytes": 7213,
+   "note": "needs the engine's Python and checker/exact.py"
+  },
+  {
+   "path": "cross/s04_rules.py",
+   "sha256": "4d2b32bd4e2180e9c5b3e00f8dce738757de1d7b3f89dbfe6cc7d2a7fac420a5",
+   "bytes": 11683,
+   "note": "needs the engine's Python and checker/exact.py"
+  },
+  {
+   "path": "cross/s05_groups.py",
+   "sha256": "7a0f8f70096b7b9763bb5f5f6ca5b7d7c0ece580deebe83e0027ad56cfdbbc6b",
+   "bytes": 5524
+  },
+  {
+   "path": "cross/s06_cl_und.py",
+   "sha256": "0b9567788bf9e236cc90b96ff6a67406e7cb598b6d950b9b0c39b7b02293ef67",
+   "bytes": 2210,
+   "note": "needs the engine's Python and checker/exact.py"
+  },
+  {
+   "path": "cross/s07_report.py",
+   "sha256": "2d11ec34c0ff8862fa485111545f9dd642d2ebae4b6cdde4e4ba827a0a421f5b",
+   "bytes": 10059
+  },
+  {
+   "path": "cross/run.ps1",
+   "sha256": "c8422e3dabb9f51d8941e0018203311d95dfc5957e97159fc052d139f800d1e5",
+   "bytes": 1191,
+   "note": "runner"
+  },
+  {
+   "path": "cross-verify/v03_main.py",
+   "sha256": "8a6d4344902278e0be29e7152b1d4de817ff9b2e3bb4aff7e13909ee3b417387",
+   "bytes": 37903,
+   "note": "independent re-count, written from scratch"
+  },
+  {
+   "path": "cross-verify/v06_more.py",
+   "sha256": "767575db75d1169b16c91c3026727bb18183e6c140357b143cf1aed31ddc1926",
+   "bytes": 7212
+  },
+  {
+   "path": "cross-verify/go.ps1",
+   "sha256": "6ee8e8d0091cf25c5ceea2bf0fdd792185c15428b14abe0ba311fb981fa1c2a2",
+   "bytes": 1045,
+   "note": "runner"
+  },
+  {
+   "path": "related2/scripts/ett_text_check2.py",
+   "sha256": "9f86593edaca132afcfc356485b74537f449d8cc91395da9342b1d7ffc7e676f",
+   "bytes": 1258
+  },
+  {
+   "path": "related2/verify-scripts/degen_vs_lists.py",
+   "sha256": "5edfe94be2c1d365f39337ac372b3237a04bdc091f29e284f388ee07eac8f85e",
+   "bytes": 1978
+  },
+  {
+   "path": "related2/scripts/find_unico_examples.py",
+   "sha256": "c862e3d86a848f336e2dc45c799acb71b012597d1f2b7ff47c3bd17a2a33c369",
+   "bytes": 1443
+  },
+  {
+   "path": "related2/scripts/find_unico_examples2.py",
+   "sha256": "afd43a48df5e48e31021ab175e0686df787960fa28d9d15b2ffd7f439ca5dbd5",
+   "bytes": 921
+  },
+  {
+   "path": "scripts/match_unico.py",
+   "sha256": "95eacf6765de0e0ffaf3b803243ab3c7e682a2a720eced0ad69767c416e79644",
+   "bytes": 448
+  },
+  {
+   "path": "related2/verify-scripts/match_unico_v.py",
+   "sha256": "069ad9807140a4090692b16567efe523c8c9109eec279297bb29de19436b5954",
+   "bytes": 2085
+  },
+  {
+   "path": "c2c/s01_compare.py",
+   "sha256": "1eedeb21a13e26515cf9472d7fd9de9fc3d403b2007219f3c7fbdc43aa3c4b89",
+   "bytes": 3630,
+   "note": "structure and label differences of the two test files"
+  },
+  {
+   "path": "c2c/s05_bytes.py",
+   "sha256": "a809da3b10aa8961e189c99bf829b04bbeb0ae559e555d5f7ff1caf657cde870",
+   "bytes": 557,
+   "note": "byte-level difference once CRLF row ends become LF"
+  },
+  {
+   "path": "c2c/s02_join.py",
+   "sha256": "fbb1d8e57d399599dbf00f964d118c414f7240d5badc9b52d76008941c78e2a9",
+   "bytes": 6738,
+   "note": "join with the examination; loads the frozen control, gen.py and readings.py by their paths in the private reports repository (constant CL)"
+  },
+  {
+   "path": "c2c-verify/v1_files.py",
+   "sha256": "1ee7b79461b3817dab1842cd6ee79d15b38b8018bd20d2b3c23c6b482b73b98b",
+   "bytes": 4866,
+   "note": "independent re-count: file identity and structure"
+  },
+  {
+   "path": "c2c-verify/v2_frozen.py",
+   "sha256": "2e42637373fe75f576ca2e293604651cd9a5fa4647c140847f80209dfaa9abb9",
+   "bytes": 4781,
+   "note": "independent re-count: the frozen reading against both label sets"
+  },
+  {
+   "path": "c2c-verify/v3_generator.py",
+   "sha256": "031e12c0d4eed3c1ebe2ce9cf427444d795b322e8ea9a88e1581fd16be5c04db",
+   "bytes": 16128,
+   "note": "independent re-count written from scratch: own parser, equivalence classes, d-separation and label rule, checked against the frozen control and gen.py"
+  },
+  {
+   "path": "c2c-plus/p02_examples.py",
+   "sha256": "2a6cd6e1fae240595efb7cd3c0074bd1d7ae404d94ee3a272f06911d80db3755",
+   "bytes": 5809,
+   "note": "matches Corr2Cause++'s two printed examples of wrong labels to test rows, and looks them up in both label sets, the frozen output and the examination's list"
+  }
+ ],
+ "third_party_input_corr2cause": "The corrected Corr2Cause test.csv is data of others, with no dataset card and no stated licence. The release does not hold it; get it from revision da5891dc308e60e1d53a17e3a5f4de7762b1a9b7 of https://huggingface.co/datasets/zluke/corr2cause-corrected. The scripts read it as data only, with python -I, from outside its folder. The release does not hold the original Corr2Cause files either (NOTICE).",
+ "third_party_input_corr2cause_plus": "The Corr2Cause++ PDF and its text are a work of others (CC BY 4.0 by its forum record). The release does not hold them; get the PDF from https://openreview.net/forum?id=jshRSqyyEV. The PDF was read only through pdftotext, as data; the script reads the text with python -I, from outside its folder."
+}

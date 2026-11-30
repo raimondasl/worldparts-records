@@ -1,0 +1,13 @@
+{
+ "group": "E5485",
+ "started": "2026-10-09T19:40:54+00:00",
+ "anonymous_links": [],
+ "s2_status": 200,
+ "paper": {
+  "kind": "none",
+  "url": "https://dl.acm.org/doi/pdf/10.1145/3637528.3672010",
+  "status": 403
+ },
+ "repo_candidates": [],
+ "finished": "2026-10-09T19:40:58+00:00"
+}

@@ -1,0 +1,62 @@
+E5(a) supplement: coding agreement before adjudication
+Python 3.12.13
+sheet A3: opsbench/survey-e5a-supplement/coding/A3/coding-A3.json  sha256 b881c9ff51eb2e64040947e5ef43d2eb6c0833e39a5d3ca07ca50f1d9412a231
+sheet B3: opsbench/survey-e5a-supplement/coding/B3/coding-B3.json  sha256 d0684ce725d43055f3941f1d5477c8ad6fb350ae54689650792163af9b753508
+units: 10 (order of sample.json)
+Confusion tables: rows are coder A3 (paper first), columns coder B3 (code first).
+
+== R1
+agreement 10/10 = 100.0 %; chance agreement 0.580; Cohen's kappa 1.000
+A3 vs B3  no        yes       
+no        3         0         
+yes       0         7         
+
+== R2
+agreement 9/10 = 90.0 %; chance agreement 0.390; Cohen's kappa 0.836
+A3 vs B3        no              not_applicable  yes             
+no              1               0               0               
+not_applicable  1               3               0               
+yes             0               0               5               
+  disagreement: arxiv:2409.20163: A3 not_applicable, B3 no
+
+== R3
+agreement 9/10 = 90.0 %; chance agreement 0.410; Cohen's kappa 0.831
+A3 vs B3         agent_view       none             privileged_view  
+agent_view       4                0                0                
+none             1                4                0                
+privileged_view  0                0                1                
+  disagreement: arxiv:2605.19341: A3 none, B3 agent_view
+
+== R4
+agreement 10/10 = 100.0 %; chance agreement 0.820; Cohen's kappa 1.000
+A3 vs B3  no        yes       
+no        9         0         
+yes       0         1         
+
+== H
+agreement 10/10 = 100.0 %; chance agreement 0.580; Cohen's kappa 1.000
+A3 vs B3  0         1         
+0         7         0         
+1         0         3         
+
+== R4a
+agreement 10/10 = 100.0 %; chance agreement 1.000; Cohen's kappa undefined (chance agreement = 1)
+A3 vs B3  no        
+no        10        
+
+== R4b
+agreement 10/10 = 100.0 %; chance agreement 0.820; Cohen's kappa 1.000
+A3 vs B3  no        yes       
+no        9         0         
+yes       0         1         
+
+== Summary (item, percent agreement, kappa)
+R1 | 100 % | 1.000
+R2 | 90 % | 0.836
+R3 | 90 % | 0.831
+R4 | 100 % | 1.000
+H | 100 % | 1.000
+R4a | 100 % | undefined (chance agreement = 1)
+R4b | 100 % | 1.000
+
+H = 1 on sheet A3: 3 of 10; on sheet B3: 3 of 10 (before adjudication)

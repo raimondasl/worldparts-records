@@ -1,0 +1,28 @@
+{
+ "group": "E4669",
+ "started": "2026-10-09T20:07:48+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2312.14890",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2312.14890",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4669\\paper-2312.14890.html"
+ },
+ "arxiv_all": [
+  "2312.14890"
+ ],
+ "repo_candidates": [
+  "casmlab/nphardeval"
+ ],
+ "repos": [
+  {
+   "repo": "casmlab/nphardeval",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4669\\repo-casmlab__nphardeval-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E4669\\repo-casmlab__nphardeval-page.html",
+   "page_final_url": "https://github.com/casmlab/nphardeval"
+  }
+ ],
+ "finished": "2026-10-09T20:07:52+00:00"
+}

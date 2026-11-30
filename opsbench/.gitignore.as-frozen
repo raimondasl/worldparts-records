@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.claude/
+out/
+*.egg-info/
+validation/_cache/
+# truth: only the development set is tracked here. A held-out test set's truth must stay sealed
+# elsewhere, because this repo is read in ordinary working sessions (2026-09-30).
+truth/*
+!truth/dev/
+!truth/dev_superseded/

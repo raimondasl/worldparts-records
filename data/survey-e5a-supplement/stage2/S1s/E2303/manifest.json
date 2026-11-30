@@ -1,0 +1,46 @@
+{
+ "group": "E2303",
+ "started": "2026-10-09T19:56:17+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2602.07274",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2602.07274",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\paper-2602.07274.html"
+ },
+ "arxiv_all": [
+  "2602.07274"
+ ],
+ "repo_candidates": [
+  "ucsb-mlsec/terminal-bench-env",
+  "Danau5tin/terminal-bench-rl",
+  "terminal-agent/reptile"
+ ],
+ "repos": [
+  {
+   "repo": "ucsb-mlsec/terminal-bench-env",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\repo-ucsb-mlsec__terminal-bench-env-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\repo-ucsb-mlsec__terminal-bench-env-page.html",
+   "page_final_url": "https://github.com/ucsb-mlsec/terminal-bench-env"
+  },
+  {
+   "repo": "Danau5tin/terminal-bench-rl",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\repo-Danau5tin__terminal-bench-rl-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\repo-Danau5tin__terminal-bench-rl-page.html",
+   "page_final_url": "https://github.com/Danau5tin/terminal-bench-rl"
+  },
+  {
+   "repo": "terminal-agent/reptile",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\repo-terminal-agent__reptile-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2303\\repo-terminal-agent__reptile-page.html",
+   "page_final_url": "https://github.com/terminal-agent/reptile"
+  }
+ ],
+ "finished": "2026-10-09T19:56:26+00:00"
+}

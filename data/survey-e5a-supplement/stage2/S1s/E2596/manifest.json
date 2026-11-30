@@ -1,0 +1,33 @@
+{
+ "group": "E2596",
+ "started": "2026-10-09T19:58:12+00:00",
+ "anonymous_links": [],
+ "paper": {
+  "arxiv": "2604.19567",
+  "kind": "html",
+  "url": "https://arxiv.org/html/2604.19567",
+  "file": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2596\\paper-2604.19567.html"
+ },
+ "arxiv_all": [
+  "2604.19567"
+ ],
+ "repo_candidates": [
+  "xcooool/vis",
+  "black-forest-labs/flux"
+ ],
+ "repos": [
+  {
+   "repo": "xcooool/vis",
+   "page_status": 404
+  },
+  {
+   "repo": "black-forest-labs/flux",
+   "readme": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2596\\repo-black-forest-labs__flux-README.md",
+   "readme_source": "raw HEAD README.md",
+   "page_status": 200,
+   "page": "D:\\worldparts-data\\survey-e5a-supplement\\stage2\\S1s\\E2596\\repo-black-forest-labs__flux-page.html",
+   "page_final_url": "https://github.com/black-forest-labs/flux"
+  }
+ ],
+ "finished": "2026-10-09T19:58:30+00:00"
+}
