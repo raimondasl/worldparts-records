@@ -1,0 +1,13 @@
+500 models, 17s
+1000 models, 35s
+1500 models, 49s
+2000 models, 64s
+2500 models, 81s
+3000 models, 101s
+3500 models, 116s
+4000 models, 131s
+4500 models, 146s
+5000 models, 160s
+5500 models, 176s
+6000 models, 194s
+done: 6440 Bernoulli models in 210s -> D:/worldparts-data/external/cladder-work/mechanism\out\values.jsonl

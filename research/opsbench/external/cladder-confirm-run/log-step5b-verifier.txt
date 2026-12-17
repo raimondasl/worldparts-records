@@ -1,0 +1,10 @@
+{
+ "mode": "confirm",
+ "confirm_dir": "D:\\worldparts-data\\external\\cladder-work\\confirm",
+ "sealed_dir": "D:\\worldparts-data\\external\\cladder\\confirm-sealed",
+ "files": 25086,
+ "ok": 25086,
+ "failed_files": [],
+ "expected_files": 25086,
+ "all_accepted": true
+}

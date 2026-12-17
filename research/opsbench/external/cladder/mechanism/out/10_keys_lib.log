@@ -1,0 +1,17 @@
+1000 models, 17s
+2000 models, 30s
+3000 models, 48s
+4000 models, 62s
+5000 models, 75s
+6000 models, 91s
+mediation    {'models': 920, 'values': 8280, 'bit_identical': 8280, 'max_abs_diff': 0.0}
+fork         {'models': 680, 'values': 6120, 'bit_identical': 6120, 'max_abs_diff': 0.0}
+diamondcut   {'models': 320, 'values': 3200, 'bit_identical': 3200, 'max_abs_diff': 0.0}
+diamond      {'models': 560, 'values': 5600, 'bit_identical': 5600, 'max_abs_diff': 0.0}
+collision    {'models': 680, 'values': 6120, 'bit_identical': 6120, 'max_abs_diff': 0.0}
+IV           {'models': 800, 'values': 8000, 'bit_identical': 8000, 'max_abs_diff': 0.0}
+chain        {'models': 560, 'values': 5040, 'bit_identical': 5040, 'max_abs_diff': 0.0}
+arrowhead    {'models': 920, 'values': 9200, 'bit_identical': 9200, 'max_abs_diff': 0.0}
+confounding  {'models': 680, 'values': 6120, 'bit_identical': 6120, 'max_abs_diff': 0.0}
+frontdoor    {'models': 320, 'values': 3200, 'bit_identical': 3200, 'max_abs_diff': 0.0}
+totals {'models': 6440, 'values': 60880, 'bit_identical': 60880} mismatches 0 done in 99s

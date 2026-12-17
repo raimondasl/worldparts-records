@@ -1,0 +1,7 @@
+direction-recovered numeric items 6843
+  ett|confounding  nonsense    52   29  56%
+  ett|confounding  other      106    0  0%
+  nde|arrowhead    nonsense    34    9  26%
+  nde|arrowhead    other      119    7  6%
+  nie|arrowhead    nonsense    32    9  28%
+  nie|arrowhead    other      116    8  7%

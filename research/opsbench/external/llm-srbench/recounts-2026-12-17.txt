@@ -1,0 +1,9 @@
+readable problems: 93
+1. training data: dropping any one term changes at least one value by more than 2,615 times the precision
+2. training, 0/0 as a failure: case 2 (the change is visible, but the shortened formula passes) in 3 problems; the key itself fails in 28
+2. training, 0/0 as zero error: case 2 (the change is visible, but the shortened formula passes) in 7 problems; the key itself fails in 8
+2. test, 0/0 as a failure: case 2 (the change is visible, but the shortened formula passes) in 6 problems; the key itself fails in 5
+2. test, 0/0 as zero error: case 2 (the change is visible, but the shortened formula passes) in 8 problems; the key itself fails in 0
+2. OOD, 0/0 as a failure: case 2 (the change is visible, but the shortened formula passes) in 16 problems; the key itself fails in 0
+2. OOD, 0/0 as zero error: case 2 (the change is visible, but the shortened formula passes) in 16 problems; the key itself fails in 0
+3. problems in time: 104; all times differ in 104; OOD points all later than training points in 104; largest interpolation error 1.8e-05 of the range

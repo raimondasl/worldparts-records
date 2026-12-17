@@ -1,0 +1,10 @@
+terms checked: 131; terms with |pom-exact| > 1e-12: 8
+  IV/ate/P(Y=1 | V2=0)                          n= 800 max 0.189 n>=.005  208 whole-percent differs  271
+  IV/ate/P(Y=1 | V2=1)                          n= 800 max 0.187 n>=.005  208 whole-percent differs  250
+  arrowhead/ate/P(Y=1 | X=0)                    n= 920 max 0.206 n>=.005  211 whole-percent differs  259
+  arrowhead/ate/P(Y=1 | X=1)                    n= 920 max 0.199 n>=.005  191 whole-percent differs  263
+  arrowhead/ett/P(Y=1 | X=0)                    n= 920 max 0.206 n>=.005  211 whole-percent differs  259
+  arrowhead/ett/P(Y=1 | X=1)                    n= 920 max 0.199 n>=.005  191 whole-percent differs  263
+  arrowhead/marginal/P(Y=1 | X=0)               n= 920 max 0.206 n>=.005  211 whole-percent differs  259
+  arrowhead/marginal/P(Y=1 | X=1)               n= 920 max 0.199 n>=.005  191 whole-percent differs  263
+done in 152s

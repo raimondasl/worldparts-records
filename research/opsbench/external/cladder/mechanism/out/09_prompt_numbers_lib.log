@@ -1,0 +1,14 @@
+500 models, 2220 lines, 21s
+1000 models, 4650 lines, 54s
+1500 models, 6870 lines, 76s
+2000 models, 9200 lines, 104s
+2500 models, 11470 lines, 137s
+3000 models, 13720 lines, 169s
+3500 models, 16010 lines, 195s
+4000 models, 18390 lines, 223s
+4500 models, 20600 lines, 250s
+5000 models, 22860 lines, 274s
+5500 models, 25160 lines, 305s
+6000 models, 27410 lines, 339s
+done: 6440 Bernoulli models, 29400 (model, query type) lines, labels reproduce background for 4220 models, 367s -> D:/worldparts-data/external/cladder-work/mechanism\out\09_prompt_numbers_lib.jsonl
+query types that failed on a graph (QueryFailedError): {"IV/ett": "QueryFailedError", "IV/exp_away": "QueryFailedError", "IV/nde": "QueryFailedError", "IV/nie": "QueryFailedError", "arrowhead/exp_away": "QueryFailedError", "chain/exp_away": "QueryFailedError", "chain/nde": "QueryFailedError", "collision/ate": "QueryFailedError", "collision/ett": "QueryFailedError", "collision/nde": "QueryFailedError", "collision/nie": "QueryFailedError", "confounding/exp_away": "QueryFailedError", "confounding/nde": "QueryFailedError", "confounding/nie": "QueryFailedError", "diamond/exp_away": "QueryFailedError", "diamond/nde": "QueryFailedError", "diamondcut/exp_away": "QueryFailedError", "diamondcut/nde": "QueryFailedError", "diamondcut/nie": "QueryFailedError", "fork/exp_away": "QueryFailedError", "fork/nde": "QueryFailedError", "fork/nie": "QueryFailedError", "frontdoor/exp_away": "QueryFailedError", "frontdoor/nde": "QueryFailedError", "mediation/exp_away": "QueryFailedError"}

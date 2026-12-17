@@ -1,0 +1,13 @@
+1000 witnesses, 23s
+2000 witnesses, 52s
+3000 witnesses, 72s
+4000 witnesses, 102s
+5000 witnesses, 122s
+6000 witnesses, 140s
+7000 witnesses, 158s
+8000 witnesses, 182s
+9000 witnesses, 200s
+10000 witnesses, 218s
+11000 witnesses, 238s
+12000 witnesses, 257s
+done: 12266 witness files (gen) in 263s
