@@ -1,0 +1,101 @@
+freeze: OK (62 .py files match FREEZE-HASHES.txt)
+0 of 13853 units, 20s
+500 of 13853 units, 69s
+1000 of 13853 units, 201s
+1500 of 13853 units, 279s
+2000 of 13853 units, 369s
+2500 of 13853 units, 459s
+3000 of 13853 units, 534s
+3500 of 13853 units, 672s
+4000 of 13853 units, 773s
+4500 of 13853 units, 808s
+5000 of 13853 units, 839s
+5500 of 13853 units, 867s
+6000 of 13853 units, 906s
+6500 of 13853 units, 943s
+7000 of 13853 units, 965s
+7500 of 13853 units, 989s
+8000 of 13853 units, 1045s
+8500 of 13853 units, 1143s
+9000 of 13853 units, 1177s
+9500 of 13853 units, 1206s
+10000 of 13853 units, 1244s
+10500 of 13853 units, 1271s
+11000 of 13853 units, 1310s
+11500 of 13853 units, 1340s
+12000 of 13853 units, 1375s
+12500 of 13853 units, 1418s
+13000 of 13853 units, 1445s
+13500 of 13853 units, 1472s
+{
+ "primary_report_form": "prevalence",
+ "primary_eligible_units": 1170,
+ "c2_c3_report_form": "prevalence",
+ "cladder_null": false,
+ "mixed_result": false,
+ "out_of_line_against_development_prediction": {
+  "all_three_types": {
+   "k": 266,
+   "n": 1170,
+   "share": 0.22735042735042735,
+   "development_ci95": [
+    0.10515415442747522,
+    0.1697935144039972
+   ],
+   "outside_development_interval": true
+  },
+  "ett|confounding": {
+   "k": 115,
+   "n": 325,
+   "share": 0.35384615384615387,
+   "development_ci95": [
+    0.1265027589994522,
+    0.25284467085218143
+   ],
+   "outside_development_interval": true
+  },
+  "nde|arrowhead": {
+   "k": 57,
+   "n": 437,
+   "share": 0.13043478260869565,
+   "development_ci95": [
+    0.060965867334117387,
+    0.164264898344812
+   ],
+   "outside_development_interval": false
+  },
+  "nie|arrowhead": {
+   "k": 94,
+   "n": 408,
+   "share": 0.23039215686274508,
+   "development_ci95": [
+    0.06835540687713783,
+    0.17753136009350295
+   ],
+   "outside_development_interval": true
+  }
+ },
+ "control_failure": {
+  "corr2cause": false
+ },
+ "any_control_failure": false,
+ "descriptive_external": {
+  "reasoning_gym_number_sequence": {
+   "certificates": 3,
+   "items": 100
+  }
+ },
+ "controls_that_did_not_run": [],
+ "control_own_checks_passed": {
+  "reasoning_gym_number_sequence": true,
+  "corr2cause": true
+ },
+ "c2_pipeline_fault": false,
+ "loop_free_negative_control_passed": true,
+ "identified_types_negative_control_passed": true,
+ "positive_control_passed": true,
+ "c1_counts_reportable": true,
+ "dedup_counts_equal_section_4": true,
+ "analysis_errors": 0
+}
+done in 1757s; outputs in D:\worldparts-data\external\cladder-work\confirm

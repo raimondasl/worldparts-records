@@ -1,0 +1,101 @@
+confounding  done (9s)
+   k=    1 |v-exact| max 0.8 med 0.0658 mean 0.112   |v-key| max 0.8 bit-identical 93/540
+   k=    2 |v-exact| max 0.269 med 1.11e-16 mean 0.00209   |v-key| max 0.175 bit-identical 427/540
+   k=    3 |v-exact| max 0.0941 med 1.39e-16 mean 0.00124   |v-key| max 2.22e-16 bit-identical 480/540
+   k=    4 |v-exact| max 0.0941 med 1.18e-16 mean 0.00124   |v-key| max 0 bit-identical 540/540
+   k=    5 |v-exact| max 0.0941 med 1.18e-16 mean 0.00124   |v-key| max 0 bit-identical 540/540
+   k=   10 |v-exact| max 0.0941 med 1.18e-16 mean 0.00124   |v-key| max 0 bit-identical 540/540
+   k=   20 |v-exact| max 0.0941 med 1.18e-16 mean 0.00124   |v-key| max 0 bit-identical 540/540
+   k=  100 |v-exact| max 0.0941 med 1.18e-16 mean 0.00124   |v-key| max 0 bit-identical 540/540
+   k= 1000 |v-exact| max 0.0941 med 1.18e-16 mean 0.00124   |v-key| max 0 bit-identical 540/540
+mediation    done (15s)
+   k=    1 |v-exact| max 0.808 med 0.108 mean 0.151   |v-key| max 0.808 bit-identical 33/540
+   k=    2 |v-exact| max 0.34 med 0.00866 mean 0.0449   |v-key| max 0.34 bit-identical 181/540
+   k=    3 |v-exact| max 0.062 med 2.19e-16 mean 0.000654   |v-key| max 2.22e-16 bit-identical 475/540
+   k=    4 |v-exact| max 0.062 med 2.13e-16 mean 0.000654   |v-key| max 0 bit-identical 540/540
+   k=    5 |v-exact| max 0.062 med 2.13e-16 mean 0.000654   |v-key| max 0 bit-identical 540/540
+   k=   10 |v-exact| max 0.062 med 2.13e-16 mean 0.000654   |v-key| max 0 bit-identical 540/540
+   k=   20 |v-exact| max 0.062 med 2.13e-16 mean 0.000654   |v-key| max 0 bit-identical 540/540
+   k=  100 |v-exact| max 0.062 med 2.13e-16 mean 0.000654   |v-key| max 0 bit-identical 540/540
+   k= 1000 |v-exact| max 0.062 med 2.13e-16 mean 0.000654   |v-key| max 0 bit-identical 540/540
+IV           done (23s)
+   k=    1 |v-exact| max 0.61 med 0.0575 mean 0.107   |v-key| max 0.61 bit-identical 111/600
+   k=    2 |v-exact| max 0.111 med 3.89e-16 mean 0.00585   |v-key| max 0.112 bit-identical 287/600
+   k=    3 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 2.22e-16 bit-identical 547/600
+   k=    4 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 0 bit-identical 600/600
+   k=    5 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 0 bit-identical 600/600
+   k=   10 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 0 bit-identical 600/600
+   k=   20 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 0 bit-identical 600/600
+   k=  100 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 0 bit-identical 600/600
+   k= 1000 |v-exact| max 0.0872 med 1.67e-16 mean 0.000771   |v-key| max 0 bit-identical 600/600
+arrowhead    done (34s)
+   k=    1 |v-exact| max 0.497 med 0.0674 mean 0.0968   |v-key| max 0.506 bit-identical 49/600
+   k=    2 |v-exact| max 0.232 med 0.0226 mean 0.0338   |v-key| max 0.176 bit-identical 70/600
+   k=    3 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 4.44e-16 bit-identical 356/600
+   k=    4 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 0 bit-identical 600/600
+   k=    5 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 0 bit-identical 600/600
+   k=   10 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 0 bit-identical 600/600
+   k=   20 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 0 bit-identical 600/600
+   k=  100 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 0 bit-identical 600/600
+   k= 1000 |v-exact| max 0.116 med 0.000774 mean 0.00669   |v-key| max 0 bit-identical 600/600
+frontdoor    done (44s)
+   k=    1 |v-exact| max 0.508 med 0.0533 mean 0.077   |v-key| max 0.508 bit-identical 53/600
+   k=    2 |v-exact| max 0.471 med 0.00586 mean 0.0315   |v-key| max 0.471 bit-identical 185/600
+   k=    3 |v-exact| max 0.112 med 1.25e-16 mean 0.00146   |v-key| max 0.0935 bit-identical 485/600
+   k=    4 |v-exact| max 0.0414 med 1.39e-16 mean 0.00039   |v-key| max 2.22e-16 bit-identical 557/600
+   k=    5 |v-exact| max 0.0414 med 1.28e-16 mean 0.00039   |v-key| max 0 bit-identical 600/600
+   k=   10 |v-exact| max 0.0414 med 1.28e-16 mean 0.00039   |v-key| max 0 bit-identical 600/600
+   k=   20 |v-exact| max 0.0414 med 1.28e-16 mean 0.00039   |v-key| max 0 bit-identical 600/600
+   k=  100 |v-exact| max 0.0414 med 1.28e-16 mean 0.00039   |v-key| max 0 bit-identical 600/600
+   k= 1000 |v-exact| max 0.0414 med 1.28e-16 mean 0.00039   |v-key| max 0 bit-identical 600/600
+diamond      done (53s)
+   k=    1 |v-exact| max 0.438 med 0.0815 mean 0.106   |v-key| max 0.438 bit-identical 46/600
+   k=    2 |v-exact| max 0.438 med 0.000294 mean 0.0445   |v-key| max 0.438 bit-identical 227/600
+   k=    3 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 2.22e-16 bit-identical 553/600
+   k=    4 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 0 bit-identical 600/600
+   k=    5 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 0 bit-identical 600/600
+   k=   10 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 0 bit-identical 600/600
+   k=   20 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 0 bit-identical 600/600
+   k=  100 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 0 bit-identical 600/600
+   k= 1000 |v-exact| max 0.0219 med 1.8e-16 mean 0.000212   |v-key| max 0 bit-identical 600/600
+diamondcut   done (63s)
+   k=    1 |v-exact| max 0.634 med 0.0879 mean 0.121   |v-key| max 0.634 bit-identical 102/600
+   k=    2 |v-exact| max 0.256 med 0.00188 mean 0.0246   |v-key| max 0.256 bit-identical 154/600
+   k=    3 |v-exact| max 0.0553 med 1.87e-16 mean 0.000627   |v-key| max 3.33e-16 bit-identical 537/600
+   k=    4 |v-exact| max 0.0553 med 1.67e-16 mean 0.000627   |v-key| max 0 bit-identical 600/600
+   k=    5 |v-exact| max 0.0553 med 1.67e-16 mean 0.000627   |v-key| max 0 bit-identical 600/600
+   k=   10 |v-exact| max 0.0553 med 1.67e-16 mean 0.000627   |v-key| max 0 bit-identical 600/600
+   k=   20 |v-exact| max 0.0553 med 1.67e-16 mean 0.000627   |v-key| max 0 bit-identical 600/600
+   k=  100 |v-exact| max 0.0553 med 1.67e-16 mean 0.000627   |v-key| max 0 bit-identical 600/600
+   k= 1000 |v-exact| max 0.0553 med 1.67e-16 mean 0.000627   |v-key| max 0 bit-identical 600/600
+chain        done (64s)
+   k=    1 |v-exact| max 0.457 med 0.103 mean 0.12   |v-key| max 0.457 bit-identical 24/180
+   k=    2 |v-exact| max 0.457 med 0.0368 mean 0.0626   |v-key| max 0.457 bit-identical 80/180
+   k=    3 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+   k=    4 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+   k=    5 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+   k=   10 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+   k=   20 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+   k=  100 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+   k= 1000 |v-exact| max 7.22e-16 med 1.67e-16 mean 1.92e-16   |v-key| max 0 bit-identical 180/180
+fork         done (66s)
+   k=    1 |v-exact| max 0.58 med 0.0535 mean 0.124   |v-key| max 0.58 bit-identical 36/180
+   k=    2 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k=    3 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k=    4 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k=    5 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k=   10 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k=   20 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k=  100 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+   k= 1000 |v-exact| max 5.55e-16 med 1.11e-16 mean 1.47e-16   |v-key| max 0 bit-identical 180/180
+collision    done (68s)
+   k=    1 |v-exact| max 0.313 med 3.05e-16 mean 0.0186   |v-key| max 0.313 bit-identical 118/180
+   k=    2 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k=    3 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k=    4 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k=    5 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k=   10 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k=   20 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k=  100 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+   k= 1000 |v-exact| max 4.44e-16 med 2.22e-16 mean 1.99e-16   |v-key| max 0 bit-identical 180/180
+done in 68s

@@ -1,0 +1,53 @@
+{
+ "all_terms_checked": 131,
+ "affected_terms": {
+  "IV/ate/P(Y=1 | V2=0)": {
+   "max": 0.18933659502507943,
+   "n": 800,
+   "n_ge_0.005": 208,
+   "n_pct_differs": 271
+  },
+  "IV/ate/P(Y=1 | V2=1)": {
+   "max": 0.187405590609373,
+   "n": 800,
+   "n_ge_0.005": 208,
+   "n_pct_differs": 250
+  },
+  "arrowhead/ate/P(Y=1 | X=0)": {
+   "max": 0.20583068730645881,
+   "n": 920,
+   "n_ge_0.005": 211,
+   "n_pct_differs": 259
+  },
+  "arrowhead/ate/P(Y=1 | X=1)": {
+   "max": 0.19933167466762647,
+   "n": 920,
+   "n_ge_0.005": 191,
+   "n_pct_differs": 263
+  },
+  "arrowhead/ett/P(Y=1 | X=0)": {
+   "max": 0.20583068730645881,
+   "n": 920,
+   "n_ge_0.005": 211,
+   "n_pct_differs": 259
+  },
+  "arrowhead/ett/P(Y=1 | X=1)": {
+   "max": 0.19933167466762647,
+   "n": 920,
+   "n_ge_0.005": 191,
+   "n_pct_differs": 263
+  },
+  "arrowhead/marginal/P(Y=1 | X=0)": {
+   "max": 0.20583068730645881,
+   "n": 920,
+   "n_ge_0.005": 211,
+   "n_pct_differs": 259
+  },
+  "arrowhead/marginal/P(Y=1 | X=1)": {
+   "max": 0.19933167466762647,
+   "n": 920,
+   "n_ge_0.005": 191,
+   "n_pct_differs": 263
+  }
+ }
+}

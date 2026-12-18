@@ -1,0 +1,13 @@
+confounding  {'loopy': True, 'numeric_items': 632, 'mapped': 632, 'mapped_unique': 632, 'single_outcome': 632, 'label_used_to_choose': 0, 'flips': 7, 'shown_differs_under_exact': 0}
+mediation    {'loopy': True, 'numeric_items': 948, 'mapped': 948, 'mapped_unique': 943, 'single_outcome': 943, 'label_used_to_choose': 0, 'flips': 5, 'shown_differs_under_exact': 0}
+IV           {'loopy': True, 'numeric_items': 474, 'mapped': 474, 'mapped_unique': 474, 'single_outcome': 474, 'label_used_to_choose': 0, 'flips': 1, 'shown_differs_under_exact': 72}
+arrowhead    {'loopy': True, 'numeric_items': 948, 'mapped': 948, 'mapped_unique': 946, 'single_outcome': 944, 'label_used_to_choose': 0, 'flips': 16, 'shown_differs_under_exact': 198}
+frontdoor    {'loopy': True, 'numeric_items': 790, 'mapped': 790, 'mapped_unique': 790, 'single_outcome': 782, 'label_used_to_choose': 0, 'flips': 6, 'shown_differs_under_exact': 0}
+diamond      {'loopy': True, 'numeric_items': 790, 'mapped': 790, 'mapped_unique': 781, 'single_outcome': 775, 'label_used_to_choose': 0, 'flips': 1, 'shown_differs_under_exact': 0}
+diamondcut   {'loopy': True, 'numeric_items': 632, 'mapped': 632, 'mapped_unique': 632, 'single_outcome': 632, 'label_used_to_choose': 0, 'flips': 2, 'shown_differs_under_exact': 0}
+chain        {'loopy': False, 'numeric_items': 790, 'mapped': 790, 'mapped_unique': 788, 'single_outcome': 785, 'label_used_to_choose': 0, 'flips': 0, 'shown_differs_under_exact': 0}
+fork         {'loopy': False, 'numeric_items': 632, 'mapped': 632, 'mapped_unique': 621, 'single_outcome': 620, 'label_used_to_choose': 0, 'flips': 0, 'shown_differs_under_exact': 0}
+collision    {'loopy': False, 'numeric_items': 158, 'mapped': 158, 'mapped_unique': 154, 'single_outcome': 154, 'label_used_to_choose': 0, 'flips': 0, 'shown_differs_under_exact': 0}
+{'loopy_numeric_items': 5214, 'loopy_mapped': 5214, 'loopy_mapped_unique': 5198, 'loopy_single_outcome': 5182, 'loopy_label_used_to_choose': 0, 'loopy_unmapped': 0, 'loopy_key_label_mismatch': 0, 'loopy_flips': 38, 'loopy_flip_ambiguous': 0, 'loopy_shown_differs_under_exact': 270, 'loopfree_numeric_items': 1580, 'loopfree_mapped': 1580, 'loopfree_mapped_unique': 1563, 'loopfree_single_outcome': 1559, 'loopfree_label_used_to_choose': 0, 'loopfree_unmapped': 0, 'loopfree_key_label_mismatch': 0, 'loopfree_flips': 0, 'loopfree_flip_ambiguous': 0, 'loopfree_shown_differs_under_exact': 0}
+flips by graph/query {'IV/marginal': 1, 'arrowhead/ett': 1, 'arrowhead/marginal': 1, 'arrowhead/nde': 4, 'arrowhead/nie': 10, 'confounding/marginal': 7, 'diamond/marginal': 1, 'diamondcut/marginal': 2, 'frontdoor/marginal': 6, 'mediation/marginal': 5}
+rendered (model, query) pairs: 11031; done in 75s

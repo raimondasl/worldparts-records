@@ -1,0 +1,6 @@
+development (items): n, flips, impossible
+  nonsense    2433   20    7  0.82% 0.29%
+  other       4410   15    2  0.34% 0.05%
+confirmatory (units): n, flips, impossible
+  nonsense    9124  130   50  1.42% 0.55%
+  other       4729    9    1  0.19% 0.02%

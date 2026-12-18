@@ -1,0 +1,97 @@
+{
+ "mapping": {
+  "label_equivalent_multi_candidate": 70,
+  "resolved_by_printed_2dec_value": 37,
+  "still_multi": 33,
+  "still_multi_equals_builder_list": true,
+  "builder_model_in_our_candidate_set": "6952/6952"
+ },
+ "distinct_parameter_sets": {
+  "c1_own": {
+   "items": 155,
+   "parameter_sets": 136
+  },
+  "c1_box": {
+   "items": 294,
+   "parameter_sets": 244
+  },
+  "c2_flips": {
+   "items": 38,
+   "parameter_sets": 33
+  },
+  "c2_key_outside_box": {
+   "items": 9,
+   "parameter_sets": 8
+  },
+  "c3_certified": {
+   "items": 383,
+   "parameter_sets": 298
+  },
+  "literal": {
+   "items": 90,
+   "parameter_sets": 74
+  }
+ },
+ "bernoulli_models_vs_parameter_sets": {
+  "models": 6440,
+  "parameter_sets": 4220
+ },
+ "c1_builder_span_metric_own_exact_semantics": {
+  "ate|IV": 70,
+  "nde|arrowhead": 19,
+  "nie|arrowhead": 29,
+  "ett|confounding": 29
+ },
+ "c1_strict_opposite_side_of_zero_own_exact_semantics": {
+  "ate|IV": 70,
+  "nde|arrowhead": 14,
+  "nie|arrowhead": 20,
+  "ett|confounding": 29
+ },
+ "c1_arrowhead_semantics_robustness": {
+  "own|nde|arrowhead|all_three_semantics": 18,
+  "own|nde|arrowhead|any_semantics": 34,
+  "box|nde|arrowhead|all_three_semantics": 36,
+  "box|nde|arrowhead|any_semantics": 57,
+  "own|nie|arrowhead|all_three_semantics": 19,
+  "own|nie|arrowhead|any_semantics": 33,
+  "box|nie|arrowhead|all_three_semantics": 34,
+  "box|nie|arrowhead|any_semantics": 67
+ },
+ "iv_own_witness_max_abs_bp_minus_prompt_points": {
+  "2": 3,
+  "3": 4,
+  "4": 3,
+  "5": 2,
+  "6": 2,
+  "7": 5,
+  "8": 3,
+  "9": 5,
+  "10": 1,
+  "11": 4,
+  "12": 9,
+  "13": 3,
+  "14": 1,
+  "15": 3,
+  "16": 4,
+  "17": 3,
+  "18": 3,
+  "19": 4,
+  "20": 3,
+  "21": 2,
+  "22": 2,
+  "26": 1
+ },
+ "iv_own_witness_bp_deviation_range_points": [
+  2,
+  26
+ ],
+ "c2_value_diff_gt_0.005": {
+  "ours": 472,
+  "builder": 473,
+  "only_builder": [
+   3820
+  ],
+  "only_ours": []
+ }
+}
